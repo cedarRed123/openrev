@@ -235,21 +235,8 @@ a, button, input, select, textarea, summary, label { touch-action: manipulation;
 #study-content { outline: none; }
 
 @media (max-width: 860px) {
-  :root {
-    --tabs-h: 46px;
-    --mobile-bar-h: calc(45px + var(--bar-inset));
-    --bar-h: var(--mobile-bar-h);
-    --mobile-tip-size: 64px;
-    --mobile-tip-padding: 4px;
-    --mobile-tip-height: calc(var(--mobile-tip-size) + 1rem + 2 * var(--mobile-tip-padding) + 1px);
-  }
-  .tip-codes {
-    display: flex;
-    gap: 12px;
-    padding: var(--mobile-tip-padding) 12px;
-  }
-  .tip-codes figcaption { line-height: 1rem; }
-  .tip-codes img { width: var(--mobile-tip-size); height: var(--mobile-tip-size); }
+  :root { --tabs-h: 46px; --bar-h: calc(45px + var(--bar-inset)); }
+  .tip-codes { display: none; }
   /* The native app lets its chrome extend into the system insets to leave more room for study content. */
   :root.frev-wrapper {
     --bar-inset: min(env(safe-area-inset-top), 42px);
@@ -270,17 +257,6 @@ a, button, input, select, textarea, summary, label { touch-action: manipulation;
   .bar-nav a[aria-current='page'] { border-top-color: var(--green); }
   .bar-nav .bar-find { display: none; }
   .bar-key { display: none; }
-}
-@media (max-width: 860px) and (min-height: 500px) {
-  .app .tip-codes {
-    position: sticky;
-    top: var(--mobile-bar-h);
-    z-index: 35;
-    background: var(--field);
-    border-bottom: 1px solid var(--rule-strong);
-  }
-  /* Give the study views' sticky controls room below the QR row. */
-  #study-content { --bar-h: calc(var(--mobile-bar-h) + var(--mobile-tip-height)); }
 }
 @media (min-width: 861px) { .bar > .bar-find { display: none; } }
 .bar > .bar-find { align-self: center; }
