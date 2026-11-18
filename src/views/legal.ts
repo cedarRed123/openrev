@@ -11,8 +11,8 @@ const TERMS = `
 <p>These terms are an agreement between you and the individual who built and runs orev ("the operator", "we"). By signing in or using orev ("the app") you accept them. If you do not accept them, do not use the app.</p>
 <h2>1. What orev is</h2>
 <p>orev is a free, non-commercial, hobby study app. It is not a company, it makes no money, it has no support team, and it is provided to anyone who wants to try it. It is <strong>not maintained</strong>: bugs may never be fixed, features may change or disappear, and the app or your data may be shut down or deleted at any time, for any reason, without notice.</p>
-<h2>2. No support, no contact</h2>
-<p>There is no support, no help desk and no contact address. The operator does not take bug reports, feature requests, or account requests. Please do not try to contact the operator to fix anything.</p>
+<h2>2. No support</h2>
+<p>There is no support or help desk. The operator does not take bug reports, feature requests, or account requests, and does not fix things on request. Please do not email to ask for fixes. The only address is for <strong>copyright, legal or takedown notices</strong>: <a href="mailto:ntfishman@gmail.com">ntfishman@gmail.com</a>. Other messages may go unanswered.</p>
 <h2>3. Who can use it</h2>
 <p>You must be at least 13 years old (and old enough to agree to these terms where you live, or have a parent or guardian who agrees for you). You sign in with a Google account, you are responsible for it, and you may only use your own account.</p>
 <h2>4. Study use only, not medical advice</h2>
@@ -63,7 +63,7 @@ const PRIVACY = `
 <h2>5. How long it is kept</h2>
 <p>Until you delete it or the operator shuts the app down. There is no scheduled backup or archive kept by the operator beyond what Google keeps.</p>
 <h2>6. Your choices: deleting your data</h2>
-<p>There is no contact address, so you control your data yourself. In <strong>Settings → Your data</strong> you can permanently delete your study data and your account. Deleting cannot be undone. You can also clear your browser's site data to remove what is stored on your device. Exporting your data is not offered. Where privacy laws give you rights to access, correct or delete data, the in-app deletion is the way the operator provides them.</p>
+<p>You control your data yourself. In <strong>Settings → Your data</strong> you can permanently delete your study data and your account. Deleting cannot be undone. You can also clear your browser's site data to remove what is stored on your device. Exporting your data is not offered. Where privacy laws give you rights to access, correct or delete data, the in-app deletion is the way the operator provides them. For legal or privacy notices only, you can email <a href="mailto:ntfishman@gmail.com">ntfishman@gmail.com</a>; there is no support and replies are not promised.</p>
 <h2>7. Security</h2>
 <p>Data is protected by Google's infrastructure and by database rules that keep each account's data separate. No system is perfectly secure, and the operator makes no promise that data will stay private, correct, or available.</p>
 <h2>8. Children</h2>
@@ -71,7 +71,7 @@ const PRIVACY = `
 <h2>9. Regions</h2>
 <p>orev is not designed for or marketed to people in the European Economic Area, the United Kingdom, or any other region with special rules for operators. If you use it from such a region, you do so on your own initiative and your data is handled as described here.</p>
 <h2>10. Changes</h2>
-<p>This policy may change. The current version is always the one on this page, with its date. There is no contact address, so changes are not announced individually.</p>`;
+<p>This policy may change. The current version is always the one on this page, with its date. Changes are not announced individually.</p>`;
 
 export function renderLegal(root: HTMLElement, kind: 'terms' | 'privacy'): void {
   const terms = kind === 'terms';

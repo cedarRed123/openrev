@@ -16,4 +16,14 @@ export async function deleteAccountAndData(user: User): Promise<void> {
   }
   await deleteDoc(doc(db, 'users', user.uid));
   await deleteUser(user);
+  clearLocalData();
+}
+
+/** Removes what this browser kept for the app (preferences, caches, last positions). */
+function clearLocalData(): void {
+  for (const store of [localStorage, sessionStorage]) {
+    try {
+      for (const key of Object.keys(store)) if (key.startsWith('frev-') || key.startsWith('bookData:')) store.removeItem(key);
+    } catch { /* storage blocked: nothing to clear */ }
+  }
 }
