@@ -717,7 +717,10 @@ function renderSection(
               <li class="panel qz-q${q.image ? ' qz-q--image' : ''}${stateClass}" data-qkey="${key}">
                 <span class="qz-q-no"><span class="visually-hidden">Question </span>${escapeHtml(number)}</span>
                 <div class="qz-q-body">
-                  ${q.image ? `<a class="qz-q-image" href="${escapeHtml(q.image.src)}" target="_blank" rel="noopener noreferrer" title="Open original picture"><img class="${q.image.fullPage ? 'is-full-page' : ''}" src="${escapeHtml(q.image.src)}" alt="${escapeHtml(q.image.alt)}" loading="lazy" decoding="async" /></a>` : ''}
+                  ${q.image ? `<figure class="qz-q-image">
+                    <a href="${escapeHtml(q.image.src)}" target="_blank" rel="noopener noreferrer" title="Open original picture"><img class="${q.image.fullPage ? 'is-full-page' : ''}" src="${escapeHtml(q.image.src)}" alt="${escapeHtml(q.image.alt)}" loading="lazy" decoding="async" /></a>
+                    ${q.image.caption ? `<figcaption>${escapeHtml(q.image.caption)}</figcaption>` : ''}
+                  </figure>` : ''}
                   <div class="qz-q-work">
                   <div class="qz-q-main">
                     ${analysisParts ? '' : `<p class="qz-prompt" id="${promptId}">${escapeHtml(q.prompt)}</p>`}
