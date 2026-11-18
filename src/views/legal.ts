@@ -11,7 +11,7 @@ const TERMS = `
 <p>These terms are an agreement between you and the individual who built and runs orev ("the operator", "we"). By signing in or using orev ("the app") you accept them. If you do not accept them, do not use the app.</p>
 <h2>1. What orev is</h2>
 <p>orev is a free hobby study app run by one individual. It has no support team and is provided to anyone who wants to try it. It is <strong>not maintained</strong>: bugs may never be fixed, features may change or disappear, and the app or your data may be shut down or deleted at any time, for any reason, without notice.</p>
-<p>You can leave an optional tip for the operator through Venmo. Everyone gets the same access and features regardless of whether they tip. Venmo handles any payment under its <a href="https://venmo.com/legal/us-user-agreement/" rel="noreferrer">User Agreement</a>.</p>
+<p>You can leave an optional tip for the operator through PayPal or Venmo. Everyone gets the same access and features regardless of whether they tip. Each provider handles its payments under its user agreement (<a href="https://www.paypal.com/us/legalhub/paypal/useragreement-full" rel="noreferrer">PayPal</a> or <a href="https://venmo.com/legal/us-user-agreement/" rel="noreferrer">Venmo</a>).</p>
 <h2>2. No support</h2>
 <p>There is no support or help desk. The operator does not take bug reports, feature requests, or account requests, and does not fix things on request. Please do not email to ask for fixes. The only address is for <strong>copyright, legal or takedown notices</strong>: <a href="mailto:ntfishman@gmail.com">ntfishman@gmail.com</a>. Other messages may go unanswered.</p>
 <h2>3. Who can use it</h2>
@@ -42,7 +42,7 @@ const TERMS = `
 <p>These terms are governed by the laws that apply where the operator lives, without regard to conflict-of-law rules. If part of these terms is unenforceable, the rest still applies. These terms and the Privacy Policy are the whole agreement between you and the operator about the app. Not enforcing a term is not giving it up.</p>`;
 
 const PRIVACY = `
-<p>This explains what orev stores about you. orev is a free hobby project run by one individual. It shows no ads and has no analytics or tracking. The operator may receive optional tips through Venmo.</p>
+<p>This explains what orev stores about you. orev is a free hobby project run by one individual. It shows no ads and has no analytics or tracking. The operator may receive optional tips through PayPal or Venmo.</p>
 <h2>1. What is collected</h2>
 <ul>
 <li><strong>Google sign-in:</strong> when you sign in, Google gives Firebase Authentication your Google account ID, email address, name and profile photo link.</li>
@@ -59,7 +59,7 @@ const PRIVACY = `
 <ul>
 <li><strong>Google / Firebase</strong>, as described above.</li>
 <li><strong>AI providers you choose:</strong> if you use AI features, the question text and chat messages you send go to that provider (or stay on your device if you pick the in-browser model). That provider's privacy policy applies, not this one.</li>
-<li><strong>Venmo:</strong> the tip link opens Venmo. orev does not send your account or study data with that link. Venmo processes payments under its <a href="https://venmo.com/legal/us-privacy-policy/" rel="noreferrer">Privacy Policy</a>. If you send a tip, the operator can see the transaction details Venmo shares with the recipient. Those details are separate from your orev account.</li>
+<li><strong>PayPal and Venmo:</strong> the app displays optional tip links and QR codes. orev does not send either provider your account or study data. If you send a tip, your selected provider processes it under its own privacy policy (<a href="https://www.paypal.com/us/legalhub/paypal/privacy-full" rel="noreferrer">PayPal</a> or <a href="https://venmo.com/legal/us-privacy-policy/" rel="noreferrer">Venmo</a>). The operator can see the transaction details the provider shares with the recipient. Those details are separate from your orev account.</li>
 <li>The operator does not sell or disclose your data, except where a law requires it.</li>
 </ul>
 <h2>5. How long it is kept</h2>
