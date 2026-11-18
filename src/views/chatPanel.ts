@@ -143,6 +143,19 @@ export function openChatPanel(options: ChatPanelOptions): void {
   document.body.appendChild(overlay);
   document.body.classList.add('chat-open');
 
+  // On phones the on-screen keyboard shrinks only the visual viewport, so size the sheet to that: otherwise the
+  // header, context and composer fill the space above the keyboard and leave no room for the conversation.
+  const viewport = window.visualViewport;
+  const fit = (): void => {
+    if (!viewport) return;
+    overlay.style.setProperty('--ct-h', `${viewport.height}px`);
+    overlay.style.setProperty('--ct-top', `${viewport.offsetTop}px`);
+    overlay.classList.toggle('ct-kbd', window.innerHeight - viewport.height > 120);
+  };
+  viewport?.addEventListener('resize', fit);
+  viewport?.addEventListener('scroll', fit);
+  fit();
+
   const list = overlay.querySelector<HTMLDivElement>('.ct-messages')!;
   const errorBox = overlay.querySelector<HTMLDivElement>('.ct-error')!;
   const form = overlay.querySelector<HTMLFormElement>('.ct-composer')!;
@@ -157,6 +170,8 @@ export function openChatPanel(options: ChatPanelOptions): void {
   function close(): void {
     sig.removeEventListener('abort', close);
     document.removeEventListener('keydown', onKeydown);
+    viewport?.removeEventListener('resize', fit);
+    viewport?.removeEventListener('scroll', fit);
     document.body.classList.remove('chat-open');
     overlay.remove();
     closeOpenPanel = null;
