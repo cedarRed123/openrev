@@ -22,7 +22,7 @@ export function renderLogin(root: HTMLElement, error?: string | null): void {
         </section>
         <section class="panel login-panel" aria-label="Sign in">
           <h2>Sign in</h2>
-          <p class="dim">This is a private study app. Sign in with your Google account. Your progress is yours alone.</p>
+          <p class="dim">Sign in with your Google account to save your progress. Only you can see it.</p>
           ${error ? `<p class="callout callout--bad" role="alert"><span>Sign-in failed: ${escapeHtml(error)}</span></p>` : ''}
           <button type="button" id="google-signin" class="button button--go button--large button--wide">${isUsingFirebaseEmulators ? 'Sign in locally' : 'Sign in with Google'}</button>
         </section>
