@@ -189,7 +189,9 @@ dialog.fig-zoom::backdrop { background: transparent; }
 .qz-slot.is-slot-wrong { border-style: solid; border-color: var(--bad); background: var(--bad-wash); color: var(--bad); }
 
 /* A question with its own picture: the picture stays beside the prompt, the controls and the feedback. */
-.qz-q-image { display: block; border-radius: var(--r1); overflow: hidden; border: 2px solid var(--rule-strong); background: var(--panel-2); }
+.qz-q-image { margin: 0; align-self: start; border-radius: var(--r1); overflow: hidden; border: 2px solid var(--rule-strong); background: var(--panel-2); }
+.qz-q-image a { display: block; }
+.qz-q-image figcaption { padding: 6px 10px; font-size: 0.85rem; color: var(--ink-2); }
 .qz-q-image img { display: block; width: 100%; height: auto; max-height: 300px; object-fit: contain; }
 .qz-q-image img.is-full-page { max-height: 440px; }
 
