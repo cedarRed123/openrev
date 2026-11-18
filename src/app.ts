@@ -279,8 +279,30 @@ function render(): void {
     });
 }
 
+/**
+ * AI settings (API keys included) live in this browser's localStorage, which every account signed in here shares.
+ * Tie them to the account that saved them: on sign-out, or when a different account signs in, forget them, so one
+ * account can never see or spend another's keys. The signed-in account's own copy comes back from `users/{uid}`.
+ */
+function bindAiSettingsToAccount(uid: string | undefined): void {
+  const OWNER = 'frev-quiz-ai-owner';
+  try {
+    const owner = localStorage.getItem(OWNER);
+    // A browser from before this check has keys but no owner: they belong to whoever is signed in now.
+    if (uid && (owner === uid || owner === null)) {
+      localStorage.setItem(OWNER, uid);
+      return;
+    }
+    localStorage.removeItem('frev-quiz-ai-settings'); // settings.ts STORAGE_KEY
+    localStorage.removeItem('frev-quiz-ai-last-enabled-provider'); // settings.ts LAST_AI_PROVIDER_KEY
+    if (uid) localStorage.setItem(OWNER, uid);
+    else localStorage.removeItem(OWNER);
+  } catch { /* storage blocked: nothing is kept, so nothing can leak */ }
+}
+
 window.addEventListener('hashchange', render);
 watchAuth((next) => {
+  bindAiSettingsToAccount(next?.uid);
   if (next?.uid !== releaseUid) {
     releaseUid = next?.uid;
     stopReleaseWatch?.();
