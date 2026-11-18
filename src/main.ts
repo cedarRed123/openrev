@@ -1,4 +1,5 @@
 import './ui/ui.css';
+import './views/legal.css';
 import { initTheme } from './theme';
 import { initBackdrop } from './ui/backdrop';
 import { applyPrefs } from './ui/prefs';
@@ -16,6 +17,11 @@ if (window.webkit?.messageHandlers?.frevAuth) document.documentElement.classList
 initTheme();
 applyPrefs();
 initBackdrop();
+// Legal links sit under every screen, before and after sign-in.
+const legalBar = document.createElement('footer');
+legalBar.className = 'legal-bar';
+legalBar.innerHTML = '<a href="#/terms">Terms of Use</a><a href="#/privacy">Privacy Policy</a><span>orev is a free, unmaintained hobby project provided as is, with no warranty or support.</span>';
+document.querySelector('#app')!.after(legalBar);
 watchPrivateMedia();
 // The iPhone app's Safari sign-in sheet opens /native-auth; it never starts the full app.
 const start = location.pathname === '/native-auth'
