@@ -24,6 +24,7 @@ export function renderLogin(root: HTMLElement, error?: string | null): void {
           <h2>Sign in</h2>
           <p class="dim">Sign in with your Google account to save your progress. Only you can see it.</p>
           ${error ? `<p class="callout callout--bad" role="alert"><span>Sign-in failed: ${escapeHtml(error)}</span></p>` : ''}
+          <p class="help">By signing in you accept the <a href="#/terms">Terms of Use</a> and <a href="#/privacy">Privacy Policy</a>. orev is a free, unmaintained hobby project provided as is, with no support.</p>
           <button type="button" id="google-signin" class="button button--go button--large button--wide">${isUsingFirebaseEmulators ? 'Sign in locally' : 'Sign in with Google'}</button>
         </section>
       </div>

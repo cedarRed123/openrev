@@ -5,6 +5,8 @@ import { applyPrefs } from './ui/prefs';
 import { watchPrivateMedia } from './privateFiles';
 import { releaseRequestParam } from './releaseUpdate';
 
+// Plain /privacy and /terms addresses (for Google's consent screen) open the hash routes.
+if (location.pathname === '/privacy' || location.pathname === '/terms') history.replaceState(null, '', `/#${location.pathname}`);
 const url = new URL(location.href);
 if (url.searchParams.has(releaseRequestParam)) {
   url.searchParams.delete(releaseRequestParam);

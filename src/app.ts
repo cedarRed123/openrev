@@ -53,6 +53,7 @@ const routes: [(hash: string) => boolean, (hash: string) => Promise<Screen>][] =
     return (c, u) => renderReview(c, u, Number(arg) || undefined, arg === 'questions' || arg === 'words' ? arg : 'both');
   }],
   [(h) => h === '#/mistakes', async () => { const { renderMistakes } = await import('./views/mistakes'); return renderMistakes; }],
+  [(h) => h === '#/terms' || h === '#/privacy', async (h) => { const { renderLegal } = await import('./views/legal'); return (c) => renderLegal(c, h === '#/terms' ? 'terms' : 'privacy'); }],
   [(h) => h === '#/library', async () => { const { renderLibrary } = await import('./views/library'); return renderLibrary; }],
   [() => true, async () => { const { renderHome } = await import('./views/home'); return renderHome; }],
 ];
@@ -69,6 +70,7 @@ const allGroups: [string, Link[]][] = [
   ['Reference', [['#/grammar', 'Grammar guide', iconType], ['#/spot-case', 'Genitive vs nominative', iconType], ['#/spine-levels', 'Spine & sacrum levels', iconBook]]],
   ['Progress', [['#/stats', 'Study statistics', iconChart]]],
   ['Settings', [['#/app-settings', 'Settings', iconSliders], ['#/settings', 'AI settings', iconGear]]],
+  ['Legal', [['#/terms', 'Terms of Use', iconList], ['#/privacy', 'Privacy Policy', iconList]]],
 ];
 
 /** The textbook pages are the owner's, so other accounts do not see them in the menu or search. */
@@ -258,6 +260,11 @@ function render(): void {
   if (!user) {
     shutSettings?.();
     shell = null;
+    if (window.location.hash === '#/terms' || window.location.hash === '#/privacy') {
+      app.innerHTML = '<main class="middle"><div id="legal-page"></div></main>';
+      void import('./views/legal').then(({ renderLegal }) => { if (mine === visit) renderLegal(app.querySelector<HTMLElement>('#legal-page')!, window.location.hash === '#/terms' ? 'terms' : 'privacy'); });
+      return;
+    }
     renderLogin(app);
     return;
   }

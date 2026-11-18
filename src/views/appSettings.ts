@@ -4,6 +4,7 @@
  * It opens as an overlay (app.ts): each choice shows at once as a preview, Save keeps it on this device,
  * Discard puts back what was there (`keepPrefs`).
  */
+import { auth } from '../firebaseAuth';
 import { escapeHtml } from '../dom';
 import { iconGear } from '../icons';
 import { getThemeMode, isNightNow, setThemeMode, type ThemeMode } from '../theme';
@@ -70,7 +71,33 @@ export function renderAppSettings(root: HTMLElement): void {
         <label class="toggle"><span>Reduce motion<small class="help set-block">Stops animations and transitions, and keeps the background still. Your system's reduced-motion setting is always respected.</small></span><input type="checkbox" id="pref-reduced"${getPref('motion') === 'reduced' ? ' checked' : ''} /></label>
         <label class="toggle"><span>Game layer<small class="help set-block">Streaks and celebration marks. Your study data is kept either way.</small></span><input type="checkbox" id="pref-game"${getPref('game') !== 'off' ? ' checked' : ''} /></label>
       </section>
+      <section class="panel set-panel" aria-labelledby="data-title">
+        <h2 id="data-title">Your data</h2>
+        <p class="help">Your progress is stored under your Google account in Firebase. You can permanently delete it and your orev account here. This cannot be undone. See the <a href="#/privacy">Privacy Policy</a> and <a href="#/terms">Terms of Use</a>.</p>
+        <button type="button" class="button" id="delete-account">Delete my account and data</button>
+        <p class="help" id="delete-status" role="status" aria-live="polite"></p>
+      </section>
     </div>`;
+
+  root.querySelector<HTMLButtonElement>('#delete-account')!.addEventListener('click', async (event) => {
+    const button = event.currentTarget as HTMLButtonElement;
+    const status = root.querySelector<HTMLElement>('#delete-status')!;
+    const user = auth.currentUser;
+    if (!user || !window.confirm('Permanently delete all your orev data and your orev account? This cannot be undone.')) return;
+    button.disabled = true;
+    status.textContent = 'Deleting…';
+    try {
+      const { deleteAccountAndData } = await import('../accountData');
+      await deleteAccountAndData(user);
+      status.textContent = 'Deleted.';
+      location.hash = '#/';
+    } catch (err) {
+      console.error(err);
+      const recent = (err as { code?: string }).code === 'auth/requires-recent-login';
+      status.textContent = recent ? 'Your data is deleted. Sign out, sign in again, then press Delete once more to remove the account itself.' : 'Could not delete everything. Try again.';
+      button.disabled = false;
+    }
+  });
 
   const press = (group: string, attr: string, value: string): void =>
     root.querySelectorAll<HTMLElement>(`${group} button`).forEach((b) => b.setAttribute('aria-pressed', String(b.dataset[attr] === value)));
