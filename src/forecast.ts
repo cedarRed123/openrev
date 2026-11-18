@@ -149,6 +149,12 @@ export interface GradePrediction {
   checked: number;
   /** The projected effort the prediction used. */
   effort: Effort;
+  /**
+   * What the number rests on. 'model' is the full study-aware prediction. The rest are best-effort estimates used when
+   * the model has nothing to learn from yet: 'grades' (earlier grades only), 'study' (quiz accuracy only), 'prior' (a
+   * starting guess). They carry wide ranges and narrow as grades and answers come in.
+   */
+  basis: 'model' | 'grades' | 'study' | 'prior';
 }
 
 /** Grade points per accuracy point, and per e-fold of study time, until the learner's own tests say otherwise. */
@@ -251,6 +257,7 @@ export function predictGrade(history: GradedTest[], next: Effort): GradePredicti
     bias: 0,
     checked: 0,
     effort: next,
+    basis: 'model',
   };
 }
 
@@ -349,9 +356,54 @@ export function predictTests(
       high: Math.min(top, grade + Z80 * spread),
       bias,
       checked: misses.length,
+      basis: 'model',
     };
   }
+  // Always give every test a prediction: where the model had nothing to go on, make a best-effort estimate.
+  for (const win of windows) if (!out[win.test]) out[win.test] = estimateGrade(win, windows, grades, events, now);
   return out;
+}
+
+/** Starting guess when there are no grades and no study at all, and how wide it is. */
+const PRIOR_GRADE = 75;
+const PRIOR_SPREAD = 20;
+
+/**
+ * A best-effort prediction for a test the model could not predict. Only earlier tests' grades and answers up to the
+ * test day feed it, so entering a test's own grade never moves its estimate. Earlier grades first (the latest counts
+ * most), else quiz accuracy so far, else a neutral starting guess; ranges are wide on purpose.
+ */
+function estimateGrade(win: TestWindow, windows: TestWindow[], grades: Grades, events: AnswerEvent[], now: number): GradePrediction {
+  const earlier = windows.filter((w) => w.to <= win.from && grades[w.test] != null).sort((a, b) => a.to - b.to).map((w) => grades[w.test]!);
+  const effort = testEffort(events, win, Math.min(now, win.to));
+  const top = Math.max(100, ...earlier);
+  let grade = PRIOR_GRADE;
+  let spread = PRIOR_SPREAD;
+  let basis: GradePrediction['basis'] = 'prior';
+  if (earlier.length) {
+    const weights = earlier.map((_, i) => RECENCY ** i);
+    const total = weights.reduce((a, b) => a + b, 0);
+    grade = earlier.reduce((sum, g, i) => sum + g * weights[i]!, 0) / total;
+    const sd = Math.sqrt(earlier.reduce((sum, g, i) => sum + weights[i]! * (g - grade) ** 2, 0) / total);
+    spread = Math.max(PRIOR_MISS + 4, sd); // one grade says little, so never narrower than 12 points
+    basis = 'grades';
+  } else if (effort.answers >= MIN_ANSWERS) {
+    grade = effort.acc;
+    spread = 15;
+    basis = 'study';
+  }
+  grade = Math.max(0, Math.min(top, grade));
+  return {
+    grade,
+    low: Math.max(0, grade - Z80 * spread),
+    high: Math.min(top, grade + Z80 * spread),
+    accEffect: 0,
+    effortEffect: 0,
+    bias: 0,
+    checked: 0,
+    effort,
+    basis,
+  };
 }
 
 /** Equal-weight test average with the lowest score dropped, as the course grades it. A lone score is kept. Null for none. */
@@ -498,9 +550,12 @@ export function _forecastSelfCheck(): void {
     { test: 1, from: t0 - 1, to: t0 + 10 * DAY_MS },
     { test: 2, from: t0 + 10 * DAY_MS, to: t0 + 30 * DAY_MS },
   ];
-  eq(Object.keys(predictTests({ 1: 80 }, wins, [], t0 + 12 * DAY_MS)).length, 0, 'no study data, no prediction');
+  // No study data: still a best-effort estimate for every test (from the earlier grade, or a starting guess).
+  const bare = predictTests({ 1: 80 }, wins, [], t0 + 12 * DAY_MS);
+  ok(bare[1]?.basis === 'prior' && bare[2]?.basis === 'grades' && Math.abs(bare[2]!.grade - 80) < 1e-9, 'no study data: prior for test 1, its grade for test 2');
+  ok(Object.values(predictTests({}, wins, [], t0)).every((p) => p.basis === 'prior' && p.low < p.grade && p.grade < p.high), 'no grades, no study: a wide prior for every test');
   const preds = predictTests({ 1: 80 }, wins, [...evs(1, 40, 5), ...evs(12, 40, 2)], t0 + 14 * DAY_MS);
-  ok(preds[2] !== undefined && preds[1] === undefined, 'test 2 predicted from test 1; test 1 has nothing before it');
+  ok(preds[2]?.basis === 'model' && preds[1]?.basis !== 'model', 'test 2 predicted from test 1 by the model; test 1 has nothing before it');
   ok(preds[2]!.accEffect < 0, 'accuracy fell from 80% to 50%, so the prediction falls');
   eq(preds[2]!.checked, 0, 'nothing to check yet');
   ok(Math.abs(preds[2]!.high - preds[2]!.low - 2 * Z80 * PRIOR_MISS) < 1e-9, 'unchecked: 80% range from the prior miss');

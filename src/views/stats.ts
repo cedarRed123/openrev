@@ -764,8 +764,8 @@ export function renderStats(content: HTMLElement, uid: string): void {
     if (!grades) return;
     const g = grades;
     const wasHidden = gradesChartEl.hidden;
-    gradesChartEl.hidden = !Object.keys(g).length;
-    if (gradesChartEl.hidden) return; // must be laid out before echarts reads its size
+    gradesChartEl.hidden = false; // always drawn: with no grades yet it shows the starting estimates
+    // (laid out before echarts reads its size)
     const preds = gradePredictions();
     const predLabel = (t: number): string => {
       const p = preds[t];
@@ -841,6 +841,9 @@ export function renderStats(content: HTMLElement, uid: string): void {
 
   /** Why the prediction says what it says, in plain words. */
   function predictionNote(p: GradePrediction, test: number): string {
+    if (p.basis === 'grades') return `Test ${test} is a best-effort estimate from your earlier grades (the latest counts most). There is not enough study history to sharpen it yet, so the range is wide.`;
+    if (p.basis === 'study') return `Test ${test} is a best-effort estimate from your quiz accuracy so far (${Math.round(p.effort.acc)}%). It sharpens once you enter grades.`;
+    if (p.basis === 'prior') return `Test ${test} is only a starting guess (about ${Math.round(p.grade)}%) because there are no grades or study history yet. It gets better as you enter grades and answer questions.`;
     const pts = (v: number): string => `${v >= 0 ? '+' : '−'}${Math.abs(v).toFixed(1)}`;
     const record = p.checked
       ? ` Earlier predictions, checked against your ${p.checked} grade${p.checked === 1 ? '' : 's'}, ran ${Math.abs(p.bias) < 0.5 ? 'about right' : p.bias > 0 ? 'low' : 'high'}, so it moves ${pts(p.bias)} and the range is as wide as they were off.`
@@ -863,7 +866,9 @@ export function renderStats(content: HTMLElement, uid: string): void {
     const tests = Object.keys(g).map(Number).sort((a, b) => a - b);
     if (!tests.length) {
       gradesKpis.innerHTML = '';
-      gradesNote.textContent = nudge || 'Each test gets a box here on its test day. The trend and what you need on the rest show up once you enter a grade.';
+      const first = SCHEDULE.find((u) => u.date > today) ?? SCHEDULE[0]!;
+      const firstPred = preds[first.test];
+      gradesNote.textContent = [nudge || 'Each test gets a box here on its test day. What you need on the rest shows up once you enter a grade.', firstPred ? predictionNote(firstPred, first.test) : ''].filter(Boolean).join(' ');
       return;
     }
     const last = tests[tests.length - 1]!;
@@ -890,7 +895,7 @@ export function renderStats(content: HTMLElement, uid: string): void {
     });
     gradesNote.textContent = [
       left ? `To finish with a test average of ${targets.join(' / ')}, you need ${needed.join(' / ')} on the ${left} test${left === 1 ? '' : 's'} left.` : '',
-      nextPred ? predictionNote(nextPred, next!.test) : 'The prediction appears once a graded test has study history behind it.',
+      nextPred ? predictionNote(nextPred, next!.test) : 'No tests left to predict.',
       'Assumes every test counts the same and your lowest test is dropped. The range is where about 4 in 5 grades should land, so treat the prediction as a guide, not a promise.',
       participationPoints == null ? 'Enter your current participation as earned/possible to include extra credit in the projection.' : `Participation is ${pctLabel(participationPoints * 10)}, adding +${participationPoints.toFixed(1)} percentage points to the test average (display rounded; calculated at full precision). Your participation rate may change before the course ends.`,
       nudge,
