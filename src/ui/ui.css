@@ -73,7 +73,9 @@
   --page: 73.75rem; /* 1180px at the default text size; grows with the root size on wide windows */
   --bar-inset: env(safe-area-inset-top);
   --tab-inset: env(safe-area-inset-bottom);
-  --bar-h: calc(60px + var(--bar-inset));
+  --paypal-mark-h: calc(24px + var(--bar-inset));
+  --nav-h: 60px;
+  --bar-h: calc(var(--nav-h) + var(--paypal-mark-h));
   --tabs-h: 0px;
 }
 :root[data-theme='dark'] {
@@ -146,14 +148,25 @@ a, button, input, select, textarea, summary, label { touch-action: manipulation;
 .fill { flex: 1 1 0; min-width: 0; }
 
 /* ---------- Shell: a solid bar across the top; on phones the destinations move to a bar at the bottom ---------- */
-.app { min-height: 100dvh; padding-bottom: calc(var(--tabs-h) + var(--tab-inset)); }
+.paypal-mark {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  height: var(--paypal-mark-h);
+  padding: var(--bar-inset) max(8px, env(safe-area-inset-right)) 0 max(8px, env(safe-area-inset-left));
+  background: var(--sign);
+  pointer-events: none;
+}
+.app { min-height: calc(100dvh - var(--paypal-mark-h)); padding-bottom: calc(var(--tabs-h) + var(--tab-inset)); }
 .skiplink { position: fixed; top: -80px; left: 12px; z-index: 60; background: var(--amber); color: var(--amber-ink); padding: 10px 16px; border-radius: var(--r1); font-weight: 700; }
-.skiplink:focus { top: 8px; }
+.skiplink:focus { top: calc(var(--paypal-mark-h) + 8px); }
 .bar {
-  position: sticky; top: 0; z-index: 40;
-  height: var(--bar-h);
+  position: sticky; top: var(--paypal-mark-h); z-index: 40;
+  height: var(--nav-h);
   display: flex; align-items: stretch; gap: 8px;
-  padding: var(--bar-inset) max(12px, calc((100vw - var(--page)) / 2)) 0;
+  padding: 0 max(12px, calc((100vw - var(--page)) / 2));
   background: var(--sign); color: var(--sign-ink);
   border-bottom: 1px solid var(--rule-strong);
 }
@@ -183,10 +196,21 @@ a, button, input, select, textarea, summary, label { touch-action: manipulation;
 .bar-nav a[aria-current='page'] { color: var(--sign-ink); border-bottom-color: var(--green); }
 .bar-nav a[aria-current='page'] svg { color: var(--green); }
 .bar-key { font: 600 0.75rem/1 var(--mono); border: 1px solid var(--sign-dim); border-radius: 4px; padding: 2px 5px; }
+.support-banner {
+  margin: 0;
+  padding: 6px 12px;
+  border-bottom: 1px solid var(--rule-strong);
+  background: var(--sign-2);
+  color: var(--sign-ink);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  text-align: center;
+}
+.support-banner a { color: inherit; font-weight: 700; text-decoration: underline; white-space: nowrap; }
 #study-content { outline: none; }
 
 @media (max-width: 860px) {
-  :root { --tabs-h: 46px; --bar-h: calc(45px + var(--bar-inset)); }
+  :root { --tabs-h: 46px; --nav-h: 45px; }
   /* The native app lets its chrome extend into the system insets to leave more room for study content. */
   :root.frev-wrapper {
     --bar-inset: min(env(safe-area-inset-top), 42px);
@@ -399,7 +423,7 @@ a.tag:hover, button.tag:hover { filter: brightness(0.94); }
 .wait i { width: 10px; height: 16px; border-radius: 2px; background: var(--amber); animation: wait 0.9s infinite; }
 .wait i:nth-of-type(2) { animation-delay: 0.15s; } .wait i:nth-of-type(3) { animation-delay: 0.3s; }
 @keyframes wait { 0%, 60%, 100% { transform: scaleY(1); } 30% { transform: scaleY(0.2); } }
-.middle { min-height: 100dvh; display: grid; place-items: center; padding: 20px; }
+.middle { min-height: calc(100dvh - var(--paypal-mark-h)); display: grid; place-items: center; padding: 20px; }
 
 /* ---------- Reading text ---------- */
 .reading { font: 400 1.1rem/1.7 var(--read); max-width: 70ch; }

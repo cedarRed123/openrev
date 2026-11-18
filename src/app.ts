@@ -190,6 +190,10 @@ function buildShell(): HTMLElement {
           <button type="button" data-more aria-haspopup="dialog">${iconMore}<span>More</span></button>
         </nav>
       </header>
+      <p class="support-banner">
+        Hope studying for Test 6 is going well! If orev has helped and you’d like to leave an optional tip,
+        here’s my <a href="https://venmo.com/u/ntfishman" target="_blank" rel="noopener noreferrer">Venmo @ntfishman</a>. Happy studying!
+      </p>
       <section id="study-content" tabindex="-1"></section>
       <dialog class="drawer more-drawer" aria-label="All pages">
         <div class="drawer-head"><h2>All pages</h2><button type="button" class="button button--quiet button--icon" data-close aria-label="Close">${iconClose}</button></div>
