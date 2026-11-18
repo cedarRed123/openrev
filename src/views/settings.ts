@@ -405,7 +405,7 @@ export function renderSettings(root: HTMLElement, user: User): () => Promise<boo
             <div class="kb-values">${inputs.map((entry, index) => `
               <div class="kb-entry">
                 <input class="textbox" type="password" data-grid-key-id="${escapeHtml(entry.id)}" data-grid-key-provider="${escapeHtml(provider)}" value="${escapeHtml(entry.apiKey)}" placeholder="API key ${index + 1}" aria-label="${escapeHtml(providerLabel(provider))} API key ${index + 1}" />
-                <button type="button" class="button button--icon kb-mask" data-key-toggle="${escapeHtml(entry.id)}" title="Show or hide API key" aria-label="Toggle key visibility">&#128065;</button>
+                <button type="button" class="button button--icon kb-mask" data-key-toggle="${escapeHtml(entry.id)}" title="Show or hide API key" aria-label="Toggle key visibility">&#174e7b;</button>
                 ${entry.id ? `<button type="button" class="button button--icon kb-remove" data-key-remove="${escapeHtml(entry.id)}" title="Remove this API key" aria-label="Remove this API key">&times;</button>` : ''}
               </div>`).join('')}</div>
             <button type="button" class="button button--small kb-add" data-key-add="${escapeHtml(provider)}">Add another key</button>

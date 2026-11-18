@@ -1,6 +1,0 @@
-/* Settings: one panel per choice; modes as tabs, switches as toggles. Tokens only. */
-.set-panel { display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
-.set-panel .toggle { width: 100%; padding: 6px 0; border-top: 1px solid var(--rule); }
-.set-panel h2 + .toggle { border-top: 0; }
-.set-block { display: block; max-width: 56ch; font-weight: 400; }
-.settings .tabs > button { min-height: 44px; padding-inline: 18px; }

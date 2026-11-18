@@ -1,8 +1,8 @@
-# Final Review
+# orev
 
 A Firebase-backed study app for course quizzes, flashcards, grammar and foundations practice, reading, and study statistics. Flashcards include Learn, Match, Test, and Write modes.
 
-The project is moving to GitHub for source control and collaboration. The app remains deployed on Firebase.
+Deployed on Firebase Hosting at https://openrev-app.web.app. Any Google account can sign in and study; progress is private to each account.
 
 ## Development
 

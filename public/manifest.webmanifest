@@ -1,10 +1,10 @@
 {
-  "name": "Greek & Latin Roots — Final Review Quizzes",
-  "short_name": "Final Review",
+  "name": "orev — Greek & Latin Roots",
+  "short_name": "orev",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#16473a",
-  "theme_color": "#216851",
+  "background_color": "#3a9bd5",
+  "theme_color": "#7fcaf0",
   "icons": [
     {
       "src": "/apple-touch-icon.png",

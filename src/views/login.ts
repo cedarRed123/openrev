@@ -13,9 +13,9 @@ export function renderLogin(root: HTMLElement, error?: string | null): void {
     <main class="middle">
       <div class="login">
         <section class="sign" aria-labelledby="login-title">
-          <a class="login-brand study-brand" href="#/" aria-label="Final Review"><span class="brand-mark">fr<span>.</span></span><span>final review<small>YOUR STUDY SPACE</small></span></a>
+          <a class="login-brand study-brand" href="#/" aria-label="orev"><span class="brand-mark">or<span>.</span></span><span>orev<small>YOUR STUDY SPACE</small></span></a>
           <h1 id="login-title">Greek &amp; Latin Roots</h1>
-          <p>Final Review quizzes, chapter by chapter.</p>
+          <p>orev quizzes, chapter by chapter.</p>
           <ul class="login-points" aria-hidden="true">
             <li>${iconBook}<span>Chapters</span></li><li>${iconCards}<span>Flashcards</span></li><li>${iconBolt}<span>Daily review</span></li>
           </ul>

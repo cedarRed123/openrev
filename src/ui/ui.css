@@ -32,30 +32,30 @@
    Every foreground surface is a solid colour; nothing in front of the backdrop is see-through. */
 :root {
   color-scheme: light;
-  --field: #e6efe9;
-  --field-ink: #10231a;   /* text set straight on the field, outside any panel */
+  --field: #e3f1fa;
+  --field-ink: #111a22;   /* text set straight on the field, outside any panel */
   --panel: #ffffff;
-  --panel-2: #f1f6f2;
-  --panel-3: #e0ebe4;
-  --rule: #cfe0d6;
-  --rule-strong: #9dbcaa;
-  --ink: #10231a;
-  --ink-2: #4b6156;
-  --green: #14784d;
-  --green-hi: #0f6a43;
+  --panel-2: #eef7fc;
+  --panel-3: #d9ebf7;
+  --rule: #c5deef;
+  --rule-strong: #8dbbd8;
+  --ink: #111a22;
+  --ink-2: #4c5760;
+  --green: #2a87bf;
+  --green-hi: #1f75a8;
   --green-ink: #ffffff;
-  --green-wash: #dff3e7;
+  --green-wash: #dcefFB;
   --amber: #ffc247;
   --amber-ink: #2b1d00;
   --amber-wash: #fff3d6;
   /* Sign surfaces (top bar, title bands, flap digits) follow the theme: light by day, dark by night. */
   --sign: #ffffff;
-  --sign-2: #e6f0ea;
-  --sign-ink: #10231a;
-  --sign-dim: #4b6156;
-  --sign-accent: #14784d;
-  --flap-a: #e6f0ea;
-  --flap-b: #d7e6dd;
+  --sign-2: #e3f1fa;
+  --sign-ink: #111a22;
+  --sign-dim: #4c5760;
+  --sign-accent: #2a87bf;
+  --flap-a: #e3f1fa;
+  --flap-b: #d3e8f6;
   --good: #11703f; --good-wash: #dcf3e4;
   --bad: #b3261e; --bad-wash: #fde4e1;
   --warn: #8a5a00; --warn-wash: #fff0cc;
@@ -78,29 +78,29 @@
 }
 :root[data-theme='dark'] {
   color-scheme: dark;
-  --field: #07160f;
-  --field-ink: #dcebe2;
-  --panel: #12241b;
-  --panel-2: #183024;
-  --panel-3: #1f3b2d;
-  --rule: #264535;
-  --rule-strong: #3d6a53;
-  --ink: #e9f3ec;
-  --ink-2: #a3b9ac;
-  --green: #2fbf7c;
-  --green-hi: #49d291;
-  --green-ink: #03170d;
-  --green-wash: #173c2a;
+  --field: #080f15;
+  --field-ink: #dde4ea;
+  --panel: #131c23;
+  --panel-2: #19252f;
+  --panel-3: #202e3a;
+  --rule: #283743;
+  --rule-strong: #3f5668;
+  --ink: #eaeef3;
+  --ink-2: #a4afb8;
+  --green: #5db8ea;
+  --green-hi: #82caf1;
+  --green-ink: #06202f;
+  --green-wash: #192b3a;
   --amber: #ffc247;
   --amber-ink: #2b1d00;
   --amber-wash: #3a2f10;
-  --sign: #0c1a13;
-  --sign-2: #183024;
+  --sign: #0d1419;
+  --sign-2: #19252f;
   --sign-ink: #f4f1e2;
-  --sign-dim: #94ab9d;
-  --sign-accent: #2fbf7c;
-  --flap-a: #2c4035;
-  --flap-b: #24372d;
+  --sign-dim: #95a1aa;
+  --sign-accent: #5db8ea;
+  --flap-a: #2d373f;
+  --flap-b: #252e36;
   --good: #5fd596; --good-wash: #153a27;
   --bad: #ff8f85; --bad-wash: #43201d;
   --warn: #ffc95c; --warn-wash: #3a2f10;
@@ -110,7 +110,7 @@
 /* ---------- Base ---------- */
 *, *::before, *::after { box-sizing: border-box; }
 /* Past about 1600px wide the whole interface scales up (to 125% at 2400px) instead of sitting small in the middle. */
-html { font-size: clamp(100%, 0.5vw + 0.5rem, 125%); -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: rgb(20 120 77 / 0.18); scroll-padding-top: calc(var(--bar-h) + 76px); }
+html { font-size: clamp(100%, 0.5vw + 0.5rem, 125%); -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: rgb(25, 75, 115 / 0.18); scroll-padding-top: calc(var(--bar-h) + 76px); }
 body {
   margin: 0;
   min-height: 100dvh;
@@ -164,8 +164,8 @@ a, button, input, select, textarea, summary, label { touch-action: manipulation;
 /* The original logo, copied unchanged from main's src/style.css (.study-brand / .brand-mark) with its
    original markup. Its colours are the brand's own and are the same in both themes. */
 .study-brand { display: flex; align-items: center; gap: 11px; color: var(--sign-ink); text-decoration: none; font-size: 21px; font-weight: 700; letter-spacing: -0.7px; }
-.brand-mark { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; flex-shrink: 0; background: linear-gradient(135deg, #216851 0%, #16473a 100%); border-radius: 14px; color: #fff; font-family: Georgia, 'Times New Roman', serif; font-style: italic; font-size: 26px; font-weight: 400; line-height: 1; letter-spacing: -1.5px; padding: 0 0 4px 2px; box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18), inset 0 -6px 12px rgba(0, 0, 0, 0.12), 0 2px 6px rgba(22, 71, 58, 0.28); transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1); }
-.brand-mark > span { color: #d3eb9d; margin-left: 1px; }
+.brand-mark { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; flex-shrink: 0; background: linear-gradient(135deg, #7fcaf0 0%, #3a9bd5 100%); border-radius: 14px; color: #fff; font-family: Georgia, 'Times New Roman', serif; font-style: italic; font-size: 26px; font-weight: 400; line-height: 1; letter-spacing: -1.5px; padding: 0 0 4px 2px; box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18), inset 0 -6px 12px rgba(0, 0, 0, 0.12), 0 2px 6px rgba(24, 49, 69, 0.28); transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1); }
+.brand-mark > span { color: #ffffff; margin-left: 1px; }
 .study-brand small { display: block; margin-top: 3px; font-size: 8px; font-weight: 600; letter-spacing: 1.7px; color: var(--sign-dim); }
 .study-brand:hover .brand-mark { transform: rotate(-6deg) scale(1.04); }
 @media (max-width: 860px) { .study-brand { font-size: 18px; } .brand-mark { width: 36px; height: 36px; font-size: 22px; border-radius: 11px; padding-bottom: 3px; } }
@@ -410,7 +410,7 @@ a.tag:hover, button.tag:hover { filter: brightness(0.94); }
 /* ---------- Dialogs: a centred sheet on desktop, a bottom drawer on phones ---------- */
 dialog.drawer { overscroll-behavior: contain; width: min(100% - 24px, 640px); max-height: min(86dvh, 820px); padding: 0; border: 0; border-radius: var(--r2); background: var(--panel); color: var(--ink); overflow: hidden; }
 dialog.drawer[open] { display: flex; flex-direction: column; animation: drawer-in 0.26s var(--ease); }
-dialog.drawer::backdrop { background: rgb(4 14 9 / 0.72); }
+dialog.drawer::backdrop { background: rgb(4, 9, 14 / 0.72); }
 .drawer-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 12px 12px 20px; background: var(--sign); color: var(--sign-ink); }
 .drawer-body { padding: 20px; overflow-y: auto; }
 /* Settings overlay: the form scrolls, Discard and Save stay at the bottom right. */

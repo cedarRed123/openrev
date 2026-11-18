@@ -46,7 +46,7 @@ export function openZoom(thumb: HTMLImageElement): void {
   if (reduced()) return;
   const run = () => {
     big.animate([{ transform: fromThumb(big, thumb), opacity: 0.6 }, { transform: 'none', opacity: 1 }], { duration: 340, easing: EASE });
-    d.animate([{ backgroundColor: 'rgb(4 14 9 / 0)' }, { backgroundColor: 'rgb(4 14 9 / 0.82)' }], { duration: 260, easing: 'ease-out' });
+    d.animate([{ backgroundColor: 'rgb(4, 9, 14 / 0)' }, { backgroundColor: 'rgb(4, 9, 14 / 0.82)' }], { duration: 260, easing: 'ease-out' });
   };
   if (big.complete) run(); else big.addEventListener('load', run, { once: true });
 }
@@ -61,7 +61,7 @@ export async function closeZoom(): Promise<void> {
     const to = visible ? fromThumb(big, source!) : 'scale(0.85)';
     await Promise.all([
       big.animate([{ transform: 'none', opacity: 1 }, { transform: to, opacity: visible ? 0.6 : 0 }], { duration: 240, easing: EASE, fill: 'forwards' }).finished,
-      d.animate([{ backgroundColor: 'rgb(4 14 9 / 0.82)' }, { backgroundColor: 'rgb(4 14 9 / 0)' }], { duration: 240, easing: 'ease-in', fill: 'forwards' }).finished,
+      d.animate([{ backgroundColor: 'rgb(4, 9, 14 / 0.82)' }, { backgroundColor: 'rgb(4, 9, 14 / 0)' }], { duration: 240, easing: 'ease-in', fill: 'forwards' }).finished,
     ]).catch(() => undefined);
   }
   d.close();

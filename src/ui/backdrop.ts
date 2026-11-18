@@ -50,8 +50,8 @@ const WORDS: [parts: string[], meaning: string][] = [
 // Slat faces by position in the word (first, middle, last), as in the Figma mock.
 const PALETTE = {
   // Day: slats a shade or two off the sage field, so the backdrop is felt more than read while studying.
-  light: { face: ['#d2e3d8', '#c8dccf', '#d9e8de'], edge: '#b3ccbd', ink: '#55806a', lamp: '#e0a21f', tag: '#c3d8cb', tagInk: '#3f6a55' },
-  dark: { face: ['#123524', '#0d2a1c', '#163d2a'], edge: '#04100a', ink: '#86cfa8', lamp: '#e0a21f', tag: '#0c1a13', tagInk: '#86cfa8' },
+  light: { face: ['#d3dbe2', '#c9d3db', '#dae1e7'], edge: '#b4c1cb', ink: '#576c7e', lamp: '#e0a21f', tag: '#c4ced7', tagInk: '#415668' },
+  dark: { face: ['#142533', '#0e1d29', '#182b3b'], edge: '#050b0f', ink: '#8aaecb', lamp: '#e0a21f', tag: '#0d1419', tagInk: '#8aaecb' },
 };
 const FPS_GAP = 1000 / 30;
 const SPRING = 90; // pull toward the target

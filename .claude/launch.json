@@ -2,7 +2,7 @@
   "version": "0.0.1",
   "configurations": [
     {
-      "name": "frev-quiz-dev",
+      "name": "openrev-dev",
       "runtimeExecutable": "pnpm",
       "runtimeArgs": [
         "run",
@@ -11,7 +11,7 @@
       "port": 5173
     },
     {
-      "name": "frev-local",
+      "name": "openrev-local",
       "runtimeExecutable": "pnpm",
       "runtimeArgs": [
         "run",

@@ -1,5 +1,0 @@
-/* Model download progress: a gauge and one line of text. Used wherever a local model loads. Tokens only. */
-.model-load { display: grid; gap: 6px; padding: 10px 12px; border-radius: var(--r1); background: var(--info-wash); border: 2px solid var(--info); }
-.model-load-bar { height: 10px; background: var(--panel); }
-.model-load-bar > i { background: var(--info); }
-.model-load-label { font-size: 0.9rem; font-weight: 600; color: var(--info); overflow-wrap: anywhere; }

@@ -205,7 +205,7 @@ function buildShell(): HTMLElement {
     <div class="app">
       <a class="skiplink" href="#study-content">Skip to content</a>
       <header class="bar">
-        <a class="bar-logo study-brand" href="#/" aria-label="Final Review home"><span class="brand-mark">fr<span>.</span></span><span>final review<small>YOUR STUDY SPACE</small></span></a>
+        <a class="bar-logo study-brand" href="#/" aria-label="orev home"><span class="brand-mark">or<span>.</span></span><span>orev<small>YOUR STUDY SPACE</small></span></a>
         <button type="button" class="button button--quiet button--icon bar-find" data-search aria-label="Search">${iconSearch}</button>
         <nav class="bar-nav" aria-label="Main navigation">
           ${mainLinks.map(([href, label, icon]) => `<a href="${href}">${icon}<span>${label}</span></a>`).join('')}

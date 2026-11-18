@@ -1,8 +1,0 @@
-/* Read book: the title slab beside a page picker and the big "open" button. */
-.rb-book { display: flex; gap: 22px; align-items: center; min-height: 220px; }
-.rb-cover { flex: none; width: 96px; height: 128px; border-radius: 10px 18px 18px 10px; background: var(--lime); color: var(--lime-ink); display: grid; place-items: center; box-shadow: 0 4px 0 var(--green-edge); border-left: 10px solid var(--green-edge); }
-.rb-cover svg { width: 40px; height: 40px; }
-.rb-book h2 { font-size: clamp(1.4rem, 1rem + 1.4vw, 2rem); font-stretch: 112%; line-height: 1.15; }
-.rb-open { display: flex; flex-direction: column; gap: 16px; justify-content: center; }
-.rb-page-input { font-size: 1.6rem; font-weight: 800; min-height: 60px; font-variant-numeric: tabular-nums; }
-@media (max-width: 620px) { .rb-book { flex-direction: column; align-items: flex-start; } }

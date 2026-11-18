@@ -41,7 +41,7 @@ export function effectiveTheme(): 'light' | 'dark' {
 }
 
 /** Matches `--field` in ui/ui.css; tints the mobile browser bars (iOS Safari toolbar above the keyboard). */
-const THEME_COLOR = { light: '#ffffff', dark: '#0c1a13' } as const;
+const THEME_COLOR = { light: '#ffffff', dark: '#0d1419' } as const;
 
 export function applyTheme(): void {
   const theme = effectiveTheme();

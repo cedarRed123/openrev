@@ -50,7 +50,7 @@ export function renderAppSettings(root: HTMLElement): void {
   const backdrop = getBackdropMode();
   root.innerHTML = `
     <div class="view view--narrow settings">
-      <header class="sign"><div><p class="sign-where">${iconGear}<span>Preferences</span></p><h1 id="app-settings-title">Settings</h1><p>How Final Review looks and moves on this device.</p></div></header>
+      <header class="sign"><div><p class="sign-where">${iconGear}<span>Preferences</span></p><h1 id="app-settings-title">Settings</h1><p>How orev looks and moves on this device.</p></div></header>
       <section class="panel set-panel" aria-labelledby="appearance-title">
         <h2 id="appearance-title">Theme</h2>
         <div class="tabs" id="theme-tabs" role="group" aria-labelledby="appearance-title">
