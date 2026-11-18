@@ -1,0 +1,26 @@
+{
+  "name": "frev-quiz-app",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:local": "firebase emulators:exec --project demo-frev-quiz-app-local --only auth,firestore \"node scripts/local-dev.mjs\"",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@toon-format/toon": "^4.1.1",
+    "@types/node": "^22.20.1",
+    "firebase-tools": "^15.30.1",
+    "google-auth-library": "^9.15.1",
+    "typescript": "~6.0.2",
+    "vite": "^8.2.2"
+  },
+  "dependencies": {
+    "@mlc-ai/web-llm": "^0.2.85",
+    "echarts": "^6.1.0",
+    "firebase": "^12.18.0",
+    "ts-fsrs": "^5.4.2"
+  }
+}

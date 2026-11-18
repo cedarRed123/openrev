@@ -1,0 +1,878 @@
+{
+  "chapter": 13.75,
+  "sourceFile": "frev_Chapter_13.pdf",
+  "label": "Ch. 13 Coverage Extras",
+  "title": "Gastrointestinal System: Etymology, Disease Terms, and History Extras",
+  "sections": [
+    {
+      "id": "gi-etymology-and-terms",
+      "title": "Anatomy, Nutrition, and Disease Etymology",
+      "instructions": "Etymology and word-origin details from the Chapter 13 reading that the main Final Review does not test.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Herophilus named the first part of the small intestine with a Greek word (later shortened to “duodenum”) meaning “______ fingers long.”",
+          "answers": [
+            "Twelve"
+          ],
+          "explanation": "Duodenum is the short form of medieval Latin intestinum duodenum digitorum, from Greek dodekadaktylos, “12 fingers long,” Herophilus’s description of this section’s length. Source: 36.pdf, page 1.",
+          "choices": [
+            "Twelve",
+            "Ten",
+            "Eight",
+            "Six"
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "Which part of the small intestine was called the “fasting intestine” (Latin “empty, hungry, fasting”), perhaps because it was empty when Herophilus examined it?",
+          "answers": [
+            "Jejunum"
+          ],
+          "explanation": "Jejunum (root JEJUN) is the second part of the small intestine, named for being found empty. Source: 36.pdf, page 1.",
+          "choices": [
+            "Jejunum",
+            "Duodenum",
+            "Ileum",
+            "Cecum"
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "The roots CEC and TYPHL, used for the cecum, both come from words meaning “______,” because this part of the large intestine seems to run against the flow; TYPHL is also used for visual loss in some contexts.",
+          "answers": [
+            "Blind"
+          ],
+          "explanation": "The cecum is the “blind” pouch at the start of the large intestine, and TYPHL is also used for being visually blind. Source: 36.pdf, page 2.",
+          "choices": [
+            "Blind",
+            "Hidden",
+            "Twisted",
+            "Empty"
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "The sigmoid colon gets its name because it is S-shaped like which Greek letter?",
+          "answers": [
+            "Sigma"
+          ],
+          "explanation": "Sigmoid derives from the Greek letter sigma, describing the S-shaped part of the large intestine between the descending colon and the rectum. Source: 36.pdf, page 3.",
+          "choices": [
+            "Sigma",
+            "Omega",
+            "Delta",
+            "Lambda"
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "The anus takes its name from a Latin word meaning “______,” which is why its diminutive root ANUL is used for structures of that shape.",
+          "answers": [
+            "Ring"
+          ],
+          "explanation": "Anus is from the Latin word for “ring”; ANUL is used for ring-like structures. The word is unrelated in meaning to anus (short a) “old woman,” which differs only in vowel length. Source: 36.pdf, page 3.",
+          "choices": [
+            "Ring",
+            "Gate",
+            "Opening",
+            "Tube"
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "In the Latin word fauces, the narrow passage at the back of the oral cavity leading to the oropharynx, what is the relationship to faux, the Latin word for the gullet?",
+          "answers": [
+            "Fauces is the plural of faux"
+          ],
+          "explanation": "Fauces is the plural form of the Latin faux (“gullet”), and its root is FAUC. Source: 35.pdf, page 17.",
+          "choices": [
+            "Fauces is the plural of faux",
+            "Fauces is the genitive singular of faux",
+            "Fauces is an adjective formed from faux",
+            "Fauces is the diminutive of faux"
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "TONSILL and AMYGDAL, the two roots for the tonsil, both come from a word meaning “______.”",
+          "answers": [
+            "Almond"
+          ],
+          "explanation": "Tonsil (TONSILL) is from the Latin word meaning “almond,” and the less common root AMYGDAL also means “almond.” Source: 35.pdf, page 17.",
+          "choices": [
+            "Almond",
+            "Grape",
+            "Gland",
+            "Gate"
+          ]
+        },
+        {
+          "number": 8,
+          "prompt": "The roots UVUL and STAPHYL name the uvula because both are etymologically associated with which fruit, so either root can name structures resembling that fruit?",
+          "answers": [
+            "Grape"
+          ],
+          "explanation": "Both UVUL and STAPHYL are associated with grapes, so they can name grape-like structures. Source: 35.pdf, page 17.",
+          "choices": [
+            "Grape",
+            "Almond",
+            "Olive",
+            "Fig"
+          ]
+        },
+        {
+          "number": 9,
+          "prompt": "T or F: The hard palate (palatum durum) is the posterior part of the palate and the soft palate (palatum molle) is the anterior part.",
+          "answers": [
+            "False"
+          ],
+          "explanation": "The hard palate is the anterior part and the soft palate is the posterior part. Source: 35.pdf, page 16.",
+          "choices": [
+            "True",
+            "False"
+          ]
+        },
+        {
+          "number": 10,
+          "prompt": "The upper portion of the pelvic bone (ilium) and the lowest part of the small intestine (ileum) share an etymology from Latin ile (“guts, loin”). Which root is used for the pelvic bone?",
+          "answers": [
+            "ILI"
+          ],
+          "explanation": "The book distinguishes ILI for the ilium from ILE for the ileum. Source: 36.pdf, page 1.",
+          "choices": [
+            "ILI",
+            "ILE",
+            "ISCH",
+            "PUB"
+          ]
+        },
+        {
+          "number": 11,
+          "prompt": "The Greek oisophagos, source of esophagus, literally means “what ______.”",
+          "answers": [
+            "Carries and eats"
+          ],
+          "explanation": "Oisophagos literally means “what carries and eats”; the spelling oesophagus preserves the Greek form. Source: 35.pdf, page 18.",
+          "choices": [
+            "Carries and eats",
+            "Guards the gate",
+            "Squeezes and binds",
+            "Stores and digests"
+          ]
+        },
+        {
+          "number": 12,
+          "prompt": "Which is an accurate name for the region of the abdomen that is also called the pubic region?",
+          "answers": [
+            "Hypogastric"
+          ],
+          "explanation": "Of the nine abdominal regions, the hypogastric region is also called the pubic region; the lumbar region is also called the iliac or lateral flank. Source: 35.pdf, page 18.",
+          "choices": [
+            "Hypogastric",
+            "Epigastric",
+            "Umbilical",
+            "Hypochondriac"
+          ]
+        },
+        {
+          "number": 13,
+          "prompt": "Mastication (chewing) comes from a Greek verb massein meaning “to ______,” and maseter, “chewer,” gives the name of the jaw muscle, the masseter.",
+          "answers": [
+            "Knead"
+          ],
+          "explanation": "Massein means “to knead” or “massage”; masesis (“chewing”) is the suffix in dysmasesis, and maseter “chewer” names the masseter. Source: 37.pdf, page 9.",
+          "choices": [
+            "Knead",
+            "Grind",
+            "Swallow",
+            "Bite"
+          ]
+        },
+        {
+          "number": 14,
+          "prompt": "The salivary gland called the parotid is named from Greek para- plus ous, otos, reflecting its position beside which structure?",
+          "answers": [
+            "Ear"
+          ],
+          "explanation": "Parotid = para + ous, otos (“ear”); the other major salivary glands are named for location too (submandibular, sublingual). Source: 35.pdf, page 17.",
+          "choices": [
+            "Ear",
+            "Eye",
+            "Cheek",
+            "Tongue"
+          ]
+        },
+        {
+          "number": 15,
+          "prompt": "Ptyalin, the digestive enzyme in saliva (root PTYAL), breaks down which nutrient?",
+          "answers": [
+            "Starch"
+          ],
+          "explanation": "Saliva contains ptyalin, an enzyme that breaks down starches. Source: 35.pdf, page 17.",
+          "choices": [
+            "Starch",
+            "Protein",
+            "Fat",
+            "Fiber"
+          ]
+        },
+        {
+          "number": 16,
+          "prompt": "T or F: Of the two roots for the stomach’s sphincters, PYLOR comes from a Greek word meaning “gatekeeper,” and the pylorus is the region that empties into the duodenum.",
+          "answers": [
+            "True"
+          ],
+          "explanation": "Pyloros means “gatekeeper”; the pylorus is the part of the stomach that empties into the duodenum. Source: 35.pdf, page 21.",
+          "choices": [
+            "True",
+            "False"
+          ]
+        },
+        {
+          "number": 17,
+          "prompt": "Via the Greek verb sphingein (“to squeeze, bind”), the word sphincter shares an etymology with which mythical monster whose name meant “the strangler”?",
+          "answers": [
+            "The Sphinx"
+          ],
+          "explanation": "The Sphinx of Thebes, whose riddle Oedipus solved, shares its etymology with sphincter. Source: 35.pdf, pages 21–22.",
+          "choices": [
+            "The Sphinx",
+            "The Hydra",
+            "The Chimera",
+            "The Minotaur"
+          ]
+        },
+        {
+          "number": 18,
+          "prompt": "In Greek, the word root SIT (from sitos) means “grain” and “food.” A parasitos originally meant which of the following?",
+          "answers": [
+            "One who eats at another’s table"
+          ],
+          "explanation": "Parasite contains SIT; a parasitos was one who eats at another’s table, i.e. lives at another’s expense. Source: 37.pdf, page 7.",
+          "choices": [
+            "One who eats at another’s table",
+            "One who eats only grain",
+            "One who grows grain",
+            "One who eats alone"
+          ]
+        },
+        {
+          "number": 19,
+          "prompt": "Another name for fructose, contrasting it with “right-handed” dextrose, is ______.",
+          "answers": [
+            "Levulose"
+          ],
+          "explanation": "Glucose is also called dextrose and fructose levulose; both share the formula C6H12O6 but differ in chirality. Source: 37.pdf, page 8.",
+          "choices": [
+            "Levulose",
+            "Sucrose",
+            "Galactose",
+            "Lactose"
+          ]
+        },
+        {
+          "number": 20,
+          "prompt": "GALACT, in addition to “milk,” gives English “galaxy” from the Greek phrase galaxias kyklos, “milky ______,” for the Milky Way.",
+          "answers": [
+            "Circle"
+          ],
+          "explanation": "Galaxias kyklos meant “milky circle,” and Hyginus explained the Milky Way as milk from Hera’s breast. Source: 37.pdf, page 8.",
+          "choices": [
+            "Circle",
+            "Path",
+            "River",
+            "Road"
+          ]
+        },
+        {
+          "number": 21,
+          "prompt": "Intolerance to gluten (root GLUTIN, from Latin “glue”) is associated with which disease?",
+          "answers": [
+            "Celiac disease"
+          ],
+          "explanation": "Gluten is a binder protein in wheat, barley, and rye; intolerance is associated with celiac disease. Source: 37.pdf, page 8.",
+          "choices": [
+            "Celiac disease",
+            "Crohn disease",
+            "Cholelithiasis",
+            "Diverticulosis"
+          ]
+        },
+        {
+          "number": 22,
+          "prompt": "The term albumin comes from the Latin albumen, meaning what?",
+          "answers": [
+            "Egg white"
+          ],
+          "explanation": "Albumen is Latin for egg white; albumin refers to simple proteins in plants and animals. Source: 37.pdf, page 7.",
+          "choices": [
+            "Egg white",
+            "Milk",
+            "Honey",
+            "Blood serum"
+          ]
+        },
+        {
+          "number": 23,
+          "prompt": "Metabolism comes from Greek metabole, “change.” Which phase is destructive metabolism?",
+          "answers": [
+            "Catabolism"
+          ],
+          "explanation": "Anabolism is constructive metabolism; catabolism is destructive metabolism. Source: 37.pdf, pages 8–9.",
+          "choices": [
+            "Catabolism",
+            "Anabolism",
+            "Peristalsis",
+            "Mastication"
+          ]
+        },
+        {
+          "number": 24,
+          "prompt": "The Latin excernere, source of excrement and excreta, means “to separate, sift.” What does the book say this agrarian image represents?",
+          "answers": [
+            "Inedible chaff separated from grain"
+          ],
+          "explanation": "Excreta pictures the inedible chaff separated from grain on a threshing floor; faeces originally meant the dregs of wine, and “stool” comes from Old English stol, “seat.” Source: 37.pdf, page 10.",
+          "choices": [
+            "Inedible chaff separated from grain",
+            "Sediment left at the bottom of wine",
+            "The seat used to defecate",
+            "Something thrown out"
+          ]
+        },
+        {
+          "number": 25,
+          "prompt": "T or F: Achalasia (failure of a sphincter to open, e.g. cardiospasm) is the opposite of cardiochalasia, in which the cardiac sphincter relaxes and cannot close.",
+          "answers": [
+            "True"
+          ],
+          "explanation": "CHALASIA (Gr. chalaein, “to slacken”) means relaxation; cardiochalasia is a cardiac sphincter unable to close, while achalasia is failure to open. Source: 37.pdf, pages 18–19.",
+          "choices": [
+            "True",
+            "False"
+          ]
+        },
+        {
+          "number": 26,
+          "prompt": "In intussusception, the part of the intestine that has been received inside the other is called the intussusceptum. Which segment is that?",
+          "answers": [
+            "The inner (inserted) segment"
+          ],
+          "explanation": "The outer, receiving part is the intussuscipiens; the inner part is the intussusceptum. Source: 37.pdf, page 22.",
+          "choices": [
+            "The inner (inserted) segment",
+            "The outer (receiving) segment",
+            "The mesentery",
+            "The appendix"
+          ]
+        },
+        {
+          "number": 27,
+          "prompt": "The root VOLV in volvulus comes from Latin volvere, meaning “to ______.”",
+          "answers": [
+            "Roll"
+          ],
+          "explanation": "Volvulus is a twisting or rolling of an intestine on itself that causes obstruction; VOLV also appears in evolve and revolve. Source: 37.pdf, page 23.",
+          "choices": [
+            "Roll",
+            "Turn away",
+            "Fold",
+            "Flow"
+          ]
+        },
+        {
+          "number": 28,
+          "prompt": "Hernia comes from medieval Latin hirnia, from classical Latin hira, which meant what?",
+          "answers": [
+            "Intestine"
+          ],
+          "explanation": "Hira meant intestine; the suffix -CELE and root HERNI also mean hernia. Hira is also the source of haruspicy. Source: 37.pdf, page 19; 35.pdf, page 12.",
+          "choices": [
+            "Intestine",
+            "Rupture",
+            "Protrusion",
+            "Belly"
+          ]
+        },
+        {
+          "number": 29,
+          "prompt": "T or F: The presence of diverticula in the intestines is called diverticulosis, and diverticulitis is the inflammation of those pockets; diverticulum comes from a Latin word for a “byway.”",
+          "answers": [
+            "True"
+          ],
+          "explanation": "Diverticulum is from classical Latin deverticulum, “a byway on a path or road”; root VERT/VERS “to turn.” Source: 37.pdf, page 24.",
+          "choices": [
+            "True",
+            "False"
+          ]
+        },
+        {
+          "number": 30,
+          "prompt": "Cirrhosis was coined in 1827 by René Laennec from Greek kirrhos, which means ______, describing the supposed yellowish-orange appearance of the liver.",
+          "answers": [
+            "Tawny"
+          ],
+          "explanation": "Laennec used kirrhos “tawny” for the liver’s yellowish-orange look. Source: 38.pdf, page 1.",
+          "choices": [
+            "Tawny",
+            "Hard",
+            "Shrunken",
+            "Scarred"
+          ]
+        },
+        {
+          "number": 31,
+          "prompt": "Which term names the enlargement of the liver seen in acute hepatitis, together with jaundice (icterus)?",
+          "answers": [
+            "Hepatomegaly"
+          ],
+          "explanation": "Acute hepatitis is marked by jaundice (icterus) and enlargement of the liver, hepatomegaly. Source: 38.pdf, page 1.",
+          "choices": [
+            "Hepatomegaly",
+            "Splenomegaly",
+            "Cholelithiasis",
+            "Hemorrhoid"
+          ]
+        },
+        {
+          "number": 32,
+          "prompt": "In Ovid’s Metamorphoses, the nymph Syrinx escaped the god Pan by being turned into what, from which he made his pipes (syrinx)?",
+          "answers": [
+            "Reeds"
+          ],
+          "explanation": "Syrinx became a clump of reeds from which Pan crafted the panpipes; SYRING also means fistula and any short tubular structure. Source: 38.pdf, page 1.",
+          "choices": [
+            "Reeds",
+            "A tree",
+            "A river",
+            "A stone"
+          ]
+        },
+        {
+          "number": 33,
+          "prompt": "The Hippocratic author of On Hemorrhoids and On Fistula explained hemorrhoids by blood being attracted to heat produced by peccant bile or phlegm in adjacent veins. What kind of explanation is this?",
+          "answers": [
+            "A humoral explanation"
+          ],
+          "explanation": "The book calls it a humoral explanation that is not consistent with modern science, and notes the term haimorrhoides was in use in the 5th and 4th centuries BC. Source: 38.pdf, page 3.",
+          "choices": [
+            "A humoral explanation",
+            "A microbial explanation",
+            "A hereditary explanation",
+            "An anatomical explanation"
+          ]
+        },
+        {
+          "number": 34,
+          "prompt": "The root BAR, in bariatric surgery (plication, gastric bypass), means “______.”",
+          "answers": [
+            "Weight (pressure)"
+          ],
+          "explanation": "BAR means “pressure” and “weight”; bariatric surgery treats morbid obesity. Source: 38.pdf, page 4.",
+          "choices": [
+            "Weight (pressure)",
+            "Stomach",
+            "Fold",
+            "Fat"
+          ]
+        },
+        {
+          "number": 35,
+          "prompt": "In ancient Greek medicine, a cautery tile used for conditions such as hemorrhoids was called a ______.",
+          "answers": [
+            "Kauterion"
+          ],
+          "explanation": "Kauterion was a cautery tile or searing iron; CAUS, CAUST, and CAUTER mean “a burning.” Source: 38.pdf, page 5.",
+          "choices": [
+            "Kauterion",
+            "Klyster",
+            "Askos",
+            "Katharsis"
+          ]
+        },
+        {
+          "number": 36,
+          "prompt": "In ancient Greek medicine, how were the upper and lower body cavities purged in katharsis?",
+          "answers": [
+            "Upper by vomiting; lower by a clyster enema"
+          ],
+          "explanation": "Upper cavities were purged by causing vomiting, lower cavities by giving an enema with a clyster. Source: 38.pdf, page 5.",
+          "choices": [
+            "Upper by vomiting; lower by a clyster enema",
+            "Upper by a clyster enema; lower by vomiting",
+            "Both by bloodletting",
+            "Both by cautery"
+          ]
+        },
+        {
+          "number": 37,
+          "prompt": "According to the book, Egyptian medical papyri confirm that enemata were part of Egyptian medicine as far back as about ______.",
+          "answers": [
+            "1400 BC"
+          ],
+          "explanation": "Herodotus (2.77) said the Egyptians purged themselves three days each month, and the papyri confirm enemata back to 1400 BC. Source: 38.pdf, page 5.",
+          "choices": [
+            "1400 BC",
+            "500 BC",
+            "100 BC",
+            "AD 200"
+          ]
+        },
+        {
+          "number": 38,
+          "prompt": "Ascites, an accumulation of fluid in the peritoneal cavity, takes its root ASC from Greek askos, meaning what?",
+          "answers": [
+            "A large leather bag (wineskin)"
+          ],
+          "explanation": "ASC means “sac,” from askos, a large leather bag made from animal hide; the book shows a satyr straddling an askos. Source: 37.pdf, page 15.",
+          "choices": [
+            "A large leather bag (wineskin)",
+            "Belly",
+            "Water",
+            "Swelling"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gi-history-extras",
+      "title": "Lessons from History: Guts, Innards, and Hippocratic Diet",
+      "instructions": "Details from the two historical readings in Chapter 13 (phrenes, haruspicy, diaita, digestion) not covered by the history quiz.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "In Homer, phrenes could indicate location (Sarpedon is struck where the phrenes are set around the heart). How did later Homeric commentators interpret phrenes, which the book calls anachronistic?",
+          "answers": [
+            "As the diaphragm"
+          ],
+          "explanation": "Later commentators read phrenes as the diaphragm, but given the anatomical knowledge of the 8th century BC, the book says the word was used less specifically, like “innards” or “guts.” Source: 35.pdf, page 11.",
+          "choices": [
+            "As the diaphragm",
+            "As the stomach",
+            "As the spleen",
+            "As the lung"
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "In Iliad I.103, Agamemnon’s reaction to the prophet Calchas’s advice is described by his phrenes becoming darkened. Which emotion does this show?",
+          "answers": [
+            "Anger"
+          ],
+          "explanation": "Darkened phrenes describe Agamemnon’s intense anger, one of several emotions (anger, distress, sorrow) tied to the phrenes. Source: 35.pdf, pages 11–12.",
+          "choices": [
+            "Anger",
+            "Joy",
+            "Fear",
+            "Shame"
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "The book suggests that “gutless” and “no stomach for it” may come from which physiological human experience?",
+          "answers": [
+            "Nausea and vomiting from intense fear"
+          ],
+          "explanation": "The figure appears to derive from nausea and vomiting due to intense fear; the book notes hating someone’s guts is not explained this way. Source: 35.pdf, page 11.",
+          "choices": [
+            "Nausea and vomiting from intense fear",
+            "Hunger during starvation",
+            "Pain from surgery",
+            "Sleep loss"
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "The Greek verb splanchneuein had two meanings. Which pair is correct?",
+          "answers": [
+            "To eat the innards of a sacrificed animal; to prophesy from them"
+          ],
+          "explanation": "Splanchna (innards) had a religious sense: splanchneuein meant to eat a sacrificed animal’s innards and to prophesy from them. Source: 35.pdf, page 12.",
+          "choices": [
+            "To eat the innards of a sacrificed animal; to prophesy from them",
+            "To cut open a patient; to bury the dead",
+            "To cook food; to purge the bowels",
+            "To heal a wound; to curse a rival"
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "Haruspicy, the Latin practice of reading the gods’ will from animal innards, originated with which people?",
+          "answers": [
+            "The Etruscans"
+          ],
+          "explanation": "Haruspicy originated with the Etruscans and entered Rome in the Republican era; the word combines hira (gut) and specere (“to look”). Source: 35.pdf, page 12.",
+          "choices": [
+            "The Etruscans",
+            "The Egyptians",
+            "The Minoans",
+            "The Persians"
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "What is the Piacenza Liver?",
+          "answers": [
+            "An Etruscan bronze sheep’s liver labeled with gods’ names"
+          ],
+          "explanation": "The Piacenza Liver is an Etruscan artifact with the parts of a sheep’s liver labeled for specific Etruscan gods; reading messages through the liver is hepatoscopy or hepatomancy. Source: 35.pdf, pages 13–14.",
+          "choices": [
+            "An Etruscan bronze sheep’s liver labeled with gods’ names",
+            "A Greek vase showing a liver operation",
+            "A Roman surgical tool for the liver",
+            "A medieval liver diagram by Galen"
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "Why do the idioms “lily-livered” and “white-livered” imply cowardice, according to the Galenic background described in the book?",
+          "answers": [
+            "A healthy liver is bloody; a white liver lacks the humors needed for bravery"
+          ],
+          "explanation": "In Galenic medicine the liver makes blood and the hepatic ducts extract bile; blood gave a cheerful temperament and bile an irritable one, so a pathological liver lacked the appropriate humors and temperament for bravery. Source: 35.pdf, pages 13–14.",
+          "choices": [
+            "A healthy liver is bloody; a white liver lacks the humors needed for bravery",
+            "The liver was thought to store courage as bile",
+            "White was the color of the gods",
+            "The liver was thought to make breath"
+          ]
+        },
+        {
+          "number": 8,
+          "prompt": "T or F: The book says the parallels between English gut idioms and ancient ideas show that modern speakers share the ancient Greek understanding of how the abdominal organs work.",
+          "answers": [
+            "False"
+          ],
+          "explanation": "The book warns that similar figures of speech do not indicate an analogous understanding of the organs’ physiology. Source: 35.pdf, page 14.",
+          "choices": [
+            "True",
+            "False"
+          ]
+        },
+        {
+          "number": 9,
+          "prompt": "In the Hippocratic Corpus, diaita (“regimen”) extended beyond food and drink because food and daily activities were believed to have which kind of effects on the body?",
+          "answers": [
+            "Qualitative effects such as heating, cooling, drying, and moistening"
+          ],
+          "explanation": "Food, exercise, sleep, baths, and other activities were believed to have qualitative effects (drying, heating, cooling, moistening, thickening, thinning). Source: 37.pdf, page 2.",
+          "choices": [
+            "Qualitative effects such as heating, cooling, drying, and moistening",
+            "Purely moral effects",
+            "Effects on money and status",
+            "Effects only on the digestive organs"
+          ]
+        },
+        {
+          "number": 10,
+          "prompt": "Why does the book suggest that diaita shaped the Hippocratic patient–physician relationship and helps explain confidentiality in the Hippocratic Oath?",
+          "answers": [
+            "Physicians were involved in almost every aspect of a patient’s life"
+          ],
+          "explanation": "Because diaita covered a patient’s way of life, physicians were highly involved in daily life, which may explain the emphasis on confidentiality. Source: 37.pdf, page 2.",
+          "choices": [
+            "Physicians were involved in almost every aspect of a patient’s life",
+            "Patients were required to pay in food",
+            "Physicians worked only for kings",
+            "Patients had to swear an oath"
+          ]
+        },
+        {
+          "number": 11,
+          "prompt": "T or F: In Airs, Waters, and Places, the physician entering a new region is told to consider winds, weather, and water, and also the inhabitants’ diaita, so that he can anticipate the diseases they are prone to.",
+          "answers": [
+            "True"
+          ],
+          "explanation": "The work links the inhabitants’ habits of food, drink, and exercise with their environment so the physician can anticipate disease. Source: 37.pdf, pages 2–3.",
+          "choices": [
+            "True",
+            "False"
+          ]
+        },
+        {
+          "number": 12,
+          "prompt": "For patients with acute diseases such as pleurisy, pneumonia, phrenitis, and fevers, what does the Hippocratic regimen advice stress about diet?",
+          "answers": [
+            "Avoid radical changes to the diet"
+          ],
+          "explanation": "The author advises barley gruel, hydromel, and oxymel but stresses avoiding radical dietary changes, because food was thought to alter the body quickly. Source: 37.pdf, page 3.",
+          "choices": [
+            "Avoid radical changes to the diet",
+            "Stop all food and drink",
+            "Use only raw meat",
+            "Change the diet as fast as possible"
+          ]
+        },
+        {
+          "number": 13,
+          "prompt": "The Greek word pepsis, source of the roots PEPT and PEPS, literally meant “softening or ripening by means of heat.” Which modern translation does the book give for it in ancient medical texts?",
+          "answers": [
+            "Digestion or coction"
+          ],
+          "explanation": "Pepsis (“cooking, boiling”) is rendered “digestion” or “coction”; ancient writers likened digestion to the effect of heat on food. Source: 37.pdf, page 3.",
+          "choices": [
+            "Digestion or coction",
+            "Vomiting",
+            "Fasting",
+            "Purging"
+          ]
+        },
+        {
+          "number": 14,
+          "prompt": "Besides pepsis, Greek writers used a verb sepein (“to ferment, putrefy”) for digestion. What did the Hippocratic work On Anatomy call the stomach, using a form of that verb?",
+          "answers": [
+            "The septic cavity"
+          ],
+          "explanation": "On Anatomy calls the stomach the septike koilia, the “septic cavity.” Source: 37.pdf, pages 3–4.",
+          "choices": [
+            "The septic cavity",
+            "The gatekeeper",
+            "The cooking pot",
+            "The round belly"
+          ]
+        },
+        {
+          "number": 15,
+          "prompt": "According to Ps. Soranus, Hippocrates and Diocles disagreed about the source of heat for digestion. Which pair correctly states the options?",
+          "answers": [
+            "Putrefaction/fermentation of the food versus the body’s innate heat"
+          ],
+          "explanation": "Hippocrates and Diocles disagreed whether digestion came from putrefaction of food in the abdomen or from an innate bodily heat altering it. Source: 37.pdf, page 4.",
+          "choices": [
+            "Putrefaction/fermentation of the food versus the body’s innate heat",
+            "Stomach bile versus cold phlegm acting on the food in the gut",
+            "Heat of the sun on the body versus heat of a household fire",
+            "Breath drawn into the gut versus blood sent from the liver"
+          ]
+        },
+        {
+          "number": 16,
+          "prompt": "In On Ancient Medicine, the author argues that the art of medicine was discovered out of necessity because the sick did not benefit from the same ______ as the healthy.",
+          "answers": [
+            "Regimen (diet)"
+          ],
+          "explanation": "The author derives medicine from the art of modifying food and regimen for the sick, reflecting the view that food was the primary treatment. Source: 37.pdf, page 4.",
+          "choices": [
+            "Regimen (diet)",
+            "Climate",
+            "Laws",
+            "Gods"
+          ]
+        },
+        {
+          "number": 17,
+          "prompt": "In the Hippocratic On Nutrition, the Greek trophe has a broader meaning than modern “nutrition.” Which item does the text call trophe?",
+          "answers": [
+            "Breath is trophe to the lungs"
+          ],
+          "explanation": "Trophe includes more than food and drink: breath is trophe to the lungs and pus to wounds; a substance must also have a power (dynamis). Source: 37.pdf, page 4–5.",
+          "choices": [
+            "Breath is trophe to the lungs",
+            "Only liquid foods",
+            "Only dry foods",
+            "Only milk and honey"
+          ]
+        },
+        {
+          "number": 18,
+          "prompt": "In Regimen II, how are the “nourishing” and “laxative” faculties of cyceon (a barley drink) explained in terms of the body?",
+          "answers": [
+            "Nourishing thickens the body; laxative thins it"
+          ],
+          "explanation": "Nourishing equates to thickening and laxative to thinning of the body; adding water, wine, honey, or milk changes the faculties (hot/cold, astringent/laxative). Source: 37.pdf, pages 5–6.",
+          "choices": [
+            "Nourishing thickens the body; laxative thins it",
+            "Nourishing thins the body; laxative thickens it",
+            "Both make the body hot",
+            "Both make the body dry"
+          ]
+        },
+        {
+          "number": 19,
+          "prompt": "Hippocratic regimen treated disease by opposites. Which best illustrates this approach as described in the book?",
+          "answers": [
+            "A disease with a given quality is treated with diaita of the opposite quality"
+          ],
+          "explanation": "Hot versus cold and wet versus dry qualities of food were matched oppositely to the quality of the disease. Source: 37.pdf, pages 5–6.",
+          "choices": [
+            "A disease with a given quality is treated with diaita of the opposite quality",
+            "A disease is treated with food of the same quality",
+            "A disease is treated only by surgery",
+            "A disease is treated by fasting only"
+          ]
+        },
+        {
+          "number": 20,
+          "prompt": "Modern medicine, by contrast, calls the mechanical processes of digestion mastication and ______ (peri- “around” + Gr. stalsis, “contraction”), the wavelike movement of the digestive tract.",
+          "answers": [
+            "Peristalsis"
+          ],
+          "explanation": "Peristalsis is the wavelike movement of the tract; hormones, enzymes, and bile provide chemical digestion. Source: 36.pdf, page 15.",
+          "choices": [
+            "Peristalsis",
+            "Hyperalimentation",
+            "Emesis",
+            "Anastomosis"
+          ]
+        },
+        {
+          "number": 21,
+          "prompt": "Hyperalimentation in modern medicine refers to what?",
+          "answers": [
+            "Enteral and parenteral infusion of nutrient solutions"
+          ],
+          "explanation": "Hyperalimentation is the enteral and parenteral infusion of solutions with nutrients the patient cannot absorb because of GI problems. Source: 36.pdf, pages 15–16.",
+          "choices": [
+            "Enteral and parenteral infusion of nutrient solutions",
+            "Excessive chewing of food before it is swallowed",
+            "A purge of the bowels with strong laxatives",
+            "A therapeutic fast to rest the digestive tract"
+          ]
+        },
+        {
+          "number": 22,
+          "prompt": "The book notes that modern dietary advice usually consists of telling patients what to avoid. Which example does it give for cholelithiasis?",
+          "answers": [
+            "Avoid fatty foods"
+          ],
+          "explanation": "Physicians may tell cholelithiasis patients to avoid fatty foods; hyperhomocysteinemia calls for more folate and vitamin B12. Source: 36.pdf, page 16; 37.pdf, page 1.",
+          "choices": [
+            "Avoid fatty foods",
+            "Increase fatty foods",
+            "Avoid all fluids",
+            "Increase vitamin B12"
+          ]
+        },
+        {
+          "number": 23,
+          "prompt": "Who does the book say is recognized as the expert in diets in modern practice, since physicians receive only about 11 hours of nutrition training?",
+          "answers": [
+            "The registered dietitian nutritionist"
+          ],
+          "explanation": "The registered dietitian nutritionist is the recognized diet expert; dietary advice is part of modern medicine but not central to what identifies one as a physician. Source: 37.pdf, pages 1–2.",
+          "choices": [
+            "The registered dietitian nutritionist",
+            "The gastroenterology fellow",
+            "The pharmacist",
+            "The surgeon"
+          ]
+        },
+        {
+          "number": 24,
+          "prompt": "Herodotus (2.168) used the phrase siton edontes for human beings as opposed to beasts. What does it mean?",
+          "answers": [
+            "Eaters of grain/bread"
+          ],
+          "explanation": "Siton edontes means “eaters of grain/bread”; grain was tantamount to food in antiquity. The Odyssey’s lotus-eaters (lotophagi) show the same idea that diet defines who one is. Source: 37.pdf, page 7.",
+          "choices": [
+            "Eaters of grain/bread",
+            "Drinkers of wine",
+            "Eaters of flesh",
+            "Eaters of lotus"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,630 @@
+{
+  "chapter": 8.75,
+  "sourceFile": "frev_Chapter_8.pdf",
+  "label": "Ch. 8 Coverage Extras",
+  "title": "Cardiovascular System, Blood, and Lymph: Coverage Extras",
+  "sections": [
+    {
+      "id": "harvey-and-galen",
+      "title": "Galen, Leonardo, and Harvey on the Heart and Blood",
+      "instructions": "History extras from Lessons from History: Galen’s Theory of Blood Flow and the Circulation of Blood (Ch. 8).",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Harvey estimated that each contraction of the left ventricle expelled about 2 ounces of blood and that the heart beats about 72 times a minute, which comes to roughly 540 pounds of blood per hour. Why did this figure undermine Galen’s physiology?",
+          "answers": [
+            "Galen’s scheme required new venous blood to be made continually from food, so a person would have had to eat about 540 pounds of food every hour"
+          ],
+          "explanation": "Harvey’s arithmetic showed that the body could not be manufacturing that much blood from food; blood must therefore be recycled in a continuous circuit. Source: 20.pdf, page 12.",
+          "choices": [
+            "It showed that the septum between the ventricles was too thin to contain pores",
+            "Galen’s scheme required new venous blood to be made continually from food, so a person would have had to eat about 540 pounds of food every hour",
+            "It showed that arterial blood could not be lighter and warmer than venous blood",
+            "It proved that the pulmonary veins, not the aorta, carry blood away from the heart"
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "In Harvey’s tourniquet experiment on the arm, the valves of the veins blocked blood pushed toward the hand but let it move freely toward the heart. What did Harvey conclude?",
+          "answers": [
+            "Venous valves direct blood toward the heart, the opposite of Galen’s outward flow of venous blood"
+          ],
+          "explanation": "Harvey concluded that the valves of the veins are designed to let blood move toward the heart, contradicting Galen’s view that venous blood flowed distally to the parts. Source: 20.pdf, page 12.",
+          "choices": [
+            "Veins carry blood away from the heart to nourish the body, as Galen held",
+            "Valves in the veins are what generate the pulse",
+            "Venous valves direct blood toward the heart, the opposite of Galen’s outward flow of venous blood",
+            "Arterial blood is converted into venous blood at the hand"
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "Harvey observed that blood in the pulmonary vein was already bright red before it reached the left ventricle. Which Galenic claim did this observation undercut?",
+          "answers": [
+            "That the left ventricle’s innate heat turns dark venous blood into bright arterial blood"
+          ],
+          "explanation": "Because the blood was already bright before entering the left ventricle, the ventricle could not be what invigorated it, as Galen had argued. Source: 20.pdf, page 12.",
+          "choices": [
+            "That the veins arise from the liver",
+            "That arteries and veins are joined by unseen anastomoses",
+            "That the left ventricle’s innate heat turns dark venous blood into bright arterial blood",
+            "That the vena cava distributes nutritive blood to the body"
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "Harvey reasoned that arteries and veins must be joined by connections too small for him to see. Which Italian anatomist visibly confirmed these hairlike vessels under a microscope in 1661?",
+          "answers": [
+            "Marcello Malpighi",
+            "Malpighi"
+          ],
+          "explanation": "Malpighi’s microscopic confirmation of the capillaries completed Harvey’s argument for a continuous circuit. Source: 20.pdf, pages 12–13."
+        },
+        {
+          "number": 5,
+          "prompt": "In Galen’s model, how did venous blood get from the right ventricle into the left ventricle?",
+          "answers": [
+            "Through pores in the interventricular septum"
+          ],
+          "explanation": "Rather than relying on the pulmonary arteries and veins, Galen hypothesized that blood seeped through pores in the septum, where the left ventricle’s innate heat invigorated it. Source: 20.pdf, page 10.",
+          "choices": [
+            "Through the pulmonary artery and pulmonary vein",
+            "Through pores in the interventricular septum",
+            "Through the aorta and back down the vena cava",
+            "Through the coronary arteries"
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "Leonardo da Vinci’s heart drawings sometimes show what look like pores in the septum between the ventricles. What does the book say this reveals?",
+          "answers": [
+            "Although based on dissection, his drawings were also shaped by Galen’s theory, since he drew features he had not actually seen"
+          ],
+          "explanation": "Leonardo dissected human bodies but also saw them through his “mind’s eye”; the septal pores reflect Galen’s influence. Source: 20.pdf, page 10.",
+          "choices": [
+            "He had discovered the pulmonary circulation, since he drew the passage of blood through the lungs",
+            "He never dissected a human body, so he copied every detail of his drawings from Galen’s text",
+            "Although based on dissection, his drawings were also shaped by Galen’s theory, since he drew features he had not actually seen",
+            "He copied the pores directly from Harvey’s published diagrams of the heart"
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "Like Erasistratus before him, Galen suggested that some arteries and veins were linked by unseen anastomoses, even though he did not think that blood circulates.",
+          "answers": [
+            "True"
+          ],
+          "explanation": "Galen hypothesized hidden connections (anastomoses, “to furnish a mouth”) but still held that blood flowed outward only; Harvey’s continuous circuit was the radical departure. Source: 20.pdf, page 13.",
+          "choices": [
+            "True",
+            "False"
+          ]
+        },
+        {
+          "number": 8,
+          "prompt": "In Galen’s model, some arterial blood reached the head, where it was refined into a ______ pneuma held in the brain’s ventricles and used for sensation, movement, and mental faculties.",
+          "answers": [
+            "psychic"
+          ],
+          "explanation": "Galen’s cardiovascular model tied blood to both bodily and mental faculties through psychic pneuma in the ventricles of the brain. Source: 20.pdf, page 10."
+        }
+      ]
+    },
+    {
+      "id": "pulse-history",
+      "title": "The Pulse: Herophilus, Erasistratus, and Galen",
+      "instructions": "History extras from Lessons from History: The Pulse and the Diagnosis of Disease (Ch. 8).",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Erasistratus held that the arteries contained only pneuma. How did he explain blood pouring from a cut artery?",
+          "answers": [
+            "Escaping pneuma left a void that nature abhors, so blood rushed in from the veins through supposed natural anastomoses"
+          ],
+          "explanation": "This rests on the ancient principle of horror vacui (“nature hates empty spaces”). Source: 21.pdf, page 10.",
+          "choices": [
+            "Blood was produced inside the artery wall whenever it met air",
+            "Escaping pneuma left a void that nature abhors, so blood rushed in from the veins through supposed natural anastomoses",
+            "The left ventricle pumped blood out through the artery",
+            "A cut artery was really a vein carrying food"
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "Why might Herophilus and other anatomists have concluded that some faculty such as pneuma, rather than blood alone, made the arteries contract?",
+          "answers": [
+            "Arteries do not collapse in a cadaver, so their dead state may have been mistaken for their maximum expansion"
+          ],
+          "explanation": "The book suggests cadaver dissection misled them; blood also settles in the veins after death (livor mortis). Source: 21.pdf, pages 9–10.",
+          "choices": [
+            "Arteries were seen to pulse for hours after death",
+            "Arteries do not collapse in a cadaver, so their dead state may have been mistaken for their maximum expansion",
+            "Dissection revealed pneuma trapped inside living arteries",
+            "Veins of a cadaver were found empty of blood"
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "Marcellinus (2nd century AD) described Herophilus timing the pulse with a clepsydra (water clock). How does the book treat this claim?",
+          "answers": [
+            "It is unverifiable, so scholars find it somewhat dubious, even though water clocks existed around 325 BC"
+          ],
+          "explanation": "Herophilus did classify pulses by rhythm, size, speed, and strength, but the water-clock story rests only on Marcellinus. Source: 21.pdf, pages 10–11.",
+          "choices": [
+            "As firmly documented in Herophilus’ own surviving writings",
+            "It is unverifiable, so scholars find it somewhat dubious, even though water clocks existed around 325 BC",
+            "As proof that Greek physicians measured blood pressure quantitatively",
+            "As an invention of Galen’s Synopsis of my books on the Pulse"
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "Galen named a rapid, feeble pulse myrmekizon, likening it to a small crawling animal (Gr. myrmex). Which animal? (The root MYRMEC- still carries this meaning.)",
+          "answers": [
+            "ant",
+            "an ant"
+          ],
+          "explanation": "Myrmekizon is “ant-like.” Galen’s pulse vocabulary was vivid and partly drawn from palpation experience. Source: 21.pdf, page 11."
+        },
+        {
+          "number": 5,
+          "prompt": "Galen called a pulse that expands irregularly, as if “capering,” dorkadizon. Which animal is it named after?",
+          "answers": [
+            "a deer or gazelle"
+          ],
+          "explanation": "Gr. dorkas means deer or gazelle; the book notes this may correspond to today’s bounding pulse. Source: 21.pdf, page 11.",
+          "choices": [
+            "a horse",
+            "a snake",
+            "a deer or gazelle",
+            "a bird"
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "In the legend of Erasistratus and Prince Antiochus, what convinced Erasistratus that the illness was a pathos of the soul rather than a nosos of the body?",
+          "answers": [
+            "Antiochus’ face flushed and his pulse changed whenever his stepmother Stratonice entered the room"
+          ],
+          "explanation": "The pulse and color change in Stratonice’s presence revealed lovesickness rather than a black-bile (melancholic) disease. Source: 21.pdf, page 13.",
+          "choices": [
+            "His pulse was permanently absent, which no known bodily disease could explain",
+            "His fever followed the seasons, rising in summer and falling every winter",
+            "Antiochus’ face flushed and his pulse changed whenever his stepmother Stratonice entered the room",
+            "Dissection showed an excess of black bile in his spleen and stomach"
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "Galen claimed that there is a specific pulse that indicates lovesickness.",
+          "answers": [
+            "False"
+          ],
+          "explanation": "Galen claimed to have diagnosed a woman’s lovesickness but pointed out that no pulse is specific to it. Source: 21.pdf, page 13.",
+          "choices": [
+            "True",
+            "False"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blood-humors-and-venesection",
+      "title": "Blood, Humors, Bloodletting, and Cell Theory",
+      "instructions": "History extras from Lessons from History: Changing Concepts of Blood (Ch. 8).",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Which pairing of humor and season does the Hippocratic work On the Nature of Man make?",
+          "answers": [
+            "Black bile with autumn"
+          ],
+          "explanation": "Phlegm is linked with winter, blood with moist, warm spring, bile with summer, and very dry, somewhat cold black bile with autumn. Source: 22.pdf, page 19.",
+          "choices": [
+            "Blood with winter",
+            "Phlegm with summer",
+            "Black bile with autumn",
+            "Bile with spring"
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "In the Hippocratic work On the Nature of Man, blood is moist and somewhat warm, so it predominates in which season, when dysentery and nosebleeds are common?",
+          "answers": [
+            "spring"
+          ],
+          "explanation": "The author links each humor’s qualities to a season to explain seasonal diseases. Source: 22.pdf, page 19."
+        },
+        {
+          "number": 3,
+          "prompt": "What does the book say about calling the four-humor theory “Hippocratic”?",
+          "answers": [
+            "It is a mistake: the scheme is articulated only in On the Nature of Man and became dominant mainly through Galen"
+          ],
+          "explanation": "Humoralism runs through the Hippocratic Corpus, but the specific four-humor scheme is neither pervasive nor fundamental there. Source: 22.pdf, pages 18–19.",
+          "choices": [
+            "It is accurate: every Hippocratic treatise teaches the four humors",
+            "It is a mistake: the scheme is articulated only in On the Nature of Man and became dominant mainly through Galen",
+            "It is a mistake: Harvey invented the scheme",
+            "It is accurate: Galen rejected the scheme"
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "Which statement about bloodletting in Greek and Roman medicine fits the book?",
+          "answers": [
+            "It was iconic but one remedy among many; regimen was used more often, and followers of Erasistratus did not practice it"
+          ],
+          "explanation": "Venesection was an evacuative or diversionary remedy weighed against age, health, body type, and disease, not a universal cure. Source: 22.pdf, page 20.",
+          "choices": [
+            "It was the only treatment ancient physicians used",
+            "Galen prescribed it for every patient regardless of age",
+            "It was used only by followers of Erasistratus",
+            "It was iconic but one remedy among many; regimen was used more often, and followers of Erasistratus did not practice it"
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "In Greek and Roman iconography, which object signaled that someone was a physician, much as the stethoscope does today?",
+          "answers": [
+            "the brass cup used in venesection"
+          ],
+          "explanation": "The large bronze cup appears on physicians’ reliefs (Fig. 8.18). Source: 22.pdf, page 20.",
+          "choices": [
+            "a laurel crown",
+            "the brass cup used in venesection",
+            "a pair of bellows",
+            "a bronze ram’s prow"
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "Galen distinguished a passive kind of plethos, “plethos by filling.” What was it?",
+          "answers": [
+            "A mechanical overabundance of blood rushing into a part, risking ruptured vessels, so it had to be evacuated quickly"
+          ],
+          "explanation": "The other, dynamic plethos was tied to weak organ faculties and inflammation. Source: 22.pdf, page 20.",
+          "choices": [
+            "Blood turned bad by a faulty mixture of the four humors, which had to be purged",
+            "A mechanical overabundance of blood rushing into a part, risking ruptured vessels, so it had to be evacuated quickly",
+            "A weakness of the organ’s faculties that allowed blood to gather and cause inflammation",
+            "Blood that had become too hot or too cold, which was corrected with opposite qualities"
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "What was the purpose of the “diversion” of blood in ancient bloodletting?",
+          "answers": [
+            "To stop unnatural bleeding from a part by cutting a nearby supply vessel elsewhere"
+          ],
+          "explanation": "The book calls diversion perhaps the most irrational indication for bleeding; it likely stemmed from diverting flowing water. Source: 22.pdf, pages 20–23.",
+          "choices": [
+            "To remove blood made bad by dyscrasia",
+            "To stop unnatural bleeding from a part by cutting a nearby supply vessel elsewhere",
+            "To lower a fever by draining the liver",
+            "To measure the pulse"
+          ]
+        },
+        {
+          "number": 8,
+          "prompt": "Which pair proposed the classical cell theory in 1839?",
+          "answers": [
+            "Theodor Schwann and Matthias Schleiden"
+          ],
+          "explanation": "Virchow later supplied Omnis cellula e cellula (1858), and Malpighi, Swammerdam, and Leeuwenhoek had earlier begun microscopic study of blood. Source: 22.pdf, page 23.",
+          "choices": [
+            "Marcello Malpighi and Anthony van Leeuwenhoek",
+            "Theodor Schwann and Matthias Schleiden",
+            "Rudolph Virchow and Louis Pasteur",
+            "William Harvey and John Hunter"
+          ]
+        },
+        {
+          "number": 9,
+          "prompt": "The high priest’s sprinkling of goat’s blood in the Holy of Holies on Yom Kippur illustrates blood used for ______ of the people’s sins, in contrast to Leviticus’ ban on eating blood.",
+          "answers": [
+            "purification",
+            "purify",
+            "purifying"
+          ],
+          "explanation": "The book notes blood could mean defilement (eating it) and purification (sacrifice), so religious meanings varied. Source: 22.pdf, page 17."
+        }
+      ]
+    },
+    {
+      "id": "heart-and-vessel-etymology",
+      "title": "Heart and Vessel Word Histories and Rhythm Terms",
+      "instructions": "Etymology extras from the anatomy and physiology word-element sections of Ch. 8.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Before “atrium” was adopted in medicine around 1870, the upper heart chambers were commonly called ______ (“little ears”), as their shape resembled jar handles.",
+          "answers": [
+            "auricles",
+            "the auricles"
+          ],
+          "explanation": "Atrium is a lavishly furnished Roman room; auricle is the older “little ear” name. Source: 20.pdf, page 17."
+        },
+        {
+          "number": 2,
+          "prompt": "Ancient Greek physicians called the ventricles koiliai, meaning ______.",
+          "answers": [
+            "belly",
+            "bellies",
+            "cavity"
+          ],
+          "explanation": "Latin ventriculus means “little belly”; Greek koilia gives COEL-, CEL- for “cavity, belly.” Source: 20.pdf, page 21."
+        },
+        {
+          "number": 3,
+          "prompt": "Which Greek philosopher was the first to use the term aorta for the great artery of the heart, perhaps because its hooked shape made it seem suspended?",
+          "answers": [
+            "Aristotle"
+          ],
+          "explanation": "Aorta derives from Gr. aeirein, “to raise, lift.” Source: 20.pdf, page 23."
+        },
+        {
+          "number": 4,
+          "prompt": "Galen explained the name karotides (from karodes, “voiceless, stupefied”) for the neck arteries by what belief?",
+          "answers": [
+            "Physicians thought cutting or ligating them would leave an animal instantly voiceless"
+          ],
+          "explanation": "Galen gives this etymology in Doctrines of Hippocrates and Plato; the book calls the belief erroneous. Source: 20.pdf, page 23.",
+          "choices": [
+            "They run beside the larynx",
+            "Physicians thought cutting or ligating them would leave an animal instantly voiceless",
+            "They carry speech pneuma to the brain",
+            "Cutting them was used to quiet patients"
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "Why is the open space in the middle of a blood vessel called the lumen (L. lumen, “light”)?",
+          "answers": [
+            "One can see light through the hole in the vessel"
+          ],
+          "explanation": "The root LUMIN- therefore means the vessel space or simply “light.” Source: 21.pdf, page 2.",
+          "choices": [
+            "One can see light through the hole in the vessel",
+            "Vessel walls glow under light",
+            "Blood inside is bright red",
+            "The vessel was thought to carry light pneuma"
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "In adults, bradycardia is a resting heart rate below ______ beats per minute and tachycardia is above ______.",
+          "answers": [
+            "60 and 100"
+          ],
+          "explanation": "BRADY- (“slow”) and TACHY- (“rapid”) are defined by these rate cutoffs. Source: 21.pdf, page 14.",
+          "choices": [
+            "50 and 90",
+            "60 and 100",
+            "40 and 120",
+            "70 and 110"
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "A paroxysm (Gr. paroxusmos, “irritation, exasperation”) is best defined as",
+          "answers": [
+            "a sudden, periodic attack or recurrence of a disease or symptom"
+          ],
+          "explanation": "Fibrillation is random quivering of the myocardium and flutter is a tremulous movement of an atrium or ventricle; a paroxysm is a sudden attack or spasm. Source: 21.pdf, page 14.",
+          "choices": [
+            "a sudden, periodic attack or recurrence of a disease or symptom",
+            "a permanent narrowing of a vessel",
+            "random quivering of the myocardium",
+            "a tremulous movement of an atrium or ventricle"
+          ]
+        },
+        {
+          "number": 8,
+          "prompt": "The term infarction comes from the Latin verb infarcire, meaning",
+          "answers": [
+            "to stuff in"
+          ],
+          "explanation": "An occlusion of a coronary artery causing tissue death is an infarction, as in myocardial infarction. Source: 22.pdf, page 10.",
+          "choices": [
+            "to cut across",
+            "to hold back",
+            "to stuff in",
+            "to shut or close off"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blood-and-lymph-extras",
+      "title": "Blood and Lymph Terms and Laboratory Abbreviations",
+      "instructions": "Etymology and usage extras from the blood and lymph word-element sections of Ch. 8.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "In blood, serum (L. serum, the watery part of curdled milk, “whey”) is",
+          "answers": [
+            "the fluid left over after blood has clotted"
+          ],
+          "explanation": "Plasma is the liquid part of blood before clotting; serum is what remains after coagulation. Source: 23.pdf, pages 3–4.",
+          "choices": [
+            "the liquid portion of blood before it clots",
+            "the fluid left over after blood has clotted",
+            "the cells suspended in blood",
+            "lymph carrying emulsified fats"
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "Which pair are agranulocytes?",
+          "answers": [
+            "Lymphocytes and monocytes"
+          ],
+          "explanation": "Granulocytes include neutrophils, eosinophils, basophils, and mast cells. Source: 23.pdf, page 4.",
+          "choices": [
+            "Neutrophils and eosinophils",
+            "Basophils and mast cells",
+            "Lymphocytes and monocytes",
+            "Eosinophils and monocytes"
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "Less than 1% of lymphocytes are in circulating blood. Where are most found?",
+          "answers": [
+            "In the spleen, lymph nodes, and other lymphoid organs"
+          ],
+          "explanation": "Lymphocytes account for much of the body’s immunity. Source: 23.pdf, pages 5–6.",
+          "choices": [
+            "In the thymus gland alone, where they mature",
+            "In the liver and the gallbladder tissues",
+            "In the spleen, lymph nodes, and other lymphoid organs",
+            "In the cerebrospinal fluid and the brain"
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "Lymph (L. lympha, “clear water”) is said to derive from Greek nymphe, meaning",
+          "answers": [
+            "a spring goddess (nymph)"
+          ],
+          "explanation": "The book traces lymph through Medieval Latin lympha to Greek nymphe. Source: 23.pdf, page 7.",
+          "choices": [
+            "a milky fluid",
+            "a spring goddess (nymph)",
+            "a gland",
+            "a knot"
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "In the Hippocratic text On Glands, the word aden (“gland”) most often seems to refer to what?",
+          "answers": [
+            "a lymph node"
+          ],
+          "explanation": "The description of the location and nature of an aden reveals that it was often a lymph node. Source: 23.pdf, page 7.",
+          "choices": [
+            "the thymus",
+            "a lymph node",
+            "the spleen",
+            "a tonsil"
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "Reticulocyte counts in the blood rise as a normal response to",
+          "answers": [
+            "anemia"
+          ],
+          "explanation": "The reticulocyte is the last cellular stage of erythrocyte formation. Source: 23.pdf, page 1.",
+          "choices": [
+            "polycythemia",
+            "anemia",
+            "thrombocytopenia",
+            "leukemia"
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "The X-chromosome-linked bleeding disorder of males marked by deficient clotting proteins is called",
+          "answers": [
+            "hemophilia"
+          ],
+          "explanation": "Hemophilia (coined 1828) is a group of hereditary diseases that impair clotting factors. Source: 23.pdf, page 17."
+        },
+        {
+          "number": 8,
+          "prompt": "Embolus comes from a Greek word for",
+          "answers": [
+            "a pointed ram on the prow of a warship, thrust into an enemy vessel"
+          ],
+          "explanation": "Embolos meant anything thrust into something; medical use for a vessel obstruction began in 1866. Source: 23.pdf, pages 16–17.",
+          "choices": [
+            "a pointed ram on the prow of a warship, thrust into an enemy vessel",
+            "a small ball of wax used to seal a clay jar",
+            "a curdled substance that forms when milk sours",
+            "a pouring stream of water from a spring or cistern"
+          ]
+        },
+        {
+          "number": 9,
+          "prompt": "The root TOX- in toxemia comes from Greek toxon, which originally meant",
+          "answers": [
+            "a bow and arrows"
+          ],
+          "explanation": "Toxikon pharmakon was poison used on arrows. Source: 23.pdf, page 20.",
+          "choices": [
+            "a bow and arrows",
+            "a sting",
+            "a spring",
+            "a cup"
+          ]
+        },
+        {
+          "number": 10,
+          "prompt": "Hippocratic wound care placed fig-tree sap on a wool plug to stop bleeding, because the sap curdles milk. What does the book say about its effect on blood?",
+          "answers": [
+            "It was believed to curdle blood, but the sap actually has the opposite effect"
+          ],
+          "explanation": "The curdling-milk analogy led to the false belief that fig sap would make blood coagulate. Source: 23.pdf, page 1.",
+          "choices": [
+            "It was believed to curdle blood, but the sap actually has the opposite effect",
+            "It reliably stopped bleeding",
+            "It was used only to stop nosebleeds",
+            "It turned blood into serum"
+          ]
+        },
+        {
+          "number": 11,
+          "prompt": "Literally “a condition of no blood,” the term anemia is a misnomer because it actually means",
+          "answers": [
+            "a reduction in circulating red blood cells, causing poor oxygenation of tissue"
+          ],
+          "explanation": "Hemoglobin levels are often tested to detect anemia. Source: 23.pdf, page 19.",
+          "choices": [
+            "a reduction in circulating red blood cells, causing poor oxygenation of tissue",
+            "an absence of white blood cells",
+            "an excess of red blood cells",
+            "a deficiency of every blood cell type"
+          ]
+        },
+        {
+          "number": 12,
+          "prompt": "Both echinocytes and acanthocytes are spiny red blood cells. How do they differ?",
+          "answers": [
+            "Echinocytes have smaller, more regular projections; acanthocytes have fewer, longer, more irregular ones"
+          ],
+          "explanation": "ECHIN- (“spiny”) and ACANTH- (“thorn, spine”) name the two poikilocytic conditions. Source: 23.pdf, page 18.",
+          "choices": [
+            "Echinocytes are white cells and acanthocytes are red",
+            "Echinocytes have smaller, more regular projections; acanthocytes have fewer, longer, more irregular ones",
+            "Echinocytes are enlarged and acanthocytes shrunken",
+            "Echinocytes have fewer, longer, irregular spines; acanthocytes have smaller, regular ones"
+          ]
+        },
+        {
+          "number": 13,
+          "prompt": "HCT or Hct (hematocrit) measures",
+          "answers": [
+            "the percentage of red blood cells in a given volume of blood"
+          ],
+          "explanation": "MCV, by contrast, is calculated from the hematocrit and the RBC count. Source: 23.pdf, page 2.",
+          "choices": [
+            "the blood level of hemoglobin",
+            "the mean volume of a red blood cell",
+            "the percentage of red blood cells in a given volume of blood",
+            "the number of white blood cells"
+          ]
+        },
+        {
+          "number": 14,
+          "prompt": "In coagulation testing, PT stands for ______ time.",
+          "answers": [
+            "prothrombin"
+          ],
+          "explanation": "PTT is partial thromboplastin time; prothrombin and thromboplastin are clotting factors. Source: 23.pdf, page 2."
+        }
+      ]
+    }
+  ]
+}

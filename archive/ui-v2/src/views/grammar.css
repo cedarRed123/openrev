@@ -1,0 +1,42 @@
+/* Grammar guide: tabs and self-test switch on one slab, figures in a side column, tables as slabs. */
+
+.gr-page .page-head p.gr-subtitle { font-size: 1.02rem; }
+.gr-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; position: sticky; top: calc(var(--top-h) + 6px); z-index: 5; }
+.gr-tabs { flex-wrap: wrap; }
+.gr-test { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.gr-body { display: flex; flex-direction: column; gap: var(--gap); }
+.gr-summary .prose { font-size: 1.2rem; line-height: 1.7; max-width: 80ch; }
+.gr-summary .eyebrow { margin-bottom: 10px; }
+
+.gr-split { display: grid; gap: var(--gap); grid-template-columns: minmax(0, 1fr); align-items: start; }
+.gr-split.has-figure { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+.gr-side { position: sticky; top: calc(var(--top-h) + 96px); display: flex; flex-direction: column; gap: var(--gap); max-height: calc(100dvh - var(--top-h) - 110px); overflow-y: auto; }
+.gr-tables { display: flex; flex-direction: column; gap: var(--gap); min-width: 0; }
+.gr-table-block { display: flex; flex-direction: column; gap: 12px; }
+.gr-blurb, .gr-footnote { font: 400 1.04rem/1.65 var(--font-read); max-width: 72ch; }
+.gr-footnote { color: var(--muted); font-size: 0.95rem; }
+.gr-table-block .table td { font-family: var(--font-read); font-size: 1.02rem; }
+.gr-table-block .table th.gr-hidden-col { color: var(--green); }
+
+.gr-figure { margin: 0; display: flex; flex-direction: column; gap: 10px; align-items: center; }
+.gr-figure img { display: block; width: 100%; height: auto; border-radius: var(--r-sm); background: #fff; }
+.gr-figure figcaption { font-size: 0.9rem; color: var(--muted); align-self: stretch; }
+/* The sacrum schematic draws in dark ink, so it keeps a white sheet in both themes. */
+.gr-diagram svg { background: #fff; border-radius: var(--r-sm); padding: 8px; }
+
+/* A hidden answer: a solid chip until the learner reveals it. */
+.gr-reveal { min-width: 84px; min-height: 36px; padding: 4px 12px; border-radius: 10px; border: 2px dashed var(--green); background: var(--green-soft); color: transparent; cursor: pointer; font: inherit; position: relative; user-select: none; }
+.gr-reveal::after { content: 'Reveal'; position: absolute; inset: 0; display: grid; place-items: center; color: var(--green); font: 700 0.8rem var(--font); }
+.gr-reveal:hover { border-style: solid; }
+.gr-reveal.is-revealed { color: var(--text); background: var(--good-soft); border: 2px solid var(--good); cursor: default; user-select: text; }
+.gr-reveal.is-revealed::after { content: none; }
+
+@media (max-width: 1020px) {
+  .gr-split.has-figure { grid-template-columns: minmax(0, 1fr); }
+  .gr-side { position: static; max-height: none; overflow: visible; }
+  .gr-controls { position: static; }
+}
+@media (max-width: 620px) {
+  .gr-tabs { width: 100%; }
+  .gr-tabs > button { flex: 1 1 auto; }
+}

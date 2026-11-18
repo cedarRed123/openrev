@@ -1,0 +1,69 @@
+/* Courses: sign with search and sort, one panel per folder, boards of chapters. Tokens only. */
+.lib-tools { align-items: center; }
+.lib-search { position: relative; }
+.lib-search > svg { position: absolute; left: 12px; top: 50%; width: 18px; height: 18px; transform: translateY(-50%); color: var(--ink-2); pointer-events: none; }
+.lib-search .textbox { padding-left: 38px; width: min(260px, 100%); }
+.lib-tools .picker { width: auto; }
+@media (max-width: 640px) { .lib-search, .lib-search .textbox { width: 100%; } .lib-tools { width: 100%; } }
+
+.lib-folder.is-dragging { outline: 3px dashed var(--amber); outline-offset: 2px; }
+.lib-folder.drop-before { box-shadow: 0 -6px 0 var(--amber); }
+.lib-folder.drop-after { box-shadow: 0 6px 0 var(--amber); }
+
+.lib-folder-head { display: flex; align-items: center; gap: 8px 10px; flex-wrap: wrap; }
+.lib-grip { display: grid; place-items: center; width: 44px; height: 44px; background: none; border: 0; border-radius: var(--r1); color: var(--ink-2); cursor: grab; }
+.lib-grip:hover { background: var(--panel-2); }
+.lib-grip svg { width: 20px; height: 20px; }
+.lib-toggle { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 6px; background: none; border: 0; color: var(--ink); text-align: left; }
+.lib-toggle h2, .lib-toggle h3 { overflow-wrap: anywhere; }
+.lib-chev { display: grid; transition: transform 0.15s; transform: rotate(90deg); }
+.lib-chev svg { width: 18px; height: 18px; }
+.lib-toggle[aria-expanded='false'] .lib-chev { transform: rotate(0); }
+.lib-folder-head > .lib-toggle { flex: 1 1 160px; min-width: 0; }
+.lib-folder-head .lib-rename { flex: 1 1 200px; width: auto; }
+.lib-pct { font: 800 1.6rem/1 var(--display); min-width: 3ch; text-align: right; }
+.lib-actions { gap: 0; margin-left: auto; }
+.lib-act { color: var(--ink-2); }
+.lib-act:hover:not(:disabled) { color: var(--ink); }
+.lib-folder-gauge { margin: 10px 0 0; }
+.lib-folder-body { display: flex; flex-direction: column; gap: 22px; margin-top: 18px; }
+.lib-tools-board .board-lead { font-size: 1.1rem; }
+
+.lib-next { background: var(--panel-2); border-radius: var(--r1); padding: 14px 16px; display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+.lib-next .board, .lib-next .panel-head { width: 100%; margin-bottom: 0; }
+.lib-next .board-row { padding-inline: 0; }
+.lib-next .board-row.is-done .board-main { text-decoration: line-through; color: var(--ink-2); }
+.lib-next-link { color: inherit; text-decoration: none; }
+.lib-next-link:hover { text-decoration: underline; }
+.lib-check { font: 700 1.05rem/1 var(--display); }
+.lib-block { display: block; font-weight: 400; }
+
+.lib-coursework { gap: 22px; }
+.lib-group-head { display: flex; align-items: center; gap: 8px 12px; flex-wrap: wrap; }
+.lib-group-head .lib-toggle { flex: 1 1 140px; }
+.lib-group.is-next { border-left: 6px solid var(--amber); padding-left: 12px; }
+.lib-group-meta { margin: 0 0 6px 44px; font-size: 0.95rem; }
+.lib-group-bar { display: flex; align-items: center; gap: 12px; margin: 0 0 8px 44px; font: 600 1rem/1 var(--display); color: var(--ink-2); }
+.lib-group-bar .gauge { flex: 1; }
+.lib-none { padding: 8px 0; }
+
+.lib-ch { grid-template-columns: minmax(64px, auto) minmax(0, 1fr) auto auto; }
+.lib-ch .board-lead { font-size: 1.05rem; text-align: center; white-space: nowrap; }
+.lib-ch-link { color: inherit; text-decoration: none; padding: 2px 0; min-height: 44px; display: block; }
+.lib-ch-link:hover { text-decoration: underline; }
+.lib-ch-link .gauge { display: block; margin-top: 6px; height: 8px; }
+.lib-ch-link small { margin-top: 2px; }
+.lib-tick { min-height: 44px; gap: 10px; font-size: 0.95rem; color: var(--ink-2); }
+.lib-all { min-height: 44px; gap: 10px; font-weight: 600; }
+
+@media (max-width: 700px) {
+  .lib-ch { grid-template-columns: auto minmax(0, 1fr) auto; grid-template-areas: 'lead main meta' 'tick tick tick'; }
+  .lib-ch .board-lead { grid-area: lead; }
+  .lib-ch .board-main { grid-area: main; }
+  .lib-ch .board-meta { grid-area: meta; }
+  .lib-ch .lib-tick { grid-area: tick; justify-content: flex-start; min-height: 40px; }
+  .lib-group-meta, .lib-group-bar { margin-left: 0; }
+  .lib-actions { margin-left: 0; width: 100%; }
+}
+.lib-act:disabled { background: none; border-color: transparent; color: var(--rule-strong); }
+.lib-tools-board .board-lead { min-width: 64px; }

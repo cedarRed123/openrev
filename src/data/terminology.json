@@ -1,0 +1,3904 @@
+{
+  "1": {
+    "title": "Historical Origins of Greek and Latin in Medical Terminology",
+    "lessons": [
+      {
+        "title": "Early Greek medical texts and anatomical figures",
+        "pages": [
+          "1_4",
+          "1_14",
+          "1_20"
+        ],
+        "guide": "These pages present a labeled anatomical figure of the uvula hanging in the oral cavity alongside structures such as the palate, tonsil, and tongue, illustrating the source of the word uvula (from Latin uva, “grape”). A reproduced title page from an early printed edition of the Hippocratic corpus, Hippocratis Coi Medici, shows how ancient Greek medical texts were preserved and circulated in later centuries. The pages close with a short list of suggested readings on medieval Islamic medicine, Renaissance medical practice, Galenism, and early Greek medicine for further study.",
+        "questions": []
+      }
+    ]
+  },
+  "2": {
+    "title": "Greek and Latin Word Elements in Medical Terminology",
+    "lessons": [
+      {
+        "title": "Word elements, combining vowels, and literal meanings",
+        "pages": [
+          "2_1",
+          "2_12",
+          "2_13",
+          "2_14",
+          "2_15",
+          "2_16",
+          "2_17",
+          "3_2"
+        ],
+        "guide": "These pages introduce the etymological approach to medical terminology, opening with Hippocratic Aphorism 1.1 before turning to word building. Roots such as SOM/SOMAT (body), CORPOR (body), HEPAT (liver), and DERM/DERMAT (skin) can double as loan words, while prefixes like EU, DYS, INTRA, and EXTRA and suffixes like -OMA, -ITIS, and -OSIS shape meaning and part of speech, including compound suffixes such as -LOGY and -SOME. Combining vowels link roots to other roots or suffixes, and elision, assimilation, and vowel gradation explain further changes to word elements. The reading closes with the homograph PED (child versus foot) and the synonyms METR, HYSTER, and UTER (uterus), plus the difference between a term’s literal and technical meaning.",
+        "questions": [
+          [
+            1,
+            "key-concepts",
+            "4,6-7,13"
+          ],
+          [
+            2,
+            "word-analysis-prefix-and-suffix",
+            "4-6,14,16"
+          ],
+          [
+            2,
+            "word-synthesis-prefix",
+            "7"
+          ],
+          [
+            0.1,
+            "elements",
+            "2,4,14-16,21"
+          ],
+          [
+            0.1,
+            "combining",
+            "4-17"
+          ],
+          [
+            0.1,
+            "changes",
+            "1,3-8,13-17,22-23,26"
+          ],
+          [
+            0.1,
+            "semantics-word-history",
+            "4-5,7-8"
+          ],
+          [
+            0.5,
+            "midterm-ch1-word-building",
+            "6-7"
+          ]
+        ]
+      },
+      {
+        "title": "Greek and Latin spelling, plurals, and pronunciation",
+        "pages": [
+          "3_5",
+          "3_6",
+          "3_7",
+          "3_8",
+          "3_9",
+          "3_10",
+          "3_11",
+          "3_12"
+        ],
+        "guide": "These pages trace how Greek words are transliterated into Latin and English, changing inflectional endings (Greek -os to Latin -us, -on to -um) and letters such as rough breathing to h, rho to rh or r, kappa to k or c, and upsilon to y or u, with American English typically simplifying ae and oi to e. A table of classical plural endings covers forms like -a/-ae, -is/-itides, -oma/-omata, and -us/-i, illustrated with terms such as vertebra, arthritis, and neuroma. The remaining pages explain phonetic spelling conventions, including macrons and breves for vowel length, diphthongs, consonant pronunciation rules such as ch and x, consonant clusters, syllable division, and the placement of stress in medical terms.",
+        "questions": [
+          [
+            1,
+            "key-concepts",
+            "11"
+          ],
+          [
+            1,
+            "identify-the-type",
+            "9"
+          ],
+          [
+            2,
+            "alternate-spellings-transliteration",
+            "1-5"
+          ],
+          [
+            2,
+            "pluralization",
+            "2,6,9-10"
+          ],
+          [
+            2,
+            "pronunciation",
+            "2,4-5,8,10"
+          ],
+          [
+            2,
+            "word-synthesis-suffix",
+            "6,9"
+          ],
+          [
+            0.1,
+            "spelling",
+            "13-15,17,27-28"
+          ],
+          [
+            0.1,
+            "plurals",
+            "5-8"
+          ],
+          [
+            0.1,
+            "pronunciation",
+            "1-2,4-5,11"
+          ],
+          [
+            0.5,
+            "singular-or-plural",
+            "5"
+          ],
+          [
+            0.5,
+            "make-it-singular",
+            "3"
+          ],
+          [
+            0.5,
+            "pluralization-pt2",
+            "1-4"
+          ],
+          [
+            0.7,
+            "latin-pluralization-table",
+            "1-9"
+          ],
+          [
+            5.95,
+            "practice-test-two",
+            "16"
+          ]
+        ]
+      },
+      {
+        "title": "Pronunciation rules and Greek and Latin prefixes",
+        "pages": [
+          "3_13",
+          "3_14",
+          "3_15",
+          "4_1",
+          "4_2",
+          "4_3",
+          "4_4",
+          "4_5"
+        ],
+        "guide": "These pages finish the pronunciation unit, covering consonant clusters with silent initial letters (chth, ct, gn, phth, pt), syllable division, stress rules, and the phonetic spelling of word elements such as NEUR/O, ANTI, ANTE, and CELE. Most of the reading is a vocabulary list of Greek prefixes—A/AN, AMPHI, ANA, APO, DIA, DYS, ECTO, EN, ENDO, EXO, HEMI, HYPER, HYPO, META, PERI, PRO, and SYN—and Latin prefixes such as AB, CIRCUM, CONTRA, DE, EXTRA, INFRA, INTER, INTRA, PRAE, RETRO, SUPER, SUPRA, TRANS, and ULTRA, each paired with its meaning and an example term. Review exercises ask students to identify a prefix’s meaning or supply the prefix that completes a phrase, such as PERI or CIRCUM for “around the nose.”",
+        "questions": [
+          [
+            2,
+            "pronunciation",
+            "3,7,9"
+          ],
+          [
+            2,
+            "word-analysis-prefix-and-suffix",
+            "8,10-11,13,15,22,25"
+          ],
+          [
+            2,
+            "word-synthesis-suffix",
+            "10"
+          ],
+          [
+            2,
+            "word-synthesis-prefix",
+            "4"
+          ],
+          [
+            0.1,
+            "pronunciation",
+            "3"
+          ]
+        ]
+      },
+      {
+        "title": "Greek and Latin suffixes for medical terms",
+        "pages": [
+          "4_6",
+          "4_7",
+          "4_8",
+          "4_9",
+          "4_10",
+          "4_11"
+        ],
+        "guide": "These pages complete the prefix review with fill-in exercises, such as SUPRA, TRANS, INTRA, and RETRO completing phrases about the nose, then introduce the Greek and Latin suffixes used to build medical terms. Greek suffixes covered include the adjectival AC, IC, and TIC, noun-forming IA, ESIS, and IASIS, the zoological IDES, IDAE, and IDA, and ITIS, ITE, IUM, OMA, and Y. Latin suffixes include adjectival ACEOUS, AL, ENT, ID, and ARY/ORY, the adverbial AD, the verbal ATE, diminutive forms like CLE, OLE, and ULE, and ITY, ION, MENT, and OR. Review questions ask students to choose the suffix that best completes a term’s literal meaning, such as in endocardium, hepatic, or phlebotomist.",
+        "questions": [
+          [
+            2,
+            "word-analysis-prefix-and-suffix",
+            "17,20,24"
+          ],
+          [
+            2,
+            "word-synthesis-suffix",
+            "1-2,5,11-15"
+          ],
+          [
+            0.1,
+            "plurals",
+            "30"
+          ],
+          [
+            0.5,
+            "midterm-ch2-transliteration-pronunciation",
+            "9"
+          ]
+        ]
+      }
+    ]
+  },
+  "3": {
+    "title": "Anatomical Terminology",
+    "lessons": [
+      {
+        "title": "Latin declensions and word elements for body parts",
+        "pages": [
+          "5_5",
+          "5_6",
+          "5_7",
+          "5_8",
+          "5_9",
+          "5_10",
+          "5_11",
+          "5_12",
+          "5_13"
+        ],
+        "guide": "These pages explain the five Latin noun declensions and their case endings, showing how nominative and genitive singular and plural forms of nouns like vena, musculus, brachium, cavitas, os, manus, genu, and facies are built and recognized in binomial anatomical terms. Students learn to use a dictionary’s genitive form to identify a noun’s declension and root, then practice declining nouns and translating phrases such as corpusculum renis. The reading also introduces Latin nouns for general body parts (Fig. 3.3) and their word elements, including CORPOR/O (body), PART/O (part), PULM/O (lung), COR (heart), HEPAT/O (liver), GASTR/O (stomach), INTESTIN/O (intestine), VESIC/O (bladder), REN/O (kidney), and CUTANE/O (skin). Two cautions from the reading: the English equivalent a Latin dictionary gives may differ from the way the term is used in medicine, and fourth-declension loan words are pluralized in medical English with -es (plexuses, sinuses) while fifth-declension loan words are rarely pluralized.",
+        "questions": [
+          [
+            3,
+            "anatomical-latin-body-parts",
+            "8,15,17-18"
+          ],
+          [
+            3,
+            "anatomical-latin-loan-words",
+            "1"
+          ],
+          [
+            3,
+            "anatomical-latin-binomial-terms",
+            "2-3,6,10,15-18"
+          ],
+          [
+            3,
+            "word-synthesis",
+            "9-10"
+          ],
+          [
+            3,
+            "in-context",
+            "10"
+          ],
+          [
+            0.1,
+            "elements",
+            "6-9,24"
+          ],
+          [
+            0.1,
+            "plurals",
+            "13,15,17-25"
+          ],
+          [
+            0.3,
+            "declension-gender-case",
+            "3,5,7-11,15-20,27,32"
+          ],
+          [
+            0.5,
+            "two-word-phrases",
+            "2-3"
+          ],
+          [
+            0.5,
+            "genitive-by-declension",
+            "1-5"
+          ],
+          [
+            0.5,
+            "first-declension-practice",
+            "3-5"
+          ],
+          [
+            0.5,
+            "second-declension-practice",
+            "2-3,5"
+          ],
+          [
+            0.6,
+            "declension-map",
+            "1-2,5,7-8"
+          ],
+          [
+            0.6,
+            "genitive-keys",
+            "1-5,7-10"
+          ],
+          [
+            0.6,
+            "singular-endings",
+            "2-4,6,8,10-12,15"
+          ],
+          [
+            0.6,
+            "plural-endings",
+            "2-4,6-7,9,13-15"
+          ],
+          [
+            0.6,
+            "case-gender-context",
+            "3,7"
+          ],
+          [
+            0.6,
+            "full-table-recall",
+            "1-10"
+          ],
+          [
+            0.7,
+            "latin-declension-table",
+            "1-3,5-10"
+          ],
+          [
+            5.95,
+            "practice-test-two",
+            "3"
+          ]
+        ],
+        "checks": [
+          {
+            "prompt": "How are fourth- and fifth-declension Latin loan words usually pluralized in medical English?",
+            "answer": "Fourth-declension loan words take English -es (plexuses, sinuses, fetuses); fifth-declension loan words are rarely pluralized.",
+            "explanation": "Their Latin singular and plural forms are identical. Source: 5.pdf, page 4 (5_4)."
+          }
+        ]
+      },
+      {
+        "title": "Latin word elements from head to foot",
+        "pages": [
+          "5_14",
+          "5_15",
+          "5_16",
+          "5_17",
+          "5_18",
+          "5_19",
+          "5_20",
+          "5_21",
+          "5_22"
+        ],
+        "guide": "This reading continues the survey of Latin anatomical word elements, moving from the head and face—CRANI/O (cranium), FACI/O (face), AUR/I (ear), NAS/O (nose), and terms for the mouth, cheek, chin, occiput, and forehead—through the neck and trunk with CERVIC/O (neck), THORAC/O (thorax), and words for the trunk, chest, back, and abdomen. It then covers the upper limb, including CINGUL/O (girdle), BRACHI/O (upper arm), and ANTEBRACHI/O (forearm), with terms for the wrist, palm, and fingers, and closes with the lower limb: CRUR/O (leg) plus the Latin nouns for hip, thigh, knee, calf, foot, ankle, heel, and sole.",
+        "questions": [
+          [
+            3,
+            "anatomical-latin-body-parts",
+            "1-2,4-6,9-14"
+          ],
+          [
+            3,
+            "anatomical-latin-loan-words",
+            "2-3,5-9"
+          ],
+          [
+            3,
+            "anatomical-latin-binomial-terms",
+            "4-5,8,12,14"
+          ],
+          [
+            3,
+            "word-analysis",
+            "2,5,7-8,17,19,22"
+          ],
+          [
+            3,
+            "word-synthesis",
+            "2,13,15-17"
+          ],
+          [
+            3,
+            "in-context",
+            "1,3-4,7"
+          ],
+          [
+            0.1,
+            "plurals",
+            "16"
+          ],
+          [
+            0.3,
+            "homographs",
+            "7"
+          ],
+          [
+            0.3,
+            "declension-gender-case",
+            "6,13-14"
+          ],
+          [
+            0.5,
+            "singular-or-plural",
+            "2"
+          ],
+          [
+            0.5,
+            "make-it-singular",
+            "4"
+          ],
+          [
+            0.5,
+            "pluralization-pt2",
+            "5"
+          ],
+          [
+            0.5,
+            "first-declension-practice",
+            "1"
+          ],
+          [
+            0.5,
+            "second-declension-practice",
+            "1,4"
+          ],
+          [
+            0.5,
+            "midterm-ch3-anatomical-latin",
+            "3"
+          ],
+          [
+            0.6,
+            "singular-endings",
+            "5,9,13"
+          ],
+          [
+            0.6,
+            "plural-endings",
+            "5"
+          ],
+          [
+            0.7,
+            "latin-pluralization-table",
+            "14"
+          ]
+        ]
+      },
+      {
+        "title": "Greek word elements and Latin anatomical adjectives",
+        "pages": [
+          "6_6",
+          "6_7",
+          "6_8",
+          "6_9",
+          "6_10",
+          "6_11",
+          "7_1"
+        ],
+        "guide": "This reading presents Greek combining forms for the body, organized roughly head to foot: NEPHR/O (kidney), CYST/O (bladder), ADEN/O (gland), MYS/O (muscle), OSTE/O (bone), NEUR/O (nerve), PHLEB/O (vein), ANGI/O (vessel), CEPHAL/O (head), RHIN/O (nose), STOMAT/O (mouth), OPHTHALM/O (eye), TRACHEL/O (neck), CHEIR/O (hand), DACTYL/O (finger, toe), LAPAR/O (abdomen), GONY/O (knee), and POD/O (foot), plus homographs such as MER/O (thigh or part) and MEL/O (limb or cheek). Extensive review questions test these forms against their Latin synonyms. The reading ends by introducing Latin anatomical adjectives, which must agree with the noun they modify in number, case, and gender, as in musculus temporalis. Most Greek body terms appear in anatomical Latin already Latinized: Greek -os becomes -us (karpos to carpus), -e or -a becomes -a (arteria), and -on becomes -um (brachion to brachium); two Greek endings are sometimes kept, neuter -on (ganglion, genitive ganglii) and neuter -ma with plural -mata (bregma, bregmata).",
+        "questions": [
+          [
+            3,
+            "anatomical-latin-body-parts",
+            "3,7"
+          ],
+          [
+            3,
+            "word-analysis",
+            "1,9-12,24"
+          ],
+          [
+            3,
+            "word-synthesis",
+            "1,18"
+          ],
+          [
+            3,
+            "in-context",
+            "9"
+          ],
+          [
+            0.3,
+            "homographs",
+            "16,18-19"
+          ],
+          [
+            0.3,
+            "declension-gender-case",
+            "29-30"
+          ],
+          [
+            0.5,
+            "midterm-ch2-transliteration-pronunciation",
+            "2"
+          ],
+          [
+            0.7,
+            "latin-pluralization-table",
+            "11"
+          ],
+          [
+            5.95,
+            "practice-test-two",
+            "15"
+          ]
+        ],
+        "checks": [
+          {
+            "prompt": "Which two Greek endings are sometimes retained in anatomical Latin, and how are they declined?",
+            "answer": "Neuter -on (ganglion, declined like a second-declension neuter: genitive ganglii, plural ganglia) and neuter -ma (bregma, plural bregmata).",
+            "explanation": "Source: 6.pdf, page 4 (6_4)."
+          }
+        ]
+      },
+      {
+        "title": "Latin anatomical adjectives and body planes",
+        "pages": [
+          "7_2",
+          "7_3",
+          "7_4",
+          "7_5",
+          "7_6",
+          "7_7",
+          "7_13"
+        ],
+        "guide": "These pages detail Latin anatomical adjectives, which must agree with the noun they modify in number, case, and gender, as in os longum versus ossa longa or musculus longus versus arteria longa. First- and second-declension adjectives like internus, dexter, and liber and third-declension adjectives like medialis and brevis are covered, along with comparatives such as inferior, major, and minor and adjectives formed with -alis or -aris, such as cranialis, frontalis, palmaris, and popliteal. The reading then presents the Latin terms for body planes, positions, and directions shown in Fig. 3.4—sagittal, coronal, and horizontal planes, and cranial, caudal, dorsal, ventral, proximal, distal, medial, and lateral—reinforced by review questions translating phrases like arteria lateralis and venae internae. In the flexor digitorum profundus example, the adjective profundus (deep) modifies musculus rather than the nearer noun digitorum, because its ending agrees with musculus. New adjectives are built by adding -alis or -aris to a noun root (frons, frontis gives frontalis; vola gives volaris), and roots can be joined with o into compounds such as anteromedialis. The anatomical position of a human is standing with feet flat and together and arms at the sides with palms forward, and the body is divided by the coronal (frontal) plane into anterior and posterior, by the sagittal (medial) plane into left and right, and by the transverse plane into upper and lower; for a quadruped the anterior of a dog is its face and its ventral part is its belly.",
+        "questions": [
+          [
+            3,
+            "anatomical-latin-binomial-terms",
+            "11"
+          ],
+          [
+            3,
+            "word-synthesis",
+            "20"
+          ],
+          [
+            0.1,
+            "elements",
+            "28,31"
+          ],
+          [
+            0.1,
+            "plurals",
+            "27-28"
+          ],
+          [
+            0.3,
+            "declension-gender-case",
+            "12"
+          ],
+          [
+            0.5,
+            "singular-or-plural",
+            "3"
+          ],
+          [
+            0.5,
+            "two-word-phrases",
+            "1,4-5"
+          ],
+          [
+            0.6,
+            "declension-map",
+            "6"
+          ],
+          [
+            0.6,
+            "case-gender-context",
+            "8-11"
+          ]
+        ],
+        "checks": [
+          {
+            "prompt": "In musculus flexor digitorum profundus, why is profundus taken to describe the muscle and not the fingers?",
+            "answer": "Its ending agrees in number, case and gender with musculus; if it described the fingers it would be profundorum, agreeing with digitorum.",
+            "explanation": "Source: 7.pdf, page 3 (7_3)."
+          },
+          {
+            "prompt": "Which English planes divide the body into anterior/posterior, left/right, and upper/lower?",
+            "answer": "Coronal (frontal) plane: anterior/posterior; sagittal (medial) plane: left/right; transverse plane: upper/lower.",
+            "explanation": "Source: 7.pdf, page 8 (7_8)."
+          }
+        ]
+      }
+    ]
+  },
+  "4": {
+    "title": "Diagnostic and Therapeutic Terminology",
+    "lessons": [
+      {
+        "title": "Origins of doctor, physician, and surgery terms",
+        "pages": [
+          "8_6",
+          "8_7",
+          "8_8",
+          "8_9",
+          "8_10",
+          "8_11"
+        ],
+        "guide": "These pages trace the history behind terms like “doctor” and “physician,” from medieval university training to the Latin-derived word physica (the study of nature) and Chaucer’s “Doctour of Phisyk.” Following Celsus, ancient Greek medicine is divided into regimen (diatetike), drugs (pharmakeutike), and surgery (cheirourgia), giving the roots DIET, PHARMAC, and CHIRURGIC; surgery’s own name comes from cheir (“hand”) plus ergon (“work”). The reading also covers the medieval split between physicians and barber surgeons and the three ancient medical sects—Empiricists, Rationalists, and Methodists—the last named for their methodos (“path of inquiry”), before closing with a short list of suggested readings on Roman medicine. “Doctor” first meant “teacher” or “scholar” and only by the 14th century a holder of the highest university degree; Chaucer’s Doctour of Phisyk is pictured holding a matula, a glass jar of urine for uroscopy. Regimen (bathing, diet, exercise, sleep, sexual activity) followed the principle “opposites cure opposites,” so a disease blamed on a wet, cold humor called for a drying, heating regimen. Medieval surgeons were treated as handworkers and often were barbers or bone setters, a split still visible in the paired degrees of medicine and surgery (MB ChB). The Rationalists favored dissection to learn hidden causes, Empiricists relied on experience, and Methodists sorted disease into flux, constriction, or a combination.",
+        "questions": []
+      },
+      {
+        "title": "Word elements for medicine, therapy, and health",
+        "pages": [
+          "8_12",
+          "8_13",
+          "8_14",
+          "8_15",
+          "8_16",
+          "8_17",
+          "8_18",
+          "8_19"
+        ],
+        "guide": "This reading introduces word elements for medical practice: IATR/O (physician), THERAP/O and THERAPEUT/O (treatment), PHARMAC/O (drug), PHYSI/O (nature), TECHN/O (art, skill), and ERG/O (work), with review exercises on terms like iatrogenic, medicochirurgical, technetium, and pharmacotherapy. It then presents Celsus’s advice on preserving health, distinguishing the healthy homo sanus from the weak homo imbecillus and tailoring regimen to a person’s body type, sex, age, and the season, following a principle of treating a condition with its opposite. The pages close by explaining the Greek term epidemia (epi + demos, “upon the people”) and introducing the vocabulary entries SAN/O and SANIT/O (health). Celsus advised diluted wine for children and undiluted wine for the old because he believed the body’s nature changes with age, not because of alcohol’s effects. Epidemia contrasted disease in a group with disease in one person; Greek physicians blamed it on unhealthy air, not on touch, and the Latin contagium comes from contingere, “to touch.” The name technetium comes from technetos, “artificial,” from techne.",
+        "questions": [
+          [
+            4,
+            "word-analysis",
+            "1,7,11,14,38-39,42"
+          ],
+          [
+            4,
+            "word-synthesis",
+            "9,33,42"
+          ],
+          [
+            4,
+            "in-context-considering",
+            "9"
+          ],
+          [
+            4,
+            "module-2-word-elements",
+            "1-4,7-12"
+          ]
+        ]
+      },
+      {
+        "title": "Word elements for people, gender, and age",
+        "pages": [
+          "8_20",
+          "8_21",
+          "8_22",
+          "8_23",
+          "8_24"
+        ],
+        "guide": "These pages cover Greek and Latin word elements for human beings and their attributes: ANTHROP/O and HOM/O (human), IDI/O (individual), DEM/O (people) and ETHN/O (race, culture), GEN/O (race, kind, or “to become”), ANDR/O and VIRIL (male), GYN/O and FEMIN/O (female), PED/O (child, also a homograph for “foot”), and GER/O, GERONT/O, PRESBY/O, and SEN/O (old age), with review questions on terms like geriatrics, gynecology, pediatrics, and endemic, epidemic, and pandemic. The reading then turns to Celsus’s account of diagnosing disease, contrasting ancient and modern prognosis, listing signs he associated with impending death such as bloody sputum, and describing the division of disease into acute and chronic types. Modern medicine separates prognosis (prediction of a disease’s course) from diagnosis (identifying a disease from its signs and symptoms), while Greek prognosis could also read the past and present; Greek physicians generally did not treat patients showing signs of imminent death. Virile (male) is built on VIR, whereas viral means pertaining to a virus.",
+        "questions": [
+          [
+            4,
+            "loan-words",
+            "5"
+          ],
+          [
+            4,
+            "word-analysis",
+            "37"
+          ],
+          [
+            4,
+            "word-synthesis",
+            "3,30"
+          ],
+          [
+            4,
+            "in-context-considering",
+            "4"
+          ],
+          [
+            4,
+            "prefix-suffix-glossary",
+            "56"
+          ],
+          [
+            4,
+            "module-2-word-elements",
+            "13-27,85"
+          ],
+          [
+            0.1,
+            "semantics-word-history",
+            "6"
+          ],
+          [
+            0.3,
+            "homographs",
+            "1,9-10,21-24"
+          ],
+          [
+            5.95,
+            "practice-test-two",
+            "4"
+          ]
+        ]
+      },
+      {
+        "title": "Word elements for disease, pain, and swelling",
+        "pages": [
+          "9_7",
+          "9_8",
+          "9_9",
+          "9_10",
+          "9_11",
+          "9_12",
+          "9_13"
+        ],
+        "guide": "This dense vocabulary reading covers Greek and Latin word elements for disease processes: NOS/O and PATH/O (disease), MORT/O and THANAT/O (death), NECR/O (dead tissue), FEBR/O and PYR/O (fever), HEM/O and HEMAT/O (blood), ERYTHR/O (red), TUM/O, ONC/O, and EDEMA (swelling), TROPH/O (nourishment), CANCR/O and CARCIN/O (cancer), and the pain-related DOL/O, ALG/O, and ODYN/O. It also covers PHLOG/O (inflammation), CHRON/O (time), OXY (sharp), the discharge suffixes RRHEA, RRHEXIS, and RRHAGE, and terms of degree such as PENIA (deficiency), MEGALO (enlargement), MICRO and MACRO, LYSIS (breakdown), MALACIA (softening), PTOSIS (downward displacement), and ECTASIS (dilation).",
+        "questions": [
+          [
+            4,
+            "loan-words",
+            "3-4,6-7"
+          ],
+          [
+            4,
+            "pluralization",
+            "3"
+          ],
+          [
+            4,
+            "latin-term-translation",
+            "1-2,4,7,10"
+          ],
+          [
+            4,
+            "word-analysis",
+            "4,16,20,25,45,47"
+          ],
+          [
+            4,
+            "word-synthesis",
+            "2,10,19,23,26,43"
+          ],
+          [
+            4,
+            "in-context-considering",
+            "6"
+          ],
+          [
+            4,
+            "module-2-word-elements",
+            "29,31-34,37,39,43-47,49-51,54,56-57,59,61-65,68,70-71,73,76-77"
+          ],
+          [
+            0.5,
+            "midterm-ch2-transliteration-pronunciation",
+            "3"
+          ],
+          [
+            5.9,
+            "cram-ch4",
+            "5,10"
+          ]
+        ]
+      },
+      {
+        "title": "Word elements for forming, measuring, and early surgery",
+        "pages": [
+          "9_14",
+          "9_15",
+          "9_16",
+          "9_17",
+          "9_18",
+          "9_19",
+          "9_20",
+          "10_1"
+        ],
+        "guide": "This reading covers word elements for making and measuring: SCHIZ/O (split), STASIS (standing, stoppage), POIESIS (production), PLAST/O and PLASIA (forming), FIC/FACT/FECT (make), GEN/O (become, produce), GRAPH/O and GRAM (writing, record), and METR/O (measure, also a homograph for “uterus”), reinforced by review questions on terms like etiology, hypertrophy, cachexia, and the four cardinal signs of inflammation (tumor, rubor, dolor, calor). It then turns to Celsus’s account of ancient Greek surgery, noting Alexandria’s role in training surgeons, traits of an ideal surgeon, and the absence of anesthesia, before introducing the surgical suffixes PLASTY, TOMY, ECTOMY, CENTESIS, STOMY, RRHAPHY, and PEXY, comparing ancient procedures like lithotomy to modern ones. Usage notes from the review tables: lysis is the gradual decline of a fever or disease and is the opposite of crisis; a paroxysm is a sudden recurrent attack; a benign disease is nonrecurring and nonprogressive, while malignant, malocclusion, and malformation share MAL, “bad, faulty”; GEN forms adjectives with -IC or -OUS (iatrogenic, enterogenous). Euthanasia (eu + thanasia) first meant an “easy or happy death” and took its current meaning in the mid-nineteenth century, and placebo (“I will please”) and nocebo (“I will harm”) come from Latin verbs. Modern lithotomy is routine because of antiseptic technique and anesthesia, which ancient surgeons lacked.",
+        "questions": [
+          [
+            4,
+            "loan-words",
+            "1,8-9"
+          ],
+          [
+            4,
+            "pluralization",
+            "2,4"
+          ],
+          [
+            4,
+            "latin-term-translation",
+            "5"
+          ],
+          [
+            4,
+            "word-analysis",
+            "2,5-6,8,10,12,19,22-23,26,28,49"
+          ],
+          [
+            4,
+            "word-synthesis",
+            "4,13,15,18,22,27,37-38,41"
+          ],
+          [
+            4,
+            "in-context-progress-note",
+            "3"
+          ],
+          [
+            4,
+            "in-context-considering",
+            "2-3,7"
+          ],
+          [
+            4,
+            "module-2-word-elements",
+            "30,36,40,48,53,55,60,72,74-75,78-84,86-88"
+          ],
+          [
+            0.3,
+            "homographs",
+            "25"
+          ],
+          [
+            5.9,
+            "cram-ch4",
+            "7"
+          ],
+          [
+            5.95,
+            "practice-test-two",
+            "5"
+          ]
+        ]
+      },
+      {
+        "title": "Surgical suffixes and Hippocratic case notes",
+        "pages": [
+          "10_6",
+          "10_7",
+          "10_8",
+          "10_9",
+          "10_10"
+        ],
+        "guide": "These pages present the compound suffixes for surgical procedures—TOMY (incision), ECTOMY (excision), STOMY (opening), PLASTY (reconstruction), RRHAPHY (suturing), PEXY (fixation), TRIPSY (crushing), SCOPY (examination), and DESIS (binding)—drilled through a running example built on the joint root ARTHR/O (arthrotomy, arthrectomy, arthroscopy, and so on). The related cutting and viewing word elements TOM/O, STOMAT/O (mouth, opening), PEX/O (fixation), RHAPH/O (suture), CLAST/O (broken), SCOP/O (view), SECT/O (cut), and TRYPAN/O (borer) follow, with examples like osteoclast and trepanation. The reading closes by introducing the Hippocratic Epidemics, the earliest Greek record of tracking a disease’s progression, as an ancestor of the modern progress note. The suffix TOME names a cutting device for a specific part (an atriotome cuts into the atria; an osteotome cuts bone), and suicide combines the Latin reflexive suus with the suffix -cide, “kill.” Unlike a modern progress note, the Hippocratic case notes stressed the days on which signs changed.",
+        "questions": [
+          [
+            4,
+            "loan-words",
+            "2"
+          ],
+          [
+            4,
+            "pluralization",
+            "1,5"
+          ],
+          [
+            4,
+            "latin-term-translation",
+            "8"
+          ],
+          [
+            4,
+            "word-analysis",
+            "9,13,17,21,31,40,43-44"
+          ],
+          [
+            4,
+            "word-synthesis",
+            "1,5-7,11,14,20,24,32,35"
+          ],
+          [
+            4,
+            "in-context-considering",
+            "1,5"
+          ],
+          [
+            4,
+            "prefix-suffix-glossary",
+            "59,65"
+          ],
+          [
+            4,
+            "module-2-word-elements",
+            "28,89-97,99-110"
+          ],
+          [
+            0.3,
+            "homographs",
+            "28"
+          ]
+        ]
+      },
+      {
+        "title": "SOAP notes and medical abbreviations",
+        "pages": [
+          "10_13",
+          "10_14",
+          "10_15"
+        ],
+        "guide": "These pages introduce the SOAP format for clinical progress notes—Subjective, Objective, Assessment, and Plan—along with common abbreviations such as CC, WDWN, WNL, s/p, R/O, D/C, SOB, RRR, ETOH, NKDA, RTC, and RTO. Students then read a sample progress note describing a patient with bilateral leg swelling and pain after knee arthrocentesis, and answer true-or-false questions that require interpreting terms like dorsalgia, organomegaly, hematomata, and idiopathic pitting edema found in the subjective, objective, assessment, and plan sections. In a SOAP note, Subjective holds the patient’s experiences and feelings, Objective holds observable signs and test results, Assessment evaluates the signs, symptoms, and progress, and Plan states how to proceed. RTC means return to the clinic and RTO return to the office; R/O means rule out, i.e., this still needs to be determined.",
+        "questions": [
+          [
+            4,
+            "word-analysis",
+            "32"
+          ],
+          [
+            4,
+            "in-context-progress-note",
+            "1-2,5"
+          ],
+          [
+            5.95,
+            "practice-test-two",
+            "7"
+          ]
+        ]
+      }
+    ]
+  },
+  "5": {
+    "title": "Chemical and Pharmacological Terminology",
+    "lessons": [
+      {
+        "title": "Greek letters and Greek and Latin numeral elements",
+        "pages": [
+          "10_21",
+          "10_22",
+          "11_2",
+          "11_3",
+          "11_4",
+          "11_5",
+          "11_6",
+          "11_7"
+        ],
+        "guide": "This reading shows how classical Greek letters (alpha through omega) are used today as scientific symbols—omega for ohms, kappa for curvature, pi for the circle constant, sigma for stress—reinforced by identification exercises, then reviews Roman numeral conversion. It introduces the Greek and Latin word elements for numbers: Greek cardinals HEN/O and MON/O (one) through MYRI/A (ten thousand, innumerable), Greek ordinals PROT/O through TETART/O (first through fourth), and multiplying adverbs like BIS and TETRAKIS used in chemical naming. A parallel list gives the Latin cardinal numbers UN/I through MILL/I (one through one thousand) and Latin ordinals PRIM/I through DECIM/O, illustrated with terms such as unilateral, quadrangle, and nonagenarian.",
+        "questions": [
+          [
+            5,
+            "pharmaceutical-latin",
+            "10"
+          ],
+          [
+            5,
+            "greek-latin-numbers-letters-in-chemistry-cardinal-word-element",
+            "2,4-5"
+          ],
+          [
+            5,
+            "greek-latin-numbers-letters-in-chemistry-greek-letters",
+            "1-4,6-9"
+          ],
+          [
+            5,
+            "word-analysis-literal-meaning-compound-or-loanword",
+            "20"
+          ],
+          [
+            5,
+            "word-synthesis",
+            "6,13"
+          ],
+          [
+            5,
+            "word-synthesis-latin-combining-forms-body-regions",
+            "71"
+          ],
+          [
+            5,
+            "module-2-pharmaceutical-chemical-terms",
+            "12,16,18-19,23,29-30,37,39-40,46,49,53,67,73"
+          ],
+          [
+            0.2,
+            "prescription-abbreviations",
+            "21,51"
+          ],
+          [
+            5.7,
+            "greek-cardinal-numbers",
+            "1-2,4-6,8-9,11-21,24-25,27,32"
+          ],
+          [
+            5.7,
+            "greek-ordinal-numbers",
+            "1-8"
+          ],
+          [
+            5.7,
+            "latin-cardinal-numbers",
+            "4-9,11-12,15-24"
+          ],
+          [
+            5.7,
+            "latin-ordinal-numbers",
+            "1,10-11,13-16,18,20"
+          ],
+          [
+            5.7,
+            "greek-latin-adverbs-numbers",
+            "2,4-10"
+          ],
+          [
+            5.7,
+            "dates-times-calendar",
+            "5-6,13-14"
+          ],
+          [
+            5.9,
+            "cram-ch5",
+            "7"
+          ],
+          [
+            5.95,
+            "practice-test-two",
+            "10-11"
+          ]
+        ]
+      },
+      {
+        "title": "Etymologies of the chemical elements",
+        "pages": [
+          "11_15",
+          "11_16",
+          "11_17",
+          "12_1",
+          "12_2"
+        ],
+        "guide": "This reading traces the Greek and Latin origins of chemical element names and their combining forms: hydrogen (“water creator”), oxygen (“acid creator”), chlorine (from “green”), chromium and selenium (from “color” and “moon”), bromine (“foul smelling”), krypton (“hidden”), and barium (from “heavy”), among others, each paired with the reasoning behind its name. Latin-derived elements follow, including CARB/O (carbon), NATR/O (sodium), SILIC/O (silicon), CALC/O (calcium, also a homograph for “heel”), FERR/O (iron), ARGENT/O (silver), CUPR/O (copper, named for Cyprus), AUR/O (gold, also “ear”), and HYDRARGYR/O (mercury, “liquid silver”). It closes by noting that Titanium was named for the Titans of Greek myth, children of Ouranos and Gaia.",
+        "questions": [
+          [
+            5,
+            "chemical-elements",
+            "3,5-7,9-10"
+          ],
+          [
+            5,
+            "word-synthesis",
+            "11,20"
+          ],
+          [
+            5,
+            "word-synthesis-latin-combining-forms-body-regions",
+            "27"
+          ],
+          [
+            5,
+            "module-2-pharmaceutical-chemical-terms",
+            "82-84,88-90,92-96,98,100,102,104,108-110"
+          ],
+          [
+            0.3,
+            "homographs",
+            "4"
+          ],
+          [
+            5.9,
+            "cram-ch5",
+            "8-9"
+          ]
+        ]
+      },
+      {
+        "title": "Element etymologies and roots for shape and part",
+        "pages": [
+          "12_7",
+          "12_8",
+          "12_9"
+        ],
+        "guide": "These pages continue reviewing the etymologies of chemical elements through short-answer questions—for example heliox (helium plus oxygen), aurotherapy (gold, whose root AUR/O is a homograph for “ear”), hypernatremia (sodium), and hydrargyrum (mercury, “liquid silver”)—reinforcing terms like stannosis, cupric, ferritin, and osmiophobic. The reading then begins a new set of general chemistry word elements, starting with HEDR/O (side, as in dodecahedron), MER/O (part, as in polymer), and GONI/O (angle, as in goniometer).",
+        "questions": [
+          [
+            5,
+            "chemical-elements",
+            "1,4,8"
+          ],
+          [
+            5,
+            "word-analysis-literal-definition",
+            "2,9"
+          ],
+          [
+            5,
+            "word-synthesis",
+            "16,18"
+          ],
+          [
+            5,
+            "word-synthesis-latin-combining-forms-body-regions",
+            "68"
+          ],
+          [
+            5,
+            "module-2-pharmaceutical-chemical-terms",
+            "87,91,99,106"
+          ],
+          [
+            5.95,
+            "practice-test-two",
+            "8-9"
+          ]
+        ]
+      },
+      {
+        "title": "Chemistry word elements and prescription symbols",
+        "pages": [
+          "12_10",
+          "12_11",
+          "12_12",
+          "13_2"
+        ],
+        "guide": "This reading presents further Greek and Latin word elements used in chemistry: ERG/O (work), PYR/O (fire), THERM/O and CALOR/O (heat), STOICHI/O (element), PSYCHR/O (cold), TROPE (turn, change), TRANS and CIS (across versus on this side), SESQUI (one and a half), HETER/O and ALL/O (different, other), NEUTR/O (neither), ELECTR/O (amber, electricity), HOD/O (road, path), MOL/O (mass), and STERE/O (solid), reinforced by review questions on isomers and the four classical elements: earth, fire, air, and water. It ends with a short bibliography and introduces the prescription abbreviations Rx (from Latin recipe, “take”) and Sig. (from signare, “to indicate”).",
+        "questions": [
+          [
+            5,
+            "pharmaceutical-latin",
+            "1"
+          ],
+          [
+            5,
+            "greek-latin-numbers-letters-in-chemistry-cardinal-word-element",
+            "3"
+          ],
+          [
+            5,
+            "word-analysis-literal-definition",
+            "6"
+          ],
+          [
+            5,
+            "word-analysis-literal-meaning-compound-or-loanword",
+            "2-3,5,7-8,10,16,18"
+          ],
+          [
+            5,
+            "word-synthesis",
+            "4,7-8"
+          ],
+          [
+            5,
+            "module-2-pharmaceutical-chemical-terms",
+            "115-118,125-126,135,137-139"
+          ],
+          [
+            0.2,
+            "secondary-figures",
+            "3"
+          ],
+          [
+            0.3,
+            "homographs",
+            "29"
+          ],
+          [
+            5.7,
+            "roman-numerals",
+            "20"
+          ],
+          [
+            5.9,
+            "cram-ch5",
+            "10"
+          ]
+        ]
+      },
+      {
+        "title": "Latin abbreviations for prescriptions",
+        "pages": [
+          "13_6",
+          "13_7",
+          "13_8"
+        ],
+        "guide": "This reading presents common Latin prescription abbreviations and their meanings, such as NPO (nihil per os, nothing by mouth), o.d./o.s./o.u. (right eye, left eye, each eye), p.r.n. (as needed), q.i.d. (four times a day), stat. (immediately), and ut dictum (as directed). Students practice translating full prescriptions—for example dosing instructions for Vicodin, eye drops, and a subcutaneous injection order—into plain English, and then convert plain-English directions back into standard abbreviated form. The reading ends at the start of a new unit on body systems.",
+        "questions": [
+          [
+            5,
+            "pharmaceutical-latin",
+            "2-4,6-7,9,13,15-16"
+          ],
+          [
+            5,
+            "word-synthesis-latin-combining-forms-body-regions",
+            "26"
+          ],
+          [
+            5,
+            "module-2-pharmaceutical-chemical-terms",
+            "152,157,163,172,184-186,188-189,192"
+          ],
+          [
+            0.2,
+            "prescription-abbreviations",
+            "1,5-8,11,30-36,39-41,43-45,47-49,52"
+          ],
+          [
+            0.2,
+            "prescription-translation",
+            "1-14"
+          ],
+          [
+            5.7,
+            "roman-numerals",
+            "11"
+          ],
+          [
+            5.7,
+            "dates-times-calendar",
+            "15-16"
+          ],
+          [
+            5.9,
+            "cram-ch5",
+            "12"
+          ],
+          [
+            5.95,
+            "practice-test-two",
+            "12"
+          ]
+        ]
+      }
+    ]
+  },
+  "6": {
+    "title": "Integumentary System",
+    "lessons": [
+      {
+        "title": "Word elements for skin, flesh, and tissue",
+        "pages": [
+          "13_14",
+          "13_15",
+          "14_1",
+          "14_2",
+          "14_3",
+          "14_4",
+          "14_5"
+        ],
+        "guide": "These pages introduce the Greek and Latin word elements for skin and its tissues. CUT/O, CUTANE/O, DERM/O, DERMAT/O, CORI/O, and PELL/O all mean “skin,” with corium and tela naming the dermis and tissue in anatomical Latin. SARC/O, CARN/O, CRE/O, and CREAT/O mean “flesh” or “muscle,” and HIST/O and HISTI/O mean “tissue.” THEL/O and PAPILL denote a nipple-like structure, the root behind “epithelium,” a term coined by Frederick Ruysch. KERAT/O and CORNE/O mean “horn,” TRICH/O and THRIX mean “hair,” UNGU/O means “nail,” SUDOR/O and HIDR/O mean “sweat,” and STEAR/O, STEAT/O, LIP/O, and ADIP/O mean “fat.” Review questions close the section. The text also separates three similar epithelial terms: epithelium (from epi, “on top of,” + thele, “nipple”) was coined by Frederick Ruysch in his Thesaurus Anatomicus (1703) for a coating tied to microscopic nipple-like structures, which he also called the tunica papillosa. Mesothelium is the serous lining of the pleura, peritoneum, mediastinum, and pericardium, and endothelium is the squamous lining of vessels and the heart, derived from mesoderm, whereas epithelium comes from ectoderm and endoderm. Flesh is defined as the soft tissue, especially muscle, between skin and bone, and tissue as a collection of similar cells and their intercellular substances that perform a specific function.",
+        "questions": [
+          [
+            6,
+            "anatomical-latin-translate",
+            "1-2,6,15"
+          ],
+          [
+            6,
+            "loan-words-corresponding-term",
+            "13"
+          ],
+          [
+            6,
+            "loan-words-plural-forms",
+            "1-2"
+          ],
+          [
+            6,
+            "word-analysis",
+            "4-5,7,10,12,26,28,30,32,47"
+          ],
+          [
+            6,
+            "scientific-context-terminology",
+            "2,5"
+          ],
+          [
+            0.1,
+            "elements",
+            "17"
+          ]
+        ],
+        "checks": [
+          {
+            "prompt": "What shared root links epithelium, mesothelium, and endothelium, and what does it literally mean?",
+            "answer": "THEL/O, from Gr. thele, “nipple”; the tissues were named for nipple-like microscopic structures.",
+            "explanation": "Ruysch introduced epithelium in 1703, and mesothelium and endothelium followed. Source: 14.pdf, page 1 (14_1)."
+          },
+          {
+            "prompt": "How does endothelium differ from epithelium in embryonic origin?",
+            "answer": "Endothelium is derived from mesoderm, while epithelium is derived from ectoderm and endoderm.",
+            "explanation": "Source: 14.pdf, page 1 (14_1)."
+          }
+        ]
+      },
+      {
+        "title": "Naming primary and secondary skin lesions",
+        "pages": [
+          "14_11",
+          "14_12",
+          "14_13"
+        ],
+        "guide": "These pages define the Latin roots behind common skin lesions. Macule comes from macula, “spot”; nodule from nodulus, “little knot”; vesicle from vesicula, “little bladder”; bulla from a word for “round swelling”; papule from papula, “pimple”; pustule from pustula, related to pus, puris; and fissure from fissura, “a crack.” Purpuric lesions take their name from purpura, “purple,” and include petechia, from the Italian for “specks on the face,” and ecchymosis. Vascular lesions include telangiectasis and hemangioma. Everyday names are traced to Latin originals: wart to verruca, mole to nevus, hive to urtica, scar to cicatrix, blackhead to comedo, and boil to furunculus, with UNCULUS as a diminutive suffix, and HELC/O names an ulcer. Primary lesions appear directly from a disease (macules, vesicles, bullae, chancres, pustules, papules, wheals, plaques, tumors), while secondary lesions develop from primary lesions or from trauma such as scratching (fissures, crusts, excoriations, scales, scars, ulcers, and pigment changes). Plaque comes from a French word for a metal plate, a crust is the hard dried residue of serum, blood, or pus, and a scale is flaking of the outermost skin, as in dandruff. The pages also note that pustula derives from pus, puris, and that English “pure” is related to purus, “free from morbid matter.”",
+        "questions": [
+          [
+            6,
+            "loan-words-corresponding-term",
+            "1,3-4"
+          ],
+          [
+            6,
+            "word-analysis",
+            "8,13,34-35,39-40,50"
+          ],
+          [
+            6,
+            "word-synthesis",
+            "13"
+          ],
+          [
+            6,
+            "in-context-progress-note",
+            "6"
+          ]
+        ],
+        "checks": [
+          {
+            "prompt": "What is the difference between a primary and a secondary skin lesion?",
+            "answer": "A primary lesion appears as a direct result of disease; a secondary lesion develops from a primary lesion or from external trauma such as scratching.",
+            "explanation": "Source: 14.pdf, page 9 (14_9)."
+          },
+          {
+            "prompt": "What is the etymology of the word plaque for a skin lesion?",
+            "answer": "It comes from a French word for a metal plate, which describes the flat, raised lesion.",
+            "explanation": "Source: 14.pdf, page 10 (14_10)."
+          }
+        ]
+      },
+      {
+        "title": "Skin lesion word elements and color roots",
+        "pages": [
+          "14_14",
+          "14_15",
+          "14_16",
+          "14_17",
+          "15_4"
+        ],
+        "guide": "This section continues the word-element tables for skin lesions, covering PUSTUL/O, PAPUL/O, COMED/O, URTIC/O, and FURUNCUL/O for pustules, papules, blackheads, hives, and boils, along with CYST/O, VESIC/O, and VESICUL/O for bladder-like and vesicular structures, and PURPUR for purpuric lesions such as petechiae and ecchymosis. Review questions reinforce these roots and Latin loan words such as bulla, cicatrix, and verruca. The pages then turn to combining forms for skin color: MELAN/O and NIGR/O for black, LEUC/O and ALB/O for white, PALLID/O for pale, ERYTHR/O and ERYTHEM/O for redness, and XANTH/O and FLAV/O for yellow.",
+        "questions": [
+          [
+            6,
+            "loan-words-corresponding-term",
+            "2,5,7-10,15"
+          ],
+          [
+            6,
+            "loan-words-plural-forms",
+            "5"
+          ],
+          [
+            6,
+            "word-analysis",
+            "23,27,31,36-37,46,49"
+          ],
+          [
+            6,
+            "word-synthesis",
+            "6,8"
+          ],
+          [
+            6,
+            "in-context-progress-note",
+            "10"
+          ],
+          [
+            6,
+            "scientific-context-terminology",
+            "3-4"
+          ],
+          [
+            6,
+            "additional-combining-forms",
+            "18"
+          ],
+          [
+            6,
+            "additional-anatomical-loan-words",
+            "16,19"
+          ]
+        ]
+      },
+      {
+        "title": "Etymologies of herpes, scabies, and psoriasis",
+        "pages": [
+          "15_10",
+          "15_11",
+          "15_12",
+          "15_13",
+          "15_14",
+          "15_15"
+        ],
+        "guide": "These pages trace the origins of several skin disease names. Herpes comes from the Greek herpein, “to creep,” and herpes zoster (“a girdle”) describes the girdle-like eruption of shingles, from the Latin cingulus. Scabies derives from scabere, “to scratch,” and was described by Celsus as hardening, redness, and itchy pustules, though this may be closer to psoriasis or eczema than modern scabies. Psoriasis comes from the Greek psora, “to itch,” and ancient descriptions loosely correspond to itch, mange, or scurvy. Exanthema, partly from the Greek anthos, “a flower,” named skin eruptions and is used today for viral rashes such as measles and chickenpox. Several figures illustrate these conditions. Ancient Greek medicine used herpes for widespread ulcers believed to be caused by yellow bile under the skin, and the virus takes its name from its vesicle eruptions: herpes simplex type I produces vesicles around the mouth and nose, and type II is sexually transmitted and produces ulcer-like lesions on the genital and anorectal areas. Modern exanthems include rubella (German measles), rubeola (measles), varicella (chickenpox), and scarlet fever.",
+        "questions": [
+          [
+            6,
+            "anatomical-latin-translate",
+            "11"
+          ]
+        ],
+        "checks": [
+          {
+            "prompt": "Which diseases does the text list as exanthemas, and what do rubella, rubeola, and varicella mean in plain English?",
+            "answer": "Scarlet fever, rubella, rubeola, and varicella; rubella is German measles, rubeola is measles, and varicella is chickenpox.",
+            "explanation": "Source: 15.pdf, page 15 (15_15)."
+          }
+        ]
+      },
+      {
+        "title": "Lupus, ringworm, and scaly-skin word elements",
+        "pages": [
+          "15_16",
+          "15_17",
+          "15_18",
+          "15_19",
+          "15_20"
+        ],
+        "guide": "Lupus, a chronic autoimmune disease, takes its name from the Latin word for “wolf,” first used in the 14th century for “devouring” skin lesions. Tinea, from the Latin for “worm, grub, larva,” names fungal infections such as ringworm because of their ring-shaped appearance. Modern medicine continues this animal imagery in ichthyosis, from the Greek ichthys, “fish,” for dry, scaly skin, and keratosis, from keras, “horn,” for abnormal horny growths. The pages close with combining forms for scaly conditions: CRYPT/O (“hidden”), ICHTHY/O (“fish”), LEPID/O (“scale”), and SQUAM/O (“scale”), along with a short list of suggested readings on ancient dermatology.",
+        "questions": [
+          [
+            6,
+            "anatomical-latin-translate",
+            "5"
+          ],
+          [
+            6,
+            "word-analysis",
+            "9,19-20"
+          ],
+          [
+            6,
+            "word-synthesis",
+            "2,14-15"
+          ]
+        ]
+      },
+      {
+        "title": "Skin disease roots and graft terminology",
+        "pages": [
+          "15_21",
+          "15_22",
+          "15_23",
+          "15_24",
+          "16_3",
+          "16_4"
+        ],
+        "guide": "This section completes the skin-disease word elements: LEPR/O for leprosy, PRURIT/O for itch, MYCET/O and FUNG/O for fungal infection, CANCR/O for a rapidly spreading ulcer, NECR/O for dead tissue, and PY/O, PUR/O, and PURUL/O for pus, along with RHYTID/O and RUG/O for wrinkles. Review questions cover these roots and terms such as pediculosis. The reading then turns to skin grafts: ALL/O (“other”), HETER/O (“different”), AUT/O (“self”), HOM/O (“same”), ISO (“equal”), and XEN/O (“foreign”) distinguish allograft, heterograft, autograft, homograft, isograft, and xenograft, while PLASTY names surgical reconstruction and COSMET/O relates to a procedure’s effect on appearance.",
+        "questions": [
+          [
+            6,
+            "anatomical-latin-translate",
+            "3-4,14"
+          ],
+          [
+            6,
+            "loan-words-corresponding-term",
+            "6,11,14"
+          ],
+          [
+            6,
+            "loan-words-plural-forms",
+            "3-4"
+          ],
+          [
+            6,
+            "word-analysis",
+            "3,11,14-18,21-22,25,29,33,38,41-44,48"
+          ],
+          [
+            6,
+            "word-synthesis",
+            "1,4,9"
+          ],
+          [
+            0.7,
+            "latin-pluralization-table",
+            "10"
+          ]
+        ]
+      }
+    ]
+  },
+  "7": {
+    "title": "Musculoskeletal System",
+    "lessons": [
+      {
+        "title": "Word elements for joints, tendons, and bone parts",
+        "pages": [
+          "16_10",
+          "16_11",
+          "16_12",
+          "16_13",
+          "16_14",
+          "16_15",
+          "16_16",
+          "16_17",
+          "16_18",
+          "16_19"
+        ],
+        "guide": "This reading opens with the etymology of the Achilles tendon before introducing word elements for connective tissue: OSTE/O and OS for bone, ARTHR/O and ARTICULAT/O for joint, LIGAMENT/O and DESM/O for ligament, CHONDR/O for cartilage, MENISC/O for meniscus, SYNOVI/O for synovial fluid, BURS/O for bursa, FASCI/O for fascia, and MY/O, MUSCUL/O, and TEND/O for muscle and tendon, with review questions and anatomical Latin plurals. It then covers the parts of a long bone: CAPIT, COLL, and CORPOR for head, neck, and body; PHYSIS with its prefixes for the growth plate, including epiphysis and diaphysis; MEDULL/O and MYEL/O for marrow; PERIOSTE/O and ENDOSTE/O for its membranes; and FORAMIN/O and LAMIN/O for a bone’s openings and plates. Nearby notes explain that MYEL/O names both bone marrow and spinal cord (Galen observed that bone marrow lacks sensation), that red marrow makes blood cells while yellow marrow is mostly fat, that an apophysis is a bony prominence apart from the growth plate while the metaphysis lies between shaft and epiphysis, and that bones are classed as long, short, flat, or irregular (ossa longa, brevia, plana, irregularia). Synovia is the joint fluid and synovium the lining membrane, bursa first meant a money bag (hence bursary), and PHYT and -PHYMA come from phyein, “to grow.”",
+        "questions": [
+          [
+            7,
+            "anatomical-latin-translate",
+            "2-4,8,10-11"
+          ],
+          [
+            7,
+            "anatomical-latin-nominative-plural",
+            "2,5"
+          ],
+          [
+            7,
+            "word-analysis",
+            "10-11,15-16,30,36,43"
+          ],
+          [
+            7,
+            "word-synthesis",
+            "2,4,9"
+          ]
+        ]
+      },
+      {
+        "title": "Galen’s Greek names for the skeletal bones",
+        "pages": [
+          "17_2",
+          "17_3",
+          "17_4",
+          "17_5",
+          "17_6",
+          "17_7"
+        ],
+        "guide": "These pages retell Galen’s Bones for Beginners, tracing the Greek names behind the skeleton. The vertebrae (spondyloi) give the root SPONDYL, the sacrum was hieron osteon (“holy bone”), and the coccyx was named for resembling a cuckoo’s beak. The ribs (pleura) yield PLEUR, the sternum was named for its sword-like tip, and the scapula (omoplata) gives OM for “shoulder.” Galen’s terms for the clavicle (kleida), humerus (brachion), forearm bones, wrist (karpoi), and fingers (daktyloi) are traced to their modern roots, as are the pelvis (lagon, ischion, hebe), thigh (meros), leg bones (kneme, perone), kneecap (myle), and ankle bones (astragalos, pterna). The section closes with suggested readings on musculoskeletal etymology. Atlas was not an ancient name for C1: it was coined centuries later from map makers’ images of Atlas holding the heavens, and the typical spine has 24 vertebrae (7 cervical, 12 thoracic, 5 lumbar). Other etymologies include korakoeide from korax (raven) for the coracoid process, hebe (“youth”) for the pubic bone, myle (“millstone”) for the kneecap, whose MYL root now means the molar, astragalos (“die”) for the talus, and perone (“brooch”) for the fibula.",
+        "questions": []
+      },
+      {
+        "title": "Anatomical Latin roots for the skeletal bones",
+        "pages": [
+          "17_8",
+          "17_9",
+          "17_10",
+          "17_11",
+          "17_12",
+          "17_13",
+          "17_14",
+          "17_15",
+          "17_16",
+          "17_17"
+        ],
+        "guide": "This reading presents the modern anatomical Latin roots for the axial and appendicular skeleton. SKELET names the skeleton, CRANI the skull, MAXILL and MANDIBUL the jawbones, SPIN and VERTEBR/SPONDYL the spine and vertebrae, and SACR and COCCYG the sacrum and coccyx. COST and STERN name the ribs and breastbone, and SCAPUL, CLAVICUL/CLEID, HUMER, RADI, ULN, CARP, METACARP, and PHALANG name the bones of the shoulder, arm, and hand. For the lower extremity, PELV, ILI, ISCHI, and PUB name the pelvis, FEMOR, TIBI, and FIBUL name the thigh and leg, and PATELL, TARS, METATARS, TAL, ASTRAGAL, and CALCANE name the kneecap, ankle, and foot bones. The phalanges number 56 (14 in each hand and foot) and share their name with a Greek battle formation, the roadrunner’s genus Geococcyx means “land cuckoo” through COCCYG, and the wrist has eight carpal bones in two rows. Hand bones are numbered lateral to medial (thumb to little finger), whereas foot bones are numbered medial to lateral.",
+        "questions": [
+          [
+            7,
+            "word-analysis",
+            "49"
+          ],
+          [
+            0.5,
+            "midterm-ch3-anatomical-latin",
+            "4"
+          ]
+        ]
+      },
+      {
+        "title": "Skeletal bone word elements and review exercises",
+        "pages": [
+          "17_18",
+          "17_19",
+          "17_20",
+          "17_21",
+          "17_22",
+          "17_23",
+          "17_24",
+          "18_1",
+          "18_2"
+        ],
+        "guide": "This reading continues the word-element tables for the skeleton, giving etymologies for CRANI/O (cranium), MAXILL/O and MANDIBUL/O (jawbones), VERTEBR/O and SPONDYL/O (vertebra), CERVIC/O, THORAC/O, and LUMB/O (spinal regions), SACR/O and COCCYG/O (sacrum and coccyx), COST/O and STERN/O (rib and sternum), SCAPUL/O and CLAVICUL/O (shoulder blade and collarbone), HUMER/O, RADI/O, ULN/O, and CARP/O (arm and wrist), DACTYL/O (finger), ILI/O, ISCHI/O, and PUB/O (pelvis), FEMOR/O, TIBI/O, and FIBUL/O (thigh and leg), and TAL/O, CALCANE/O, and SCAPH/O (ankle bones). Extensive review questions reinforce these terms and their anatomical Latin plurals.",
+        "questions": [
+          [
+            7,
+            "anatomical-latin-translate",
+            "6,9"
+          ],
+          [
+            7,
+            "anatomical-latin-muscle-function",
+            "10"
+          ],
+          [
+            7,
+            "anatomical-latin-nominative-plural",
+            "3-4,6-10"
+          ],
+          [
+            7,
+            "word-analysis",
+            "12-13,25,40-41,44-48,50"
+          ],
+          [
+            7,
+            "word-synthesis",
+            "1,5-7"
+          ],
+          [
+            7,
+            "in-context-etymology-application",
+            "3,6-7"
+          ],
+          [
+            7,
+            "anatomical-latin-directional-terms",
+            "4-5,7"
+          ],
+          [
+            0.5,
+            "first-declension-practice",
+            "2"
+          ],
+          [
+            0.7,
+            "latin-pluralization-table",
+            "12"
+          ]
+        ]
+      },
+      {
+        "title": "Word elements for muscle structure and parts",
+        "pages": [
+          "18_3",
+          "18_4",
+          "18_5",
+          "18_6",
+          "18_7",
+          "18_8",
+          "18_9"
+        ],
+        "guide": "These pages introduce the roots for muscle anatomy: MY, MYS, MYOS, and MUSCUL for “muscle,” with LEIOMY for smooth muscle and RHABDOMY for striated muscle. VENTR names a muscle’s belly, TEN, TENONT, and TENDIN name its tendon, and CEPS names its head or origin. At the microscopic level, MER (“part”) and LEMM (“membrane”) form sarcomere and sarcolemma, SARC means “flesh” or “muscle,” and FIBR and FIBRILL name muscle fibers. FASCICUL, from the Latin for a bundle of sticks carried by Roman lictors, names a bundle of myofibers, and endomysium, perimysium, and epimysium name the surrounding connective tissue layers. TON names tension, and review questions close the section. Cardiac and skeletal muscle are both striated; the tendon attached to the bone that moves is the insertion and the stable one the origin (head); and endomysium surrounds single myofibers, perimysium each fasciculus, and epimysium the whole muscle.",
+        "questions": [
+          [
+            7,
+            "anatomical-latin-translate",
+            "1,7"
+          ],
+          [
+            7,
+            "word-analysis",
+            "1,8,37-38"
+          ],
+          [
+            7,
+            "word-synthesis",
+            "18"
+          ],
+          [
+            7,
+            "in-context-etymology-application",
+            "2,5"
+          ],
+          [
+            7,
+            "anatomical-latin-directional-terms",
+            "11"
+          ]
+        ]
+      },
+      {
+        "title": "History and conventions of naming muscles",
+        "pages": [
+          "18_12",
+          "18_13",
+          "18_14",
+          "18_15",
+          "18_16",
+          "18_17",
+          "18_18",
+          "18_19"
+        ],
+        "guide": "This reading traces the history of naming muscles, from Galen’s theory that a muscle’s internal and external parts control flexion and extension, to Hippocratic names like the temporalis and the masseter, from massaomai, “to chew,” to the sphincter, named from the Greek sphingein, “to squeeze,” the same root behind the Sphinx’s name, “Strangler.” Vesalius’s De fabrica standardized muscle illustration, though his descriptive names, such as Musculus cubitum extendens for the triceps, differ from today’s. Modern muscles are named for their location, origin and insertion, or shape and size, using Latin adjectives such as major, minor, longus, brevis, and deltoideus. The pages close with the roots DUC (“to lead,” as in abductor) and ROTAT (“to turn”). Compound adjectives name the origin first and the insertion second, as in brachioradialis, and the three-element sternocleidomastoid has two origins (sternum and clavicle) and inserts on the mastoid process; ligaments are named for the bones they bind, as in the anterior talofibular ligament. Modern muscle names were standardized at the Ninth Congress of the Anatomische Gesellschaft in 1895, and adjectives such as teres (rounded), serratus (saw-like), gracilis (slender), and vastus (large) describe shape and size, with musculus omitted in medical English (vastus lateralis).",
+        "questions": [
+          [
+            7,
+            "anatomical-latin-translate",
+            "12"
+          ],
+          [
+            7,
+            "anatomical-latin-muscle-function",
+            "2,6"
+          ],
+          [
+            7,
+            "word-analysis",
+            "32"
+          ],
+          [
+            7,
+            "word-synthesis",
+            "12"
+          ],
+          [
+            7,
+            "in-context-soap-note",
+            "4"
+          ],
+          [
+            7,
+            "anatomical-latin-directional-terms",
+            "6"
+          ]
+        ]
+      },
+      {
+        "title": "Muscle action roots and foot deformities",
+        "pages": [
+          "18_20",
+          "18_21",
+          "18_22",
+          "19_1",
+          "19_3",
+          "19_11",
+          "19_12"
+        ],
+        "guide": "This reading completes the word elements for muscle actions: FLEX and EXTENS for bending and straightening, PRON and SUPIN for facing down and up, LEVATOR for lifting, RECTUS for straight, and SPHINCTER for a constricting ring of muscle, reinforced with review questions on muscles such as the erector spinae and levator scapulae. The pages then turn to foot deformities, introducing talipes, “club foot,” from talus, “ankle,” and pes, “foot,” and the Latin adjectives cavus, planus, valgus, and varus for its variations. A closing section introduces bone and joint pathology, including osteonecrosis, sequestrum, and the root RHEUMAT, from a Greek word for “flow,” behind rheumatoid arthritis. Along the way, On Joints advises early reduction of a congenital foot deformity (kullos, probably club foot) to the midline, then bandaging and corrective shoes, and On Fractures warns that a heel broken in a fall can become necrotic; gout (Latin gutta, “a drop”) and RHEUMAT (“flow”) preserve the ancient humoral explanation of joint disease.",
+        "questions": [
+          [
+            7,
+            "anatomical-latin-muscle-function",
+            "1,4-5,7-9"
+          ],
+          [
+            7,
+            "anatomical-latin-condition-literal",
+            "2"
+          ],
+          [
+            7,
+            "anatomical-latin-nominative-plural",
+            "1"
+          ],
+          [
+            7,
+            "word-analysis",
+            "35"
+          ],
+          [
+            7,
+            "anatomical-latin-directional-terms",
+            "8"
+          ]
+        ]
+      },
+      {
+        "title": "Orthopedic terms for joint injury and fracture",
+        "pages": [
+          "19_13",
+          "19_14",
+          "19_15",
+          "19_16",
+          "19_17",
+          "19_18",
+          "19_19",
+          "19_20"
+        ],
+        "guide": "This reading defines orthopedic vocabulary built on the roots TROPH (nourishment, as in atrophy and hypertrophy), TON (tension, as in hypotonia and hypertonia), and the suffixes ALGIA and ODYNIA for pain, as in myalgia, ostealgia, and arthralgia. ANKYL names a stiff, fused joint, and CREPIT names the creaking sound of a dysfunctional one. Strain, sprain, dislocation, luxation, reduction, traction, orthosis, and prosthesis are each traced to Latin or Greek origins, and nine types of fracture are described, from closed and open to spiral, comminuted, and greenstick. The reading closes by introducing spine pathologies: kyphosis, “bent forward,” and lordosis, “bent backward,” both named from Greek. A sprain is trauma to a ligament and a strain trauma to a muscle or tendon (strain from stringere, “to draw tight”); an open fracture is also called compound; and reduction literally means “a leading back” (ducere), a term for restoring alignment. The fracture types include impacted (one end wedged into the other), greenstick (bent and incomplete), and avulsion (part of the bone pulled away at a ligament attachment).",
+        "questions": [
+          [
+            7,
+            "word-analysis",
+            "5-6,29"
+          ],
+          [
+            7,
+            "word-synthesis",
+            "11,17"
+          ],
+          [
+            7,
+            "in-context-soap-note",
+            "1"
+          ]
+        ]
+      },
+      {
+        "title": "Spine, joint, and bone pathology terms",
+        "pages": [
+          "19_21",
+          "19_22",
+          "19_23",
+          "19_24",
+          "19_25",
+          "19_26",
+          "19_27"
+        ],
+        "guide": "This reading continues spine pathology vocabulary with scoliosis (“twisted”), torticollis, rachiocampsis, and rachioschisis, including spina bifida, from BIFID, “split in two,” and the spondylosis-spondylolysis-spondylolisthesis family built on SPONDYL. It then covers deformities named with Latin adjectives: varus and valgus, bent inward and outward, as in genu varum and hallux valgus, and cavus and planus, hollow and flat, as in pes cavus and pes planus. A long list of joint, bone, and muscle pathologies follows, including osteoarthritis, rheumatoid arthritis, gout, myositis, tendinitis, bursitis, osteomyelitis, osteoporosis, osteomalacia, chondromalacia, osteonecrosis, osteophyte, and desmorrhexis, each traced to its Greek or Latin root. Kyphotic (convex posterior) curves are normal in the thoracic and sacral spine and lordotic (convex anterior) curves in the cervical and lumbar spine, while a scoliotic curve is named for the side toward which it bulges (levoscoliosis to the left, dextroscoliosis to the right). Clinically, genu valgum is knock-kneed, genu varum bowlegged, hallux valgus a bunion, and talipes equinovarus club foot; osteoarthritis is also called degenerative joint disease.",
+        "questions": [
+          [
+            7,
+            "anatomical-latin-condition-literal",
+            "5"
+          ],
+          [
+            7,
+            "word-analysis",
+            "9,20-23"
+          ],
+          [
+            7,
+            "word-synthesis",
+            "3,16"
+          ],
+          [
+            7,
+            "in-context-soap-note",
+            "5"
+          ]
+        ]
+      },
+      {
+        "title": "Orthopedic word elements and review exercises",
+        "pages": [
+          "20_1",
+          "20_2",
+          "20_3",
+          "20_4",
+          "20_5"
+        ],
+        "guide": "This final reading completes the orthopedic word-element table with MALAC (soft), ORTH (straight, correct), FRACT (break), RHEXIS (rupture), LUX (dislocate), POR (passage, as in osteoporosis), PENIA (deficiency), CREPIT (creak), AGRA (an attack, as in podagra), KYPH and LORD (bent forward and backward), SCOLI (twisted), TORT (twist), OLISTHESIS (slipping), BIFID (split in two), SPASM, TRACT (to pull), and CAMPSIA (bent). Extensive review questions test these roots through terms such as lordosis, kyphosis, ankylosis, talipes, hallux valgus, pes cavus, subluxation, spondylolisthesis, scoliosis, torticollis, rheumatoid arthritis, rachischisis, desmorrhexis, sequestrum, osteoporosis, traction, and orthopedics. The review distinguishes osteopenia from osteoporosis (bone-density loss beyond 2.5 standard deviations), spasm from cramp (a painful involuntary contraction), and rheumatoid arthritis, an autoimmune disease usually affecting the hands and wrists, from gout, typically podagra of the great toe linked to hyperuricemia.",
+        "questions": [
+          [
+            7,
+            "anatomical-latin-translate",
+            "5"
+          ],
+          [
+            7,
+            "anatomical-latin-muscle-function",
+            "3"
+          ],
+          [
+            7,
+            "anatomical-latin-condition-literal",
+            "1,3-4"
+          ],
+          [
+            7,
+            "word-analysis",
+            "2-4,14,18-19,24"
+          ],
+          [
+            7,
+            "word-synthesis",
+            "13,20"
+          ],
+          [
+            7,
+            "in-context-soap-note",
+            "2-3,8"
+          ],
+          [
+            7,
+            "in-context-etymology-application",
+            "1"
+          ],
+          [
+            7,
+            "directional-combining-forms",
+            "2"
+          ],
+          [
+            7,
+            "anatomical-latin-directional-terms",
+            "2-3"
+          ]
+        ]
+      }
+    ]
+  },
+  "8": {
+    "title": "Cardiovascular System, Blood, and Lymph",
+    "lessons": [
+      {
+        "title": "Galen, Harvey, and the discovery of circulation",
+        "pages": [
+          "20_10",
+          "20_11",
+          "20_12",
+          "20_13",
+          "20_14",
+          "20_15"
+        ],
+        "guide": "These pages trace the history of cardiovascular physiology from Galen’s theory that the left ventricle invigorates blood through pores in the septum, through Leonardo da Vinci’s heart drawings, to William Harvey’s experiments proving blood circulates continuously and that venous valves direct blood toward the heart. Marcello Malpighi later confirmed capillaries under the microscope, a name from the Latin capillus, “hair,” while Andrea Cesalpinus called them capillamenta. The reading also introduces anastomosis, from a Greek verb meaning “to furnish a mouth,” and opens the chapter’s word-element survey, noting that Greek and Latin roots for the cardiovascular system will appear in bold capitals.",
+        "questions": []
+      },
+      {
+        "title": "Word elements for the heart, valves, and great vessels",
+        "pages": [
+          "20_16",
+          "20_17",
+          "20_18",
+          "20_19",
+          "20_20",
+          "20_21",
+          "20_22",
+          "20_23",
+          "20_24",
+          "21_1"
+        ],
+        "guide": "These pages give the Greek and Latin roots for the heart and its major vessels: CORD and CARDI/KARDI for “heart,” distinguished from CHORD, “string” or “cord,” and ATRI and VENTRICUL for the heart’s chambers, with SEPT for the dividing wall. VALV and VALVUL cover the heart’s valves, whose CUSPID (“point”) and LUN (“moon”) roots describe the cuspid and semilunar valves, including the mitral valve’s origin in a pointed Persian hat. AORT, PULM/PULMON, CORON, CAROTID, and JUGUL name the aorta, lungs, coronary arteries, and neck vessels, tracing “coroner” to the Latin corona. The reading closes by introducing VAS, VASCUL, and ANGI for blood vessels generally, plus ARTERI and PHLEB/VEN for arteries and veins. The upper chambers were once called auricles (“little ears,” from their resemblance to jar handles) until “atrium” entered medicine around 1870, and ancient Greek physicians called the ventricles koiliai (“bellies”), matching Latin ventriculus, “little belly.” Aristotle was the first to use aorta (from Greek aeirein, “to lift”), and Galen explained karotides through karodes, “voiceless,” because physicians wrongly believed that cutting or ligating these arteries left an animal voiceless.",
+        "questions": [
+          [
+            8,
+            "anatomical-latin-and-loan-words-translate",
+            "10"
+          ]
+        ]
+      },
+      {
+        "title": "Blood vessel parts, the pulse, and heart rhythm terms",
+        "pages": [
+          "21_2",
+          "21_3",
+          "21_4",
+          "21_5",
+          "21_6",
+          "21_7",
+          "21_8",
+          "21_12",
+          "21_13",
+          "21_14"
+        ],
+        "guide": "These pages cover the anatomy of blood vessel parts and connections: ostium (mouth), tunica layers, and LUMIN for the vessel’s open lumen, with ARC (arch), FURC/FURCAT (fork), RAM (branch), PLEX (plexus), and RET (net) describing how vessels join and divide, followed by review questions on the heart and valve roots. The reading then recounts the legend of Erasistratus diagnosing lovesickness by the pulse, and introduces physiological terms: diastole and systole for relaxation and contraction, TENS for hypertension and hypotension, RHYTHM for arrhythmia, BRADY and TACHY for slow and fast heart rates, and SPHYGM for the pulse. Lumen is Latin for “light” because one can see light through the open space of a vessel. In adults bradycardia means a resting rate below 60 beats per minute and tachycardia one above 100, while paroxysm (a sudden, periodic attack or recurrence), fibrillation (random quivering of the myocardium), and flutter (a tremulous movement of an atrium or ventricle) name different disturbances.",
+        "questions": [
+          [
+            8,
+            "anatomical-latin-and-loan-words-translate",
+            "1-2,4-9,11-12"
+          ],
+          [
+            8,
+            "anatomical-latin-and-loan-words-vocabulary-meanings",
+            "1-3,8-10"
+          ],
+          [
+            8,
+            "anatomical-latin-and-loan-words-plural-forms",
+            "3-7"
+          ],
+          [
+            8,
+            "word-analysis",
+            "1,3-4,9-10,32-33,37,40-45,48-50,60"
+          ],
+          [
+            8,
+            "word-synthesis",
+            "5-6,14"
+          ]
+        ]
+      },
+      {
+        "title": "Cardiovascular pathology: from varicose veins to infarction",
+        "pages": [
+          "22_3",
+          "22_4",
+          "22_5",
+          "22_6",
+          "22_7",
+          "22_8",
+          "22_9",
+          "22_10",
+          "22_11"
+        ],
+        "guide": "These pages define pathological terms for the cardiovascular system, beginning with venous disorders: DILAT (“to expand”) names the dilated vein of venectasia and phlebectasis, VARIC names the swollen, twisted vein of varicosis, and PHLEB names the vein inflamed in phlebitis. Carditis terms distinguish inflammation of the heart’s lining (endocarditis), muscle (myocarditis), and sac (pericarditis), while COARCTAT describes a confined, compressed vessel as in aortic coarctation. Cardiac tamponade, named from a French word for a plug, is defined by low blood pressure, bulging jugular veins, and muffled heart sounds. STEN, STRING, and STRICT cover narrowing, ISCH and the suffix -EMIA describe ischemia, and CLUS/CLUD name the occlusion that can cause a myocardial infarction. Infarction comes from Latin infarcire, “to stuff in,” which fits an occluded coronary artery that leaves tissue dead.",
+        "questions": [
+          [
+            8,
+            "word-analysis",
+            "8,16"
+          ],
+          [
+            8,
+            "word-synthesis",
+            "8,10"
+          ]
+        ]
+      },
+      {
+        "title": "Heart attack symptoms and vascular pathology roots",
+        "pages": [
+          "22_12",
+          "22_13",
+          "22_14",
+          "22_15",
+          "22_16"
+        ],
+        "guide": "These pages describe the signs of a heart attack and related vascular disease: SCLER for the hardening in arteriosclerosis, ATHER for the fatty plaque of atherosclerosis, STETH and PECTOR for the chest pain of angina pectoris, and PHOR/PHORESIS for the sweating of diaphoresis. ANEURYSM and EURY (“wide”) name an abnormal vessel widening, CLUS/CLAUD and CLAUDIC cover occlusion and the limping of claudication, and LAT (“to bear, convey”) appears in ablation. A review section then tests these roots along with earlier terms for the pulse, systole and diastole, tachycardia and bradycardia, coarctation, tamponade, and fibrillation.",
+        "questions": [
+          [
+            8,
+            "anatomical-latin-and-loan-words-plural-forms",
+            "8"
+          ],
+          [
+            8,
+            "word-analysis",
+            "5,11,34,47"
+          ],
+          [
+            8,
+            "word-synthesis",
+            "2,11-13,15-16"
+          ],
+          [
+            8,
+            "in-context-progress-note-true-false",
+            "3"
+          ],
+          [
+            8,
+            "in-context-based-on-context",
+            "1-2"
+          ],
+          [
+            0.1,
+            "elements",
+            "1"
+          ]
+        ]
+      },
+      {
+        "title": "Blood cell formation and the roots of hematopoiesis",
+        "pages": [
+          "22_21",
+          "22_22",
+          "22_23",
+          "22_24",
+          "22_25",
+          "23_1",
+          "23_2",
+          "23_3"
+        ],
+        "guide": "These pages trace the history of blood-cell theory, from ancient bloodletting practices through the microscopic work of Malpighi, Swammerdam, and Leeuwenhoek to Virchow’s principle that all cells come from cells, and then apply this to hematopoiesis. BLAST, from the Greek for a bud, names the embryonic hemocytoblast that gives rise to myeloid and lymphoid cells; MYEL refers to bone marrow, and KARY and NUCLE both mean “cell nucleus” in the megakaryocyte. THROMB names the clot-forming action of platelets, and GLOB describes the ball-shaped hemoglobin molecule, while RETICUL, “little net,” names the immature reticulocyte. The reading closes by tracing “immunity” to a Latin word meaning “exempt from duty, fees, or taxation.” The classical cell theory (Schwann and Schleiden, 1839) preceded Virchow’s Omnis cellula e cellula (1858). Hippocratic wound care used fig-tree sap on a wool plug because the sap curdles milk, but it actually has the opposite effect on blood. In the laboratory, hematocrit (Hct) gives the percentage of red cells in a volume of blood, MCV is calculated from Hct and the red-cell count, and PT (prothrombin time) and PTT (partial thromboplastin time) test coagulation.",
+        "questions": [
+          [
+            8,
+            "word-analysis",
+            "28"
+          ]
+        ]
+      },
+      {
+        "title": "Blood cell types and the lymphatic system",
+        "pages": [
+          "23_4",
+          "23_5",
+          "23_6",
+          "23_7",
+          "23_8",
+          "23_9"
+        ],
+        "guide": "These pages name the formed elements of blood: THROMB for clot-forming platelets, ERYTHR for red blood cells and GLOBUL for the ball-shaped hemoglobin they carry, and LEUK for white blood cells, divided into granulocytes (GRAN/GRANUL) such as basophils, neutrophils, and eosinophils (EOSIN/EOS, “dawn”) and agranulocytes such as monocytes (MON, “one”) and lymphocytes. The reading then introduces the lymphatic system, crediting John Hunter with distinguishing lymph vessels and nodes from veins and arteries, and gives LYMPH for lymph, CHYL for the milky chyle of digested fat, LYMPHANGI for lymph vessels, and LYMPHADEN and BOUBON for lymph nodes and the swollen buboes of bubonic plague. Serum (Latin for the watery part of curdled milk, “whey”) is the fluid left after clotting, whereas plasma is the liquid part before clotting. Lymphocytes and monocytes are the agranulocytes, and fewer than 1% of lymphocytes circulate in the blood. Lymph (Latin lympha, “clear water”) may come from Greek nymphe, “spring goddess,” and in the Hippocratic On Glands the word aden often meant a lymph node.",
+        "questions": [
+          [
+            8,
+            "anatomical-latin-and-loan-words-translate",
+            "3"
+          ],
+          [
+            8,
+            "word-analysis",
+            "14"
+          ]
+        ]
+      },
+      {
+        "title": "Thymus, spleen, tonsils, and blood-term review",
+        "pages": [
+          "23_10",
+          "23_11",
+          "23_12",
+          "23_13",
+          "23_14",
+          "23_15"
+        ],
+        "guide": "These pages name the lymphoid organs: THYM for the thymus, where T cells mature; MEDULL and MYEL for the bone marrow that produces most lymphocytes; SPLEN and LIEN for the spleen; and TONSILL, from the Latin for “almond,” for the tonsils. A word-element table and review section then consolidate roots for blood introduced earlier, including SANGUIN, HEM, and HEMAT for blood, PLASM for the formed plasma, POIET for “to make,” BLAST for an embryonic cell, GLOB for a ball-shaped structure, NUCLE and KARY for the cell nucleus, and PHIL for an affinity for a dye, alongside GRANUL, CORPUSCUL, and BOUBON for a granule, corpuscle, and swollen lymph node.",
+        "questions": [
+          [
+            8,
+            "anatomical-latin-and-loan-words-vocabulary-meanings",
+            "4-7"
+          ],
+          [
+            8,
+            "anatomical-latin-and-loan-words-plural-forms",
+            "1-2"
+          ],
+          [
+            8,
+            "word-analysis",
+            "6,12-13,15,17-19,24,27,30,36,46"
+          ],
+          [
+            8,
+            "word-synthesis",
+            "1,9,17-19"
+          ],
+          [
+            8,
+            "in-context-progress-note-true-false",
+            "1"
+          ],
+          [
+            8,
+            "in-context-based-on-context",
+            "5"
+          ]
+        ]
+      },
+      {
+        "title": "Blood pathologies: anemia, clotting, and infection terms",
+        "pages": [
+          "23_16",
+          "23_17",
+          "23_18",
+          "23_19",
+          "23_20"
+        ],
+        "guide": "These pages define pathological terms for the blood: STAXIS for the oozing of epistaxis, RRHAGIA/RRHAGY for the profuse bleeding of hemorrhage, and FUS for the “pouring” of an effusion or transfusion, distinguishing autologous (AUTO, “self”) from homologous (HOMO, “same”) transfusions. EMBOL names a clot-fragment embolus, and a cluster of -CYTOSIS terms describe abnormal red cells: POIKIL (irregular), ANIS (unequal), MACR and MICR (large and small), and ECHIN/ACANTH (spiny). PENIA marks a cell deficiency, as in neutropenia and pancytopenia (PAN, “all”), while the suffix -EMIA covers anemia, polycythemia (POLY, “many”), toxemia, and septicemia, whose history credits Pasteur and Lister with linking sepsis to infection rather than putrefaction. Echinocytes have smaller, more regular spines than acanthocytes, whose projections are fewer, longer, and irregular. Embolus comes from Greek embolos, the pointed ram of a warship thrust into an enemy vessel, and toxemia from toxon, “bow and arrows” (poison on arrows). Anemia (“no blood”) is a misnomer because it actually means a reduction in circulating red cells, and hemophilia (coined in 1828) is the X-linked bleeding disorder of deficient clotting proteins.",
+        "questions": [
+          [
+            8,
+            "word-analysis",
+            "20,39,59,77"
+          ],
+          [
+            8,
+            "in-context-progress-note-true-false",
+            "2,4,7"
+          ],
+          [
+            8,
+            "in-context-based-on-context",
+            "4"
+          ]
+        ]
+      },
+      {
+        "title": "Blood and lymph pathology terms: table and review",
+        "pages": [
+          "23_21",
+          "23_22",
+          "23_23",
+          "24_1",
+          "24_2",
+          "24_3"
+        ],
+        "guide": "This reading closes the blood and lymph pathology section with a word-element table and review questions. CRIT and CRAS cover “separating” and “mixing,” as in hematocrit and dyscrasia, MEGA/MEGAL/MEGALY mark enlargement as in splenomegaly, and STAS/STAT/STASIS name a “standing” or stoppage, as in a hemostat. EDEMAT/EDEMA describe the swelling of lymphedema, RHAGAD covers a tear or fissure alongside RRHAGIA for hemorrhage, and PLETH/PLETHYSM name an excess or overfullness of blood as in plethora. The review answers then test these roots together with earlier terms for clotting, cell counts, and pathological blood conditions, and close by tracing “immune” to a Latin word for exemption from duty.",
+        "questions": [
+          [
+            8,
+            "anatomical-latin-and-loan-words-plural-forms",
+            "9-10"
+          ],
+          [
+            8,
+            "word-analysis",
+            "21,23,25-26,31,35"
+          ],
+          [
+            8,
+            "word-synthesis",
+            "4"
+          ]
+        ]
+      }
+    ]
+  },
+  "9": {
+    "title": "Respiratory System",
+    "lessons": [
+      {
+        "title": "Anatomical Latin for the upper and lower respiratory tract",
+        "pages": [
+          "24_8",
+          "24_9",
+          "24_10",
+          "24_11",
+          "24_12",
+          "24_13",
+          "24_14",
+          "24_15"
+        ],
+        "guide": "A short bibliography on ancient theories of breath opens these pages, followed by the Greek and Latin word elements for the respiratory tract, moving from nose to bronchi. RHIN/O and NAS name the “nose” (loan word nasus), while the root NAR gives naris and its plural nares. SIN, SINUS, and ANTR cover the sinuses and other cavities, PHARYNG/O names the throat (pharynx, pharynges), and LARYNG/O names the larynx, with GLOTT/O for the glottis and vocal cords. In the lower tract, TRACHE/O, TRACH/O, and TRACHY (distinct from TRACHEL/O, “neck”) name the trachea and its rough surface, and BRONCH/O names the bronchi, along with the hilum and carina. Some ancient usage explains the modern terms: Greek arteria was applied to the windpipe (tracheia arteria, “rough artery”) because Erasistratus and Praxagoras thought airways as well as arteries carried pneuma, and bronchos long meant the windpipe or throat before the 1700s gave it today’s meaning of one of the two branches of the trachea. In the respiratory system ANTR specifically names the maxillary sinus, and although GLOSS and GLOTT can both mean “tongue” or “language,” GLOTT is the root used for the glottis and vocal cords.",
+        "questions": [
+          [
+            9.75,
+            "respiratory-word-histories",
+            "1-2,9-10"
+          ]
+        ]
+      },
+      {
+        "title": "Word elements for the lungs, thorax, and diaphragm",
+        "pages": [
+          "24_16",
+          "24_17",
+          "24_18",
+          "24_19",
+          "24_20",
+          "24_21",
+          "24_22"
+        ],
+        "guide": "These pages continue the word elements for the lower respiratory tract and thoracic cavity. BRONCHIOL/O names the bronchioles, and ALVEOL/O and ALVE/O name the alveoli Malpighi first described, a root also used for a tooth’s socket. PNEUM/O and PNEUMON/O name the lung, reflecting Aristotle’s choice of pneumon over the older Greek pleumon, while PULM/O, PULMON/O, and PULMONAR/O come from the Latin pulmo; LOB/O names the lobes, two on the left lung and three on the right. THORAC/O names the thoracic cavity, PLEUR/O names the pleura lining it (plural pleurae), and MEDIASTIN/O names the mediastinum between the lungs. DIAPHRAGM/O and DIAPHRAGMAT/O name the diaphragm, PHREN/O can mean either “diaphragm” or “mind,” and PHRAGM/O and PHRAGMAT/O denote a wall or obstruction. Pulmo derives from the older Greek pleumon rather than Aristotle’s pneumon, and both could also name a jellyfish; Latin pulmonarius originally meant “suffering from a disease of the lung,” and BRANCHI (“gill”) must not be confused with BRACHI (“arm”). The pleura has a visceral layer around the lung and a parietal layer lining the thoracic wall, mediastinum grew from mediastinus (“common servant,” then “middling”), thorax first meant a soldier’s breastplate, and the left lung is smaller than the right because the heart takes up space, while the right is shorter because of the liver.",
+        "questions": [
+          [
+            9,
+            "word-analysis",
+            "12"
+          ],
+          [
+            9.75,
+            "respiratory-word-histories",
+            "3-8,11-12"
+          ]
+        ]
+      },
+      {
+        "title": "Respiratory anatomy vocabulary and review exercises",
+        "pages": [
+          "25_1",
+          "25_2",
+          "25_3",
+          "25_4",
+          "25_5"
+        ],
+        "guide": "A reference table gives the nominative and genitive forms and current usage for the respiratory word elements already introduced, from nasus and rhis/rhinos (“nose”) and naris/nares through pharynx, larynx, epiglottis, glottis, trachea, TRACHEL/O (“neck”), and TRACHY (“rough”). It continues with bronchus, bronchiolus, hilum, pulmo/pneumon (“lung”), alveolus, lobus, pleura/pleurae, PHREN (“diaphragm” or “mind”), diaphragma, PHRAGM/PHRAGMAT with the suffix -EMPHRAXIS (“obstruction”), pectus and stethos (“chest”), thorax/thoraces, and mediastinum/mediastina. A review-answer key then drills these terms with fill-in-the-blank items on nasopharyngoscopy, rhinorrhea, bronchitis versus bronchiolectasis, laryngitis, thoracostomy, an effusion into the mediastinum or pleural space (hemothorax, pyothorax), the phrenic nerve, pneumonitis, the stethoscope, tracheostomy and trachelectomy, alveolar shapes, and lobectomy.",
+        "questions": [
+          [
+            9,
+            "anatomical-latin-translate",
+            "1-10,12"
+          ],
+          [
+            9,
+            "anatomical-loan-word-meanings",
+            "1,7-10"
+          ],
+          [
+            9,
+            "anatomical-nominative-plurals",
+            "2,5,8,10"
+          ],
+          [
+            9,
+            "word-analysis",
+            "1,3-5,7-9,11,24,26"
+          ],
+          [
+            9,
+            "word-synthesis",
+            "1,4-5,12-14"
+          ],
+          [
+            9,
+            "in-context-progress-note",
+            "3"
+          ],
+          [
+            9,
+            "in-context-etymology",
+            "4"
+          ]
+        ]
+      },
+      {
+        "title": "Word elements for breathing, respiration, and air",
+        "pages": [
+          "25_8",
+          "25_9",
+          "25_10",
+          "25_11",
+          "25_12"
+        ],
+        "guide": "These pages close out the ether anesthesia story, noting that “etherize” and “aetherize” are American and British spellings, before opening a section on respiration and air. The suffixes -PNEA and -PNOEA name “breathing,” combined with prefixes such as ana-, eu-, dys-, a-, tachy-, brady-, poly-, hyper-, hypo-, ortho-, and platy- to build breathing terms like apnea and orthopnea. SPIR and HAL both mean “breath” or “breathing,” as in spirometry, a respirator, and halitosis. Among the roots for gases, AER, ATM, PHYS, ANEM, and NEBUL name air, vapor, wind, and mist, while PNEUMAT (wind, gas, air) is a homomorph of PNEUM, also meaning “lung.” OXY and OX name oxygen, and CAPN and CARB name carbon dioxide, as in hypoxemia and hypercapnia. Orthopnea (ORTH, upright) is being able to breathe upright but not flat, while platypnea (PLATY, flat) is the reverse; polypnea is panting, hyperpnea breathing deeper than usual, and hypopnea a decrease in depth. SPIR is also a homomorph: from Latin spirare it means “breath,” but in spirochaete it comes from Greek speira, “coil.” Only the first Taber’s sense of aspiration, the act of breathing, fits aspirare (“to breathe upon”), incentive spirometry is used after surgery to prevent atelectasis, and in aerobic the AER means oxygen with -BIC/-OBE from bios, “life.”",
+        "questions": [
+          [
+            1,
+            "key-concepts",
+            "12"
+          ],
+          [
+            9,
+            "word-analysis",
+            "10,46"
+          ],
+          [
+            9,
+            "word-synthesis",
+            "7"
+          ],
+          [
+            9,
+            "in-context-progress-note",
+            "2"
+          ],
+          [
+            9.75,
+            "respiratory-pathology-and-diagnosis",
+            "1-3"
+          ],
+          [
+            9.75,
+            "respiratory-word-histories",
+            "13-16"
+          ]
+        ]
+      },
+      {
+        "title": "Respiration and air: vocabulary and review exercises",
+        "pages": [
+          "25_13",
+          "25_14",
+          "25_15",
+          "25_16"
+        ],
+        "guide": "A vocabulary table lists the etymology and current usage for the breathing and gas roots covered earlier, including -PNEA, -PNOEA, TACHY, BRADY, SPIR/O, HAL, PNEUM/O, PNEUMAT/O, CARB, CAPN, OXY, AER, PHYS, ATM, NEBUL, and ANEM. A review-answer key then confirms how they combine, noting that -PNEA and -PNOEA pair with prefixes such as ana-, eu-, dys-, and tachy- to build breathing terms, and that PNEUMAT and its homomorph PNEUM can both mean gas, air, or wind, though PNEUM alone can mean “lung.” Other answers confirm that hypercarbia and hypercapnia both mean excess carbon dioxide, that OXY carries several meanings while OX refers only to oxygen, and that NEBUL and its loan word nebula mean cloud, cloud-like, and mist.",
+        "questions": [
+          [
+            9,
+            "anatomical-loan-word-meanings",
+            "2"
+          ],
+          [
+            9,
+            "word-analysis",
+            "14-15,20,28-31,36,39"
+          ],
+          [
+            9,
+            "word-synthesis",
+            "8,17-19"
+          ],
+          [
+            9,
+            "in-context-etymology",
+            "1-2"
+          ],
+          [
+            0.1,
+            "spelling",
+            "11"
+          ]
+        ]
+      },
+      {
+        "title": "Signs, symptoms, and inflammations of the respiratory system",
+        "pages": [
+          "26_7",
+          "26_8",
+          "26_9",
+          "26_10",
+          "26_12"
+        ],
+        "guide": "After a short bibliography, these pages open a section on respiratory pathologies, starting with signs and symptoms: MUC and BLENN name mucus, PHLEGMAT names phlegm, SPUT names sputum, and PTYAL with the suffix -PTYSIS names spitting, as in hemoptysis and pyoptysis. Rhinorrhea and epistaxis use the suffixes -RRHEA and -STAXIS for a discharge and a dripping of blood, and -ITIS builds inflammations such as sinusitis, rhinitis, bronchitis, pneumonitis, and pleuritis. The root FUS, “pour” or “melt,” underlies effusion, seen in hemothorax, pneumothorax, and pyothorax (empyema); CONI names the dust behind pneumoconiosis; PHYS names the air overinflating the alveoli in emphysema; and ASTHMAT names asthma. The pages close by introducing atelectasis, named from ATEL (“incomplete”) and the suffixes -ECTASIA/-ECTASIS, and bronchospasm. Pneumonia and pneumonitis are both lung inflammations, but pneumonia is infectious (bacterial, viral, or fungal) while pneumonitis usually reflects hypersensitivity to an allergen, chemical, or dust. Pneumoconiosis is restrictive because fibrosis around the alveoli limits expansion, whereas emphysema is obstructive because enlarged, inelastic alveoli impair exhalation; status asthmaticus is a prolonged asthma attack, tuberculosis is named for the tubercle (Latin tuber, “swelling”) and once covered any disease with tubercles, and atelectasis is a collapsed or unexpanded lung (for example, a fetus’s).",
+        "questions": [
+          [
+            9,
+            "anatomical-loan-word-meanings",
+            "5"
+          ],
+          [
+            9,
+            "word-analysis",
+            "22,25"
+          ],
+          [
+            9,
+            "word-synthesis",
+            "3,9,11,16"
+          ],
+          [
+            9,
+            "in-context-progress-note",
+            "4"
+          ],
+          [
+            9.75,
+            "respiratory-pathology-and-diagnosis",
+            "4-9"
+          ]
+        ]
+      },
+      {
+        "title": "Respiratory pathologies, auscultation, and review exercises",
+        "pages": [
+          "26_13",
+          "26_14",
+          "26_15",
+          "26_16",
+          "26_17",
+          "26_18"
+        ],
+        "guide": "These pages finish the discussion of bronchospasm and the root SPASM (as in spasmolygmus, a spasmodic hiccup), then cover pertussis, whose root TUSS means “cough” (antitussive), and croup, also called laryngotracheobronchitis and marked by the harsh sound of stridor. A vocabulary table adds auscultare (“to listen”), PHON/O for voice or sound, loqui for speech (pectoriloquy), PHLEGMAT/O versus PHLEGMON (“inflammation”), MUC and BLENN for mucus, PTYAL and -PTYSIS for spitting, PHTHISI/PHTHISIS for “wasting” and tuberculosis, and ATEL and -ECTASIS/-ECTASIA for an incomplete or dilated structure. A review-answer key then drills these terms alongside -ITIS inflammations such as sinusitis and bronchitis, effusion terms such as hemothorax and pyothorax, tracheotomy, and the auscultation sounds stertor, rhonchus, stridor, and rales. The sounds are distinguished as follows: stertor is a snoring or snorting sound with laborious breathing, rhonchus a wheezing, snoring, or squeaking sound, stridor a high-pitched harsh inspiratory sound (as in croup, with its seal-like barking cough), and rales popping sounds on inhalation; pertussis instead shows paroxysmal coughing with a whooping inspiration. Looking into the body uses -SCOPY (nasopharyngoscopy, bronchoscope, thoracoscopy), CT’s TOM means “to cut,” pulmonary angiography images the pulmonary vessels to identify an embolism, and thoracocentesis (puncture and aspiration) differs from thoracostomy (an opening for a drainage tube).",
+        "questions": [
+          [
+            9,
+            "anatomical-loan-word-meanings",
+            "3-4,6,11"
+          ],
+          [
+            9,
+            "word-analysis",
+            "2,13,17-19,23,27,34,38,48,51"
+          ],
+          [
+            9,
+            "word-synthesis",
+            "10,15,20"
+          ],
+          [
+            9,
+            "in-context-progress-note",
+            "1,5"
+          ],
+          [
+            9.75,
+            "respiratory-pathology-and-diagnosis",
+            "10-13,18-20"
+          ]
+        ]
+      }
+    ]
+  },
+  "10": {
+    "title": "Nervous System and Psychology",
+    "lessons": [
+      {
+        "title": "Word elements for the autonomic nervous system",
+        "pages": [
+          "27_1",
+          "27_2",
+          "27_3"
+        ],
+        "guide": "These pages introduce the autonomic nervous system (ANS), whose root AUTONOM comes from the Greek autonomia (autos, “self” + nomos, “custom, rule”) and names the part of the peripheral nervous system regulating involuntary functions like heart rate and digestion. The sympathetic nervous system triggers the “fight or flight” response, a term Aristotle used for his cardiocentric belief that the heart “suffers” along with the brain, while the parasympathetic nervous system counterbalances it in ordinary conditions. The hypothalamus, working with the pituitary gland, controls both branches and regulates hormone secretion. A ganglion, named from the Greek word for “tumor” or “cyst” (root GANGL), is a nerve-cell bundle found in both branches, or a swelling on a tendon. In the fight-or-flight response the sympathetic system dilates the pupils, raises heart rate, widens the airways, increases circulation to skeletal muscles, decreases circulation to the gastrointestinal tract, and increases available glucose. Aristotle’s followers answered evidence that brain damage impairs the mind by saying the heart suffers with the brain because it relies on the brain to cool its innate heat.",
+        "questions": [
+          [
+            10,
+            "word-analysis",
+            "4"
+          ]
+        ]
+      },
+      {
+        "title": "Word elements for the brain’s major structures",
+        "pages": [
+          "27_4",
+          "27_5",
+          "27_6",
+          "27_7",
+          "27_8",
+          "27_9",
+          "27_10",
+          "27_11"
+        ],
+        "guide": "A vocabulary table works through the Greek and Latin elements for major brain structures: nervus/neuron for “nerve,” cranium for the skull, kephale (CEPHAL) for “head,” encephalon for “brain,” cerebrum, and cerebellum (“little brain”). It continues with pons (“bridge”), limbus (“border”), hippocampus (“seahorse”), thalamus (“inner room”), amygdala (“almond”), nucleus (“little nut”), and the meninx/meninges, with leptos (“thin”), pachys (“thick”), arachne (“spider”), and durus (“hard”) for the dura mater. Later entries name the cortex, medulla (“marrow”), gray matter (POLI), nerve roots (radix, rhiza), the neuron’s soma, dendron, and axon, and the roots for spine and vertebra. A closing review-answer key confirms, for example, that meninx is the singular of meninges and that the cerebellum takes its name from “little cerebrum.”",
+        "questions": [
+          [
+            10,
+            "anatomical-latin-translate",
+            "1-12"
+          ],
+          [
+            10,
+            "anatomical-latin-loanword-meanings",
+            "6-7,10"
+          ],
+          [
+            10,
+            "anatomical-latin-loanword-plurals",
+            "3,6,8-10"
+          ],
+          [
+            10,
+            "word-analysis",
+            "1,6,33-34"
+          ],
+          [
+            10,
+            "word-synthesis",
+            "1,3-5,9,14,18,24,29"
+          ],
+          [
+            10,
+            "in-context-mri",
+            "2"
+          ],
+          [
+            10,
+            "in-context-vocabulary",
+            "7-8"
+          ],
+          [
+            0.3,
+            "declension-gender-case",
+            "22"
+          ],
+          [
+            0.5,
+            "singular-or-plural",
+            "4"
+          ]
+        ]
+      },
+      {
+        "title": "Word elements for memory, movement, and speech disorders",
+        "pages": [
+          "27_12",
+          "27_13",
+          "27_14",
+          "27_15",
+          "27_16",
+          "27_17",
+          "27_18",
+          "27_19"
+        ],
+        "guide": "These pages close out the brain-anatomy review, then open a section on the physiology and pathophysiology of the nervous system. Memory uses MEMOR and the medical root MNEMON, with the suffix -MNESIA naming disorders such as amnesia, while sensation uses SENS/SENT/SENSOR and ESTHET/ESTHESI, with -ESTHESIA and -ALGIA naming altered or painful sensations. Gnosia, built on GNOST and the suffixes -GNOSIA and -GNOSIS, names “knowledge” of sensations, as in topagnosis and astereognosis, and movement disorders draw on KINESI/KINE, TAX, PRAX, and CHORE, covering dyskinesia, ataxia, apraxia, athetosis, and chorea. Speech and reading roots PHAS, LAL, PHRAS, LOG, and LEX name conditions such as aphasia, echolalia, logorrhea, and dyslexia, and the pages end by introducing coma, syncope, sopor, insomnia, and narcolepsy. Memory was personified by Mnemosyne, mother of the Muses, while Lethe, the underworld river of forgetting in Plato’s Myth of Er, became Late Latin lethalis, which is why LETH also means “fatal.” Gnosis meant different kinds of knowledge to different authors (Plato’s gnostikos is theoretical knowledge; the Gnostic cults meant inner spiritual knowledge, preserved in agnostic). Huntington’s chorea was thoroughly described by George Huntington in 1872, and Sydenham’s chorea (Saint Vitus’ dance) accompanies acute rheumatic fever. Athetosis (athetos, “not fixed”) is slow, twisting, snakelike movement, mainly of the upper extremities. Galen used synkope (“cut short”) for a sudden loss of strength, and “faint” comes from a French word for “vapors.”",
+        "questions": [
+          [
+            10,
+            "anatomical-latin-loanword-meanings",
+            "3,9"
+          ],
+          [
+            10,
+            "word-analysis",
+            "7,10,19,22-23,25,27,30"
+          ],
+          [
+            10,
+            "word-synthesis",
+            "21,25"
+          ],
+          [
+            10,
+            "in-context-mri",
+            "3"
+          ]
+        ],
+        "checks": [
+          {
+            "prompt": "What is the difference between ataxia, apraxia, and athetosis?",
+            "answer": "Ataxia is a lack of coordination (TAX, “order”); apraxia is inability to perform purposeful movement (PRAX, “doing”); athetosis is constant, slow, twisting, snakelike involuntary movement, mainly of the upper extremities (athetos, “not fixed”).",
+            "explanation": "Source: 27.pdf, page 17 (27_17)."
+          },
+          {
+            "prompt": "Why does the root LETH mean both “forgetfulness” and “fatal”?",
+            "answer": "Greek lethe meant oblivion or forgetfulness (the river of forgetting in Plato’s Myth of Er); Late Latin altered it to lethalis, which gave LETH the meaning “fatal.”",
+            "explanation": "Source: 27.pdf, page 15 (27_15)."
+          }
+        ]
+      },
+      {
+        "title": "Sleep, muscle tone, paralysis, and brain tumor terms",
+        "pages": [
+          "27_20",
+          "27_21",
+          "27_22",
+          "29_1",
+          "29_2",
+          "29_3",
+          "29_4",
+          "29_5"
+        ],
+        "guide": "These pages finish the discussion of consciousness and sleep with lethargic (LETHARG, “drowsiness”) and hypnosis (HYPN), named for the Greek god Hypnos. Muscle-health terms follow: TON names tension or tone, SPASM and SPAST name spasm and spasticity, TREM names tremor, and STHEN names strength, with -ASTHENIA naming its loss, as in myasthenia gravis. PLEG, PLECT, -PLEXY, and -PLEGIA name paralysis, as in hemiplegia and quadriplegia, while ICT names a sudden seizure and -LEPSY names epilepsy. The suffix -ITIS builds meningitis and encephalitis, and -OMA builds tumor names such as neuroma, meningioma, and glioma, before a close on traumatic brain injury, concussion, and hematoma. Hypnos, god of sleep, was paired with his twin Thanatos (death) and linked to the Oneiroi (dreams), and opisthotonos, a backward arching of the body from back-muscle spasm, is a sign of severe tetanus. A tonic–clonic (grand mal, “great bad”) seizure shows hypertonicity and clonus, while localized seizures without convulsions are petit mal (“little bad”); the Hippocratic On the Sacred Disease is the earliest medical text to give seizures a natural cause (phlegm) rather than divine attack. Palsy means “paralysis” and cerebral palsy is a nonprogressive motor impairment from lesions of the developing brain; hydrocephalus (HYDR + CEPHAL) is excess cerebrospinal fluid in the ventricles; Adolph Kussmaul coined poliomyelitis in 1874 (earlier “infantile paralysis,” 1843), and the Salk and Sabin vaccines eliminated polio in the Americas by 1994. Among gliomata, astrocytoma uses ASTR/O (“star”), ependymoma arises from the CSF-producing cells lining the ventricles, and oligodendroglioma uses OLIG/O (“few”) + DENDR (“tree”); concussion comes from concussio, “a shaking,” as in Concussus surgo, “though shaken, I rise.”",
+        "questions": [
+          [
+            10,
+            "word-analysis",
+            "2,20"
+          ],
+          [
+            10,
+            "word-synthesis",
+            "22"
+          ],
+          [
+            10,
+            "in-context-eeg",
+            "1-2"
+          ],
+          [
+            10,
+            "in-context-vocabulary",
+            "3"
+          ]
+        ],
+        "checks": [
+          {
+            "prompt": "How do grand mal and petit mal seizures differ?",
+            "answer": "Grand mal (“great bad”) is a tonic–clonic seizure with convulsions and spasms (hypertonicity plus clonus); petit mal (“little bad”) seizures are localized and without convulsions or spasms.",
+            "explanation": "Source: 29.pdf, page 2 (29_2)."
+          }
+        ]
+      },
+      {
+        "title": "Cognition, movement, and speech: vocabulary and review",
+        "pages": [
+          "29_6",
+          "29_7",
+          "29_8",
+          "29_9",
+          "29_10",
+          "29_11",
+          "29_12",
+          "29_13",
+          "29_14"
+        ],
+        "guide": "These pages finish the hematoma discussion, distinguishing a subdural hematoma (venous, under the dura mater) from an epidural one (arterial, upon it). A vocabulary table then gives the roots of cognition, movement, and speech: GNOST/O and the suffixes -GNOSIA/-GNOSIS for knowledge, STERE/O for “solid,” TON for tension, SPASM/O and SPAST/O for spasm, lepsis and ictus for seizure, sthenos for strength, klonos for clonus, choreia for chorea, and narke, hypnos, somnus, sopor, and koma for sleep and coma. A lengthy review-answer key then drills these terms, confirming meanings such as dysphagia (eating or swallowing), laloplegia (paralysis of speech), PYKN (“thick” or “frequent”) in pyknolepsy, and the suffixes -KINESIA, -ESTHESIA, -MNESIA, and -GNOSIA for movement, sensation, memory, and knowledge.",
+        "questions": [
+          [
+            10,
+            "anatomical-latin-loanword-meanings",
+            "1-2,4,8"
+          ],
+          [
+            10,
+            "word-analysis",
+            "5,9,11-17,24,29,36"
+          ],
+          [
+            10,
+            "word-synthesis",
+            "7-8,11-13,15-16,19,26"
+          ],
+          [
+            10,
+            "in-context-mri",
+            "1,5"
+          ],
+          [
+            10,
+            "in-context-vocabulary",
+            "4-5"
+          ]
+        ]
+      },
+      {
+        "title": "Greek myths behind mood and anxiety disorders",
+        "pages": [
+          "30_8",
+          "30_9",
+          "30_10",
+          "30_11",
+          "30_12",
+          "30_13"
+        ],
+        "guide": "These pages explain psychological terms largely through Greek mythology. NARCISS (“self-love”) comes from Narcissus, -MANIA and MANI trace to the frenzied Mainads of Dionysus (pyromania, egomania), and PHOB names “fear” behind phobias such as acrophobia and agoraphobia, while panic attack derives from the god Pan. Other terms include affect, apathy (PATH, “feeling”), dysphoria and euphoria (PHOR, “bearing”), anhedonia (HEDON, “pleasure”), and catatonia, coined by Karl Kahlbaum from KATA and tonos. Hallucination and delusion come from Latin verbs meaning “to dream” and “to fool,” paranoia’s root NO means “mind” or “thought,” and dementia’s root MENT also means “mind.” Deviant behaviors use the suffixes -PHILIA and -LAGNIA, and anxiety comes from the Latin anxius, “troubled.” Electra helped Orestes kill their mother Clytemnestra, and the Electra complex names a daughter’s suppressed love for her father, the counterpart to Freud’s male-centered Oedipus complex. Delirium (delirare, “to go off the furrow”) recalls Odysseus feigning madness by plowing erratically until Palamedes set his infant son Telemachus in front of the plow, and deviant (devius, “out of the way”) is similar. Phobos, the child of Ares, personified panic and rout in war (and names a moon of Mars), while Herodotus has Pan promise Pheidippides to terrify the Persians before Marathon. A flat affect is an absence of emotional response where one is expected, and bulimia (“ravenous hunger”) involves binge eating and purging, whereas anorexia nervosa involves fear of becoming fat and refusal to eat.",
+        "questions": [
+          [
+            10,
+            "word-analysis",
+            "39"
+          ]
+        ],
+        "checks": [
+          {
+            "prompt": "What does “delirium” literally mean, and what story illustrates it?",
+            "answer": "Latin delirare means “to go off the furrow,” i.e., to be mad; Odysseus feigned madness by plowing erratically and sowing salt until Palamedes placed Telemachus in front of the plow.",
+            "explanation": "Source: 30.pdf, page 11 (30_11)."
+          }
+        ]
+      },
+      {
+        "title": "Psychology vocabulary and review exercises",
+        "pages": [
+          "30_14",
+          "30_15",
+          "30_16",
+          "30_17",
+          "30_18",
+          "30_19"
+        ],
+        "guide": "A vocabulary table gives the Greek and Latin roots behind psychological terms: psyche and phren for “mind” (psychosis, schizophrenia), mens/mentis and noos/noesis also for “mind” or “thought” (dementia, paranoia), and thymos and pathos for “emotion” and “feeling” or “disease.” It continues with phoros (“bearing,” euphoria/dysphoria), hedone (“pleasure”), mania (“madness”), phobos and panikos for fear and panic, Narkissos for “self-love,” and philia, lagneia, and orexis for attraction, lust, and appetite. A review-answer key then confirms that NEUR in neurosis means “nerve,” that hypochondria is a false belief in illness, that “nervosa” signals a psychosomatic origin, that the four humoral temperaments are choleric, phlegmatic, sanguine, and melancholic, and that a Freudian “complex” means “woven together,” with autism from the Greek for “self.”",
+        "questions": [
+          [
+            10,
+            "anatomical-latin-loanword-meanings",
+            "5"
+          ],
+          [
+            10,
+            "word-analysis",
+            "26,31,35,37-38,40"
+          ],
+          [
+            10,
+            "in-context-vocabulary",
+            "2"
+          ]
+        ]
+      }
+    ]
+  },
+  "11": {
+    "title": "Eye, Ear, and Special Senses",
+    "lessons": [
+      {
+        "title": "Aristotle on the senses and their word roots",
+        "pages": [
+          "30_23",
+          "31_5",
+          "31_6"
+        ],
+        "guide": "These pages open with Aristotle’s philosophy of the senses, which ranks touch as the most primitive sense shared by all animals and links sensation to survival and pleasure, while treating sight and hearing as the higher, more intellectual senses. The discussion then shifts to word elements for the five senses: BLEPS/O for sight (Greek blepsis), OSM and OSPHRESI for smell, GUST and GEUS for taste, TANG and HAPT for touch, and ACUST/O and ACOUST/O for hearing, several of which also survive as loan words such as osmesis and osphresis. Review answers reinforce the roots for touch, smell, and sight. The receptors of the five senses are exteroceptors (responding to stimuli from outside), as opposed to interoceptors (responding to internal stimuli); the root CEPT, like CAPT, comes from Latin capere, “to take, seize, grasp.” Some sense roots are homographs: OSM means “smell” (Gr. osme) in osmesthesia but “pushing” (Gr. osmos) in osmology, and OPS means “eye” or “face” (triceratops), “late” (opsigamy), or “food” (opsophagy). The tango dance is not from Latin tangere but from a Niger-Congo word for an African drum dance.",
+        "questions": [
+          [
+            11,
+            "anatomical-loan-words-meaning",
+            "7"
+          ],
+          [
+            11,
+            "word-analysis",
+            "14-15"
+          ],
+          [
+            0.3,
+            "homographs",
+            "30"
+          ],
+          [
+            11.75,
+            "sense-word-elements-details",
+            "1-5"
+          ]
+        ]
+      },
+      {
+        "title": "Anatomical Latin for the parts of the eye",
+        "pages": [
+          "31_7",
+          "31_8",
+          "31_9",
+          "31_10",
+          "31_11",
+          "31_12",
+          "31_13"
+        ],
+        "guide": "After finishing review of the hearing and taste roots, these pages work through the anatomical Latin and Greek terms for the eye: PALPEBR and BLEPHAR name the eyelid, CILI covers the eyelash, eyebrow, and ciliary body, and CONJUNCTIV (from JUNCT, “to join”) names the membrane joining eyelid to eyeball. DACRY and LACRIM name the tear-related structures, while OCUL and OPHTHALM name the eye itself. The iris (IR, IRID, “rainbow”) surrounds the pupil (PUPILL, COR, both from words for “young girl”), and SCLER, CHOROID, and RETIN name the sclera and the eye’s two inner layers. CORNE and KERAT name the cornea, LENT and PHAK the lens, and AQU and AQUE the aqueous humor. Adnexa (from Latin adnectere, “to attach”) are an organ’s accessory structures, here the eyelids, eyebrows, and lacrimal apparatus; tears drain from the lacrimal points through the canals into the lacrimal sac and the nasolacrimal duct to the nose. Galen named the eye’s inner tunics chiton choroeides (“lambskin-like”) and amphiblestroeides (“net-like”), which became the choroid and retina, while the ciliary processes secrete the aqueous humor. The pupil shares a name with “young girl” or “doll” because a tiny image of oneself can be seen in another person’s pupil. At the center of the macula lutea lies the fovea centralis (“central pit”), and the optic nerve enters the eye at the optic disc.",
+        "questions": [
+          [
+            11,
+            "word-analysis",
+            "36"
+          ],
+          [
+            11,
+            "word-synthesis",
+            "10"
+          ],
+          [
+            11,
+            "in-context-case-study",
+            "6"
+          ],
+          [
+            0.2,
+            "four-humors",
+            "8"
+          ],
+          [
+            11.75,
+            "eye-anatomy-etymology",
+            "1-8"
+          ]
+        ]
+      },
+      {
+        "title": "Greek and Latin word elements for the eye",
+        "pages": [
+          "31_14",
+          "31_15",
+          "31_16",
+          "31_17",
+          "31_18",
+          "31_19"
+        ],
+        "guide": "These pages present the vocabulary table for the eye’s anatomy, tracing each root’s etymology: camera (Greek kamara, “an arched cover”) for the eye’s chambers, vitrum and hyalos for the vitreous humor, and macula for the macula lutea. It also derives cornea from Latin cornu and Greek keras (both “horn”), lens from words for a lentil, and kyklos (“circle, wheel”) for the ciliary body, alongside cilium and its diminutive supercilium for eyelash and eyebrow. A captioned mosaic depicts the gladiator Kalendio, a retiarius who fought with a net, recalling the Latin rete behind the retina’s name. Review questions then test the roots for the sclera, humors, chambers, retina, lens, ciliary body, cornea, iris, tears, eyelids, pupil, and macula.",
+        "questions": [
+          [
+            11,
+            "anatomical-latin-translation",
+            "1-3,9-10"
+          ],
+          [
+            11,
+            "anatomical-loan-words-meaning",
+            "4"
+          ],
+          [
+            11,
+            "anatomical-latin-plurals",
+            "4,6-9"
+          ],
+          [
+            11,
+            "word-analysis",
+            "13,34"
+          ],
+          [
+            11,
+            "word-synthesis",
+            "3-4"
+          ],
+          [
+            11,
+            "in-context-terminology",
+            "1-2"
+          ],
+          [
+            11,
+            "in-context-case-study",
+            "5"
+          ],
+          [
+            0.5,
+            "midterm-ch3-anatomical-latin",
+            "11"
+          ]
+        ]
+      },
+      {
+        "title": "Vision pathologies: refractive errors to glaucoma",
+        "pages": [
+          "32_1",
+          "32_2",
+          "32_3",
+          "32_4",
+          "32_5",
+          "32_6",
+          "32_7",
+          "32_8",
+          "32_9"
+        ],
+        "guide": "These pages cover vision pathologies built from sensory roots: AMBLY (“dull”), PRESBY (“old age”), ASTHEN (“weak”), PHOT (“light”), SCOT (“dark”), DIPL (“double”), and ANIS (“unequal”) combine with -OPIA for amblyopia, presbyopia, asthenopia, photopia, scotopia, diplopia, and anisopia. Blindness terms use HEMI, PROT, DEUTER, and NYCT for hemianopia, protanopia, deuteranopia, and night blindness, while AMETR names refractive error generally, covering hyperopia, myopia, and astigmatism (STIGMAT, “point,” “spot,” or “shame”). Cataract comes from the Latin for “waterfall,” and glaucoma’s root GLAUC (“silver,” “gray,” “bluish-green”) echoes Athena’s epithet glaukopis. The pages end with strabismus, nystagmus, and paralysis terms like iridoplegia and cycloplegia. Several origins clarify these terms: presbyopia shares PRESBY with presbyter (an elder of the ancient Jewish Sanhedrin), myopia is usually traced to Greek myein, “to shut,” for squinting, and scotoma was an ancient Greek loan word for dizziness or vertigo. Esotropia and exotropia name inward and outward deviation in strabismus, hemianopia is blindness in half the visual field, nyctalopia is night blindness, and ophthalmoplegia is paralysis of the eye-moving muscles. Astigmatism is refraction spread over a wide area instead of one focal point, and in antiquity glaucoma and cataract were not distinguished. Eyelid terms include hordeolum (“barleycorn,” a stye), chalazion (“hailstone”), and trichiasis (an eyelash rubbing on the conjunctiva or cornea, often with entropion), while TRACH (“rough”) names trachoma, and keratoconjunctivitis sicca uses Latin siccus, “dry.”",
+        "questions": [
+          [
+            11,
+            "anatomical-latin-plurals",
+            "1"
+          ],
+          [
+            11,
+            "word-analysis",
+            "1,11,16-17,23,32,39"
+          ],
+          [
+            11,
+            "word-synthesis",
+            "1,11"
+          ],
+          [
+            11,
+            "in-context-case-study",
+            "1"
+          ],
+          [
+            11.75,
+            "eye-pathology-etymology",
+            "1-15"
+          ]
+        ]
+      },
+      {
+        "title": "Word elements for vision disorders, reviewed",
+        "pages": [
+          "32_10",
+          "32_11",
+          "32_12",
+          "32_13",
+          "32_14"
+        ],
+        "guide": "This reading gives the vocabulary table behind the vision-pathology terms just introduced, tracing amblyopia to Greek amblys (“dull”), presbyopia to presbys (“old age”), diplopia to diploos (“double”), and protanopia/deuteranopia to protos/deuteros (“first”/“second”). It also covers stigma (“a mark of a pointed instrument”) for astigmatism, phos/photos and lumen for light, skotos for darkness, and trope (“turning”) for entropion and ectropion. Strabismus and nystagmus trace to Greek words for squinting and nodding, and GLAUC is again defined as “silver, gray, or bluish-green.” Review questions then drill inflammation terms for the eyelid, lacrimal gland, conjunctiva, sclera, retina, cornea, and iris, plus miosis, mydriasis, and scotoma.",
+        "questions": [
+          [
+            11,
+            "anatomical-loan-words-meaning",
+            "5,10"
+          ],
+          [
+            11,
+            "word-analysis",
+            "3-6,10,12,25,27,33,35,37"
+          ],
+          [
+            11,
+            "word-synthesis",
+            "7,19"
+          ],
+          [
+            11,
+            "in-context-case-study",
+            "2,4"
+          ],
+          [
+            0.1,
+            "elements",
+            "12"
+          ],
+          [
+            0.3,
+            "homographs",
+            "26"
+          ],
+          [
+            0.5,
+            "make-it-singular",
+            "5"
+          ]
+        ]
+      },
+      {
+        "title": "Anatomical Latin for the ear",
+        "pages": [
+          "32_15",
+          "32_16",
+          "32_17",
+          "32_18",
+          "32_19",
+          "32_20"
+        ],
+        "guide": "This reading closes the eye-pathology review with pterygium (PTERYG, “wing”) and epiphora (excessive tearing), then turns to the ear’s anatomy: AUR and OT name the ear, while PINN, PENN, AURICUL, and CONCH name the visible auricle. MEAT covers the auditory meatus, and TYMPAN and MYRING name the eardrum. The three ossicles take their roots from their shapes: MALLE (hammer), INCUD (anvil), and STAPED (stirrup). SALPING, the root for the Eustachian tube, also names the Fallopian tubes, since both resemble an ancient horn used to signal troops. FENESTR names the oval window, and the reading ends introducing the labyrinth, named for the Greek maze that held the Minotaur, along with the vestibule and its utricle and saccule. The ear is divided into the external ear (from the eardrum outward), the middle ear (between the eardrum and the oval window), and the inner ear (inward from the oval window). The Eustachian tube is named for the Italian physician Bartolomeo Eustachio, who described this passage to the throat; it opens with swallowing and yawning to equalize pressure. The endolymph links the vestibule, semicircular canals, and cochlea, which explains why hearing loss can come with loss of balance.",
+        "questions": [
+          [
+            11,
+            "anatomical-latin-translation",
+            "7,11"
+          ],
+          [
+            11,
+            "word-analysis",
+            "7,28"
+          ],
+          [
+            11,
+            "word-synthesis",
+            "13"
+          ],
+          [
+            11.75,
+            "ear-anatomy-etymology",
+            "1-3"
+          ]
+        ]
+      },
+      {
+        "title": "Ear anatomy review and roots for hearing disorders",
+        "pages": [
+          "32_21",
+          "32_22",
+          "32_23",
+          "32_24",
+          "33_1",
+          "33_2"
+        ],
+        "guide": "This reading finishes the ear’s anatomical vocabulary, covering the cochlea’s spiral shape (root COCHLE) and how vibrations pass from the eardrum through the ossicles to the auditory nerve, then gives the full word-element table and review questions for the ear’s parts. It then turns to hearing pathologies: AUDIT, AUD, ACUST, and ACOUST name hearing itself, combining with roots for “old age,” “slow,” and “dull” for presbyacusis, bradyacusis, and amblyacousia, while OXY (“sharp”) gives hyperacusis. PHON, SON, and ACOUSMAT name sound generally, and tinnitus, otalgia, otorrhagia, and otomycosis name ear complaints, alongside the OTIA suffix and AER, BAR, and BATH roots for conditions like microtia and aerotitis. Hair cells of the organ of Corti are the auditory receptors that the moving endolymph stimulates. Tinnitus is a fourth-declension noun whose English plural is tinnituses (syrigmus is a synonym); phone names a single speech sound, sone a unit of sound, and acousma a simple nonverbal auditory hallucination; anacusia or anacusis is total deafness.",
+        "questions": [
+          [
+            11,
+            "anatomical-latin-translation",
+            "4-6,8,12"
+          ],
+          [
+            11,
+            "anatomical-loan-words-meaning",
+            "2,6,9"
+          ],
+          [
+            11,
+            "anatomical-latin-plurals",
+            "2-3,10"
+          ],
+          [
+            11,
+            "word-analysis",
+            "2,8"
+          ],
+          [
+            11,
+            "word-synthesis",
+            "5,14,18"
+          ],
+          [
+            0.3,
+            "homographs",
+            "3"
+          ],
+          [
+            11.75,
+            "ear-anatomy-etymology",
+            "4-7"
+          ]
+        ]
+      },
+      {
+        "title": "Ear inflammations, earwax, and hearing loss terms",
+        "pages": [
+          "33_3",
+          "33_4",
+          "33_5",
+          "33_6",
+          "33_7"
+        ],
+        "guide": "This reading continues ear pathologies with myringitis and tympanitis (eardrum inflammation), labyrinthitis, mastoiditis (root MAST, “breast,” for the breast-shaped mastoid sinus), and ceruminosis, an overproduction of earwax (CERUMIN), easily confused with CER for “wax.” Aural atresia uses TRET (“perforated” or “bored”) for a blocked ear canal, and otosclerosis describes progressive hearing loss treated surgically by fenestration or stapedectomy. The vocabulary table adds SON and PHON for sound, ACOUSMAT for “a thing heard,” and BAR/BARY (“weight, pressure”) and BATH/BATHY (“depth, deep”) for conditions like barotitis. Review questions drill the OTIA suffix terms, hearing-loss vocabulary, and the chapter’s inflammation and surgical terms. The auditory nerve is also the acoustic nerve, so a tumor of it is an acoustic neuroma. Despite the resemblance, English “bath” is not from Greek BATH (“depth”) but from an old English word for immersing oneself. Otosclerosis can be treated by stapedectomy or by fenestration (surgically creating a new window in the labyrinth), while tympanoplasty repairs the eardrum and otoplasty the external ear.",
+        "questions": [
+          [
+            11,
+            "anatomical-loan-words-meaning",
+            "1,3,8"
+          ],
+          [
+            11,
+            "word-analysis",
+            "18,20-21,29-31,40"
+          ],
+          [
+            11,
+            "word-synthesis",
+            "2,6,9,12,20"
+          ],
+          [
+            11,
+            "in-context-terminology",
+            "5"
+          ],
+          [
+            11.75,
+            "ear-anatomy-etymology",
+            "8-11"
+          ]
+        ]
+      }
+    ]
+  },
+  "12": {
+    "title": "Endocrine System",
+    "lessons": [
+      {
+        "title": "Galen’s pineal gland and the ancient aden",
+        "pages": [
+          "33_14",
+          "33_15",
+          "33_16"
+        ],
+        "guide": "These pages trace Galen’s theory that the pineal gland functions as an aden, a Greek word for “gland,” rather than as a valve regulating the brain’s psychic pneuma. Galen’s understanding of an aden draws on the Hippocratic treatise On Glands, which described glands as spongy, vessel-rich structures that swell during illness, a description that seems to be based on lymph nodes and their swelling in infection (a bubo). The reading closes by noting that the pineal gland was only recognized as a true endocrine gland in 1958, when Lerner discovered that it secretes melatonin. Galen rejected the pneuma-valve theory because the pineal’s body and apex lie outside the ventricles and it cannot move itself, and he cited the blood vessels near it as evidence that it was an aden; the book still treats his view as “a slightly different duck” within his humoral paradigm, not a Kuhnian revolution. Source: 33_14, 33_16.",
+        "questions": [],
+        "checks": [
+          {
+            "prompt": "What structure does the book think the Hippocratic On Glands was really describing when it called an aden spongy, vessel-rich and prone to swelling with fever?",
+            "answer": "Lymph nodes (a swollen node is a bubo) and the lymphatic vessels.",
+            "explanation": "Source: 33_15."
+          }
+        ]
+      },
+      {
+        "title": "Word elements for endocrine glands and hormones",
+        "pages": [
+          "34_10",
+          "34_11",
+          "34_12",
+          "34_13",
+          "34_14",
+          "34_15",
+          "34_16",
+          "34_17",
+          "34_18"
+        ],
+        "guide": "These pages give roots for the endocrine glands: GLANDUL and ADEN for “gland,” PINEAL, THYROID, PARATHYROID, and HYPOPHYS for the pituitary, PANCREAT, THYM, ADREN/SUPRAREN, and GONAD with its ovarian (OVARI, OOPHOR) and testicular (TEST, ORCH, ORCHID) roots, plus CRINE (“to secrete”) and the HOL/O and MER/O of holocrine and merocrine glands. The reading then surveys hormone suffixes: TROPIN and TROPHIN for stimulating and growth hormones, LIBERIN and STATIN for releasing and inhibiting, KININ for movement, POIETIN for producing, TONIN for tension, and GEN, GEST, and TOC for hormones that produce, carry, or induce labor. It closes by tracing estrogen’s ESTR root to the Greek oistros, “gadfly,” quoted in Herodotus and Plato. The book also gives origins and rules: glans and glandula meant “acorn” and “little acorn” in Classical Latin; CRINE/CRIN come from krinein, “to separate”; holocrine, merocrine and apocrine describe how the product leaves the cell (APIC means tip); exocrine glands use a duct while endocrine glands secrete into the blood; and tropic hormones (TROP, “stimulating”) act on another endocrine gland whereas TROPH means growth or nourishment. Among the suffixes, -LIBERIN releases, -STATIN (L. stare) inhibits, -KININ (kineein) moves, -POIETIN makes, -TONIN shares the root TON (“tension, tone”), and -AGOGUE or AG means “leading forth” (glucagon); INSUL is “island” (islets of Langerhans), PRO in progestin means before gestation, TOC is childbirth (tokos), and testosterone is TEST + STER + ONE. Source: 34_2-34_5, 34_14-34_17.",
+        "questions": [
+          [
+            12,
+            "anatomical-latin-translation",
+            "2,6-7"
+          ],
+          [
+            12,
+            "anatomical-latin-plurals",
+            "1-2,4-9"
+          ],
+          [
+            12,
+            "word-analysis",
+            "2-9,11-13,15,17"
+          ],
+          [
+            12,
+            "word-synthesis",
+            "2,4,8-9,11-13,15,18-20"
+          ],
+          [
+            12,
+            "word-elements-chemistry",
+            "13"
+          ],
+          [
+            12,
+            "in-context-case-study",
+            "1,3-4"
+          ]
+        ],
+        "checks": [
+          {
+            "prompt": "Why is the word estrogen described as a misnomer, and what does ESTR come from?",
+            "answer": "ESTR refers to the estrus cycle, from Gr. oistros, “gadfly,” the stinging fly that goads animals; estrogen produces female sex characteristics, but the word names the urge to mate.",
+            "explanation": "Source: 34_16, 34_17."
+          },
+          {
+            "prompt": "How do TROP and TROPH differ in hormone names?",
+            "answer": "TROP (Gr. trope, “a turn”) means stimulating, as in adrenocorticotropin; TROPH (Gr. trophe, “nourishment”) means growth, as in somatotrophin.",
+            "explanation": "Source: 34_14, 34_15."
+          },
+          {
+            "prompt": "What do serotonin, melatonin and calcitonin share, and what are the assumed origins of their other roots?",
+            "answer": "The root TON, “tension” or “tone”; serotonin from SER (serum, blood clotting and vasoconstriction) and melatonin from MELA/MELAN (“black,” because daylight inhibits it).",
+            "explanation": "Source: 34_15."
+          }
+        ]
+      },
+      {
+        "title": "Endocrine hormone review and thyroid pathology terms",
+        "pages": [
+          "34_19",
+          "34_20",
+          "34_21",
+          "35_1",
+          "35_2",
+          "35_3",
+          "35_4",
+          "35_5"
+        ],
+        "guide": "This reading finishes the hormone-suffix table (GYN for “female,” ANDR for “male,” plus ESTR, INSUL, and GLUC for sugar) and its review questions, then turns to endocrine pathology. HYPER and HYPO mark excess and deficient secretion, and PRIV/PRIVIA denote the effects of a gland’s removal. Thyroid disorders include hyperthyroidism and hypothyroidism, with OREX for the appetite change in hyperorexia and hyporexia, GUTTUR for the throat swelling of a goiter, MYX for the mucus of myxedema, and CRETIN for congenital hypothyroidism. CALC names the calcium of hypercalcemia, while MELIT/MEL, DIPS, and UR cover the sugar, thirst, and urine of diabetes mellitus and insipidus, and GIGANT names the pituitary gigantism caused by excess growth hormone. The book adds that the diagnostic names carry stories: goiter comes from French goitre and Latin guttur (“throat”); cretin from the Alpine French crestin; diabetes from diabainein (“to pass through”) with mellitus meaning honey-sweet urine; and diabetes insipidus (from sapere, “to taste,” so “tasteless”) is caused by inadequate pituitary antidiuretic hormone. Excess parathyroid hormone can cause hypercalcemia (CALC, from calx, limestone). Source: 35_1, 35_3, 35_4.",
+        "questions": [
+          [
+            12,
+            "anatomical-latin-plurals",
+            "3"
+          ],
+          [
+            12,
+            "word-analysis",
+            "18-19"
+          ],
+          [
+            12,
+            "word-synthesis",
+            "3,5-7"
+          ],
+          [
+            12,
+            "in-context-terminology",
+            "4"
+          ]
+        ],
+        "checks": [
+          {
+            "prompt": "Which signs mark hyperthyroidism versus hypothyroidism?",
+            "answer": "Hyperthyroidism: tachycardia, exophthalmos (protruding eyeballs) and hyperorexia. Hypothyroidism: bradycardia, lethargy, obesity and hyporexia.",
+            "explanation": "Source: 35_1."
+          },
+          {
+            "prompt": "What is the difference between pituitary gigantism and pituitary dwarfism?",
+            "answer": "Gigantism is hypersecretion and dwarfism (nanism) is hyposecretion of growth hormone from childhood; acromegaly is hand and foot enlargement from excess growth hormone in adulthood.",
+            "explanation": "Source: 35_4, 35_5, 35_8."
+          }
+        ]
+      },
+      {
+        "title": "Dwarfism, virilism, and electrolyte pathology terms",
+        "pages": [
+          "35_6",
+          "35_7",
+          "35_8",
+          "35_9"
+        ],
+        "guide": "This reading completes the endocrine pathology section, covering nanism (NAN, “dwarf,” also an SI prefix for one-billionth) and nanomelic dwarfism, from MEL, “limb.” Adrenal virilism, the hypersecretion of androgens in a female, is marked by HIRSUT, “hairy,” for the resulting excess hair growth. NATR and KAL name the sodium and potassium imbalances of hypernatremia and hyperkalemia, both linked to the hormone aldosterone. A word-element table and closing review questions then reinforce these roots alongside earlier terms for gigantism, cretinism, goiter, appetite (OREX), thirst (DIPS), and a gland’s deprivation (PRIV). The book notes that achondroplasia, which inhibits the long-bone growth plates, is the most common cause of short-limbed (nanomelic) dwarfism, and that adrenal virilism in a female also produces absent menstruation and a deepening voice as well as hirsutism; PRIV comes from Latin privare, “to deprive of.” Source: 35_5-35_7.",
+        "questions": [
+          [
+            12,
+            "word-analysis",
+            "14"
+          ],
+          [
+            12,
+            "word-synthesis",
+            "14"
+          ],
+          [
+            12,
+            "word-elements-chemistry",
+            "1"
+          ],
+          [
+            12,
+            "in-context-terminology",
+            "1-2,5"
+          ]
+        ],
+        "checks": [
+          {
+            "prompt": "Which electrolyte abnormalities does the book link to adrenal hormones?",
+            "answer": "Hypernatremia (NATR, from natrium, “salt”) can be caused by aldosterone and glucocorticoids; hyperkalemia (KAL, from “potash”) can be caused by aldosterone deficiency.",
+            "explanation": "Source: 35_6."
+          }
+        ]
+      }
+    ]
+  },
+  "13": {
+    "title": "Gastrointestinal System",
+    "lessons": [
+      {
+        "title": "Word elements for the mouth, abdomen, and stomach",
+        "pages": [
+          "35_15",
+          "35_16",
+          "35_17",
+          "35_18",
+          "35_19",
+          "35_20"
+        ],
+        "guide": "These pages give the anatomical roots for the upper digestive tract: STOM, STOMAT, and OR for the mouth, LABI, CHIL, and CHEIL for the lip, GNATH for the jaw with MAXILL and MANDIBUL for its bones, and LINGU, GLOSS, and GLOTT for the tongue. DENT and ODONT name teeth, GINGIV and OUL name gums, and SIALOADEN names the salivary glands. FAUC names the throat, TONSILL and AMYGDAL (“almond”) name the tonsil, and UVUL and STAPHYL (“grape”) name the uvula. The reading then covers the abdomen (CELI, LAPAR, ABDOMIN), the peritoneum, the esophagus, the diaphragm’s hiatus, and the stomach (GASTR), including its rugae and omentum. The hard palate (palatum durum) is the anterior part and the soft palate (palatum molle) the posterior part, and Roman authors used palatum for the organ of taste, so Cicero used it as a metaphor for judgment. Saliva contains ptyalin, which breaks down starch, and the parotid gland is named “beside the ear” (para + ous, otos). Fauces is the plural of faux, “gullet,” and oisophagos literally means “what carries and eats.” Of the nine abdominal regions, the lumbar region is also called the iliac or lateral flank and the hypogastric the pubic region.",
+        "questions": [
+          [
+            13,
+            "anatomical-latin-translation",
+            "4,14"
+          ],
+          [
+            13,
+            "word-analysis",
+            "5"
+          ],
+          [
+            13,
+            "word-synthesis",
+            "3"
+          ]
+        ]
+      },
+      {
+        "title": "Digestive roots: sphincters, intestines, and liver",
+        "pages": [
+          "35_21",
+          "35_22",
+          "36_1",
+          "36_2",
+          "36_3",
+          "36_4"
+        ],
+        "guide": "These pages name the stomach’s two sphincters, CARDI for the cardiac sphincter and PYLOR for the pyloric sphincter (Greek pyloros, “gatekeeper”), and trace sphincter to a Greek verb for “to squeeze, bind,” the same root behind the mythical Sphinx and Oedipus’s riddle. INTESTIN and ENTER name the intestines, and the small intestine’s three parts get their own roots: DUODEN (from a Greek phrase for “twelve fingers long”), JEJUN (“empty, fasting”), and ILE. COL and COLON name the large intestine, CEC and TYPHL (“blind”) name the cecum, and APPEND, SIGMOID, RECT, and AN/PROCT continue to the anus. The reading closes introducing PANCREAT for the pancreas and HEPAR/HEPAT for the liver, along with CHOLE and BIL for bile. Herophilus is credited with the names of the small intestine’s parts: duodenum is short for a medieval Latin phrase from Greek dodekadaktylos (“twelve fingers long”), and jejunum was the “fasting” intestine, perhaps because it was found empty. Ileum and ilium share Latin ile (“guts, loin”), but ILE names the intestine and ILI the pelvic bone. The sigmoid colon is S-shaped like the Greek letter sigma, RECT names anything straight, and anus, “ring,” gives ANUL for ring-like structures (long ānus “ring” differs from short ănus “old woman”).",
+        "questions": [
+          [
+            13,
+            "anatomical-latin-translation",
+            "1-2,9"
+          ],
+          [
+            13,
+            "loan-word-plurals",
+            "4"
+          ],
+          [
+            13,
+            "word-analysis",
+            "19,21"
+          ],
+          [
+            13,
+            "in-context-procedure",
+            "3-4"
+          ]
+        ]
+      },
+      {
+        "title": "Digestive system word elements and review answers",
+        "pages": [
+          "36_5",
+          "36_6",
+          "36_7",
+          "36_8",
+          "36_9",
+          "36_10",
+          "36_11",
+          "36_12",
+          "36_13",
+          "36_14"
+        ],
+        "guide": "This long reading gives the full vocabulary table behind the GI anatomy already introduced, defining DOCH and DUCT for a duct, CHOLEDOCH for the common bile duct, and working back through the roots for the mouth, teeth, lips, cheeks, tongue, gums, jaw, palate, uvula, and tonsil, then the abdomen, peritoneum, navel, liver, bladder, pancreas, hiatus, and each part of the intestines from duodenum through cecum and appendix to the colon. Extensive review questions test recall of these roots and their anatomical Latin equivalents, and the reading ends with the heading for a historical reading on Hippocratic and modern views of digestion and diet.",
+        "questions": [
+          [
+            13,
+            "anatomical-latin-translation",
+            "3,5-8,10-12"
+          ],
+          [
+            13,
+            "loan-word-meanings",
+            "4"
+          ],
+          [
+            13,
+            "loan-word-plurals",
+            "3,6,8,10"
+          ],
+          [
+            13,
+            "word-analysis",
+            "1-3,8-10,13-15,17,22-23"
+          ],
+          [
+            13,
+            "word-synthesis",
+            "1-2,4-5,7-9,12,14,17,19-22,40"
+          ],
+          [
+            13,
+            "in-context-titles",
+            "4"
+          ],
+          [
+            0.1,
+            "elements",
+            "10"
+          ],
+          [
+            0.2,
+            "prescription-abbreviations",
+            "38"
+          ],
+          [
+            0.3,
+            "homographs",
+            "15"
+          ],
+          [
+            0.3,
+            "declension-gender-case",
+            "23-24,28"
+          ],
+          [
+            0.6,
+            "singular-endings",
+            "14"
+          ]
+        ]
+      },
+      {
+        "title": "Nutrition, digestion, and signs of GI disease",
+        "pages": [
+          "37_8",
+          "37_9",
+          "37_10",
+          "37_11",
+          "37_12",
+          "37_13",
+          "37_14",
+          "37_15",
+          "37_16",
+          "37_17"
+        ],
+        "guide": "These pages cover the roots for nutrition and digestion — the suffix -OSE for carbohydrates, FRUCT, MEL, and CARP for fruit, GLUC, GLYC, SACCHAR, and MELIT for sugar, and LACT and GALACT for milk, the latter also giving “galaxy” from the Greek myth of the Milky Way’s origin. GLUTIN names gluten, PEPT and PEPS name digestion, and PHAG and VOR name eating and swallowing. ZYM names enzymes, and CHYM and CHYL distinguish chyme from chyle, while BIL and CHOL name bile. It then turns to signs of GI disease: dyspepsia, dysphagia, anorexia, eructation, emesis, nausea (from a Greek root for “ship,” via seasickness), flatulence, halitosis, hematochezia, melena, steatorrhea, diarrhea, peptic ulcers, and ascites (ASC, “sac”). Within the nutrition terms, dextrose (glucose) and levulose (fructose) share a formula but differ in chirality, and galactose gives “galaxy” from the Greek “milky circle.” Gluten intolerance is associated with celiac disease, and metabolism (Greek metabole, “change”) has constructive anabolism and destructive catabolism. Mastication comes from Greek massein, “to knead,” and the jaw muscle masseter means “chewer.” Terms for feces carry images: faeces were the dregs of wine, excreta the chaff sifted from grain, and “stool” the seat (Old English stol).",
+        "questions": [
+          [
+            13,
+            "loan-word-meanings",
+            "5-6,8-9,11"
+          ],
+          [
+            13,
+            "word-analysis",
+            "26-27,30,32-40"
+          ],
+          [
+            13,
+            "word-synthesis",
+            "11,29-34,38-39"
+          ],
+          [
+            13,
+            "in-context-titles",
+            "2"
+          ],
+          [
+            13,
+            "in-context-procedure",
+            "1-2"
+          ],
+          [
+            0.5,
+            "midterm-ch2-transliteration-pronunciation",
+            "5"
+          ]
+        ]
+      },
+      {
+        "title": "GI inflammations, hernias, and intestinal disorders",
+        "pages": [
+          "37_18",
+          "37_19",
+          "37_20",
+          "37_21",
+          "37_22",
+          "37_23",
+          "37_24",
+          "37_25"
+        ],
+        "guide": "This reading lists the -ITIS inflammation terms for each GI organ, from stomatitis and cheilitis through gastroenteritis, cholecystitis, and pancreatitis, then covers esophageal pathologies: cardiochalasia (a sphincter that cannot close), esophageal varices, and gastroesophageal reflux, the last drawing on FLUX, FLU, FLUCT, and FLUVI for “flow” or “river.” It then covers intestinal pathologies: hernia (CELE, HERNI), prolapse (PTOSIS, LAPS), intussusception, volvulus (VOLV, “to roll”), diverticulitis (VERT/VERS, “to turn”), and polyp, whose name comes from Greek for “octopus” (“many feet”), explaining why PED, POD, and the suffixes -PUS, -POUS, and -POD mean “foot.” Achalasia, the failure of a sphincter to open, is the opposite of cardiochalasia, and in intussusception the receiving outer segment is the intussuscipiens while the inner segment is the intussusceptum. Hernia comes through medieval Latin hirnia from classical Latin hira, “intestine,” a hiatal hernia pushes stomach up through the diaphragm’s hiatus, diverticulum is from deverticulum, “a byway,” and diverticulosis (presence of pockets) differs from diverticulitis (their inflammation).",
+        "questions": [
+          [
+            13,
+            "word-analysis",
+            "6-7,12,25"
+          ],
+          [
+            13,
+            "word-synthesis",
+            "6,13,15,23"
+          ]
+        ]
+      },
+      {
+        "title": "Liver disease, hemorrhoids, and GI surgical terms",
+        "pages": [
+          "37_26",
+          "37_27",
+          "38_1",
+          "38_2",
+          "38_3",
+          "38_4",
+          "38_5"
+        ],
+        "guide": "This reading covers pathologies of the liver and gallbladder — hepatitis, cirrhosis (from Greek kirrhos, “tawny,” coined by Laennec in 1827), and cholelithiasis (gallstones) — then anorectal conditions: fistula (FISTUL, SYRING, the latter also the name of Pan’s musical pipes in Greek myth) and hemorrhoid (HEM plus -RRHOID, “resembling a discharge”). The remaining pages define surgical and therapeutic terms: anastomosis and the -STOMY suffix for a surgical opening (stoma), plication (PLIC, PLICAT, “fold”) used in bariatric surgery, cautery (CAUS, CAUST, CAUTER, “a burning”), and the purging treatments cathartic, laxative, enema, and clysis, tracing enema practice back to ancient Egyptian medicine. Acute hepatitis (types A to E) shows jaundice, also called icterus, with liver enlargement (hepatomegaly). The Hippocratic On Hemorrhoids and On Fistula explained hemorrhoids humorally, by blood drawn to heat from peccant bile or phlegm. Bariatric surgery uses BAR, “weight, pressure,” and katharsis in Greek medicine meant purging the upper cavities by vomiting and the lower by clyster enema, with Egyptian papyri documenting enemata back to 1400 BC.",
+        "questions": [
+          [
+            13,
+            "loan-word-meanings",
+            "2"
+          ],
+          [
+            13,
+            "word-elements-pharmacology",
+            "1"
+          ],
+          [
+            13,
+            "word-analysis",
+            "20"
+          ],
+          [
+            13,
+            "word-synthesis",
+            "18"
+          ]
+        ]
+      },
+      {
+        "title": "GI pathology vocabulary and review answers",
+        "pages": [
+          "38_6",
+          "38_7",
+          "38_8",
+          "38_9",
+          "38_10",
+          "38_11",
+          "38_12"
+        ],
+        "guide": "This reading gives the vocabulary table for the pathology and treatment terms just covered, deriving cirrhosis from Greek kirrhos (“tawny”), jaundice from ikteros, hemorrhoid from haimorrhoides (“discharging blood”), and cautery from kauterion, a Greek searing iron once used even for hemorrhoids. It also defines askos (“sac”) behind ascites, ptosis behind prolapse, and the roots for ulcer, aphtha (mouth ulcer), and washing terms like clysis and enema. Review questions then test the chapter’s full GI vocabulary: abdominal regions, dyspepsia, fecal and vomiting terms, the long list of -itis inflammation terms, hernia and prolapse suffixes, hepatitis and cirrhosis, and the surgical terms cautery, plication, and anastomosis.",
+        "questions": [
+          [
+            13,
+            "loan-word-meanings",
+            "1,3,7,10"
+          ],
+          [
+            13,
+            "loan-word-plurals",
+            "1-2,5"
+          ],
+          [
+            13,
+            "word-analysis",
+            "11,16,18,24,28-29,31"
+          ],
+          [
+            13,
+            "word-synthesis",
+            "16,24-26,28,35-36"
+          ]
+        ]
+      }
+    ]
+  },
+  "14": {
+    "title": "Urinary System",
+    "lessons": [
+      {
+        "title": "Word elements for the kidney and urinary tract",
+        "pages": [
+          "39_1",
+          "39_2",
+          "39_3",
+          "39_4",
+          "39_5",
+          "39_6",
+          "39_7",
+          "39_8"
+        ],
+        "guide": "This reading introduces the anatomical terms for the urinary system. REN and NEPHR both mean “kidney,” whose outer capsule, cortex, and medulla surround renal pyramids ending in nipple-like renal papillae, from PAPILL. CALYC/CALIC name the cup-shaped renal calices, and PYEL, from the Greek for “basin,” names the renal pelvis. URETER names the tubes carrying urine to the bladder, and CYST and VESIC name the bladder itself, whose three openings form the trigone. URETHR names the tube that empties the bladder, and MEAT names its opening. The pages close with the nephron’s filtration process, from the afferent arteriole through the glomerulus, “little ball,” at the hilum, to the collecting duct.",
+        "questions": [
+          [
+            14,
+            "anatomical-latin-and-loan-words-translate",
+            "1-11"
+          ],
+          [
+            14,
+            "anatomical-latin-and-loan-words-plural-forms",
+            "1-3,6-9"
+          ],
+          [
+            14,
+            "anatomical-latin-and-loan-words-meanings",
+            "1"
+          ],
+          [
+            14,
+            "word-analysis",
+            "1,3,5-6,22"
+          ],
+          [
+            14,
+            "word-synthesis",
+            "8-9,21-22"
+          ],
+          [
+            14,
+            "in-context-case-study",
+            "4"
+          ],
+          [
+            0.7,
+            "latin-pluralization-table",
+            "15"
+          ]
+        ]
+      },
+      {
+        "title": "Uroscopy, urine color, and urea word elements",
+        "pages": [
+          "39_13",
+          "39_14",
+          "39_15"
+        ],
+        "guide": "These pages describe historical uroscopy, diagnosing disease from the color of a patient’s urine, illustrated by medieval matulae. Urochrome is the pigment of normal urine, and compound terms such as urofuscin, urocyanin, uromelanin, and uroporphyrin name pigments associated with specific conditions, using CHROM/CHROMAT for “color.” The suffix URIA names pathological urine conditions, as in albuminuria and glucosuria, distinguishing uroscopy from modern chemical urinalysis. The reading then introduces UR and URIN for “urine,” derived from the Greek ouron, AZOT for nitrogenous waste, from a Greek word for “lifeless,” and URE for urea, the chief nitrogenous waste product, formed in the liver from amino acids.",
+        "questions": [
+          [
+            14,
+            "word-analysis",
+            "9,16,20,24-25,27"
+          ],
+          [
+            14,
+            "word-synthesis",
+            "2,16-17,24-27"
+          ]
+        ]
+      },
+      {
+        "title": "Urination terms and urine chemistry roots",
+        "pages": [
+          "39_16",
+          "39_17",
+          "39_18",
+          "39_19",
+          "39_20",
+          "39_21",
+          "40_1"
+        ],
+        "guide": "This reading covers urination vocabulary built on MICT/MICTUR, “to urinate,” and the suffixes URESIS and URIA: enuresis, anuresis, diuresis, polyuria, oliguria, hematuria, pyuria, nocturia, dysuria, and ischuria, from ISCH, “to hold back.” Uroplania, the discharge of urine from parts other than the urinary tract, uses the root PLAN, “wandering.” The reading then presents roots for urine chemistry: URIC and CREATIN for nitrogenous wastes, KALI, CALC, and NATR for potassium, calcium, and sodium, ALBUMIN and KETON for protein and ketones, GLUC and MELIT for sugar, and ALKALI, ACID, and STHEN for pH and specific gravity, along with further color roots such as CHROM, XANTH, ERYTHR, and MELAN.",
+        "questions": [
+          [
+            14,
+            "anatomical-latin-and-loan-words-plural-forms",
+            "10"
+          ],
+          [
+            14,
+            "word-analysis",
+            "7,11-12,15,18,28"
+          ],
+          [
+            14,
+            "word-synthesis",
+            "3,6,13-14,18,28"
+          ],
+          [
+            14,
+            "in-context-citations",
+            "1,3-4"
+          ],
+          [
+            14,
+            "in-context-case-study",
+            "2-3"
+          ]
+        ]
+      },
+      {
+        "title": "Kidney stones and urinary system pathologies",
+        "pages": [
+          "40_8",
+          "40_9",
+          "40_10"
+        ],
+        "guide": "This reading names kidney stones and their treatment: lithiasis, stone formation; nephrolithiasis and ureterolithiasis, stones in the kidney and ureter; calculus/calculi as the Latin loan words; and the procedures lithotomy, lithotripsy, lithoclasty, and litholapaxy, built on TRIPSY, “to rub, crush,” CLASTY, “breaking,” and LAPAXY, “evacuation,” along with the catheter. A long list of kidney pathologies follows: nephroptosis, nephroma, nephromegaly, nephropyosis, hydronephrosis, nephrosclerosis, and renal failure, marked by azotemia and uremia and treated by dialysis, plus inflammations named with -itis, such as nephritis, glomerulitis, pyelitis, cystitis, ureteritis, urethritis, and meatitis, and hemorrhages named with -rrhagia.",
+        "questions": [
+          [
+            14,
+            "anatomical-latin-and-loan-words-meanings",
+            "5"
+          ],
+          [
+            14,
+            "word-analysis",
+            "17,19"
+          ],
+          [
+            14,
+            "word-synthesis",
+            "4,7,20"
+          ]
+        ]
+      },
+      {
+        "title": "Review of kidney stone and pathology terms",
+        "pages": [
+          "40_11",
+          "40_12",
+          "40_13"
+        ],
+        "guide": "This short reading presents the word-element table for CALCUL and LITH, “stone,” TRIPSY, “to rub, crush,” LAPAXY, “surgical evacuation,” CLASTY, “surgical breaking,” and CATHET, catheter, then closes the chapter with review questions covering lithiasis, calculus, lithotomy, lithotripsy, lithoclasty, litholapaxy, and catheter, as well as azotemia, uremia, the -itis inflammations of the urinary tract, including nephritis, glomerulitis, pyelitis, cystitis, urethritis, meatitis, and ureteritis, nephroptosis, hydronephrosis, nephrosclerosis, the -rrhagia hemorrhages, urethrostenosis, diuretic, and the electrolyte imbalances hypernatremia, hyponatremia, hyperkalemia, and hypokalemia.",
+        "questions": [
+          [
+            14,
+            "anatomical-latin-and-loan-words-plural-forms",
+            "5"
+          ],
+          [
+            14,
+            "word-analysis",
+            "21"
+          ],
+          [
+            14,
+            "word-synthesis",
+            "10,12,19"
+          ]
+        ]
+      }
+    ]
+  },
+  "15": {
+    "title": "Male and Female Reproductive Systems",
+    "lessons": [
+      {
+        "title": "Ancient impotence, eunuchs, and phallic symbolism",
+        "pages": [
+          "41_2",
+          "41_3",
+          "41_4",
+          "41_5",
+          "41_6",
+          "41_7",
+          "41_8",
+          "41_9",
+          "41_10"
+        ],
+        "guide": "These pages explore ancient Greek and Roman attitudes toward male sexuality: the Hippocratic explanation for Scythian impotence, the four Roman categories of eunuch (spadones, thlibiae, thladiae, castrati), and the double meaning of Latin testis as both “testicle” and “witness” (the source of “testimony”). They also cover phallic imagery in Greek culture, from herm statues at crossroads to satyrs and the fertility god Priapus, whose name gives the root PRIAP and the term priapism. A short bibliography follows. The reading then begins the etymology of the male reproductive system, introducing PEN, PHALL, and PRIAP as the roots for “penis.” The Scythian passage blames impotence on cutting the vessels behind the ears, which Greek writers wrongly thought carried seed; “eunuch” comes from a Greek word for “bed guard,” and only castrati among the four Roman types could not pass on an inheritance. Herms were boundary markers with an apotropaic (evil-averting) purpose, and Priapus’ oversized phallus was as much a curse and a sign of hypersexuality as a fertility symbol. The word syphilis comes from Fracastoro’s 16th-century poem Syphilis, sive Morbus Gallicus.",
+        "questions": [
+          [
+            15.75,
+            "history-extras",
+            "3-8"
+          ],
+          [
+            15.75,
+            "etymology-extras",
+            "19"
+          ]
+        ]
+      },
+      {
+        "title": "Male genital anatomy and reproductive pathologies",
+        "pages": [
+          "41_11",
+          "41_12",
+          "41_13",
+          "41_14",
+          "41_15",
+          "41_16",
+          "41_17",
+          "41_18"
+        ],
+        "guide": "These pages name the male genitalia: GLAND and BALAN for the glans penis (“acorn”), PREPUTI for the foreskin, SCROT and OSCHE for the scrotum, and TEST, TESTICUL, ORCH, and ORCHID for the testicle. EPIDIDYM (“upon the twin”) and DIDYM name the epididymis, and PROSTAT, SPERM, and SPERMAT name the prostate and sperm. The reading then covers disorders: azoospermia, oligospermia, and aspermia for sperm counts; hyperplastic prostate and prostate cancer (ADEN, CARCIN, -OMA); and testicular conditions like cryptorchism (CRYPT, “hidden”), varicocele, and hydrocele. It ends with penis pathologies, including hypospadias, epispadias, phimosis, and balanitis. ORCHID is also the flower, named for its testicle-like tuberous roots (Lindley, 1845), and the cremaster muscle’s name means “the suspender.” Prostate comes from prostare (“to stand before”), the bulbourethral or Cowper glands take BULB from their globe shape, and brachytherapy places radiation close to the target (BRACHY, “short”). Greek spadon (“eunuch”) comes from spaein, “to tear,” the same idea as -SCHISIS in penischisis, and PHIM in phimosis means “muzzle.”",
+        "questions": [
+          [
+            15,
+            "anatomical-latin-translate",
+            "4"
+          ],
+          [
+            15,
+            "word-analysis",
+            "7,22-23,26,35-36,45,52-53"
+          ],
+          [
+            15,
+            "word-synthesis",
+            "4,6,25,41-43,45-47,63"
+          ],
+          [
+            15,
+            "in-context-fill-in-blank",
+            "2"
+          ],
+          [
+            15.75,
+            "etymology-extras",
+            "12-18"
+          ]
+        ]
+      },
+      {
+        "title": "Erectile dysfunction and male reproductive review",
+        "pages": [
+          "41_19",
+          "41_20",
+          "41_21",
+          "41_22",
+          "41_23",
+          "41_24",
+          "42_1",
+          "42_2",
+          "42_6",
+          "42_9"
+        ],
+        "guide": "This reading opens with the etymology of impotence (Latin in-, “not,” plus potis, “able”) and phallocampsis, the term for the bent-penis condition in Peyronie’s disease (suffix -CAMPSIS, “bent”). It then tables the male reproductive roots covered so far — PEN, PHALL, TEST, ORCH, GONAD, DIDYM, GLAND, BALAN, PROSTAT, VAS, SEMIN, SPERM, and GON — plus PRIAP, named for the god Priapus, and the adjectives CAMPSIA, ITHY (“straight”), and BRACHY (“short”). Review questions then drill these roots along with hypospadias, cryptorchism, and inflammation terms for the penis, scrotum, and testicle. A final, isolated caption connects an ancient Amazon statue’s exposed breast to a symbol of masculinity.",
+        "questions": [
+          [
+            15,
+            "anatomical-latin-translate",
+            "1,8,11"
+          ],
+          [
+            15,
+            "anatomical-latin-loan-words-meaning",
+            "3,10"
+          ],
+          [
+            15,
+            "anatomical-latin-loan-words-plural",
+            "1"
+          ],
+          [
+            15,
+            "word-analysis",
+            "4-5,13,15-16,27,31,51,54-55"
+          ],
+          [
+            15,
+            "word-synthesis",
+            "5,11,14,18,20,64"
+          ],
+          [
+            15,
+            "in-context-fill-in-blank",
+            "5"
+          ],
+          [
+            0.5,
+            "midterm-ch3-anatomical-latin",
+            "7"
+          ]
+        ]
+      },
+      {
+        "title": "Word elements for female reproductive anatomy",
+        "pages": [
+          "42_15",
+          "42_16",
+          "42_17",
+          "42_18",
+          "43_1",
+          "43_2",
+          "43_3",
+          "43_4",
+          "43_5"
+        ],
+        "guide": "After a short bibliography, these pages give the roots for female anatomy: VULV, PUDEND, and EPISI for the vulva, PUB and PUBI for the pubic region, LABI for the labia, NYMPH for the labia minora, and MAMM, MAST, and MAZ for the breast. Internally, VAGIN and COLP name the vagina, and UTER, METR, and HYSTER name the uterus, whose layers are the perimetrium, myometrium, and endometrium; SALPING names the uterine tube and OOPHOR/OVARI the ovary. MEN, from the word for “month,” underlies menstruation terms like amenorrhea, menorrhagia, and menopause. It closes with inflammation terms and displacement conditions like cystocele, hysteroptosis, and retroversion. Mons pubis means “mound of puberty” and mons veneris “mound of Venus”; pudendum means “shameful thing” while vulva means “covering.” COLP/kolpos meant any fold or hollow before it was tied to the vagina, -CLEISIS (kleiein, “to shut”) gives colpocleisis and acleistocardia, and the hymen, named for the wedding god Hymenaeus, cannot prove or disprove virginity. The Greek orchis once also named the ovary, ovarius was a chariot-race egg counter, and the adnexa are the ovaries and uterine tubes (Fallopian, after Fallopius). Menostaxis (staxis, “dripping”) contrasts with menostasis, and an insect nymph is an immature stage, like the labia minora’s nympha a “young bride” image.",
+        "questions": [
+          [
+            15,
+            "word-analysis",
+            "18-19,32,57-58"
+          ],
+          [
+            15,
+            "word-synthesis",
+            "9,16-17,32,48-55,58-62"
+          ],
+          [
+            15,
+            "in-context-case-study",
+            "1-2,5"
+          ],
+          [
+            15.75,
+            "etymology-extras",
+            "1-11,20"
+          ]
+        ]
+      },
+      {
+        "title": "Female reproductive vocabulary and review answers",
+        "pages": [
+          "43_6",
+          "43_7",
+          "43_8",
+          "43_9",
+          "43_10",
+          "43_11",
+          "43_12",
+          "43_13"
+        ],
+        "guide": "This reading defines two more pathologies — vesicovaginal fistula (VESIC, “bladder”) and rectovaginal fistula (RECT) — and endometriosis, formed from ENDOMETRI, then gives the full vocabulary table behind the female reproductive terms already introduced: gyne (“woman”) and thelys (“female”), hystera and metra (“womb”) for the uterus, oophoron and ovarium for the ovary, kolpos for the vagina, and mastos and mazos for the breast, alongside the mythological origin of hymen in the Greek god of marriage. Extensive review questions then test recall of these roots along with menstruation terms, uterine displacement conditions like anteflexion and retroversion, hysteroptosis, and the vaginal herniation terms cystocele, rectocele, enterocele, and urethrocele.",
+        "questions": [
+          [
+            15,
+            "anatomical-latin-translate",
+            "2,5,7,10"
+          ],
+          [
+            15,
+            "anatomical-latin-loan-words-meaning",
+            "2,5,7"
+          ],
+          [
+            15,
+            "anatomical-latin-loan-words-plural",
+            "2,4"
+          ],
+          [
+            15,
+            "word-analysis",
+            "1,3,6,9,11,14,17,20-21,24-25,28-30,33-34,37,56"
+          ],
+          [
+            15,
+            "word-synthesis",
+            "1-3,8,10,12-13,15,19,22,28,30-31,33-35,56-57"
+          ],
+          [
+            15,
+            "in-context-case-study",
+            "4"
+          ],
+          [
+            0.5,
+            "make-it-singular",
+            "1"
+          ]
+        ]
+      }
+    ]
+  }
+}

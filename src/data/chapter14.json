@@ -1,0 +1,170 @@
+{
+  "chapter": 14,
+  "sourceFile": "frev_Chapter_14.pdf",
+  "title": "FINAL REVIEW",
+  "sections": [
+    {
+      "id": "anatomical-latin-and-loan-words-translate",
+      "title": "ANATOMICAL LATIN AND LOAN WORDS",
+      "instructions": "Translate the following:",
+      "example": { "prompt": "Dorsum nasi = ________________________", "answer": "Back of the nose" },
+      "questions": [
+        { "number": 1, "prompt": "Pelvis renalis = ________________________", "answers": ["Renal pelvis"], "explanation": "Renalis is the 3rd-declension adjective form of ren (kidney) meaning 'renal/of the kidney', so pelvis renalis reads literally as 'renal pelvis', matching the noun+adjective order used elsewhere in this list." },
+        { "number": 2, "prompt": "Ostium urethrae = ________________________", "answers": ["Opening of the urethra"], "explanation": "Ostium means 'opening/mouth' and urethrae is the genitive singular of urethra (1st declension, -a to -ae), giving the literal genitive translation 'opening of the urethra', the same pattern as the worked Example." },
+        { "number": 3, "prompt": "Cortex renalis = ________________________", "answers": ["Renal cortex"], "explanation": "Cortex means 'bark/outer layer' and renalis is the adjectival form of ren, so the phrase translates as 'renal cortex' (outer layer of the kidney)." },
+        { "number": 4, "prompt": "Vesica urinaria = ________________________", "answers": ["Urinary bladder"], "explanation": "Vesica is Latin for 'bladder' and urinaria is the adjective 'urinary', giving the standard anatomical translation 'urinary bladder'." },
+        { "number": 5, "prompt": "Meatus urethrae = ________________________", "answers": ["Passage of the urethra"], "explanation": "Meatus means 'passage/channel' and urethrae is the genitive of urethra, so the literal genitive translation is 'passage of the urethra', distinguishing meatus (passage) from ostium (opening) used in question 2." },
+        { "number": 6, "prompt": "Venae renales = ________________________", "answers": ["Renal veins"], "explanation": "Venae is the 1st-declension nominative plural of vena (vein) and renales is the plural adjective form of renalis, so both words agree in the plural: 'renal veins'." },
+        { "number": 7, "prompt": "Arteria renalis = ________________________", "answers": ["Renal artery"], "explanation": "Arteria (artery) and renalis (adjective, of the kidney) are both singular and agree in gender/number, translating as 'renal artery'." },
+        { "number": 8, "prompt": "Lobi renales = ________________________", "answers": ["Renal lobes"], "explanation": "Lobi is the 2nd-declension nominative plural of lobus (lobe) and renales is the plural of renalis, so together they mean 'renal lobes'." },
+        { "number": 9, "prompt": "Calices majores = ________________________", "answers": ["Greater calyces", "Greater calices"], "explanation": "Calices is the plural of calyx/calix (cup) and majores is the comparative adjective 'greater', giving the standard anatomical term 'greater (major) calyces' as opposed to the minor calyces." },
+        { "number": 10, "prompt": "Glandulae suprarenales = ________________________", "answers": ["Suprarenal glands"], "explanation": "Glandulae is the plural of glandula (gland) and suprarenales is the plural adjective 'above the kidney' (supra- + renalis), giving 'suprarenal glands' (adrenal glands)." },
+        { "number": 11, "prompt": "Cervix vesicae = ________________________", "answers": ["Neck of the bladder"], "explanation": "Cervix means 'neck' and vesicae is the genitive singular of vesica (bladder), so the literal genitive translation is 'neck of the bladder', the same construction as the worked Example." }
+      ]
+    },
+    {
+      "id": "anatomical-latin-and-loan-words-plural-forms",
+      "title": "ANATOMICAL LATIN AND LOAN WORDS",
+      "instructions": "Provide the nominative plural form for the following loan words:",
+      "questions": [
+        { "number": 1, "prompt": "Ren = ________________________", "answers": ["Renes"], "explanation": "Ren is a 3rd-declension noun (ren, renis); 3rd-declension nominative plurals typically end in -es, giving 'renes'." },
+        { "number": 2, "prompt": "Urethra = ________________________", "answers": ["Urethrae"], "explanation": "Urethra is a 1st-declension noun ending in -a, and 1st-declension nominative plurals change -a to -ae, giving 'urethrae'." },
+        { "number": 3, "prompt": "Vesica = ________________________", "answers": ["Vesicae"], "explanation": "Vesica is a 1st-declension noun, so its nominative plural follows the -a to -ae rule, giving 'vesicae'." },
+        { "number": 4, "prompt": "Glomerulus = ________________________", "answers": ["Glomeruli"], "explanation": "Glomerulus is a 2nd-declension masculine noun ending in -us; 2nd-declension masculine plurals change -us to -i, giving 'glomeruli'." },
+        { "number": 5, "prompt": "Calculus = ________________________", "answers": ["Calculi"], "explanation": "Calculus is a 2nd-declension masculine noun ending in -us, so its plural follows the -us to -i rule, giving 'calculi'." },
+        { "number": 6, "prompt": "Ureter = ________________________", "answers": ["Ureteres"], "explanation": "Ureter is a Greek-derived 3rd-declension noun (ureter, ureteris); its classical nominative plural adds -es, giving 'ureteres'." },
+        { "number": 7, "prompt": "Calyx = ________________________", "answers": ["Calyces", "Calices"], "explanation": "Calyx is a 3rd-declension noun ending in -yx; the plural changes -yx to -yces (also spelled 'calices' with the Latinized i, as seen elsewhere in this chapter), giving 'calyces'. The course text lists the plural as calices." },
+        { "number": 8, "prompt": "Meatus = ________________________", "answers": ["Meatus", "Meatuses"], "explanation": "Meatus is a 4th-declension noun, and 4th-declension nominative plurals are spelled identically to the singular (only the vowel length differs in pronunciation), so the plural remains 'meatus'. The course text also allows the English-style plural meatuses." },
+        { "number": 9, "prompt": "Hilum = ________________________", "answers": ["Hila"], "explanation": "Hilum is a 2nd-declension neuter noun ending in -um; neuter nominative plurals change -um to -a, giving 'hila'." },
+        { "number": 10, "prompt": "Uresis = ________________________", "answers": ["Ureses"], "explanation": "Uresis is a Greek -sis noun; like 'diagnosis/diagnoses', the plural changes -sis to -ses, giving 'ureses'." }
+      ]
+    },
+    {
+      "id": "anatomical-latin-and-loan-words-meanings",
+      "title": "ANATOMICAL LATIN AND LOAN WORDS",
+      "instructions": "Provide the meaning of the following loan words/derivatives:",
+      "questions": [
+        { "number": 1, "prompt": "Nephros = ________________________", "answers": ["Kidney"], "explanation": "Nephros is the Greek noun for 'kidney', the source of the combining form nephr/o used throughout medical terminology.", "choices": ["Kidney", "Bladder", "Stone", "Urine", "Renal pelvis"] },
+        { "number": 2, "prompt": "Calculus = ________________________", "answers": ["Stone"], "explanation": "Calculus is Latin for a small pebble/stone, the source of the combining form lith/o's Latin counterpart used in terms like 'renal calculus'.", "choices": ["Stone", "Kidney", "Bladder", "Urination", "Blood"] },
+        { "number": 3, "prompt": "Vesica = ________________________", "answers": ["Bladder"], "explanation": "Vesica is Latin for 'bladder', the source of the combining form vesic/o used alongside the Greek-derived cyst/o.", "choices": ["Bladder", "Kidney", "Stone", "Urine", "Ureter"] },
+        { "number": 4, "prompt": "Uresis = ________________________", "answers": ["Urination"], "explanation": "Uresis is Greek for the condition/act of urination, the root behind suffix forms like -uresis (e.g., enuresis).", "choices": ["Urination", "Kidney", "Stone", "Bladder", "Crushing"] },
+        { "number": 5, "prompt": "Tripsis = ________________________", "answers": ["Crushing (friction/rubbing)"], "explanation": "Tripsis is Greek for 'a rubbing or friction', extended in medical usage to mean 'crushing', as in lithotripsy (crushing of a stone).", "choices": ["Crushing (friction/rubbing)", "Stone", "Incision", "Washing out", "Hardening"] }
+      ]
+    },
+    {
+      "id": "word-analysis",
+      "title": "WORD ANALYSIS",
+      "instructions": "Break these compound words into their word elements (i.e. P = prefix, R = root, CF = combining form, S = suffix), and then provide a literal meaning for the term. Be sure to differentiate between nouns and adjectives in your \"translations:\"",
+      "example": {
+        "prompt": "Acheiropodia = / Olecranoid = / Cubital = / Paranasal = ________________________",
+        "answer": "Acheiropodia = A- (P) + cheir/o (CF) + pod (R) + -ia (S) = Condition without hands and feet | Olecranoid = Olecran- (R) + -oid (S) = Resembling an elbow | Cubital = Cubit- (R) + -al (S) = Pertaining to the elbow | Paranasal = Para- (P) + nas- (R) + -al (S) = Pertaining to alongside the nose"
+      },
+      "questions": [
+        { "number": 1, "prompt": "Renogastric = ________________________", "answers": ["Reno- (CF) + gastr- (R) + -ic (S) = Pertaining to the kidney and stomach"], "explanation": "Reno- is the Latin-derived combining form for kidney and gastr- is the Greek root for stomach; the adjectival suffix -ic gives 'pertaining to the kidney and stomach'." },
+        { "number": 2, "prompt": "Cervicovesical = ________________________", "answers": ["Cervic/o (CF) + vesic- (R) + -al (S) = Pertaining to the neck (cervix) and bladder"], "explanation": "Cervic/o refers to a neck-like structure and vesic- is the Latin root for bladder; -al is the adjectival suffix 'pertaining to'." },
+        { "number": 3, "prompt": "Cystocele = ________________________", "answers": ["Cyst/o (CF) + -cele (S) = Hernia/protrusion of the bladder"], "explanation": "Cyst/o is the Greek-derived combining form for bladder and -cele means 'hernia/protrusion', so cystocele is a herniation of the bladder." },
+        { "number": 4, "prompt": "Glomerulopathy = ________________________", "answers": ["Glomerul/o (CF) + -pathy (S) = Disease of the glomerulus"], "explanation": "Glomerul/o refers to the glomerulus and -pathy means 'disease', giving 'disease of the glomerulus'." },
+        { "number": 5, "prompt": "Ureterolith = ________________________", "answers": ["Ureter/o (CF) + -lith (S) = Stone in the ureter"], "explanation": "Ureter/o refers to the ureter and -lith means 'stone', giving a calculus lodged in the ureter." },
+        { "number": 6, "prompt": "Hilitis = ________________________", "answers": ["Hil- (R) + -itis (S) = Inflammation of the hilum"], "explanation": "Hil- is the root for hilum (the indentation where vessels enter an organ) and -itis means 'inflammation'." },
+        { "number": 7, "prompt": "Glucosuria = ________________________", "answers": ["Glucos- (R) + -uria (S) = Condition of sugar (glucose) in the urine"], "explanation": "Glucos- refers to glucose and -uria means 'condition of urine', giving 'sugar in the urine'." },
+        { "number": 8, "prompt": "Urinophil = ________________________", "answers": ["Urin/o (CF) + -phil (S) = Attraction to urine"], "explanation": "Urin/o refers to urine and -phil means 'attraction/affinity for', giving a term describing affinity toward urine (e.g., a urine-loving stain or substance)." },
+        { "number": 9, "prompt": "Ureogenesis = ________________________", "answers": ["Ure/o (CF) + -genesis (S) = Formation/production of urea"], "explanation": "Ure/o here refers to urea and -genesis means 'formation/production of', giving 'formation of urea'." },
+        { "number": 10, "prompt": "Meatometer = ________________________", "answers": ["Meat/o (CF) + -meter (S) = Instrument used to measure a passage/meatus"], "explanation": "Meat/o refers to a meatus (passage) and -meter means 'instrument to measure', giving an instrument that measures a meatus." },
+        { "number": 11, "prompt": "Azotemia = ________________________", "answers": ["Azot- (R) + -emia (S) = Condition of nitrogenous substances in the blood"], "explanation": "Azot- is the root for nitrogen(ous waste) and -emia means 'condition of the blood', giving excess nitrogenous waste in the blood." },
+        { "number": 12, "prompt": "Hyperkalemia = ________________________", "answers": ["Hyper- (P) + kal- (R) + -emia (S) = Condition of excessive potassium in the blood"], "explanation": "Hyper- means 'excessive', kal- refers to potassium (kalium), and -emia means 'condition of the blood'." },
+        { "number": 13, "prompt": "Urochrome = ________________________", "answers": ["Ur/o (CF) + -chrome (S) = Color (pigment) of urine"], "explanation": "Ur/o refers to urine and -chrome means 'color/pigment', giving the general pigment responsible for urine's normal color." },
+        { "number": 14, "prompt": "Urobilin = ________________________", "answers": ["Ur/o (CF) + bil- (R) + -in (S) = Substance (bile pigment) of urine"], "explanation": "Ur/o refers to urine, bil- refers to bile, and -in denotes a chemical substance, giving the bile-derived pigment found in urine." },
+        { "number": 15, "prompt": "Alkalinuria = ________________________", "answers": ["Alkalin- (R) + -uria (S) = Condition of alkaline substance in the urine"], "explanation": "Alkalin- refers to alkaline substances and -uria means 'condition of urine', giving an excess of alkaline material in the urine." },
+        { "number": 16, "prompt": "Uroflavin = ________________________", "answers": ["Ur/o (CF) + flav- (R) + -in (S) = Yellow pigment/substance of urine"], "explanation": "Ur/o refers to urine, flav- is Latin for 'yellow', and -in denotes a chemical substance, giving a yellow urinary pigment." },
+        { "number": 17, "prompt": "Litholapaxy = ________________________", "answers": ["Lith/o (CF) + -lapaxy (S) = Surgical removal/washing out of a stone"], "explanation": "Lith/o refers to a stone and -lapaxy means 'surgical evacuation/washing out', giving crushing and removal of a bladder or urinary stone." },
+        { "number": 18, "prompt": "Antegrade = ________________________", "answers": ["Ante- (P) + -grade (S) = Moving forward"], "explanation": "Ante- means 'before/forward' and -grade means 'moving/walking', giving movement in the normal, forward direction." },
+        { "number": 19, "prompt": "Lithotripsy = ________________________", "answers": ["Lith/o (CF) + -tripsy (S) = Crushing of a stone"], "explanation": "Lith/o refers to a stone and -tripsy means 'crushing', a direct extension of the Greek tripsis (friction/crushing) covered earlier in this chapter." },
+        { "number": 20, "prompt": "Hypersthenuria = ________________________", "answers": ["Hyper- (P) + sthen- (R) + -uria (S) = Condition of excessive concentration (strength) in the urine"], "explanation": "Hyper- means 'excessive', sthen- means 'strength', and -uria means 'condition of urine', giving abnormally concentrated (high-specific-gravity) urine." },
+        { "number": 21, "prompt": "Nephroptosis = ________________________", "answers": ["Nephr/o (CF) + -ptosis (S) = Prolapse/downward displacement of the kidney"], "explanation": "Nephr/o refers to the kidney and -ptosis means 'prolapse/downward displacement', giving a 'wandering' or dropped kidney." },
+        { "number": 22, "prompt": "Pyopyelectasis = ________________________", "answers": ["Py/o (CF) + pyel- (R) + -ectasis (S) = Dilation of the renal pelvis due to pus"], "explanation": "Py/o means 'pus', pyel- refers to the renal pelvis, and -ectasis means 'dilation/expansion', giving pus-related distension of the renal pelvis." },
+        { "number": 23, "prompt": "Calyciform = ________________________", "answers": ["Calyc/i (CF) + -form (S) = Shaped like a calyx (cup-shaped)"], "explanation": "Calyc/i refers to the calyx and -form means 'shaped like', giving 'cup-shaped'." },
+        { "number": 24, "prompt": "Urorrhodin = ________________________", "answers": ["Ur/o (CF) + rhod- (R) + -in (S) = Rose-red/purple pigment of urine"], "explanation": "Ur/o refers to urine, rhod- is Greek for 'rose/red', and -in denotes a chemical substance, naming a rose-colored urinary pigment." },
+        { "number": 25, "prompt": "Urofuscin = ________________________", "answers": ["Ur/o (CF) + fusc- (R) + -in (S) = Brown pigment/substance of urine"], "explanation": "Ur/o refers to urine, fusc- is Latin for 'dark/brown', and -in denotes a chemical substance, naming a brown urinary pigment." },
+        { "number": 26, "prompt": "Albinuria = ________________________", "answers": ["Albin- (R) + -uria (S) = Condition of white (colorless) urine", "Albin- (R) + -uria (S) = Condition of white (colorless) pigment in the urine"], "explanation": "Albin- comes from Latin albus meaning 'white', and -uria means 'condition of urine'; the course text lists albinuria beside achromaturia as the passing of colorless urine (it is not a pigment term)." },
+        { "number": 27, "prompt": "Albuminuria = ________________________", "answers": ["Albumin- (R) + -uria (S) = Condition of albumin (protein) in the urine"], "explanation": "Albumin- refers to the blood protein albumin and -uria means 'condition of urine', giving protein in the urine." },
+        { "number": 28, "prompt": "Ketoaciduria = ________________________", "answers": ["Ket/o (CF) + acid- (R) + -uria (S) = Condition of ketone acids in the urine"], "explanation": "Ket/o refers to ketone bodies, acid- refers to acid, and -uria means 'condition of urine', giving ketone acids present in the urine." }
+      ]
+    },
+    {
+      "id": "word-synthesis",
+      "title": "WORD SYNTHESIS",
+      "instructions": "Add the appropriate suffix to the root. Add a combining vowel if needed. The common usage is given in the key, but there may be more than one answer. Consult your medical dictionary for the common usage.",
+      "example": { "prompt": "Resembling muscle = ________________________", "answer": "Myoid" },
+      "questions": [
+        { "number": 1, "prompt": "Chemical substance in gray urine = ________________________", "answers": ["Urophein", "Urophaein", "Uroglaucin"], "explanation": "The course text names the grey urinary pigment urophein (or urophaein): ur/o (urine) + a color root + -in (chemical substance). Uroglaucin (glauc/o = gray-blue) is not in the reader and is kept only as a previously accepted answer." },
+        { "number": 2, "prompt": "Chemical substance in green urine = ________________________", "answers": ["Urochlorin"], "explanation": "Ur/o (urine) + chlor- (Greek 'green', as reinforced later in this chapter's chloronychia example) + -in (chemical substance) names a green urinary pigment." },
+        { "number": 3, "prompt": "Condition of wandering urine = ________________________", "answers": ["Planuria", "Uroplania"], "explanation": "Plan- comes from Greek planos ('wandering') and -uria means 'condition of urine', describing urine voided from an abnormal (wandering) site rather than the urethra. The course text itself lists the example uroplania (ur/o + plan/o + -ia), so both forms are accepted." },
+        { "number": 4, "prompt": "Excessive sodium in the blood = ________________________", "answers": ["Hypernatremia"], "explanation": "Hyper- means 'excessive', natr- refers to sodium (natrium), and -emia means 'condition of the blood'." },
+        { "number": 5, "prompt": "Diminished calcium in the blood = ________________________", "answers": ["Hypocalcemia"], "explanation": "Hypo- means 'deficient/below normal', calc- refers to calcium, and -emia means 'condition of the blood'." },
+        { "number": 6, "prompt": "Condition of creatine in the urine = ________________________", "answers": ["Creatinuria"], "explanation": "Creatin- refers to creatine and -uria means 'condition of urine', a straightforward root+suffix combination with no combining vowel needed before the vowel-initial suffix." },
+        { "number": 7, "prompt": "Surgical incision of a stone = ________________________", "answers": ["Lithotomy"], "explanation": "Lith/o refers to a stone and -tomy means 'surgical incision', requiring the combining vowel -o- since -tomy begins with a consonant." },
+        { "number": 8, "prompt": "Dilated or expanded ureter = ________________________", "answers": ["Ureterectasis"], "explanation": "Ureter- refers to the ureter and -ectasis means 'dilation/expansion'; no extra combining vowel is needed since -ectasis begins with a vowel." },
+        { "number": 9, "prompt": "Lavage/washing of the bladder = ________________________", "answers": ["Cystoclysis"], "explanation": "Cyst/o refers to the bladder and -clysis means 'irrigation/washing', giving irrigation of the bladder." },
+        { "number": 10, "prompt": "Inflammation of the bladder and renal pelvis = ________________________", "answers": ["Cystopyelitis"], "explanation": "Cyst/o (bladder) and pyel- (renal pelvis) are combined before the suffix -itis ('inflammation'), naming inflammation of both structures." },
+        { "number": 11, "prompt": "Hardening of the glomerulus = ________________________", "answers": ["Glomerulosclerosis"], "explanation": "Glomerul/o refers to the glomerulus and -sclerosis means 'hardening'." },
+        { "number": 12, "prompt": "Narrowing of the urethra = ________________________", "answers": ["Urethrostenosis"], "explanation": "Urethr/o refers to the urethra and -stenosis means 'narrowing'." },
+        { "number": 13, "prompt": "Urination on/in (incontinence) = ________________________", "answers": ["Enuresis"], "explanation": "En- means 'in/on' and -uresis means 'condition of urination', giving the standard term for involuntary urination (incontinence)." },
+        { "number": 14, "prompt": "Formation/making of uric acid = ________________________", "answers": ["Uricogenesis"], "explanation": "Uric/o refers to uric acid and -genesis means 'formation/production of'." },
+        { "number": 15, "prompt": "To urinate = ________________________", "answers": ["Micturate"], "explanation": "Mictur- is the Latin-derived root for urinating and -ate is the verb-forming suffix, giving the verb form 'micturate' (the noun form is micturition)." },
+        { "number": 16, "prompt": "Condition of honey-sweet urine = ________________________", "answers": ["Melituria", "Mellituria"], "explanation": "Melit- comes from Greek meli ('honey', as in diabetes mellitus) and -uria means 'condition of urine', distinguishing this honey-sweet term from glucosuria." },
+        { "number": 17, "prompt": "Condition of nitrites (excessive) urine = ________________________", "answers": ["Nitrituria"], "explanation": "Nitrit- refers to nitrites and -uria means 'condition of urine'." },
+        { "number": 18, "prompt": "Condition of nitrogenous waste (excessive) urine = ________________________", "answers": ["Azoturia"], "explanation": "Azot- refers to nitrogenous waste and -uria means 'condition of urine', the urinary counterpart to azotemia (blood)." },
+        { "number": 19, "prompt": "Creation of a stone = ________________________", "answers": ["Lithogenesis"], "explanation": "Lith/o refers to a stone and -genesis means 'formation/creation of'." },
+        { "number": 20, "prompt": "Condition of stones = ________________________", "answers": ["Lithiasis"], "explanation": "Lith- refers to a stone and -iasis means 'abnormal condition', giving the standard term for the presence of stones." },
+        { "number": 21, "prompt": "Inflammation of meatus = ________________________", "answers": ["Meatitis"], "explanation": "Meat- refers to the meatus and -itis means 'inflammation'." },
+        { "number": 22, "prompt": "Pertaining to a cup (calyx) = ________________________", "answers": ["Calyceal", "Caliceal"], "explanation": "Calyc- refers to the calyx and -eal is an adjectival suffix meaning 'pertaining to'." },
+        { "number": 23, "prompt": "Record or image of the kidneys = ________________________", "answers": ["Nephrogram"], "explanation": "Nephr/o refers to the kidney and -gram means 'a record or image', as in an X-ray image of the kidney." },
+        { "number": 24, "prompt": "Chemical substance in blue urine = ________________________", "answers": ["Urocyanin"], "explanation": "Ur/o (urine) + cyan- (Greek 'blue') + -in (chemical substance) names a blue urinary pigment." },
+        { "number": 25, "prompt": "Chemical substance in purple (dark red) urine = ________________________", "answers": ["Uroporphyrin"], "explanation": "Ur/o (urine) + porphyr- (Greek porphyra, 'purple') + -in (chemical substance) names a purple/dark-red urinary pigment, related to the biochemical porphyrins." },
+        { "number": 26, "prompt": "Chemical substance in pale yellow (strawy) urine = ________________________", "answers": ["Urolutein", "Uroxanthin"], "explanation": "Ur/o (urine) + lute- (Latin luteus, 'yellow') + -in (chemical substance): the course text names the strawy or pale yellow urinary pigment urolutein. Uroxanthin (the plain yellow pigment, see the yellow-urine item) is kept as a previously accepted answer." },
+        { "number": 27, "prompt": "Chemical substance in red urine = ________________________", "answers": ["Uroerythrin"], "explanation": "Ur/o (urine) + erythr- (Greek 'red') + -in (chemical substance) names a red/pink urinary pigment." },
+        { "number": 28, "prompt": "Condition of blood in the urine = ________________________", "answers": ["Hematuria"], "explanation": "Hemat- refers to blood and -uria means 'condition of urine', giving the standard term for blood in the urine." },
+        { "number": 29, "prompt": "Chemical substance in yellow urine = ________________________", "answers": ["Uroxanthin", "Urochrome"], "explanation": "Ur/o (urine) + xanth- (Greek 'yellow') + -in (chemical substance): the course text lists uroxanthin as the yellow urinary pigment. Urochrome, the general pigment that gives urine its color, is kept as a previously accepted answer." }
+      ]
+    },
+    {
+      "id": "identification",
+      "title": "IDENTIFICATION",
+      "instructions": "Give the combining forms used for the following anatomical parts.",
+      "figure": {
+        "src": "/figures/ch14-identification.79ced8a38f16.webp",
+        "alt": "Diagram of the kidneys, ureters, bladder, and urethra with points A through E marked.",
+        "caption": "Urinary system, Final Review Ch. 14"
+      },
+      "questions": [
+        { "number": 1, "prompt": "A = _______________________", "answers": ["URETER/O"], "explanation": "Label A's leader line runs to the long tube carrying urine from the kidney down to the bladder, the ureter, whose combining form is ureter/o." },
+        { "number": 2, "prompt": "B = _______________________", "answers": ["VESIC/O"], "explanation": "Label B's leader line runs to the bladder itself (the structure containing the Ostium urethrae internum); vesic/o is the Latin-derived combining form for bladder (cyst/o is the Greek-derived equivalent)." },
+        { "number": 3, "prompt": "C = _______________________", "answers": ["URETHR/O"], "explanation": "Label C's leader line runs to the tube exiting the bladder, the urethra, whose combining form is urethr/o." },
+        { "number": 4, "prompt": "D = _______________________", "answers": ["REN/O"], "explanation": "Label D's leader line runs to the kidney itself, adjacent to the adrenal gland (Glandula suprarenalis); ren/o is the Latin-derived combining form for kidney used throughout this chapter (nephr/o is the Greek-derived equivalent)." },
+        { "number": 5, "prompt": "E = _______________________", "answers": ["HIL/O"], "explanation": "Label E's leader line runs to the indentation on the kidney's medial border where the renal artery and vein (A. renalis, V. renalis) enter/exit; this structure is the hilum, whose combining form is hil/o." }
+      ]
+    },
+    {
+      "id": "in-context-citations",
+      "title": "IN CONTEXT",
+      "questions": [
+        { "number": 1, "prompt": "The combining form PHYT/O in phytoplankton means ______________. The compound suffix -PLANKTON literally means these living organisms are _____________.", "answers": ["Plant (PHYT/O); Wandering/drifting (-PLANKTON)"], "explanation": "Phyt/o is Greek for 'plant', and -plankton derives from Greek planktos meaning 'wandering/drifting', describing organisms that drift with water currents." },
+        { "number": 2, "prompt": "Feline calicivirus is a cause of respiratory infections and oral diseases in cats. The virus gets its name from its ___________-shaped indentations.", "answers": ["Cup"], "explanation": "Calic/i comes from Latin calix ('cup'); the virus is named for the cup-shaped depressions visible on its capsid surface.", "choices": ["Cup", "Star", "Crown", "Rod"] },
+        { "number": 3, "prompt": "Symphodus caerulus\n\nBased on its species name, this wrasse has a _________ color to it.", "answers": ["Blue"], "explanation": "The species epithet caerulus derives from Latin caeruleus, meaning 'blue/azure'.", "choices": ["Blue", "Red", "Green", "Yellow", "Brown"] },
+        { "number": 4, "prompt": "Chloronychia is an infection of the __________ that makes it appear a ________ color.", "answers": ["Nail(s); Green"], "explanation": "Chlor/o is Greek for 'green' and -onychia refers to a condition of the nail (onych/o), so chloronychia is a nail infection (often Pseudomonas) that turns the nail green." },
+        { "number": 5, "prompt": "A digitigrade animal __________ on its _____________.", "answers": ["Walks; Toes (digits)"], "explanation": "Digit/i refers to a finger or toe and -grade means 'walking', so a digitigrade animal walks on its toes/digits rather than the flat of its foot." }
+      ]
+    },
+    {
+      "id": "in-context-case-study",
+      "title": "IN CONTEXT",
+      "instructions": "Read the following medical case, and answer the questions:\n\nA 32-year-old woman with a 7-year history of severe suprapubic pain\n\nThis patient has a 7-year history of severe suprapubic pain, with urethral burning, and polyuria. She describes her pain as \"achy, burning, and gripping.\" Her daytime frequency is 14–18, with nocturia averaging four voids. She says she has constant urgency, hesitancy, slow flow, and experiences significant dyspareunia. Cultures have always been negative.\n\nCystoscopy, which the patient has trouble tolerating due to pain, shows a small capacity (150 mL) and normal mucosa. Urodynamics show early sensation, maximum cystometric capacity of 90 ml, no detrusor overactivity, poor bladder contraction, slow flow, and complete emptying.\n\nProcedure taken and modified from Bailly G. Painful bladder: Case studies. Can Urol Assoc J. (2013)",
+      "questions": [
+        { "number": 1, "prompt": "T or F: Pt has pain above the pubic region.", "answers": ["True"], "explanation": "Suprapubic combines supra- ('above') with the adjective form of pubis ('pubic region'); the case explicitly describes 'severe suprapubic pain'.", "choices": ["True", "False"] },
+        { "number": 2, "prompt": "T or F: Pt has frequent/excessive micturition.", "answers": ["True"], "explanation": "Polyuria combines poly- ('many/excessive') with -uria ('condition of urination'); the case states the patient has polyuria and a daytime frequency of 14–18 voids.", "choices": ["True", "False"] },
+        { "number": 3, "prompt": "T or F: Pt frequently urinates at night.", "answers": ["True"], "explanation": "Noct- refers to 'night' and -uria means 'urination'; the case reports nocturia averaging four voids per night.", "choices": ["True", "False"] },
+        { "number": 4, "prompt": "T or F: The physician used a device to look into the patient's bladder.", "answers": ["True"], "explanation": "Cyst/o refers to the bladder and -scopy means 'visual examination with an instrument'; the case describes a cystoscopy showing bladder capacity and mucosa.", "choices": ["True", "False"] }
+      ]
+    }
+  ]
+}

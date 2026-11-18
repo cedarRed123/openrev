@@ -1,0 +1,32 @@
+/* Foundations labs: lesson text on the left, a deep practice slab on the right, reference table below. */
+
+.fd-tabs { position: sticky; top: calc(var(--top-h) + 6px); z-index: 5; padding: 8px; }
+.fd-tabs .seg { display: flex; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: thin; }
+.fd-tabs .seg > button { flex: none; white-space: nowrap; }
+.fd-tab-n { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 8px; background: var(--surface-3); font-size: 0.75rem; font-weight: 800; color: var(--text); }
+.fd-tabs [aria-pressed='true'] .fd-tab-n { background: var(--green); color: var(--green-ink); }
+
+.fd-bento { align-items: start; }
+.fd-lesson { display: flex; flex-direction: column; gap: 14px; }
+.fd-lesson h2 { font-size: 1.7rem; font-stretch: 112%; }
+.fd-lesson .prose { max-width: 66ch; }
+.fd-example { background: var(--green-soft); border: 1px solid var(--good); border-left: 6px solid var(--good); border-radius: var(--r); padding: 14px 18px; display: flex; flex-direction: column; gap: 6px; }
+.fd-example strong { font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--good); }
+.fd-example p { font: 400 1.08rem/1.6 var(--font-read); }
+
+.fd-practice { display: flex; flex-direction: column; gap: 16px; position: sticky; top: calc(var(--top-h) + 76px); }
+.fd-qn { font-weight: 700; font-size: 0.85rem; }
+.fd-prompt { font: 600 1.45rem/1.35 var(--font-read); letter-spacing: 0; }
+.fd-answer-row { display: flex; gap: 10px; flex-wrap: wrap; }
+.fd-answer-row .input { flex: 1 1 200px; width: auto; font-size: 1.1rem; }
+.fd-hint { background: var(--deep); }
+.fd-hint summary { cursor: pointer; font-weight: 700; color: var(--lime); min-height: 32px; display: flex; align-items: center; }
+.fd-hint p { margin-top: 8px; font-family: var(--font-read); line-height: 1.6; }
+.fd-result { color: var(--text); }
+.fd-result p { margin-top: 4px; font-family: var(--font-read); line-height: 1.55; }
+.fd-practice .btn:not(.btn--lime):not(.btn--primary) { --b: var(--surface); }
+
+.fd-reference summary { cursor: pointer; font-weight: 800; font-stretch: 108%; font-size: 1.1rem; min-height: 32px; display: flex; align-items: center; }
+.fd-reference[open] summary { margin-bottom: 14px; }
+
+@media (max-width: 1020px) { .fd-practice { position: static; } }

@@ -1,0 +1,813 @@
+{
+  "chapter": 12.75,
+  "sourceFile": "frev_Chapter_12.pdf",
+  "label": "Ch. 12 Coverage Extras",
+  "title": "CH. 12 COVERAGE EXTRAS: Endocrine System — Pineal History, Glands, Hormone Suffixes and Pathology Terms",
+  "sections": [
+    {
+      "id": "galen-kuhn-hormone-history",
+      "title": "Galen, Kuhn’s paradigms, and the discovery of hormones",
+      "instructions": "Lessons from History: Paradigm, Perception, and the Pineal Gland, and the discovery of hormones. Choose the best answer.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Galen rejected the view that the pineal gland regulates the flow of psychic pneuma between the ventricles the way the pylorus regulates food. Which pair of observations did he give?",
+          "answers": [
+            "Its body and apex lie outside the ventricles, and it cannot move on its own"
+          ],
+          "explanation": "In On the Usefulness of the Parts (book 8) Galen argued that the pineal’s body and apex lie outside the ventricles and that it cannot move by itself, so it cannot open or close a passage for pneuma. Source: 33.pdf, page 14.",
+          "choices": [
+            "Its body and apex lie outside the ventricles, and it cannot move on its own",
+            "It lies directly between the ventricles, and it is too large to be moved",
+            "It lacks blood vessels, and it is attached to the optic nerve",
+            "It secretes no fluid, and it is found only in humans"
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "According to the book, what did Galen point to as evidence that the pineal gland is an aden (gland)?",
+          "answers": [
+            "The blood vessels lying close to it"
+          ],
+          "explanation": "Galen noted the blood vessels near the pine-cone-shaped structure and concluded its function was that of an aden; this made him the first to call it a gland. Melatonin was not known until 1958. Source: 33.pdf, page 15.",
+          "choices": [
+            "The hormone it secretes into the blood",
+            "The blood vessels lying close to it",
+            "Its close connection to the eyes in animals",
+            "Its position in the center of the skull"
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "The Hippocratic treatise On Glands (4th century BC) described an aden as spongy, vessel-rich, and swelling in illness. The book suggests its author was describing a misunderstood version of which structure?",
+          "answers": [
+            "Lymph nodes"
+          ],
+          "explanation": "The spongy character, the many vessels, the locations (groin, armpit, neck) and the swelling with fever (a bubo) match lymph nodes and lymphatic vessels. Source: 33.pdf, page 15.",
+          "choices": [
+            "Salivary glands",
+            "Adrenal glands",
+            "Lymph nodes",
+            "Ventricles of the brain"
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "In the book’s account of Kuhn’s Structure of Scientific Revolutions (1962), what leads from “normal science” to a scientific revolution?",
+          "answers": [
+            "Anomalies the prevailing paradigm cannot explain build into a crisis"
+          ],
+          "explanation": "Normal science solves puzzles within a paradigm; anomalies that accumulate into a crisis force extraordinary research, and a new paradigm replaces the old. Source: 33.pdf, page 12. Source: 33.pdf, page 13.",
+          "choices": [
+            "A single experiment by one scientist is published",
+            "A new instrument is invented",
+            "Public opinion turns against the discipline",
+            "Anomalies the prevailing paradigm cannot explain build into a crisis"
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "Kuhn used the duck-rabbit image as a metaphor. What does it illustrate about a paradigm shift?",
+          "answers": [
+            "The stimuli stay the same, but the scientist’s perception of them changes"
+          ],
+          "explanation": "Kuhn: “what were ducks in the scientist’s world before the revolution are rabbits afterwards.” The lines do not change; the perception does, and the change is holistic, not partial. Source: 33.pdf, page 13.",
+          "choices": [
+            "The stimuli stay the same, but the scientist’s perception of them changes",
+            "The evidence itself changes while scientists’ perception stays the same",
+            "Two scientists can never view the same evidence",
+            "New theories are only partial changes to old ones"
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "Why does the book say Galen’s claim that the pineal gland is an aden was NOT a paradigm shift?",
+          "answers": [
+            "It relied on humoral theory and dissection assumptions typical of his own scientific community"
+          ],
+          "explanation": "Galen still saw a “duck” (a slightly different kind), trained by his community’s humoral paradigm; his view did not push the boundaries of normal science and did not change later approaches. Source: 33.pdf, page 16.",
+          "choices": [
+            "It was rejected during his lifetime",
+            "It relied on humoral theory and dissection assumptions typical of his own scientific community",
+            "It was identical to Descartes’ theory",
+            "It was based on the later discovery of hormones"
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "In the book’s account, Lerner’s 1958 discovery that the pineal secretes melatonin was also not itself revolutionary because it…",
+          "answers": [
+            "was consistent with the normal science of his time, which already knew glands secrete hormones"
+          ],
+          "explanation": "The real paradigm shift was the earlier discovery of hormones and the endocrine system; Lerner was trained by that community to see a “rabbit” rather than Galen’s “duck.” Source: 34.pdf, page 1.",
+          "choices": [
+            "contradicted all earlier research on the pineal gland",
+            "came before the concept of the endocrine system existed",
+            "was consistent with the normal science of his time, which already knew glands secrete hormones",
+            "was dismissed by other scientists"
+          ]
+        },
+        {
+          "number": 8,
+          "prompt": "Before Bayliss and Starling, Pavlov thought the pancreas was stimulated by food in the intestine through what mechanism?",
+          "answers": [
+            "A neural reflex"
+          ],
+          "explanation": "Bayliss and Starling removed the nerves from the small intestine and still produced pancreatic secretion, which led them to isolate the chemical substance secretin. Source: 34.pdf, page 1.",
+          "choices": [
+            "A chemical in the blood",
+            "A bacterial signal",
+            "The pressure of the stomach",
+            "A neural reflex"
+          ]
+        },
+        {
+          "number": 9,
+          "prompt": "The Greek word hormon (“that which sets in motion or impels”) was used by Starling for chemical regulators. How did the Hippocratic author of On Epidemics use it in the 5th century BC?",
+          "answers": [
+            "For a faculty or vital principle rather than a chemical"
+          ],
+          "explanation": "The participle hormon comes from the verb horman, “to impel, urge on”; in the Hippocratic Corpus it denoted a faculty or vital principle, not a chemical reflex. Source: 34.pdf, page 1.",
+          "choices": [
+            "For a faculty or vital principle rather than a chemical",
+            "For a gland that secretes fluid",
+            "For the flow of blood to the brain",
+            "For an illness caused by an imbalance of humors"
+          ]
+        },
+        {
+          "number": 10,
+          "prompt": "The book says the concept of hormones changed how society viewed conditions such as dwarfism, gigantism, goiters and hirsutism. How had these once been treated?",
+          "answers": [
+            "As biological anomalies, sometimes displayed in “freak shows”"
+          ],
+          "explanation": "The page states these conditions were once thought to be biological anomalies and “regrettably the subjects of ‘freak shows.’” Source: 34.pdf, page 1.",
+          "choices": [
+            "As curses punished by the gods",
+            "As biological anomalies, sometimes displayed in “freak shows”",
+            "As purely infectious diseases",
+            "As normal variation needing no explanation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gland-secretion-types",
+      "title": "Types of glands and secretions",
+      "instructions": "Gland terminology and modes of secretion.",
+      "questions": [
+        {
+          "number": 11,
+          "prompt": "In Classical Latin, glans and glandula meant what before they took the sense “gland” via French glande?",
+          "answers": [
+            "Acorn and little acorn"
+          ],
+          "explanation": "Anatomists looked for a “nut” word for the size and shape of glands; Classical Latin glans and glandula meant “acorn” and “little acorn.” Source: 34.pdf, page 2. Source: 34.pdf, page 3.",
+          "choices": [
+            "Seed and little seed",
+            "Nut shell and husk",
+            "Acorn and little acorn",
+            "Pine cone and little cone"
+          ]
+        },
+        {
+          "number": 12,
+          "prompt": "The root CRIN and suffix -CRINE, meaning “to secrete,” come from a Greek verb meaning what?",
+          "answers": [
+            "To separate"
+          ],
+          "explanation": "Greek krinein, “to separate,” gives CRINE/CRIN for secretion. Source: 34.pdf, page 3.",
+          "choices": [
+            "To flow",
+            "To swell",
+            "To stand",
+            "To separate"
+          ]
+        },
+        {
+          "number": 13,
+          "prompt": "Which type of gland has altered (destroyed) cells that themselves make up its secretion, as in the sebaceous gland?",
+          "answers": [
+            "Holocrine"
+          ],
+          "explanation": "Holocrine = “whole” secretion (HOL, whole/complete); the altered cells become the product. Source: 34.pdf, page 5.",
+          "choices": [
+            "Holocrine",
+            "Merocrine",
+            "Apocrine",
+            "Endocrine"
+          ]
+        },
+        {
+          "number": 14,
+          "prompt": "Salivary glands release their secretory products without damage to the cell. What is this mode of secretion called?",
+          "answers": [
+            "Merocrine"
+          ],
+          "explanation": "Merocrine glands release products without cell damage; MER means “part” or “partial.” Source: 34.pdf, page 5.",
+          "choices": [
+            "Holocrine",
+            "Merocrine",
+            "Apocrine",
+            "Crinogenic"
+          ]
+        },
+        {
+          "number": 15,
+          "prompt": "In which mode of secretion, exemplified by mammary glands, does the apical portion of the cell become part of the secretion?",
+          "answers": [
+            "Apocrine"
+          ],
+          "explanation": "Apocrine glands lose the cell’s apical portion into the secretion; the combining form APIC means “tip, summit, end.” Source: 34.pdf, page 5.",
+          "choices": [
+            "Holocrine",
+            "Merocrine",
+            "Apocrine",
+            "Endocrine"
+          ]
+        },
+        {
+          "number": 16,
+          "prompt": "How does the book distinguish exocrine from endocrine glands?",
+          "answers": [
+            "Exocrine glands release products outside via a duct; endocrine glands release into blood vessels"
+          ],
+          "explanation": "Exocrine (e.g., sweat and sebaceous glands) secrete through a duct; endocrine glands secrete into the blood and are associated with hormones. An endocrinologist specializes in hormones and their glands. Source: 34.pdf, page 5.",
+          "choices": [
+            "Exocrine glands release hormones; endocrine glands release sweat",
+            "Exocrine glands have no ducts; endocrine glands always do",
+            "Exocrine glands are merocrine only; endocrine glands are holocrine only",
+            "Exocrine glands release products outside via a duct; endocrine glands release into blood vessels"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "endocrine-gland-etymology",
+      "title": "Endocrine glands: names and functions",
+      "instructions": "The names, origins and hormones of the individual endocrine glands.",
+      "questions": [
+        {
+          "number": 17,
+          "prompt": "Why does the Latin adjective pituitarius (“phlegm producing”) name the pituitary gland?",
+          "answers": [
+            "Ancient Greek medicine thought it drained phlegm from the brain to the nose"
+          ],
+          "explanation": "Galen described the pituitary as the draining route and receptacle for phlegm passing from the brain to the nose. Source: 34.pdf, page 7.",
+          "choices": [
+            "Ancient Greek medicine thought it drained phlegm from the brain to the nose",
+            "It was thought to produce bile for digestion",
+            "It resembles a drop of phlegm under the microscope",
+            "It regulates the nasal cavity’s blood vessels"
+          ]
+        },
+        {
+          "number": 18,
+          "prompt": "Which anatomist used the Greek word hypophysis for the pituitary because of its appendage-like appearance?",
+          "answers": [
+            "Samuel Sömmerring"
+          ],
+          "explanation": "Sömmerring (1755–1830) used hypophysis, “outgrowth,” for the pituitary’s appendage-like look. Source: 34.pdf, page 7.",
+          "choices": [
+            "Thomas Willis",
+            "Samuel Sömmerring",
+            "Aaron Lerner",
+            "Ernest Starling"
+          ]
+        },
+        {
+          "number": 19,
+          "prompt": "Which hormone from the anterior pituitary (adenohypophysis) stimulates the adrenal cortex?",
+          "answers": [
+            "ACTH (adrenocorticotropic hormone)"
+          ],
+          "explanation": "TSH stimulates the thyroid, ACTH the adrenal cortex, FSH and LH the gonads; the pituitary is the “master gland.” ADH belongs to the posterior pituitary. Source: 34.pdf, page 7.",
+          "choices": [
+            "TSH (thyroid stimulating hormone)",
+            "ADH (antidiuretic hormone)",
+            "ACTH (adrenocorticotropic hormone)",
+            "MSH (melanocyte stimulating hormone)"
+          ]
+        },
+        {
+          "number": 20,
+          "prompt": "Which part of the pituitary gland releases antidiuretic hormone (ADH) and oxytocin?",
+          "answers": [
+            "Posterior pituitary (neurohypophysis)"
+          ],
+          "explanation": "ADH affects water absorption by the kidney; oxytocin influences uterine contractions. Source: 34.pdf, page 7.",
+          "choices": [
+            "Anterior pituitary (adenohypophysis)",
+            "Adrenal medulla",
+            "Parathyroid gland",
+            "Posterior pituitary (neurohypophysis)"
+          ]
+        },
+        {
+          "number": 21,
+          "prompt": "The thyroid gland’s name comes from thureos. What was a thureos?",
+          "answers": [
+            "An oval shield carried by Hellenistic soldiers"
+          ],
+          "explanation": "Thyroid derives from the oval shield (thureos) of Hellenistic soldiers such as the Macedonian armies. Source: 34.pdf, page 7. Source: 34.pdf, page 9.",
+          "choices": [
+            "An oval shield carried by Hellenistic soldiers",
+            "A type of ancient breastplate worn by Roman legionaries",
+            "A ceremonial staff of a priest of Apollo",
+            "A round vessel for holding oil"
+          ]
+        },
+        {
+          "number": 22,
+          "prompt": "Which hormones from the thyroid and parathyroid glands regulate blood calcium?",
+          "answers": [
+            "Calcitonin (thyroid) and parathyroid hormone"
+          ],
+          "explanation": "The thyroid, via calcitonin, regulates blood calcium; the parathyroids maintain calcium balance via PTH. Thyroxine and triiodothyronine regulate metabolism. Source: 34.pdf, page 7.",
+          "choices": [
+            "Thyroxine (thyroid) and insulin",
+            "Calcitonin (thyroid) and parathyroid hormone",
+            "Glucagon (thyroid) and calcitonin",
+            "Oxytocin (thyroid) and aldosterone"
+          ]
+        },
+        {
+          "number": 23,
+          "prompt": "The root THYM names the thymus gland but is called a homomorph. What does that mean here?",
+          "answers": [
+            "It comes from two Greek words that differ only in which vowel is stressed"
+          ],
+          "explanation": "Greek thymos (“warty excrescence,” the thymus gland) versus thymos (“soul, seat of emotion”); THYM can mean thymus gland, emotion, or state of mind. Source: 34.pdf, page 9.",
+          "choices": [
+            "It names both a gland and an herb derived from the same word",
+            "It appears in both Greek and Latin with identical spelling",
+            "It comes from two Greek words that differ only in which vowel is stressed",
+            "It is used both as a prefix and as a suffix"
+          ]
+        },
+        {
+          "number": 24,
+          "prompt": "According to Rufus of Ephesus and Galen, the thymus gland was named because its appearance resembled what?",
+          "answers": [
+            "Warty excrescences"
+          ],
+          "explanation": "The writers associated the gland with warty growths; the book warns that a link to the herb thyme is not found in Rufus or Galen. Source: 34.pdf, page 9.",
+          "choices": [
+            "The herb thyme",
+            "A small shield",
+            "A pine cone",
+            "Warty excrescences"
+          ]
+        },
+        {
+          "number": 25,
+          "prompt": "Which adrenal hormones affect the sympathetic nervous system in response to stress?",
+          "answers": [
+            "Epinephrine and norepinephrine from the medulla"
+          ],
+          "explanation": "The adrenal medulla secretes epinephrine (adrenaline) and norepinephrine (noradrenaline). Glucocorticoids regulate carbohydrate metabolism and modulate immunity; mineralocorticoids regulate mineral and water balance. Source: 34.pdf, page 9.",
+          "choices": [
+            "Epinephrine and norepinephrine from the medulla",
+            "Glucocorticoids from the cortex",
+            "Mineralocorticoids from the cortex",
+            "Thymosins from the medulla"
+          ]
+        },
+        {
+          "number": 26,
+          "prompt": "The islets of Langerhans of the pancreas produce which pair of hormones?",
+          "answers": [
+            "Insulin and glucagon"
+          ],
+          "explanation": "Both are fundamental to carbohydrate (sugar) metabolism. Source: 34.pdf, page 9.",
+          "choices": [
+            "Thyroxine and calcitonin",
+            "Insulin and glucagon",
+            "Epinephrine and aldosterone",
+            "Oxytocin and prolactin"
+          ]
+        },
+        {
+          "number": 27,
+          "prompt": "The Greek word pankreas, the source of pancreas, literally means what?",
+          "answers": [
+            "All flesh"
+          ],
+          "explanation": "Gr. pan (all) + kreas (flesh); the book notes it is uncertain why the word was chosen for this organ. Source: 34.pdf, page 9.",
+          "choices": [
+            "Little island",
+            "Sweet gland",
+            "All flesh",
+            "Behind the stomach"
+          ]
+        },
+        {
+          "number": 28,
+          "prompt": "The term gonad derives from a Greek word meaning what?",
+          "answers": [
+            "Seed and offspring"
+          ],
+          "explanation": "Gr. gone meant “seed” and “offspring.” GONAD covers both ovaries and testes. Source: 34.pdf, page 10.",
+          "choices": [
+            "Egg carrier",
+            "Witness",
+            "Kidney",
+            "Seed and offspring"
+          ]
+        },
+        {
+          "number": 29,
+          "prompt": "Latin testis, the source of TEST for the testicle, originally meant what?",
+          "answers": [
+            "Witness"
+          ],
+          "explanation": "The Latin entry reads testis, is, m., “witness.” Ovarium means “egg holder.” Source: 34.pdf, page 12.",
+          "choices": [
+            "Witness",
+            "Seed",
+            "Egg holder",
+            "Little acorn"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hormone-suffix-distinctions",
+      "title": "Hormone suffixes and their origins",
+      "instructions": "Rules and etymologies for the hormone suffixes.",
+      "questions": [
+        {
+          "number": 30,
+          "prompt": "What does the book call hormones that stimulate another endocrine gland, in contrast to “nontropic” hormones?",
+          "answers": [
+            "Tropic hormones"
+          ],
+          "explanation": "Nontropic hormones act on nonendocrine target tissues; tropic hormones stimulate another endocrine gland (e.g., adrenocorticotropin). TROP comes from Gr. trope, “a turn.” Source: 34.pdf, page 14.",
+          "choices": [
+            "Trophic hormones",
+            "Tropic hormones",
+            "Liberin hormones",
+            "Endocrine hormones"
+          ]
+        },
+        {
+          "number": 31,
+          "prompt": "Which root means “growth” in hormone names such as somatotrophin, although in other contexts it means “nourishment”?",
+          "answers": [
+            "TROPH"
+          ],
+          "explanation": "TROPH is from Gr. trophe, “nourishment”; TROP is “turning” or, with hormones, “stimulating.” Source: 34.pdf, page 15.",
+          "choices": [
+            "TROP",
+            "TON",
+            "TROPH",
+            "GEN"
+          ]
+        },
+        {
+          "number": 32,
+          "prompt": "A hormone or chemical whose name ends in -LIBERIN does what?",
+          "answers": [
+            "Releases something, such as another hormone"
+          ],
+          "explanation": "LIBERIN is from L. liberare, “to free.” Source: 34.pdf, page 15.",
+          "choices": [
+            "Inhibits something",
+            "Produces red blood cells",
+            "Stimulates muscle tone",
+            "Releases something, such as another hormone"
+          ]
+        },
+        {
+          "number": 33,
+          "prompt": "A folliculostatin inhibits the secretion of follicle stimulating hormone. Which Latin verb is the source of -STATIN?",
+          "answers": [
+            "Stare, “to stand”"
+          ],
+          "explanation": "STATIN marks a hormone or chemical that inhibits or stops something; it comes from Latin stare, statum. Source: 34.pdf, page 15.",
+          "choices": [
+            "Stare, “to stand”",
+            "Liberare, “to free”",
+            "Gerere, “to carry”",
+            "Krinein, “to separate”"
+          ]
+        },
+        {
+          "number": 34,
+          "prompt": "Cholecystokinin stimulates the gallbladder to contract and pancreatic secretion. The suffix -KININ comes from a Greek verb meaning what?",
+          "answers": [
+            "To move"
+          ],
+          "explanation": "KININ is from Gr. kineein, “to move,” marking hormones that stimulate activity or movement. Source: 34.pdf, page 15.",
+          "choices": [
+            "To make",
+            "To move",
+            "To stand",
+            "To lead forth"
+          ]
+        },
+        {
+          "number": 35,
+          "prompt": "Erythropoietin stimulates red blood cell production. What does the suffix -POIETIN indicate?",
+          "answers": [
+            "A hormone that stimulates the making or producing of something"
+          ],
+          "explanation": "POIETIN is from Gr. poieein, “to make, produce”; the related suffix POIESIS and root POIET carry the same meaning. Source: 34.pdf, page 15.",
+          "choices": [
+            "A hormone that inhibits something",
+            "A hormone that promotes labor",
+            "A hormone that stimulates the making or producing of something",
+            "A hormone that carries sugar"
+          ]
+        },
+        {
+          "number": 36,
+          "prompt": "Serotonin, melatonin and calcitonin share the ending -TONIN. What does the root TON mean?",
+          "answers": [
+            "Tension or tone"
+          ],
+          "explanation": "TONIN is tied to “tonic,” something restoring health. The book says melatonin comes from roots for “black” (MELA/MELAN), assumedly because daylight inhibits its production. Source: 34.pdf, page 15.",
+          "choices": [
+            "Sugar",
+            "Sleep",
+            "Black",
+            "Tension or tone"
+          ]
+        },
+        {
+          "number": 37,
+          "prompt": "Glucagon raises blood glucose by stimulating the liver to change stored glycogen into glucose. Which element in its name means “a leading forth”?",
+          "answers": [
+            "AG"
+          ],
+          "explanation": "AG is from Gr. agein, “to lead forth”; GLUC/GLYC is “sugar.” The related suffix -AGOGUE marks a hormone or substance that promotes something (e.g., lactagogue). Source: 34.pdf, page 16.",
+          "choices": [
+            "AG",
+            "GLUC",
+            "GON",
+            "STAT"
+          ]
+        },
+        {
+          "number": 38,
+          "prompt": "The root INSUL in insulin literally means what, and why is it used?",
+          "answers": [
+            "Island, because the hormone comes from the island-like islets of Langerhans"
+          ],
+          "explanation": "L. insula, “island”; the same Latin word gives peninsula (paene, “nearly, almost”). Source: 34.pdf, page 16.",
+          "choices": [
+            "Sugar, because the hormone lowers glucose",
+            "Island, because the hormone comes from the island-like islets of Langerhans",
+            "Liver, because it acts on the liver",
+            "Sweet, because it is found in honey"
+          ]
+        },
+        {
+          "number": 39,
+          "prompt": "What does the prefix PRO in progestin indicate?",
+          "answers": [
+            "That the hormone acts before gestation"
+          ],
+          "explanation": "GEST/GER mean “to carry, produce, or bear”; a progestin prepares the endometrium for implantation of the fertilized ovum. Source: 34.pdf, page 16.",
+          "choices": [
+            "That it prevents gestation",
+            "That it is produced by the pancreas",
+            "That the hormone acts before gestation",
+            "That it promotes growth"
+          ]
+        },
+        {
+          "number": 40,
+          "prompt": "The root TOC in oxytocin comes from a Greek word meaning what?",
+          "answers": [
+            "Childbirth"
+          ],
+          "explanation": "Gr. tokos, “childbirth”; TOC is used for labor or parturition, and oxytocin increases uterine contractions. Source: 34.pdf, page 16.",
+          "choices": [
+            "Sugar",
+            "Kidney",
+            "Thirst",
+            "Childbirth"
+          ]
+        },
+        {
+          "number": 41,
+          "prompt": "The root ESTR in estrogen comes from Greek oistros. What did it originally name?",
+          "answers": [
+            "A gadfly"
+          ],
+          "explanation": "The stinging fly that goads livestock; oistros was used for sexual impulses in animals, giving estrus. The book quotes Herodotus and Plato’s Apology (Socrates as “gadfly”). Source: 34.pdf, page 16. Source: 34.pdf, page 17.",
+          "choices": [
+            "A gadfly",
+            "A pine cone",
+            "A bile duct",
+            "A fertility goddess"
+          ]
+        },
+        {
+          "number": 42,
+          "prompt": "Testosterone appears to be formed from which elements?",
+          "answers": [
+            "TEST (testicle) + STER (sterol) + ONE"
+          ],
+          "explanation": "Sterol is first seen in cholesterol: CHOLE (bile) + STER (solid) + -OL. Source: 34.pdf, page 17.",
+          "choices": [
+            "TEST (testicle) + TON (tone) + OL",
+            "TEST (testicle) + STER (sterol) + ONE",
+            "TESTI (witness) + GEN (produce) + IN",
+            "TEST (testicle) + STAT (stand) + ONE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "endocrine-pathology-etymology",
+      "title": "Endocrine pathology: signs and term origins",
+      "instructions": "Clinical signs and the origins of disease terms.",
+      "questions": [
+        {
+          "number": 43,
+          "prompt": "Which pair of signs is characteristic of hyperthyroidism?",
+          "answers": [
+            "Rapid heart rate and protruding eyeballs"
+          ],
+          "explanation": "Hyperthyroidism: tachycardia and exophthalmos, plus hyperorexia. Hypothyroidism: bradycardia, lethargy, obesity, hyporexia. Source: 35.pdf, page 1.",
+          "choices": [
+            "Slow heart rate and lethargy",
+            "Excessive thirst and excessive urination",
+            "Rapid heart rate and protruding eyeballs",
+            "Hirsutism and deepening voice"
+          ]
+        },
+        {
+          "number": 44,
+          "prompt": "The medical term goiter comes through French goitre from a Latin word meaning what?",
+          "answers": [
+            "Throat"
+          ],
+          "explanation": "L. guttur, “throat”; GUTTUR is the root. A goiter is a thyroid enlargement that can occur with hyperthyroidism and hypothyroidism. Source: 35.pdf, page 1.",
+          "choices": [
+            "Swelling",
+            "Neck",
+            "Gland",
+            "Throat"
+          ]
+        },
+        {
+          "number": 45,
+          "prompt": "What is myxedema?",
+          "answers": [
+            "A manifestation of hypothyroidism in which skin and tissues swell from mucopolysaccharide infiltration"
+          ],
+          "explanation": "Myxedema swells the skin with a waxy consistency; Gr. myxa, “slime,” gives MYX for mucus. Source: 35.pdf, page 3.",
+          "choices": [
+            "A manifestation of hypothyroidism in which skin and tissues swell from mucopolysaccharide infiltration",
+            "A goiter caused by iodine deficiency",
+            "A manifestation of hyperthyroidism with protruding eyeballs",
+            "A skin rash from excess adrenal hormones"
+          ]
+        },
+        {
+          "number": 46,
+          "prompt": "Cretinism is a congenital form of which condition?",
+          "answers": [
+            "Hypothyroidism"
+          ],
+          "explanation": "It produces dwarfism and arrested mental development in children; the term appears to come from crestin, an Alpine French dialect word. Source: 35.pdf, page 3.",
+          "choices": [
+            "Hyperthyroidism",
+            "Hypothyroidism",
+            "Hypoparathyroidism",
+            "Adrenal virilism"
+          ]
+        },
+        {
+          "number": 47,
+          "prompt": "Excess parathyroid hormone can cause which electrolyte abnormality?",
+          "answers": [
+            "Hypercalcemia"
+          ],
+          "explanation": "CALC comes from L. calx, “limestone,” and means calcium. Source: 35.pdf, page 3.",
+          "choices": [
+            "Hypernatremia",
+            "Hyperkalemia",
+            "Hypercalcemia",
+            "Hypoglycemia"
+          ]
+        },
+        {
+          "number": 48,
+          "prompt": "In diabetes mellitus, what does “mellitus” refer to?",
+          "answers": [
+            "Honey-sweet urine, from glucose in the urine"
+          ],
+          "explanation": "MELIT/MEL is “sugar and honey.” Diabetes is from diabainein, “to pass through.” Glucosuria is the cardinal sign. Source: 35.pdf, page 3. Source: 35.pdf, page 4.",
+          "choices": [
+            "Increased thirst",
+            "Tasteless urine from ADH deficiency",
+            "A sugar-induced heart rate increase",
+            "Honey-sweet urine, from glucose in the urine"
+          ]
+        },
+        {
+          "number": 49,
+          "prompt": "Diabetes insipidus (“tasteless diabetes”) is caused by inadequate secretion of which hormone?",
+          "answers": [
+            "Antidiuretic hormone from the pituitary"
+          ],
+          "explanation": "Insipidus is a Late Latin adjective from sapere, “to taste”; Homo sapiens comes from the same verb. Source: 35.pdf, page 4.",
+          "choices": [
+            "Antidiuretic hormone from the pituitary",
+            "Insulin from the pancreas",
+            "Aldosterone from the adrenal cortex",
+            "Thyroxine from the thyroid"
+          ]
+        },
+        {
+          "number": 50,
+          "prompt": "Pituitary gigantism and pituitary dwarfism are caused by what, beginning in childhood?",
+          "answers": [
+            "Hypersecretion of growth hormone (gigantism) and hyposecretion of growth hormone (dwarfism)"
+          ],
+          "explanation": "GIGANT is “large”; nanism (NAN, “dwarf”) is the other term for dwarfism. Acromegaly is hand/foot enlargement from excess growth hormone in adulthood. Source: 35.pdf, page 4. Source: 35.pdf, page 5. Source: 35.pdf, page 8.",
+          "choices": [
+            "Hyposecretion of growth hormone (gigantism) and hypersecretion of growth hormone (dwarfism)",
+            "Hypersecretion of growth hormone (gigantism) and hyposecretion of growth hormone (dwarfism)",
+            "Hypersecretion of thyroid hormone (gigantism) and hyposecretion of insulin (dwarfism)",
+            "Hypersecretion of adrenal androgens (gigantism) and hypothyroidism (dwarfism)"
+          ]
+        },
+        {
+          "number": 51,
+          "prompt": "The prefix GIGA means a billion (10^9), while the prefix NANO means one billionth. Gigantes in Greek myth were the sons of which pair?",
+          "answers": [
+            "Gaia and Uranus"
+          ],
+          "explanation": "The Gigantes waged the gigantomachy against the Olympian gods; the Titanomachy was the earlier battle between the Olympians and the Titans. Source: 35.pdf, page 4.",
+          "choices": [
+            "Zeus and Hera",
+            "Cronus and Rhea",
+            "Gaia and Uranus",
+            "Prometheus and Pandora"
+          ]
+        },
+        {
+          "number": 52,
+          "prompt": "What is the most common cause of short-limbed dwarfism, for which the term nanomelic is used?",
+          "answers": [
+            "Achondroplasia, which inhibits growth plates in the long bones"
+          ],
+          "explanation": "MEL (Gr. melos) means “limb”; nano + mel + ic = “dwarf limb.” Source: 35.pdf, page 6.",
+          "choices": [
+            "Congenital hypothyroidism, which slows the growth of the whole skeleton",
+            "Adrenal virilism, which closes the growth plates of the long bones too early",
+            "Excess ADH secretion, which causes the body to retain water",
+            "Achondroplasia, which inhibits growth plates in the long bones"
+          ]
+        },
+        {
+          "number": 53,
+          "prompt": "Adrenal virilism in a female, caused by androgen hypersecretion, produces which signs?",
+          "answers": [
+            "Absence of menstruation, deepening voice, and hirsutism"
+          ],
+          "explanation": "L. virilis means “masculine”; HIRSUT, from hirsutus, means “hairy.” Source: 35.pdf, page 6.",
+          "choices": [
+            "Absence of menstruation, deepening voice, and hirsutism",
+            "Rapid heart rate, protruding eyes, and goiter",
+            "Excessive thirst, urination, and glucose in the urine",
+            "Dwarfism, waxy skin, and lethargy"
+          ]
+        },
+        {
+          "number": 54,
+          "prompt": "Hyperkalemia can be caused by a deficiency of which adrenal hormone?",
+          "answers": [
+            "Aldosterone"
+          ],
+          "explanation": "KAL comes from Latin for “potash” and means potassium; hypernatremia (NATR, from natrium, “salt”) can be caused by aldosterone and glucocorticoids. Source: 35.pdf, page 6.",
+          "choices": [
+            "Epinephrine",
+            "Aldosterone",
+            "Insulin",
+            "Oxytocin"
+          ]
+        },
+        {
+          "number": 55,
+          "prompt": "The root PRIV and suffix -PRIVIA come from a Latin verb meaning what?",
+          "answers": [
+            "To deprive of"
+          ],
+          "explanation": "Privare, “to strip, deprive of”; used for the effects of a gland’s dysfunction or removal (thymoprivic, calciprivia). Source: 35.pdf, page 1. Source: 35.pdf, page 7.",
+          "choices": [
+            "To produce",
+            "To secrete",
+            "To deprive of",
+            "To separate"
+          ]
+        }
+      ]
+    }
+  ]
+}

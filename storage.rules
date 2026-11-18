@@ -1,0 +1,16 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    // Textbook scans, the book index and course files. Only the verified owner may read,
+    // nobody may write from a client (uploads use scripts/upload-private.mjs with a service account).
+    match /private/{allPaths=**} {
+      allow read: if request.auth != null
+        && request.auth.token.email_verified == true
+        && request.auth.token.email.lower() == 'ntfishman@gmail.com';
+      allow write: if false;
+    }
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

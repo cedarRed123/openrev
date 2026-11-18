@@ -1,0 +1,4782 @@
+{
+  "chapter": 0,
+  "sourceFile": "book_Chapter_1.pdf",
+  "title": "History of medical language, people and discoveries",
+  "sections": [
+    {
+      "id": "origins",
+      "title": "Greek and Latin: origins and timeline",
+      "instructions": "Recall the language, person or period requested. Dates follow the textbook’s historical account; BC/BCE and AD/CE are equivalent.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Which language supplies over two thirds of medical/scientific terms, according to the book?",
+          "answers": [
+            "Greek",
+            "ancient Greek"
+          ],
+          "explanation": "Greek medical writing furnished much of the vocabulary subsequently transmitted through Latin. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Greek",
+            "Latin",
+            "Arabic",
+            "Hebrew"
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "Which two centuries BC mark the Greek medical-writing developments highlighted at the start of the book?",
+          "answers": [
+            "5th and 4th",
+            "fifth and fourth"
+          ],
+          "explanation": "The fifth and fourth centuries BC saw extensive Greek medical writing alongside other cultural changes. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "5th and 4th",
+            "7th and 6th",
+            "3rd and 2nd",
+            "1st and 2nd"
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "What collection of about sixty Greek medical works became associated with Hippocrates?",
+          "answers": [
+            "Hippocratic Corpus",
+            "the Hippocratic Corpus"
+          ],
+          "explanation": "This is a collection by multiple authors; attributing every work to Hippocrates is unwarranted. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Hippocratic Corpus",
+            "Iliad",
+            "De medicina",
+            "Canon of Medicine"
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "Is it certain which works in the Hippocratic Corpus Hippocrates personally wrote? Answer yes or no.",
+          "answers": [
+            "no"
+          ],
+          "explanation": "The book emphasizes uncertainty about his authorship. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "yes",
+            "no"
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "In which century BC did Rome’s conquest of Greek lands promote the migration of Greek physicians to the Roman world?",
+          "answers": [
+            "2",
+            "2nd",
+            "second",
+            "2nd century BC"
+          ],
+          "explanation": "The second century BC conquest helped bring Greek medical practitioners into the Roman world. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "1st century BC",
+            "2nd century BC",
+            "3rd century BC",
+            "4th century BC"
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "Which language did physicians in the Roman world continue using for medical writing?",
+          "answers": [
+            "Greek"
+          ],
+          "explanation": "Roman political control did not make Greek physicians abandon Greek. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Greek",
+            "Latin",
+            "Arabic",
+            "Syriac"
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "What language became a major medium of European scholarly exchange through the seventeenth century?",
+          "answers": [
+            "Latin"
+          ],
+          "explanation": "Latin translations helped transmit ancient medicine into European education. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Latin",
+            "Greek",
+            "Arabic",
+            "Hebrew"
+          ]
+        },
+        {
+          "number": 8,
+          "prompt": "What does Gr. mark in a medical etymology?",
+          "answers": [
+            "Greek",
+            "ancient Greek"
+          ],
+          "explanation": "Gr. identifies a Greek source. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Greek",
+            "Latin",
+            "English",
+            "Arabic"
+          ]
+        },
+        {
+          "number": 9,
+          "prompt": "What does L. mark in a medical etymology?",
+          "answers": [
+            "Latin",
+            "classical Latin"
+          ],
+          "explanation": "L. identifies a Latin source. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Latin",
+            "Greek",
+            "English",
+            "Arabic"
+          ]
+        },
+        {
+          "number": 10,
+          "prompt": "What does ML. stand for?",
+          "answers": [
+            "Medieval Latin"
+          ],
+          "explanation": "Medieval Latin includes vocabulary developed in translating Greco-Arabic sources. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Medieval Latin",
+            "New Latin",
+            "Classical Latin",
+            "Koine Greek"
+          ]
+        },
+        {
+          "number": 11,
+          "prompt": "What does NL. stand for?",
+          "answers": [
+            "New Latin"
+          ],
+          "explanation": "New Latin includes later scientific coinages and Latinized terminology. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "New Latin",
+            "Medieval Latin",
+            "Classical Latin",
+            "Ancient Greek"
+          ]
+        },
+        {
+          "number": 12,
+          "prompt": "What Greek-speaking empire preserved access to Greek texts when knowledge of Greek declined in the medieval West?",
+          "answers": [
+            "Byzantine Empire",
+            "the Byzantine Empire"
+          ],
+          "explanation": "The Greek-speaking East maintained a textual tradition that also fed Syriac and Arabic translation. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Byzantine Empire",
+            "Roman Empire",
+            "Persian Empire",
+            "Ottoman Empire"
+          ]
+        },
+        {
+          "number": 13,
+          "prompt": "Which two languages received translations of Greek medical texts in the East?",
+          "answers": [
+            "Syriac and Arabic",
+            "Arabic and Syriac"
+          ],
+          "explanation": "Those translations contributed to medieval Islamic medicine. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Syriac and Arabic",
+            "Greek and Latin",
+            "Arabic and Latin",
+            "Greek and Syriac"
+          ]
+        },
+        {
+          "number": 14,
+          "prompt": "What date range does the introductory chapter give for the medieval Islamic period?",
+          "answers": [
+            "900–1300 AD",
+            "900-1300 AD",
+            "900-1300 CE",
+            "900–1300 CE",
+            "900-1300"
+          ],
+          "explanation": "The introductory account identifies 900–1300 AD. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "900–1300 AD",
+            "400–800 AD",
+            "600–900 AD",
+            "1300–1600 AD"
+          ]
+        },
+        {
+          "number": 15,
+          "prompt": "Who began translating Greco-Arabic medical writings into Latin around the eleventh century?",
+          "answers": [
+            "Constantinus Africanus",
+            "Constantine the African"
+          ],
+          "explanation": "His translations expanded Western access to this medical tradition. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Constantinus Africanus",
+            "Gerard of Cremona",
+            "Avicenna",
+            "Rhazes"
+          ]
+        },
+        {
+          "number": 16,
+          "prompt": "By which century AD were many Greek and Arabic medical authors available in Latin?",
+          "answers": [
+            "12",
+            "12th",
+            "twelfth",
+            "12th century AD"
+          ],
+          "explanation": "The book identifies the twelfth century as a major stage of availability. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "10th century AD",
+            "11th century AD",
+            "12th century AD",
+            "13th century AD"
+          ]
+        },
+        {
+          "number": 17,
+          "prompt": "In which country did thirteenth-century medical schools provide a model for later European schools?",
+          "answers": [
+            "Italy"
+          ],
+          "explanation": "Italian curricula drew heavily on translated Greco-Arabic writings, especially Galen. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Italy",
+            "France",
+            "Spain",
+            "England"
+          ]
+        },
+        {
+          "number": 18,
+          "prompt": "What cultural period, approximately the fifteenth to seventeenth centuries, renewed classical learning?",
+          "answers": [
+            "Renaissance",
+            "the Renaissance"
+          ],
+          "explanation": "Humanists promoted renewed knowledge of Greek and Latin culture. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Renaissance",
+            "Reformation",
+            "Enlightenment",
+            "Middle Ages"
+          ]
+        },
+        {
+          "number": 19,
+          "prompt": "In which century did the growing use of national languages substantially reduce medical writing in Latin?",
+          "answers": [
+            "18",
+            "18th",
+            "eighteenth",
+            "18th century"
+          ],
+          "explanation": "The eighteenth-century rise of vernacular science reduced Latin’s role as a working prose language. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "15th century",
+            "16th century",
+            "17th century",
+            "18th century"
+          ]
+        },
+        {
+          "number": 20,
+          "prompt": "Who devised the genus-and-species naming scheme discussed in the book?",
+          "answers": [
+            "Carolus Linnaeus",
+            "Carl Linnaeus",
+            "Linnaeus"
+          ],
+          "explanation": "Linnaeus (1707–1778) is associated with binomial classification and New Latin. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Carolus Linnaeus",
+            "Andreas Vesalius",
+            "William Harvey",
+            "Aulus Cornelius Celsus"
+          ]
+        },
+        {
+          "number": 21,
+          "prompt": "Which explorer’s Latinized name underlies americana in the book’s cockroach example?",
+          "answers": [
+            "Amerigo Vespucci",
+            "Vespucci"
+          ],
+          "explanation": "Americana illustrates adaptation of a modern name to Latin grammatical form. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Amerigo Vespucci",
+            "Christopher Columbus",
+            "Ferdinand Magellan",
+            "Marco Polo"
+          ]
+        },
+        {
+          "number": 22,
+          "prompt": "Besides “slime,” which harmful-fluid sense of Latin vīrus does Lewis & Short record?",
+          "answers": [
+            "poison",
+            "venom",
+            "a poisonous liquid"
+          ],
+          "explanation": "Lewis & Short lists a slimy liquid or slime and, in a harmful sense, a poisonous liquid, poison, or venom; the book also glosses virus as the Latin word for “poison” (Source: 1.pdf, scan page 7). That ancient sense is distinct from the modern infectious-agent definition. Source: Lewis & Short, s.v. vīrus, https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.04.0059%3Aentry%3Dvirus.",
+          "choices": [
+            "poison",
+            "healing fluid",
+            "nutritive liquid",
+            "aromatic oil"
+          ]
+        },
+        {
+          "number": 23,
+          "prompt": "Does a term’s ancient literal meaning necessarily equal its modern clinical meaning? Answer yes or no.",
+          "answers": [
+            "no"
+          ],
+          "explanation": "Technical usage changes, so etymology supplies clues rather than a complete diagnosis. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "yes",
+            "no"
+          ]
+        },
+        {
+          "number": 24,
+          "prompt": "What does lingua franca mean in the book’s account of Latin?",
+          "answers": [
+            "universal language",
+            "common language",
+            "shared language"
+          ],
+          "explanation": "Latin served as a shared scholarly language across different vernacular communities. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "universal language",
+            "mother tongue",
+            "regional dialect",
+            "technical jargon"
+          ]
+        },
+        {
+          "number": 25,
+          "prompt": "Which Latin-derived abbreviation means “nothing by mouth”?",
+          "answers": [
+            "NPO",
+            "N.P.O.",
+            "npo"
+          ],
+          "explanation": "Nihil per os illustrates Latin surviving in medical shorthand. Source: 1.pdf, scan pages 1–8."
+        },
+        {
+          "number": 26,
+          "prompt": "Which Latin-derived abbreviation means “twice a day”?",
+          "answers": [
+            "BID",
+            "B.I.D.",
+            "bid"
+          ],
+          "explanation": "Bis in die illustrates the same survival of technical Latin. Source: 1.pdf, scan pages 1–8."
+        },
+        {
+          "number": 27,
+          "prompt": "What was the original everyday meaning of Greek staphyle?",
+          "answers": [
+            "cluster of grapes",
+            "a cluster of grapes",
+            "grapes"
+          ],
+          "explanation": "The image helps explain both the uvula term and the name of clustered staphylococci. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "cluster of grapes",
+            "branch",
+            "flower",
+            "root"
+          ]
+        },
+        {
+          "number": 28,
+          "prompt": "The ancient Greek amneios, used for the fetal membrane by Herophilus, evoked what material?",
+          "answers": [
+            "lambskin",
+            "lamb skin"
+          ],
+          "explanation": "The everyday image described appearance and protection; the medical form is amnion. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "lambskin",
+            "parchment",
+            "linen",
+            "cotton"
+          ]
+        },
+        {
+          "number": 29,
+          "prompt": "Which Latin word for crab did Celsus use to convey Greek karkinos?",
+          "answers": [
+            "cancer"
+          ],
+          "explanation": "The ancient metaphor concerned destructive lesions and should not be equated with modern cellular pathology. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "cancer",
+            "ulcer",
+            "polyp",
+            "inflammation"
+          ]
+        },
+        {
+          "number": 30,
+          "prompt": "Who wrote The Breviarie of Health (1547)?",
+          "answers": [
+            "Andrew Boorde",
+            "Boorde"
+          ],
+          "explanation": "His English medical writing exemplifies anglicized Latin and Greek vocabulary. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Andrew Boorde",
+            "Thomas Linacre",
+            "Andreas Vesalius",
+            "William Harvey"
+          ]
+        },
+        {
+          "number": 31,
+          "prompt": "Which medical writer is named first in the chapter’s list of four authors who expressed discoveries in Latin or Latinized Greek?",
+          "answers": [
+            "Andreas Vesalius",
+            "Vesalius"
+          ],
+          "explanation": "These authors expressed discoveries through Latin and Latinized Greek terms. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Andreas Vesalius",
+            "William Harvey",
+            "Giovanni Morgagni",
+            "Aloysius Galvani"
+          ]
+        },
+        {
+          "number": 32,
+          "prompt": "Which writer follows William Harvey in the chapter’s list?",
+          "answers": [
+            "Giovanni Morgagni",
+            "Morgagni"
+          ],
+          "explanation": "The book lists Morgagni alongside Vesalius, Harvey and Galvani. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Giovanni Morgagni",
+            "Carolus Linnaeus",
+            "Aloysius Galvani",
+            "Antoine Laurent Lavoisier"
+          ]
+        },
+        {
+          "number": 33,
+          "prompt": "Which writer follows Giovanni Morgagni in the chapter’s list?",
+          "answers": [
+            "Aloysius Galvani",
+            "Luigi Galvani",
+            "Galvani"
+          ],
+          "explanation": "The book uses the Latinized name Aloysius Galvani. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Aloysius Galvani",
+            "William Harvey",
+            "Andreas Vesalius",
+            "Giovanni Morgagni"
+          ]
+        },
+        {
+          "number": 34,
+          "prompt": "What name was Ibn Sina known by in Latin Europe?",
+          "answers": [
+            "Avicenna"
+          ],
+          "explanation": "The book gives Ibn Sina’s dates as 980–1037 AD. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Avicenna",
+            "Rhazes",
+            "Algizar",
+            "Isaac Judaeus"
+          ]
+        },
+        {
+          "number": 35,
+          "prompt": "What name was Al-Razi known by in Latin Europe?",
+          "answers": [
+            "Rhazes"
+          ],
+          "explanation": "The book gives Al-Razi’s dates as 865–925 AD. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Rhazes",
+            "Avicenna",
+            "Algizar",
+            "Isaac Judaeus"
+          ]
+        },
+        {
+          "number": 36,
+          "prompt": "What name was Israeli ben Solomon known by in Latin Europe?",
+          "answers": [
+            "Isaac Judaeus"
+          ],
+          "explanation": "The book gives approximate dates of 832–932 AD. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Isaac Judaeus",
+            "Avicenna",
+            "Rhazes",
+            "Algizar"
+          ]
+        },
+        {
+          "number": 37,
+          "prompt": "What name was Al-Jazzar known by in Latin Europe?",
+          "answers": [
+            "Algizar"
+          ],
+          "explanation": "The book gives dates of 895–979 AD. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Algizar",
+            "Avicenna",
+            "Rhazes",
+            "Isaac Judaeus"
+          ]
+        },
+        {
+          "number": 38,
+          "prompt": "Approximately when did Hippocrates live, according to Chapter 1?",
+          "answers": [
+            "460–375 BC",
+            "460-375 BC",
+            "460-375 BCE",
+            "c. 460-c. 375 BC"
+          ],
+          "explanation": "These are the approximate dates used in the book. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "460–375 BC",
+            "384–322 BC",
+            "129–216 AD",
+            "980–1037 AD"
+          ]
+        },
+        {
+          "number": 39,
+          "prompt": "Approximately when did Galen live, according to Chapter 1?",
+          "answers": [
+            "129–216 AD",
+            "129-216 AD",
+            "129-216 CE",
+            "c. 129-c. 216 AD"
+          ],
+          "explanation": "The book uses 129 to approximately 216 AD. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "129–216 AD",
+            "460–375 BC",
+            "384–322 BC",
+            "980–1037 AD"
+          ]
+        },
+        {
+          "number": 40,
+          "prompt": "During which century AD did Aulus Cornelius Celsus write?",
+          "answers": [
+            "1",
+            "1st",
+            "first",
+            "1st century AD"
+          ],
+          "explanation": "Celsus belongs to the first-century Roman world. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "1st century AD",
+            "2nd century AD",
+            "3rd century AD",
+            "4th century AD"
+          ]
+        },
+        {
+          "number": 41,
+          "prompt": "What is the process of representing a word in a different writing system called?",
+          "answers": [
+            "transliteration"
+          ],
+          "explanation": "This differs from replacing the word with a synonym in another language. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "transliteration",
+            "transcription",
+            "translation",
+            "transposition"
+          ]
+        },
+        {
+          "number": 42,
+          "prompt": "Latin labi- and Greek cheil- both denote what body part?",
+          "answers": [
+            "lip",
+            "the lip"
+          ],
+          "explanation": "Their shared referent explains labioplasty and cheiloplasty. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "lip",
+            "ear",
+            "nose",
+            "cheek"
+          ]
+        },
+        {
+          "number": 43,
+          "prompt": "The everyday Latin word tibia referred to what musical object?",
+          "answers": [
+            "flute",
+            "a flute",
+            "pipe"
+          ],
+          "explanation": "Medical terms often preserve names drawn from ordinary objects. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "flute",
+            "lyre",
+            "harp",
+            "drum"
+          ]
+        },
+        {
+          "number": 44,
+          "prompt": "The everyday Latin word fibula referred to what fastening object?",
+          "answers": [
+            "brooch",
+            "a brooch",
+            "pin"
+          ],
+          "explanation": "The object name was reused in anatomical vocabulary. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "brooch",
+            "belt",
+            "sandal",
+            "needle"
+          ]
+        },
+        {
+          "number": 45,
+          "prompt": "The everyday Latin word glans meant what?",
+          "answers": [
+            "acorn",
+            "an acorn"
+          ],
+          "explanation": "Its shape provides the metaphor behind the anatomical term. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "acorn",
+            "pinecone",
+            "olive",
+            "berry"
+          ]
+        },
+        {
+          "number": 46,
+          "prompt": "The everyday Latin word murmur referred to what sound?",
+          "answers": [
+            "humming",
+            "a humming"
+          ],
+          "explanation": "Everyday descriptive language became specialized medical vocabulary. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "humming",
+            "clapping",
+            "sneezing",
+            "crying"
+          ]
+        },
+        {
+          "number": 47,
+          "prompt": "Did Latin completely disappear when vernacular scientific writing grew? Answer yes or no.",
+          "answers": [
+            "no"
+          ],
+          "explanation": "Latin persisted in nomenclature and technical phrases. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "yes",
+            "no"
+          ]
+        },
+        {
+          "number": 48,
+          "prompt": "Which Latin period does the chapter assign to genus-and-species names?",
+          "answers": [
+            "New Latin"
+          ],
+          "explanation": "The book places scientific binomials in the New Latin tradition. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "New Latin",
+            "Medieval Latin",
+            "Classical Latin",
+            "Koine Greek"
+          ]
+        },
+        {
+          "number": 49,
+          "prompt": "Which group sought to recover classical Latin and Greek culture during the period of renewed classical learning?",
+          "answers": [
+            "Humanists",
+            "Renaissance Humanists"
+          ],
+          "explanation": "Humanist scholarship strengthened classical languages in education. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Humanists",
+            "Empiricists",
+            "Scholastics",
+            "Epicureans"
+          ]
+        },
+        {
+          "number": 50,
+          "prompt": "Greek medical texts were studied in early European universities primarily through translations into which language?",
+          "answers": [
+            "Latin"
+          ],
+          "explanation": "This is a major route by which Greek disease words entered modern medicine. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Latin",
+            "Greek",
+            "Arabic",
+            "Hebrew"
+          ]
+        },
+        {
+          "number": 51,
+          "prompt": "Does the textbook explain many medical terms as formed from Greek or Latin word elements with meanings? Answer yes or no.",
+          "answers": [
+            "yes"
+          ],
+          "explanation": "Many terms began as everyday Greek or Latin words with descriptive meanings. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "yes",
+            "no"
+          ]
+        },
+        {
+          "number": 52,
+          "prompt": "Which modern disease-word example comes from Greek chole, bile?",
+          "answers": [
+            "cholera"
+          ],
+          "explanation": "The etymology reflects humoral thinking, not the current clinical cause. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "cholera",
+            "rheumatism",
+            "epilepsy",
+            "arthritis"
+          ]
+        },
+        {
+          "number": 53,
+          "prompt": "What is the study of word origins and historical meanings called?",
+          "answers": [
+            "etymology"
+          ],
+          "explanation": "The textbook uses etymology as a strategy for learning terminology. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "etymology",
+            "semantics",
+            "phonology",
+            "morphology"
+          ]
+        },
+        {
+          "number": 54,
+          "prompt": "What is a name derived from a person or legendary figure called?",
+          "answers": [
+            "eponym"
+          ],
+          "explanation": "Eponyms preserve associations with people and mythological characters. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "eponym",
+            "neologism",
+            "loan word",
+            "derivative"
+          ]
+        },
+        {
+          "number": 55,
+          "prompt": "What is a newly coined word absent from its parent language called?",
+          "answers": [
+            "neologism"
+          ],
+          "explanation": "Many compound medical terms are neologisms. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "neologism",
+            "loan word",
+            "derivative",
+            "compound word"
+          ]
+        },
+        {
+          "number": 56,
+          "prompt": "Which German neurologist (1864–1915) does the textbook cite in its medical-eponym example?",
+          "answers": [
+            "Alois Alzheimer",
+            "Alzheimer"
+          ],
+          "explanation": "This is a medical eponym. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Alois Alzheimer",
+            "Giovanni Morgagni",
+            "Aloysius Galvani",
+            "Antoine Laurent Lavoisier"
+          ]
+        },
+        {
+          "number": 57,
+          "prompt": "Which Greek sea god known for changing shape supplied the name for a variable-form bacterial genus?",
+          "answers": [
+            "Proteus"
+          ],
+          "explanation": "The name evokes changeable form rather than a literal description of a deity. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Proteus",
+            "Hermes",
+            "Asclepius",
+            "Hippocrates"
+          ]
+        },
+        {
+          "number": 58,
+          "prompt": "The word “alphabet” is built from the names of which two Greek letters?",
+          "answers": [
+            "alpha and beta",
+            "alpha beta",
+            "alpha, beta",
+            "alpha + beta",
+            "alpha & beta",
+            "alpha-beta"
+          ],
+          "explanation": "The first two letter names form the word alphabet. Source: 1.pdf, scan pages 1–8."
+        },
+        {
+          "number": 59,
+          "prompt": "From which people did Greeks adapt their alphabet?",
+          "answers": [
+            "Phoenicians",
+            "the Phoenicians"
+          ],
+          "explanation": "The textbook distinguishes this historical origin from the mythic Cadmus narrative. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Phoenicians",
+            "Egyptians",
+            "Romans",
+            "Etruscans"
+          ]
+        },
+        {
+          "number": 60,
+          "prompt": "During which century BC did the Greeks adapt the Phoenician alphabet, according to the book?",
+          "answers": [
+            "8",
+            "8th",
+            "eighth",
+            "8th century BC"
+          ],
+          "explanation": "The textbook places this development in the eighth century BC. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "5th century BC",
+            "6th century BC",
+            "7th century BC",
+            "8th century BC"
+          ]
+        },
+        {
+          "number": 61,
+          "prompt": "Which historian recounted Cadmus bringing Phoenician letters to Greece?",
+          "answers": [
+            "Herodotus"
+          ],
+          "explanation": "His narrative mixes myth with an underlying historical transmission. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Herodotus",
+            "Hippocrates",
+            "Galen",
+            "Aristotle"
+          ]
+        },
+        {
+          "number": 62,
+          "prompt": "How many letters are in the classical Greek alphabet?",
+          "answers": [
+            "24",
+            "twenty-four",
+            "twenty four"
+          ],
+          "explanation": "The classical system has twenty-four letters. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "24",
+            "22",
+            "26",
+            "28"
+          ]
+        },
+        {
+          "number": 63,
+          "prompt": "In the myth reported by Herodotus, who brought Phoenician letters to Greece?",
+          "answers": [
+            "Cadmus"
+          ],
+          "explanation": "Cadmus is a mythological figure, not a securely documented alphabet inventor. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Cadmus",
+            "Herodotus",
+            "Orpheus",
+            "Homer"
+          ]
+        },
+        {
+          "number": 64,
+          "prompt": "An aphorism is best described as which kind of statement?",
+          "answers": [
+            "a short, pithy statement",
+            "short, pithy statement",
+            "maxim",
+            "short maxim",
+            "short pithy statement",
+            "pithy statement"
+          ],
+          "explanation": "An aphorism expresses an idea or ideal concisely. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "a short, pithy statement",
+            "a long narrative",
+            "a legal decree",
+            "a medical prescription"
+          ]
+        },
+        {
+          "number": 65,
+          "prompt": "In Hippocratic Aphorism 1.1, what does “the art” refer to?",
+          "answers": [
+            "medicine",
+            "the art of medicine"
+          ],
+          "explanation": "The statement frames medicine as a skill requiring prolonged learning. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "medicine",
+            "nature",
+            "philosophy",
+            "surgery"
+          ]
+        },
+        {
+          "number": 66,
+          "prompt": "Approximately how many sayings make up the Hippocratic Aphorisms, according to the book?",
+          "answers": [
+            "400",
+            "about 400"
+          ],
+          "explanation": "The collection draws upon multiple medical texts and authorities. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "400",
+            "100",
+            "300",
+            "500"
+          ]
+        },
+        {
+          "number": 67,
+          "prompt": "To which century BC does the book trace the Hippocratic Aphorisms?",
+          "answers": [
+            "4",
+            "4th",
+            "fourth",
+            "4th century BC"
+          ],
+          "explanation": "It traces the collection back to the fourth century BC. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "2nd century BC",
+            "3rd century BC",
+            "4th century BC",
+            "5th century BC"
+          ]
+        },
+        {
+          "number": 68,
+          "prompt": "Which French chemist coined oxygen in 1777 from elements meaning “acid” and “producer”?",
+          "answers": [
+            "Antoine Laurent Lavoisier",
+            "Antoine Lavoisier",
+            "Lavoisier"
+          ],
+          "explanation": "The coinage reflected a mistaken belief about oxygen’s universal role in acid formation. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Antoine Laurent Lavoisier",
+            "Jons Jacob Berzelius",
+            "Paracelsus",
+            "Ludwig Wilhelm Gilbert"
+          ]
+        },
+        {
+          "number": 69,
+          "prompt": "Who coined Natrium in 1814, according to the book?",
+          "answers": [
+            "Jons Jacob Berzelius",
+            "Jöns Jacob Berzelius",
+            "Berzelius"
+          ],
+          "explanation": "This is a New Latin chemical term with older linguistic ancestors. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Jons Jacob Berzelius",
+            "Antoine Laurent Lavoisier",
+            "Paracelsus",
+            "Ludwig Wilhelm Gilbert"
+          ]
+        },
+        {
+          "number": 70,
+          "prompt": "Which earlier name for sodium was used by Ludwig Wilhelm Gilbert in 1809?",
+          "answers": [
+            "Natronium"
+          ],
+          "explanation": "The book uses this history to show that an immediate Latin etymology is not the whole history. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Natronium",
+            "Anatron",
+            "Natrium",
+            "Sodium"
+          ]
+        },
+        {
+          "number": 71,
+          "prompt": "Which sixteenth-century alchemist and physician used the term Anatron?",
+          "answers": [
+            "Paracelsus"
+          ],
+          "explanation": "The word’s transmission passed through Arabic and older traditions. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Paracelsus",
+            "Antoine Laurent Lavoisier",
+            "Jons Jacob Berzelius",
+            "Ludwig Wilhelm Gilbert"
+          ]
+        },
+        {
+          "number": 72,
+          "prompt": "What term names the study of meaning, as distinct from word origin?",
+          "answers": [
+            "semantics"
+          ],
+          "explanation": "Meanings change across time and contexts. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "semantics",
+            "etymology",
+            "phonetics",
+            "syntax"
+          ]
+        },
+        {
+          "number": 73,
+          "prompt": "What is a term adopted with little or no spelling change called?",
+          "answers": [
+            "loan word",
+            "loanword"
+          ],
+          "explanation": "Apex and basis are examples discussed in the book. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "loan word",
+            "derivative",
+            "compound word",
+            "neologism"
+          ]
+        },
+        {
+          "number": 74,
+          "prompt": "What is a borrowed word with modified spelling called?",
+          "answers": [
+            "derivative"
+          ],
+          "explanation": "Ocular from ocularis illustrates this category. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "derivative",
+            "loan word",
+            "compound word",
+            "neologism"
+          ]
+        },
+        {
+          "number": 75,
+          "prompt": "What is a term built by joining several word elements called?",
+          "answers": [
+            "compound word",
+            "compound"
+          ],
+          "explanation": "Compounds can draw on Greek, Latin or both. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "compound word",
+            "loan word",
+            "derivative",
+            "neologism"
+          ]
+        },
+        {
+          "number": 76,
+          "prompt": "Can an etymology establish all the details of a modern technical definition? Answer yes or no.",
+          "answers": [
+            "no"
+          ],
+          "explanation": "A medical dictionary supplies usage that may not be recoverable from word elements alone. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "yes",
+            "no"
+          ]
+        },
+        {
+          "number": 77,
+          "prompt": "What does the Latin word cerebrum mean, as the book’s Greek/Latin comparison uses it?",
+          "answers": [
+            "brain",
+            "the brain"
+          ],
+          "explanation": "Cerebrum can substitute for a Greek term of equivalent meaning. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "brain",
+            "skull",
+            "spinal cord",
+            "mind"
+          ]
+        },
+        {
+          "number": 78,
+          "prompt": "Which Greek loan word originally meant judgment and became a term for a turning point in disease?",
+          "answers": [
+            "crisis"
+          ],
+          "explanation": "Its specialized medical meaning developed from an everyday sense. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "crisis",
+            "diagnosis",
+            "prognosis",
+            "symptom"
+          ]
+        },
+        {
+          "number": 79,
+          "prompt": "In the transliterated Greek of Hippocratic Aphorism 1.1, which word is glossed “art, skill, craft”?",
+          "answers": [
+            "techne",
+            "technē"
+          ],
+          "explanation": "Medicine was understood as a techne alongside other skilled crafts. Source: 1.pdf, scan pages 1–8."
+        },
+        {
+          "number": 80,
+          "prompt": "In the transliterated Greek of Hippocratic Aphorism 1.1, which word is glossed “life”?",
+          "answers": [
+            "bios"
+          ],
+          "explanation": "The history lesson connects aphorism vocabulary with modern word elements. Source: 1.pdf, scan pages 1–8."
+        },
+        {
+          "number": 81,
+          "prompt": "In the transliterated Greek of Hippocratic Aphorism 1.1, which adjective is glossed “short”?",
+          "answers": [
+            "brachys",
+            "brachy"
+          ],
+          "explanation": "Brachy- appears in compound medical terms. Source: 1.pdf, scan pages 1–8."
+        },
+        {
+          "number": 82,
+          "prompt": "What term describes adapting a Greek word’s ending so that it follows Latin grammar?",
+          "answers": [
+            "Latinization",
+            "Latinisation"
+          ],
+          "explanation": "Brachion becoming brachium is an example. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Latinization",
+            "transliteration",
+            "translation",
+            "declension"
+          ]
+        },
+        {
+          "number": 83,
+          "prompt": "Are mythological stories about medical gods presented as documented clinical history? Answer yes or no.",
+          "answers": [
+            "no"
+          ],
+          "explanation": "They belong to myth and cultural history, which should be distinguished from evidence about practice. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "yes",
+            "no"
+          ]
+        },
+        {
+          "number": 84,
+          "prompt": "Which abbreviation is used as the equivalent of BC (Before Christ)?",
+          "answers": [
+            "BCE"
+          ],
+          "explanation": "Before Common Era and Before Christ refer to the same numbered years. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "BCE",
+            "CE",
+            "BP",
+            "AH"
+          ]
+        },
+        {
+          "number": 85,
+          "prompt": "Which abbreviation is used as the equivalent of AD (Anno Domini)?",
+          "answers": [
+            "CE"
+          ],
+          "explanation": "Common Era and Anno Domini refer to the same numbered years. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "CE",
+            "BCE",
+            "BP",
+            "AH"
+          ]
+        },
+        {
+          "number": 86,
+          "prompt": "Select the earliest date.",
+          "answers": [
+            "460 BC"
+          ],
+          "explanation": "BC years count downward toward the era boundary. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "460 BC",
+            "129 AD",
+            "1543 AD",
+            "1902 AD"
+          ]
+        },
+        {
+          "number": 87,
+          "prompt": "Which came earlier in the history the book describes?",
+          "answers": [
+            "Rome’s conquest of Greek lands",
+            "Roman conquest",
+            "the Roman conquest"
+          ],
+          "explanation": "The conquest belongs to antiquity; the Renaissance is many centuries later. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Rome’s conquest of Greek lands",
+            "The Renaissance"
+          ]
+        },
+        {
+          "number": 88,
+          "prompt": "Which came earlier in the history of medical writing?",
+          "answers": [
+            "Arabic-to-Latin translation",
+            "medieval translation",
+            "Arabic-to-Latin medieval translation"
+          ],
+          "explanation": "The medieval transmission precedes the eighteenth-century change in scientific writing. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Arabic-to-Latin translation",
+            "Eighteenth-century vernacular science"
+          ]
+        },
+        {
+          "number": 89,
+          "prompt": "Which physician’s works did Arab and Syrian scholars translate and interpret as a basis for Medieval Islamic medicine?",
+          "answers": [
+            "Galen"
+          ],
+          "explanation": "Galen’s writings and their translations crossed linguistic and religious boundaries. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Galen",
+            "Hippocrates",
+            "Aristotle",
+            "Celsus"
+          ]
+        },
+        {
+          "number": 90,
+          "prompt": "Which anatomical system of names was published in 1895?",
+          "answers": [
+            "Nomina anatomica"
+          ],
+          "explanation": "It established a coordinated Latin nomenclature. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Nomina anatomica",
+            "Terminologia anatomica",
+            "Nomina anatomica veterinaria",
+            "De humani corporis fabrica"
+          ]
+        },
+        {
+          "number": 91,
+          "prompt": "In which Swiss city did the anatomical naming committee described in the book meet?",
+          "answers": [
+            "Basle (Basel)",
+            "Basle",
+            "Basel"
+          ],
+          "explanation": "The resulting nomenclature is associated with Basle/Basel. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Basle (Basel)",
+            "Zurich",
+            "Geneva",
+            "Bern"
+          ]
+        },
+        {
+          "number": 92,
+          "prompt": "The 1895 Nomina anatomica reduced more than 50,000 anatomical names to how many terms? Use digits.",
+          "answers": [
+            "5528",
+            "5,528"
+          ],
+          "explanation": "The book gives 5,528 standardized terms. Source: 1.pdf, scan pages 1–8."
+        },
+        {
+          "number": 93,
+          "prompt": "Which language did the 1895 Nomina anatomica require for anatomical terms?",
+          "answers": [
+            "Latin"
+          ],
+          "explanation": "This reinforced the Latin tradition of anatomical naming. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Latin",
+            "Greek",
+            "Arabic",
+            "English"
+          ]
+        },
+        {
+          "number": 94,
+          "prompt": "Which human-anatomy terminology name does the book list after Nomina anatomica?",
+          "answers": [
+            "Terminologia anatomica"
+          ],
+          "explanation": "The book also names histological, embryological and veterinary nomenclatures. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Terminologia anatomica",
+            "Nomina anatomica",
+            "Nomina anatomica veterinaria",
+            "De humani corporis fabrica"
+          ]
+        },
+        {
+          "number": 95,
+          "prompt": "Which naming problem did the committee that created the Nomina anatomica try to correct?",
+          "answers": [
+            "redundancies and inconsistencies"
+          ],
+          "explanation": "Its goal was greater consistency, clarity and concision. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "redundancies and inconsistencies",
+            "lack of illustrations",
+            "lack of Greek terms",
+            "lack of regional names"
+          ]
+        },
+        {
+          "number": 96,
+          "prompt": "Which university city, alongside Bologna, held annual medieval anatomies?",
+          "answers": [
+            "Padua"
+          ],
+          "explanation": "These Italian medical schools incorporated dissection into teaching. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Padua",
+            "Salerno",
+            "Paris",
+            "Montpellier"
+          ]
+        },
+        {
+          "number": 97,
+          "prompt": "In which century AD did annual anatomies become part of the curricula at Padua and Bologna?",
+          "answers": [
+            "14",
+            "14th",
+            "fourteenth",
+            "14th century AD"
+          ],
+          "explanation": "The book identifies the fourteenth century. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "12th century AD",
+            "13th century AD",
+            "14th century AD",
+            "15th century AD"
+          ]
+        },
+        {
+          "number": 98,
+          "prompt": "Which historical period includes Vesalius’s 1543 publication of De humani corporis fabrica?",
+          "answers": [
+            "Renaissance",
+            "the Renaissance"
+          ],
+          "explanation": "His work helped challenge inherited Galenic anatomy. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Renaissance",
+            "Middle Ages",
+            "Classical antiquity",
+            "Enlightenment"
+          ]
+        },
+        {
+          "number": 99,
+          "prompt": "In which century did the U.S. Army Corps adopt the Caduceus of Hermes as a symbol (1902)?",
+          "answers": [
+            "20",
+            "20th",
+            "twentieth",
+            "20th century"
+          ],
+          "explanation": "1902 falls in the twentieth century, not the nineteenth. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "18th century",
+            "19th century",
+            "20th century",
+            "21th century"
+          ]
+        },
+        {
+          "number": 100,
+          "prompt": "In which century was the Nomina anatomica published (1895)?",
+          "answers": [
+            "19",
+            "19th",
+            "nineteenth",
+            "19th century"
+          ],
+          "explanation": "1895 falls in the nineteenth century. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "17th century",
+            "18th century",
+            "19th century",
+            "20th century"
+          ]
+        },
+        {
+          "number": 101,
+          "prompt": "In which century was De humani corporis fabrica published?",
+          "answers": [
+            "16th century"
+          ],
+          "choices": [
+            "15th century",
+            "16th century",
+            "17th century",
+            "18th century"
+          ],
+          "explanation": "The textbook dates the work’s publication to 1543. Source: book-index-full.json, chunk 18, page 14, paragraph 3."
+        },
+        {
+          "number": 102,
+          "prompt": "In which century did Galen travel to Rome?",
+          "answers": [
+            "2nd century"
+          ],
+          "choices": [
+            "1st century",
+            "2nd century",
+            "3rd century",
+            "4th century"
+          ],
+          "explanation": "The textbook dates Galen’s travel to Rome to 162 AD. Source: book-index-full.json, chunk 1, page 18, paragraph 2."
+        },
+        {
+          "number": 103,
+          "prompt": "In which century did Lavoisier coin oxygène?",
+          "answers": [
+            "18th century"
+          ],
+          "choices": [
+            "17th century",
+            "18th century",
+            "19th century",
+            "20th century"
+          ],
+          "explanation": "The textbook dates Lavoisier’s coinage of oxygène to 1777. Source: book-index-full.json, chunk 3, page 1, paragraph 11."
+        },
+        {
+          "number": 104,
+          "prompt": "In which century did Berzelius coin the term Natrium?",
+          "answers": [
+            "19th century"
+          ],
+          "choices": [
+            "18th century",
+            "19th century",
+            "20th century",
+            "21st century"
+          ],
+          "explanation": "The textbook dates Berzelius’s coinage of Natrium to 1814. Source: book-index-full.json, chunk 2, page 18, paragraph 13."
+        },
+        {
+          "number": 105,
+          "prompt": "Did Greek remain a source for new medical terminology as modern medicine advanced beyond ancient theories? Answer yes or no.",
+          "answers": [
+            "yes"
+          ],
+          "explanation": "The textbook states that Greek and Latin continue to supply vocabulary for new medical terms despite advances in modern medicine. Source: 1.pdf, chapter 1, page 1, paragraph 8.",
+          "choices": [
+            "yes",
+            "no"
+          ]
+        },
+        {
+          "number": 106,
+          "prompt": "Give one combining form meaning “lip.”",
+          "answers": [
+            "labi",
+            "labi-",
+            "labi/o",
+            "cheil",
+            "cheil-",
+            "cheil/o",
+            "chil",
+            "chil-",
+            "chil/o"
+          ],
+          "explanation": "The textbook lists LABI-, CHEIL-, and CHIL- for “lip.” Source: book-index-full.json, chunk 36, page 12, paragraphs 12–13."
+        },
+        {
+          "number": 107,
+          "prompt": "Which factor helps determine a word element’s meaning in a compound term?",
+          "answers": [
+            "context"
+          ],
+          "explanation": "Usage helps resolve which meaning fits a term. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "context",
+            "alphabetical order",
+            "word length",
+            "number of syllables"
+          ]
+        },
+        {
+          "number": 108,
+          "prompt": "Does a shared ancient word origin guarantee identical present-day technical meanings? Answer yes or no.",
+          "answers": [
+            "no"
+          ],
+          "explanation": "The book’s Natrium/Natron discussion illustrates divergence in technical reference. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "yes",
+            "no"
+          ]
+        },
+        {
+          "number": 109,
+          "prompt": "In a medical dictionary etymology, what language does the abbreviation Gr. identify?",
+          "answers": [
+            "Greek"
+          ],
+          "choices": [
+            "Greek",
+            "Latin",
+            "New Latin",
+            "Medieval Latin"
+          ],
+          "explanation": "Gr. identifies Greek. Source: 1.pdf, glossary abbreviation table."
+        },
+        {
+          "number": 110,
+          "prompt": "Which abbreviation do medical dictionaries use for New Latin?",
+          "answers": [
+            "NL.",
+            "NL"
+          ],
+          "explanation": "The textbook uses NL. for New Latin. Source: 1.pdf, scan pages 1–8."
+        },
+        {
+          "number": 111,
+          "prompt": "Which abbreviation do medical dictionaries use for Medieval Latin?",
+          "answers": [
+            "ML.",
+            "ML"
+          ],
+          "explanation": "The textbook uses ML. for Medieval Latin. Source: 1.pdf, scan pages 1–8."
+        },
+        {
+          "number": 112,
+          "prompt": "Which statement best describes humoral medicine in relation to current clinical practice?",
+          "answers": [
+            "A historical model, not a current evidence-based clinical framework"
+          ],
+          "choices": [
+            "A historical model, not a current evidence-based clinical framework",
+            "A current evidence-based model used for routine diagnosis",
+            "A validated treatment protocol",
+            "A modern category for infectious disease"
+          ],
+          "explanation": "Humoral medicine is presented in the course as ancient medical theory, not a current clinical framework. Source: 1.pdf, chapter 1, historical origins."
+        },
+        {
+          "number": 113,
+          "prompt": "Which term describes the everyday national languages that increasingly replaced Latin scientific prose?",
+          "answers": [
+            "vernacular",
+            "vernacular languages"
+          ],
+          "explanation": "The rise of vernacular writing changed the relationship between technical vocabulary and everyday speech. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "vernacular",
+            "classical language",
+            "technical terminology",
+            "medical Latin"
+          ]
+        },
+        {
+          "number": 114,
+          "prompt": "Which Greek island is traditionally associated with Hippocrates?",
+          "answers": [
+            "Cos (Kos)"
+          ],
+          "choices": [
+            "Cos (Kos)",
+            "Delos",
+            "Samos",
+            "Chios"
+          ],
+          "explanation": "The epithet “of Cos” identifies the island; Kos is an alternate spelling. Source: book-index-full.json, chunk 1, page 17, paragraph 3."
+        },
+        {
+          "number": 115,
+          "prompt": "In which ancient Greek city was Galen born?",
+          "answers": [
+            "Pergamum / Pergamon",
+            "Pergamum",
+            "Pergamon"
+          ],
+          "choices": [
+            "Pergamum / Pergamon",
+            "Smyrna",
+            "Corinth",
+            "Alexandria"
+          ],
+          "explanation": "The textbook names Pergamum; Pergamon is a common alternate spelling. Source: book-index-full.json, chunk 1, page 17, paragraph 8."
+        },
+        {
+          "number": 116,
+          "prompt": "Which classical philosopher, alongside Plato, praised Hippocrates in the book’s account?",
+          "answers": [
+            "Aristotle"
+          ],
+          "explanation": "Their references helped establish his reputation as an exemplar of medicine. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Aristotle",
+            "Epicurus",
+            "Zeno of Citium",
+            "Pythagoras"
+          ]
+        },
+        {
+          "number": 117,
+          "prompt": "Which philosopher, alongside Aristotle, is named as a contemporary admirer of Hippocrates?",
+          "answers": [
+            "Plato"
+          ],
+          "explanation": "The book contrasts his contemporary reputation with later fanciful legends. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Plato",
+            "Epicurus",
+            "Zeno of Citium",
+            "Pythagoras"
+          ]
+        },
+        {
+          "number": 118,
+          "prompt": "Which French scholar translated the Hippocratic Corpus for nineteenth-century doctors?",
+          "answers": [
+            "Émile Littré",
+            "Emile Littre",
+            "Littre",
+            "Littré"
+          ],
+          "explanation": "New disease theories overtook the intended clinical textbook project. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Émile Littré",
+            "Louis Pasteur",
+            "Claude Bernard",
+            "Paul Broca"
+          ]
+        },
+        {
+          "number": 119,
+          "prompt": "Which title is traditionally applied to Hippocrates?",
+          "answers": [
+            "Father of Medicine",
+            "the Father of Medicine"
+          ],
+          "explanation": "The title reflects later reputation rather than certainty about every attributed doctrine. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Father of Medicine",
+            "Father of Anatomy",
+            "Father of Surgery",
+            "Father of Botany"
+          ]
+        },
+        {
+          "number": 120,
+          "prompt": "What is the common name for the oath often taken at medical school graduation?",
+          "answers": [
+            "Hippocratic Oath"
+          ],
+          "choices": [
+            "Hippocratic Oath",
+            "Declaration of Geneva",
+            "Nightingale Pledge",
+            "Oath of Maimonides"
+          ],
+          "explanation": "The textbook notes that later medical graduation oaths are often called the Hippocratic Oath, while direct authorship by Hippocrates is uncertain. Source: chapter 1, historical origins, paragraph on the Hippocratic Oath."
+        },
+        {
+          "number": 121,
+          "prompt": "Which Roman emperor appointed Galen as court physician?",
+          "answers": [
+            "Marcus Aurelius"
+          ],
+          "explanation": "This position supported his extensive intellectual work. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "Marcus Aurelius",
+            "Augustus",
+            "Nero",
+            "Hadrian"
+          ]
+        },
+        {
+          "number": 122,
+          "prompt": "Before Rome, Galen served as physician to what group in Pergamum?",
+          "answers": [
+            "gladiators",
+            "a troupe of gladiators"
+          ],
+          "explanation": "This is one of the biographical stages described in the book. Source: 1.pdf, scan pages 1–8.",
+          "choices": [
+            "gladiators",
+            "city magistrates",
+            "temple priests",
+            "merchant sailors"
+          ]
+        },
+        {
+          "number": 123,
+          "prompt": "In what year did Galen travel to Rome?",
+          "answers": [
+            "162 AD"
+          ],
+          "choices": [
+            "161 AD",
+            "162 AD",
+            "163 AD",
+            "164 AD"
+          ],
+          "explanation": "Galen traveled to Rome in 162 AD. Source: book-index-full.json, chunk 1, page 18, paragraph 2."
+        },
+        {
+          "number": 124,
+          "prompt": "In On the Nature of Man, which humor is associated with winter?",
+          "answers": [
+            "phlegm"
+          ],
+          "choices": [
+            "phlegm",
+            "blood",
+            "yellow bile",
+            "black bile"
+          ],
+          "explanation": "The textbook’s seasonal chart links phlegm with winter. Source: book-index-full.json, chunk 11, page 11, paragraph 6."
+        },
+        {
+          "number": 125,
+          "prompt": "In On the Nature of Man, which humor is associated with spring?",
+          "answers": [
+            "blood"
+          ],
+          "choices": [
+            "blood",
+            "phlegm",
+            "yellow bile",
+            "black bile"
+          ],
+          "explanation": "The textbook’s seasonal chart links blood with spring. Source: book-index-full.json, chunk 11, page 11, paragraph 5."
+        },
+        {
+          "number": 126,
+          "prompt": "In On the Nature of Man, which humor is associated with summer?",
+          "answers": [
+            "yellow bile"
+          ],
+          "choices": [
+            "yellow bile",
+            "phlegm",
+            "blood",
+            "black bile"
+          ],
+          "explanation": "The textbook’s seasonal chart links yellow bile with summer. Source: book-index-full.json, chunk 11, page 11, paragraph 7."
+        },
+        {
+          "number": 127,
+          "prompt": "In On the Nature of Man, which humor is associated with autumn?",
+          "answers": [
+            "black bile"
+          ],
+          "choices": [
+            "black bile",
+            "phlegm",
+            "blood",
+            "yellow bile"
+          ],
+          "explanation": "The textbook’s seasonal chart links black bile with autumn. Source: book-index-full.json, chunk 11, page 11, paragraph 8."
+        },
+        {
+          "number": 128,
+          "prompt": "What name does the textbook give to the continuation of medieval Islamic medicine practiced in India?",
+          "answers": [
+            "Unani medicine"
+          ],
+          "choices": [
+            "Unani medicine",
+            "Ayurveda",
+            "Siddha medicine",
+            "Tibetan medicine"
+          ],
+          "explanation": "The textbook says medieval Islamic medicine continues in India in the form of Unani medicine. Source: book-index-full.json, chunk 1, page 18, paragraph 3."
+        },
+        {
+          "number": 129,
+          "prompt": "Which Renaissance anatomist’s 1543 publication revealed errors in Galenic anatomy based on animal dissection?",
+          "answers": [
+            "Andreas Vesalius",
+            "Vesalius"
+          ],
+          "explanation": "The textbook says Vesalius’s De humani corporis fabrica exposed errors in Galenic anatomy due to reliance on animal rather than human dissection. Source: book-index-full.json, chunk 1, page 18, paragraph 4.",
+          "choices": [
+            "Andreas Vesalius",
+            "William Harvey",
+            "Giovanni Morgagni",
+            "Thomas Linacre"
+          ]
+        },
+        {
+          "number": 130,
+          "prompt": "Which book did Vesalius publish in 1543?",
+          "answers": [
+            "De humani corporis fabrica"
+          ],
+          "choices": [
+            "De humani corporis fabrica",
+            "De methodo medendi",
+            "On the Nature of Man",
+            "De motu cordis"
+          ],
+          "explanation": "The textbook says Vesalius’s De humani corporis fabrica, published in 1543, revealed errors in Galenic anatomy. Source: book-index-full.json, chunk 1, page 18, paragraph 4."
+        },
+        {
+          "number": 131,
+          "prompt": "According to the textbook, whose 1628 work on circulation was pivotal in breaking Galen’s physiological model?",
+          "answers": [
+            "William Harvey",
+            "Harvey"
+          ],
+          "explanation": "The textbook describes William Harvey’s 1628 work on circulation as pivotal in breaking Galen’s physiological model. Source: book-index-full.json, chunk 20, page 12, paragraph 3.",
+          "choices": [
+            "William Harvey",
+            "Andreas Vesalius",
+            "Giovanni Morgagni",
+            "Carolus Linnaeus"
+          ]
+        },
+        {
+          "number": 132,
+          "prompt": "Which nerve did Galen sever in a pig to demonstrate its role in producing vocal sound?",
+          "answers": [
+            "recurrent laryngeal nerve"
+          ],
+          "choices": [
+            "recurrent laryngeal nerve",
+            "phrenic nerve",
+            "accessory nerve",
+            "hypoglossal nerve"
+          ],
+          "explanation": "The textbook describes Galen severing the recurrent laryngeal nerve in a pig, leaving it voiceless. Source: book-index-full.json, chunk 1, page 19, paragraph 2."
+        },
+        {
+          "number": 133,
+          "prompt": "Who made the Latin translation of Galen’s De methodo medendi published in Paris in 1530?",
+          "answers": [
+            "Thomas Linacre",
+            "Linacre"
+          ],
+          "explanation": "The textbook identifies Thomas Linacre as the translator of Galen’s De methodo medendi into Latin in Paris in 1530. Source: book-index-full.json, chunk 1, page 15, paragraph 5.",
+          "choices": [
+            "Thomas Linacre",
+            "Andrew Boorde",
+            "Johann Froben",
+            "Andreas Vesalius"
+          ]
+        },
+        {
+          "number": 134,
+          "prompt": "What does De methodo medendi mean in the textbook’s English title?",
+          "answers": [
+            "Therapeutic Method"
+          ],
+          "choices": [
+            "Therapeutic Method",
+            "Medical Practice",
+            "Art of Medicine",
+            "On the Use of the Parts"
+          ],
+          "explanation": "The textbook gives De methodo medendi as “Therapeutic Method.” Source: book-index-full.json, chunk 1, page 15, paragraph 5."
+        },
+        {
+          "number": 135,
+          "prompt": "Which ancient physician appears with the epithet “of Aegina” among the authorities in the Renaissance frontispiece?",
+          "answers": [
+            "Paul"
+          ],
+          "choices": [
+            "Paul",
+            "Oribasius",
+            "Asclepiades",
+            "Dioscorides"
+          ],
+          "explanation": "The textbook lists Paul of Aegina among the frontispiece’s authorities. Source: book-index-full.json, chunk 1, page 15, paragraph 5."
+        },
+        {
+          "number": 136,
+          "prompt": "Which physician from Pergamum, other than Galen, appears among the authorities in the Renaissance frontispiece?",
+          "answers": [
+            "Oribasius"
+          ],
+          "choices": [
+            "Oribasius",
+            "Paul",
+            "Asclepiades",
+            "Dioscorides"
+          ],
+          "explanation": "The textbook lists Oribasius of Pergamum apart from Galen. Source: book-index-full.json, chunk 1, page 15, paragraph 5."
+        },
+        {
+          "number": 137,
+          "prompt": "Which physician appears with the epithet “of Bithynia” among the authorities in the Renaissance frontispiece?",
+          "answers": [
+            "Asclepiades"
+          ],
+          "choices": [
+            "Asclepiades",
+            "Paul",
+            "Oribasius",
+            "Dioscorides"
+          ],
+          "explanation": "The textbook lists Asclepiades of Bithynia among the frontispiece’s authorities. Source: book-index-full.json, chunk 1, page 15, paragraph 5."
+        },
+        {
+          "number": 138,
+          "prompt": "Which physician appears with the epithet “of Anazarbus” among the authorities in the Renaissance frontispiece?",
+          "answers": [
+            "Dioscorides"
+          ],
+          "choices": [
+            "Dioscorides",
+            "Paul",
+            "Oribasius",
+            "Asclepiades"
+          ],
+          "explanation": "The textbook lists Dioscorides of Anazarbus among the frontispiece’s authorities. Source: book-index-full.json, chunk 1, page 15, paragraph 5."
+        },
+        {
+          "number": 139,
+          "prompt": "According to the textbook’s description of Thomas Linacre’s 1530 frontispiece, which figure is shown healing a leper?",
+          "answers": [
+            "Jesus Christ"
+          ],
+          "choices": [
+            "Jesus Christ",
+            "Asclepius",
+            "Galen",
+            "Hippocrates"
+          ],
+          "explanation": "The frontispiece shows Jesus Christ healing a leper. Source: book-index-full.json, chunk 1, page 15, paragraph 5."
+        },
+        {
+          "number": 140,
+          "prompt": "What kind of explanation sees nature’s structures as serving purposes?",
+          "answers": [
+            "teleological",
+            "teleology",
+            "teleological explanation"
+          ],
+          "explanation": "The textbook describes Greek medicine’s teleological understanding of nature as part of why medieval Islamic and Christian physicians embraced it. Source: book-index-full.json, chunk 1, page 15, paragraph 4.",
+          "choices": [
+            "teleological",
+            "mechanistic",
+            "empirical",
+            "etymological"
+          ]
+        },
+        {
+          "number": 141,
+          "prompt": "Who articulated Omnis cellula e cellula and the cellular pathology described in the textbook?",
+          "answers": [
+            "Rudolph Virchow"
+          ],
+          "choices": [
+            "Rudolph Virchow",
+            "Galen",
+            "William Harvey",
+            "Andreas Vesalius"
+          ],
+          "explanation": "The textbook attributes Omnis cellula e cellula and Cellular Pathologies (1858) to Rudolph Virchow. Source: book-index-full.json, chunk 22, page 23, paragraph 4."
+        },
+        {
+          "number": 142,
+          "prompt": "Which source language do the disease names cholera, eczema, and gonorrhea share?",
+          "answers": [
+            "Greek"
+          ],
+          "choices": [
+            "Greek",
+            "Latin",
+            "Arabic",
+            "Sanskrit"
+          ],
+          "explanation": "The textbook identifies cholera, eczema, and gonorrhea as Greek disease terms. Source: book-index-full.json, chunk 1, page 2, paragraph 2."
+        },
+        {
+          "number": 143,
+          "prompt": "What language do international anatomical nomenclatures require for their terms?",
+          "answers": [
+            "Latin"
+          ],
+          "choices": [
+            "Latin",
+            "Greek",
+            "English",
+            "Arabic"
+          ],
+          "explanation": "The textbook says international anatomical nomenclatures require grammatically correct Latin. Source: book-index-full.json, chunk 4, page 18, paragraph 6."
+        },
+        {
+          "number": 144,
+          "prompt": "Which statement about modern anatomical terminology is accurate?",
+          "answers": [
+            "It includes Latinized Greek terms and terms coined in later scientific Latin"
+          ],
+          "choices": [
+            "It includes Latinized Greek terms and terms coined in later scientific Latin",
+            "It uses only words already present in classical Roman Latin",
+            "It prohibits Greek-derived roots",
+            "It translates modern English anatomical names into Latin"
+          ],
+          "explanation": "Greek-derived terms were Latinized, and later scholars coined Latin and Latinized Greek terms for new discoveries. Source: book-index-full.json, chunk 1, page 7, paragraph 7."
+        },
+        {
+          "number": 145,
+          "prompt": "What can word analysis offer when interpreting an unfamiliar medical term?",
+          "answers": [
+            "A clue to meaning, though the dictionary definition may differ"
+          ],
+          "choices": [
+            "A clue to meaning, though the dictionary definition may differ",
+            "A complete substitute for medical dictionaries",
+            "A definitive diagnosis",
+            "A guarantee that the ancient meaning remains current"
+          ],
+          "explanation": "The literal meaning inferred by word analysis is not always the dictionary definition. Source: book-index-full.json, chunk 3, page 3, paragraph 5."
+        },
+        {
+          "number": 146,
+          "prompt": "What name does the textbook use for the collection of ancient medical texts many once believed represented Hippocrates’ teachings?",
+          "answers": [
+            "Hippocratic Corpus"
+          ],
+          "choices": [
+            "Hippocratic Corpus",
+            "Nomina anatomica",
+            "De humani corporis fabrica",
+            "De motu cordis"
+          ],
+          "explanation": "The textbook says the collection came to be known as the Hippocratic Corpus, while noting uncertainty about which texts Hippocrates authored. Source: book-index-full.json, chunk 1, page 2, paragraph 1."
+        },
+        {
+          "number": 147,
+          "prompt": "Which title names the first international anatomical system published in 1895?",
+          "answers": [
+            "Nomina anatomica"
+          ],
+          "choices": [
+            "Nomina anatomica",
+            "Hippocratic Corpus",
+            "Terminologia anatomica",
+            "Nomina anatomica veterinaria"
+          ],
+          "explanation": "The textbook identifies Nomina anatomica, published in 1895, as the first international anatomical system. Source: book-index-full.json, chunk 4, page 18, paragraph 6."
+        },
+        {
+          "number": 148,
+          "prompt": "According to the textbook, whose writings formed the backbone of European medical education in the medieval and Renaissance periods?",
+          "answers": [
+            "Galen"
+          ],
+          "choices": [
+            "Galen",
+            "Hippocrates",
+            "Andreas Vesalius",
+            "William Harvey"
+          ],
+          "explanation": "The textbook says Galen’s writings formed the backbone of medical education in European universities up to the Renaissance. Source: book-index-full.json, chunk 1, page 18, paragraphs 3–4."
+        },
+        {
+          "number": 149,
+          "prompt": "Which statement best describes the original meanings of Greek disease terms such as cholera, eczema, and gonorrhea relative to their current clinical meanings?",
+          "answers": [
+            "Their original meanings do not correspond to current clinical usage"
+          ],
+          "choices": [
+            "Their original meanings do not correspond to current clinical usage",
+            "Their meanings have remained identical since antiquity",
+            "They were coined as modern English diagnoses",
+            "They were borrowed from Latin without semantic change"
+          ],
+          "explanation": "The textbook explicitly warns that these ancient Greek disease terms’ original meanings differ from current clinical usage. Source: book-index-full.json, chunk 1, page 2, paragraph 2."
+        },
+        {
+          "number": 150,
+          "prompt": "In the book, what does Greek bios mean?",
+          "answers": [
+            "life"
+          ],
+          "explanation": "The textbook defines bios as ‘life’ and notes that BIO is used as a medical word element for life or living organisms. Source: book-index-full.json, chunk 2, page 4, paragraph 5; chunk 25, page 12, paragraph 1.",
+          "choices": [
+            "life",
+            "death",
+            "disease",
+            "body"
+          ]
+        },
+        {
+          "number": 151,
+          "prompt": "Which sense of Greek oxys did Lavoisier intend when coining oxygène?",
+          "answers": [
+            "acid"
+          ],
+          "explanation": "Lavoisier coined oxygène from OXY (acid) + -GEN (that which creates), reflecting his mistaken belief that oxygen formed acids. Greek oxys also has other senses such as sharp, keen, quick, and pungent. Source: book-index-full.json, chunk 3, page 1, paragraph 11.",
+          "choices": [
+            "acid",
+            "salt",
+            "sweet",
+            "bitter"
+          ]
+        },
+        {
+          "number": 152,
+          "prompt": "What image does Greek staphyle, the source of STAPHYL, literally mean?",
+          "answers": [
+            "cluster of grapes",
+            "grapes",
+            "a cluster of grapes"
+          ],
+          "explanation": "The textbook says Greek staphyle means a cluster of grapes and gave rise to STAPHYL. Source: book-index-full.json, chunk 1, page 3, paragraph 2.",
+          "choices": [
+            "cluster of grapes",
+            "branch",
+            "leaf",
+            "berry"
+          ]
+        },
+        {
+          "number": 153,
+          "prompt": "In the textbook’s discussion of Greek staphyle, which anatomical structure did Galen describe as resembling a cluster of grapes?",
+          "answers": [
+            "uvula",
+            "the uvula"
+          ],
+          "explanation": "The textbook says Galen used staphyle for the uvula, which resembles a hanging cluster of grapes. Source: book-index-full.json, chunk 1, page 2, paragraph 3.",
+          "choices": [
+            "uvula",
+            "epiglottis",
+            "tonsil",
+            "tongue"
+          ]
+        },
+        {
+          "number": 154,
+          "prompt": "Which abbreviation marks a word with a classical Latin origin in a medical dictionary?",
+          "answers": [
+            "L.",
+            "L"
+          ],
+          "choices": [
+            "L.",
+            "Gr.",
+            "ML.",
+            "NL."
+          ],
+          "explanation": "Medical dictionaries mark classical Latin origin with L.; the textbook contrasts this with Gr. for Greek and NL. for New Latin. Source: book-index-full.json, chunk 1, page 6, paragraph 5."
+        },
+        {
+          "number": 155,
+          "prompt": "Which abbreviation denotes a Greek source in a medical etymology?",
+          "answers": [
+            "Gr.",
+            "Gr"
+          ],
+          "explanation": "The textbook says medical dictionaries mark classical Greek origin with Gr. Source: book-index-full.json, chunk 1, page 6, paragraph 5.",
+          "choices": [
+            "Gr.",
+            "L.",
+            "ML.",
+            "NL."
+          ]
+        },
+        {
+          "number": 156,
+          "prompt": "In which century AD did the textbook say Constantinus Africanus began translating Greco-Arabic medical works into Latin?",
+          "answers": [
+            "11th century AD"
+          ],
+          "choices": [
+            "10th century AD",
+            "11th century AD",
+            "12th century AD",
+            "13th century AD"
+          ],
+          "explanation": "The scanned textbook page says this began around the 11th century, when Constantinus Africanus began translating Greco-Arabic medicine into Latin. Source: book/1.pdf, PDF page 7; book-index-full.json, chunk 1, page 7, paragraph 3."
+        },
+        {
+          "number": 157,
+          "prompt": "Which of these two physicians lived later?",
+          "answers": [
+            "Galen"
+          ],
+          "explanation": "The textbook dates Hippocrates to c. 460–375 BC and Galen to the Roman imperial period. Source: book-index-full.json, chunk 1, page 2, paragraph 1; chunk 1, page 18, paragraph 2.",
+          "choices": [
+            "Galen",
+            "Hippocrates"
+          ]
+        },
+        {
+          "number": 158,
+          "prompt": "Which of these two physicians lived later?",
+          "answers": [
+            "Vesalius"
+          ],
+          "explanation": "Galen lived in the Roman imperial period; Vesalius published in 1543 during the Renaissance. Source: book-index-full.json, chunk 1, page 18, paragraphs 2 and 4.",
+          "choices": [
+            "Vesalius",
+            "Galen"
+          ]
+        },
+        {
+          "number": 159,
+          "prompt": "Which of these two works was published later?",
+          "answers": [
+            "Nomina anatomica"
+          ],
+          "choices": [
+            "Nomina anatomica",
+            "De humani corporis fabrica"
+          ],
+          "explanation": "Vesalius published De humani corporis fabrica in 1543; the first international anatomical system, Nomina anatomica, was published in 1895. Source: book-index-full.json, chunk 1, page 18, paragraph 4; chunk 4, page 18, paragraph 6."
+        },
+        {
+          "number": 160,
+          "prompt": "Which of these two came earlier?",
+          "answers": [
+            "Greek alphabet adaptation",
+            "the Greek alphabet adaptation",
+            "Greek alphabet"
+          ],
+          "explanation": "The scan states that Greeks adapted the Phoenician alphabet in the 8th century BC; Hippocrates lived around the 5th–4th centuries BC. Source: book/3.pdf, PDF page 3; book-index-full.json, chunk 3, page 3, paragraph 9; chunk 1, page 2, paragraph 1.",
+          "choices": [
+            "Greek alphabet adaptation",
+            "Hippocrates’s lifetime"
+          ]
+        },
+        {
+          "number": 161,
+          "prompt": "Which two historical languages remain a stock for new medical coinages?",
+          "answers": [
+            "Greek and Latin",
+            "Latin and Greek"
+          ],
+          "explanation": "The textbook says ancient Greek and Latin continue to function as the primary word stock for creating new terms for medicine. Source: book-index-full.json, chunk 1, page 1, paragraph 8.",
+          "choices": [
+            "Greek and Latin",
+            "Greek and Arabic",
+            "Latin and Arabic",
+            "Greek and Syriac"
+          ]
+        },
+        {
+          "number": 162,
+          "prompt": "Besides the genus, what does a Linnaean biological binomial name specify?",
+          "answers": [
+            "species"
+          ],
+          "explanation": "The textbook describes Linnaeus’s biological binomial as identifying genus and species. Source: book-index-full.json, chunk 1, page 7, paragraph 7.",
+          "choices": [
+            "species",
+            "family",
+            "order",
+            "class"
+          ]
+        },
+        {
+          "number": 163,
+          "prompt": "How many parts are in a binomial name?",
+          "answers": [
+            "2",
+            "two"
+          ],
+          "choices": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "explanation": "A biological binomial has two parts: genus and species. Source: book-index-full.json, chunk 1, page 7, paragraph 7."
+        },
+        {
+          "number": 164,
+          "prompt": "Does the use of Latin for international anatomical nomenclature mean that modern clinicians speak conversational Latin?",
+          "answers": [
+            "no"
+          ],
+          "explanation": "The textbook describes Latin as the written language required by international anatomical nomenclatures; that technical standard does not establish conversational fluency. Source: book-index-full.json, chunk 4, page 18, paragraph 6. The answer is an inference from the distinction in the prompt.",
+          "choices": [
+            "yes",
+            "no"
+          ]
+        },
+        {
+          "number": 165,
+          "prompt": "What language did Roman medical authors use when replacing Greek terms with equivalent words?",
+          "answers": [
+            "Latin"
+          ],
+          "explanation": "The textbook says Latin medical authors replaced Greek medical terms with Latin words of equivalent meaning. Source: book-index-full.json, chunk 1, page 6, paragraph 3.",
+          "choices": [
+            "Latin",
+            "Greek",
+            "Arabic",
+            "Etruscan"
+          ]
+        },
+        {
+          "number": 166,
+          "prompt": "In which language did most physicians practicing in the Roman Empire write?",
+          "answers": [
+            "Greek"
+          ],
+          "choices": [
+            "Greek",
+            "Latin",
+            "Aramaic",
+            "Coptic"
+          ],
+          "explanation": "The textbook says most physicians practicing in the Roman Empire were Greek and therefore wrote in Greek. Source: book-index-full.json, chunk 1, page 2, paragraph 2."
+        },
+        {
+          "number": 167,
+          "prompt": "Does removing a noun’s inflectional ending usually remove its core lexical meaning?",
+          "answers": [
+            "no"
+          ],
+          "explanation": "The textbook says inflectional endings change grammatical use, not the core meaning. Source: book-index-full.json, chunk 2, page 10, paragraph 7.",
+          "choices": [
+            "yes",
+            "no"
+          ]
+        },
+        {
+          "number": 168,
+          "prompt": "What grammatical form is usually the first noun form listed in a dictionary?",
+          "answers": [
+            "nominative singular"
+          ],
+          "choices": [
+            "nominative singular",
+            "genitive singular",
+            "accusative singular",
+            "vocative singular"
+          ],
+          "explanation": "The textbook states that medical dictionary etymology entries list the nominative singular. Source: book-index-full.json, chunk 5, page 2, paragraph 7."
+        },
+        {
+          "number": 169,
+          "prompt": "Which grammatical form is especially helpful for identifying third-declension stems?",
+          "answers": [
+            "genitive singular",
+            "genitive"
+          ],
+          "choices": [
+            "genitive singular",
+            "nominative singular",
+            "accusative singular",
+            "nominative plural"
+          ],
+          "explanation": "For some third-declension nouns, the root is visible only in the genitive singular; the textbook provides both nominative and genitive forms. Source: book-index-full.json, chunk 2, page 11, paragraph 11."
+        },
+        {
+          "number": 170,
+          "prompt": "Does a Latinized Greek noun necessarily retain Greek declension endings?",
+          "answers": [
+            "no"
+          ],
+          "explanation": "The textbook says most anatomical terms derived from Greek have been Latinized and appear with Latin declension endings. Source: book-index-full.json, chunk 6, page 3, paragraph 13.",
+          "choices": [
+            "yes",
+            "no"
+          ]
+        },
+        {
+          "number": 171,
+          "prompt": "What is the English term for a pair of words with equivalent meanings?",
+          "answers": [
+            "synonyms"
+          ],
+          "explanation": "The text defines synonyms as different words with equivalent meanings. Source: book-index-full.json, chunk 3, page 2, paragraph 5.",
+          "choices": [
+            "synonyms",
+            "homographs",
+            "antonyms",
+            "eponyms"
+          ]
+        },
+        {
+          "number": 172,
+          "prompt": "Which term describes word elements with similar spellings but different meanings, such as PED in pediatrics and pedal?",
+          "answers": [
+            "homographs"
+          ],
+          "explanation": "The textbook defines homographs as words or word elements with similar spellings but different meanings; it uses PED in pediatrics and pedal as the example. Source: book-index-full.json, chunk 3, page 2, paragraph 6.",
+          "choices": [
+            "homographs",
+            "synonyms",
+            "homophones",
+            "antonyms"
+          ]
+        },
+        {
+          "number": 173,
+          "prompt": "After word analysis leaves a technical meaning unclear, what should be consulted?",
+          "answers": [
+            "medical dictionary",
+            "a medical dictionary"
+          ],
+          "explanation": "When a term’s meaning remains unclear after word analysis, the textbook directs readers to consult a medical dictionary. Source: book-index-full.json, chunk 3, page 3, paragraph 1.",
+          "choices": [
+            "medical dictionary",
+            "general English dictionary",
+            "medical atlas",
+            "thesaurus"
+          ]
+        },
+        {
+          "number": 174,
+          "prompt": "Besides medical terms, what other form of Greek cultural influence is evident in medicine?",
+          "answers": [
+            "medical symbols"
+          ],
+          "choices": [
+            "medical symbols",
+            "medical procedures",
+            "medical titles",
+            "medical schools"
+          ],
+          "explanation": "The textbook says Greek cultural influence appears in medical symbols, including the Rod of Asclepius. Source: book-index-full.json, chunk 1, page 8, paragraph 6."
+        },
+        {
+          "number": 175,
+          "prompt": "Which figure was the Greek god of medicine?",
+          "answers": [
+            "Asclepius"
+          ],
+          "explanation": "The textbook identifies Asclepius as the Greek god of medicine and describes his mythological history. Source: book-index-full.json, chunk 1, page 9, paragraph 2.",
+          "choices": [
+            "Asclepius",
+            "Apollo",
+            "Hermes",
+            "Chiron"
+          ]
+        },
+        {
+          "number": 176,
+          "prompt": "Which historical naturalist’s Systema naturae became a seminal work for the modern taxonomy of genus and species?",
+          "answers": [
+            "Linnaeus"
+          ],
+          "choices": [
+            "Linnaeus",
+            "Asclepius",
+            "Celsus",
+            "Galen"
+          ],
+          "explanation": "The text identifies Carl Linnaeus’ Systema naturae as a seminal work for modern genus-and-species taxonomy. Source: book-index-full.json, chunk 15, page 2, paragraph 2."
+        },
+        {
+          "number": 177,
+          "prompt": "Which medically trained 19th-century author produced a French translation of the Hippocratic Corpus?",
+          "answers": [
+            "Littré",
+            "Littre",
+            "Emile Littre",
+            "Émile Littré"
+          ],
+          "choices": [
+            "Littré",
+            "Galen",
+            "Hippocrates",
+            "Linacre"
+          ],
+          "explanation": "The text says Emile Littré produced a French translation of the Hippocratic Corpus in the 19th century. Source: book-index-full.json, chunk 1, page 17, paragraph 6."
+        },
+        {
+          "number": 178,
+          "prompt": "Which Renaissance anatomist published De humani corporis fabrica in 1543, challenging Galenic anatomy?",
+          "answers": [
+            "Vesalius",
+            "Andreas Vesalius"
+          ],
+          "choices": [
+            "Vesalius",
+            "Hippocrates",
+            "Galen",
+            "Harvey"
+          ],
+          "explanation": "The text identifies Andreas Vesalius as the Renaissance anatomist whose 1543 book revealed errors in Galenic anatomy. Source: book-index-full.json, chunk 1, page 18, paragraph 4."
+        },
+        {
+          "number": 179,
+          "prompt": "What term means the elevation of a person into the pantheon of gods in the Asclepius story?",
+          "answers": [
+            "apotheosis",
+            "deification"
+          ],
+          "explanation": "The textbook says Asclepius was elevated to the pantheon of gods through apotheosis (deification). Source: book-index-full.json, chunk 1, page 9, paragraph 2."
+        },
+        {
+          "number": 180,
+          "prompt": "Which statement best reflects how confidently the textbook presents some ancient physicians’ life dates?",
+          "answers": [
+            "The dates are estimates and may vary across sources or sections."
+          ],
+          "choices": [
+            "The dates are estimates and may vary across sources or sections.",
+            "The dates are exact and identical in every source.",
+            "Only death years are uncertain; birth years are exact.",
+            "The dates come from modern birth records."
+          ],
+          "explanation": "The text gives Herophilus as 335–280 BC in one location and c. 330–260 BC in another, demonstrating approximate and varying ancient chronology. Sources: book-index-full.json, chunk 1, page 2, paragraph 3; chunk 4, page 12, paragraph 10."
+        },
+        {
+          "number": 181,
+          "prompt": "Which statement about ancient disease terms such as cholera and cancer is accurate?",
+          "answers": [
+            "Their original meanings may differ from their current clinical meanings",
+            "The meaning may change."
+          ],
+          "choices": [
+            "Their original meanings may differ from their current clinical meanings",
+            "Their spelling must have changed to match modern meanings",
+            "They must be replaced entirely in modern medicine",
+            "Their original and current meanings are always identical"
+          ],
+          "explanation": "The chapter shows that ancient disease terms’ original meanings do not correspond to current clinical usage; cholera is one example. Sources: book-index-full.json, chunk 1, page 2, paragraph 2; chunk 2, page 9, paragraph 2."
+        },
+        {
+          "number": 182,
+          "prompt": "In the textbook’s example, what does the Latin term brachium name today?",
+          "answers": [
+            "arm"
+          ],
+          "choices": [
+            "arm",
+            "upper-arm bone",
+            "forearm",
+            "wrist"
+          ],
+          "explanation": "The text says brachium is the term for the arm today, rather than for the bone. Source: book-index-full.json, chunk 17, page 5, paragraph 2."
+        },
+        {
+          "number": 183,
+          "prompt": "Which process produced Galenical from the name Galen?",
+          "answers": [
+            "eponymy"
+          ],
+          "choices": [
+            "eponymy",
+            "vowel gradation",
+            "Latinization",
+            "inflection"
+          ],
+          "explanation": "The textbook defines an eponym as a term derived from a particular person’s name and identifies Galenicals as named for Galen. Source: book-index-full.json, chunk 2, page 5, paragraph 9; chunk 2, page 6, paragraph 2."
+        },
+        {
+          "number": 184,
+          "prompt": "Which broad period separates classical antiquity from the Renaissance in this account?",
+          "answers": [
+            "Middle Ages",
+            "the Middle Ages",
+            "medieval period"
+          ],
+          "explanation": "The text uses Middle Ages and medieval period for the era in which Greek texts were less accessible to Europeans, before the Renaissance. Source: book-index-full.json, chunk 1, page 6, paragraph 6.",
+          "choices": [
+            "Middle Ages",
+            "Classical antiquity",
+            "Renaissance",
+            "Enlightenment"
+          ]
+        },
+        {
+          "number": 185,
+          "prompt": "What term describes a short, pithy statement used in medical wisdom literature?",
+          "answers": [
+            "aphorism",
+            "aphorisms"
+          ],
+          "explanation": "The textbook defines an aphorism as a short, pithy statement used in wisdom literature to convey a maxim or ideal. Source: book-index-full.json, chunk 2, page 1, paragraph 12."
+        },
+        {
+          "number": 186,
+          "prompt": "In Hippocratic Aphorism 1.1, which adjective describes the art of medicine, as opposed to life?",
+          "answers": [
+            "long"
+          ],
+          "choices": [
+            "long",
+            "short",
+            "fleeting",
+            "brief"
+          ],
+          "explanation": "Aphorism 1.1 says, “Life is short, the art is long.” Source: book-index-full.json, chunk 2, page 2, paragraph 3."
+        },
+        {
+          "number": 187,
+          "prompt": "According to the textbook’s translation, which adjective does Hippocratic Aphorism 1.1 use for opportunity?",
+          "answers": [
+            "fleeting"
+          ],
+          "choices": [
+            "fleeting",
+            "precarious",
+            "long",
+            "difficult"
+          ],
+          "explanation": "Aphorism 1.1 says that opportunity is fleeting; the other listed adjectives describe the art, experiment, and judgement. Source: book-index-full.json, chunk 2, page 2, paragraph 3."
+        },
+        {
+          "number": 188,
+          "prompt": "What did early European medical schools use to study ancient Greek medical texts?",
+          "answers": [
+            "Latin translations"
+          ],
+          "choices": [
+            "Latin translations",
+            "untranslated Greek manuscripts only",
+            "Arabic translations only",
+            "oral teaching without texts"
+          ],
+          "explanation": "The chapter says ancient Greek medical texts were studied via Latin translations in early European medical schools. Source: book-index-full.json, chunk 1, page 2, paragraph 2."
+        },
+        {
+          "number": 189,
+          "prompt": "Which language is the source identified by the abbreviation L., even if a word has older ancestors?",
+          "answers": [
+            "Latin"
+          ],
+          "explanation": "The textbook’s etymology notation uses L. for Latin. Source: book-index-full.json, chunk 1, page 6, paragraph 5.",
+          "choices": [
+            "Latin",
+            "Greek",
+            "New Latin",
+            "Medieval Latin"
+          ]
+        },
+        {
+          "number": 190,
+          "prompt": "According to the textbook, what status did Galen’s interpretations of Hippocratic treatises give the four-humor theory for centuries?",
+          "answers": [
+            "the standard view of human physiology"
+          ],
+          "choices": [
+            "the standard view of human physiology",
+            "a marginal theory rejected by physicians",
+            "a system limited to anatomy",
+            "a modern laboratory finding"
+          ],
+          "explanation": "The text says Galen’s interpretations helped make the four-humor theory the standard view of human physiology for centuries. Source: book-index-full.json, chunk 1, page 18, paragraph 3."
+        },
+        {
+          "number": 191,
+          "prompt": "Which group of morphological labels does the textbook say it does not distinguish for teaching purposes?",
+          "answers": [
+            "root, base, and stem"
+          ],
+          "choices": [
+            "root, base, and stem",
+            "prefix, suffix, and combining vowel",
+            "root and combining vowel only",
+            "suffix and inflection only"
+          ],
+          "explanation": "The textbook explicitly says it does not distinguish root, base, and stem, then defines a root as the fundamental part expressing the word’s basic meaning. Source: book-index-full.json, chunk 2, page 11, paragraph 8."
+        },
+        {
+          "number": 192,
+          "prompt": "Which class of word element is added before a root to modify the term?",
+          "answers": [
+            "prefix"
+          ],
+          "choices": [
+            "prefix",
+            "suffix",
+            "root",
+            "combining vowel"
+          ],
+          "explanation": "The textbook defines a prefix as a word element added to the beginning of a compound term to modify it. Source: book-index-full.json, chunk 2, page 16, paragraph 7."
+        },
+        {
+          "number": 193,
+          "prompt": "Which class of word element is added at the end of a term and may indicate its part of speech?",
+          "answers": [
+            "suffix"
+          ],
+          "choices": [
+            "suffix",
+            "prefix",
+            "root",
+            "combining vowel"
+          ],
+          "explanation": "The textbook defines a suffix as an element added to the end of a term that modifies meaning and can indicate its part of speech. Source: book-index-full.json, chunk 2, page 16, paragraph 7."
+        },
+        {
+          "number": 194,
+          "prompt": "Which word element joins a root to another root or suffix without adding meaning?",
+          "answers": [
+            "combining vowel"
+          ],
+          "choices": [
+            "combining vowel",
+            "prefix",
+            "suffix",
+            "root"
+          ],
+          "explanation": "The text says a combining vowel joins a root to another root or suffix and adds no meaning. Source: book-index-full.json, chunk 2, page 14, paragraph 5."
+        },
+        {
+          "number": 195,
+          "prompt": "What is a root plus a combining vowel called?",
+          "answers": [
+            "combining form"
+          ],
+          "choices": [
+            "combining form",
+            "compound word",
+            "inflection",
+            "eponym"
+          ],
+          "explanation": "The textbook defines a root with a combining vowel as a combining form. Source: book-index-full.json, chunk 2, page 14, paragraph 7."
+        },
+        {
+          "number": 196,
+          "prompt": "Which two classical languages supply the word elements combined in a compound such as microdentism (Greek micros + Latin dens)?",
+          "answers": [
+            "Greek and Latin",
+            "Latin and Greek"
+          ],
+          "explanation": "The chapter says compound terms combine elements from different Greek and/or Latin words; it illustrates this with microdentism, combining Greek micros and Latin dens. Sources: book-index-full.json, chunk 2, page 9, paragraph 9; chunk 1, page 8, paragraph 2.",
+          "choices": [
+            "Greek and Latin",
+            "Greek and Arabic",
+            "Latin and Arabic",
+            "Greek and Hebrew"
+          ]
+        },
+        {
+          "number": 197,
+          "prompt": "Is every medical compound an unchanged word from ancient Greek?",
+          "answers": [
+            "no"
+          ],
+          "choices": [
+            "yes",
+            "no"
+          ],
+          "explanation": "Many medical compounds are neologisms formed from elements of different Greek and/or Latin words rather than unchanged ancient Greek words. Source: book-index-full.json, chunk 2, page 9, paragraph 9."
+        },
+        {
+          "number": 198,
+          "prompt": "Translations and interpretations of Galenic works by Arab and Syrian scholars formed the basis for what?",
+          "answers": [
+            "Medieval Islamic medicine"
+          ],
+          "choices": [
+            "Medieval Islamic medicine",
+            "Renaissance anatomy",
+            "Latin dictionaries",
+            "Greek democracy"
+          ],
+          "explanation": "The textbook says translations and interpretations of Galenic works by Arab and Syrian scholars formed the basis for Medieval Islamic medicine. Source: book-index-full.json, chunk 1, page 18, paragraph 3."
+        },
+        {
+          "number": 199,
+          "prompt": "Which process changes a word’s grammatical function by adding different endings?",
+          "answers": [
+            "inflection"
+          ],
+          "choices": [
+            "inflection",
+            "Latinization",
+            "eponymy",
+            "reception"
+          ],
+          "explanation": "The text defines inflection as modifying a word by adding different endings to change its grammatical function. Source: book-index-full.json, chunk 2, page 10, paragraph 2."
+        },
+        {
+          "number": 200,
+          "prompt": "Which region did the chapter associate with early medical schools that studied ancient Greek texts via Latin translations?",
+          "answers": [
+            "Europe"
+          ],
+          "choices": [
+            "Europe",
+            "Africa",
+            "East Asia",
+            "the Americas"
+          ],
+          "explanation": "The text says ancient Greek medical texts were studied via Latin translations in early European medical schools. Source: book-index-full.json, chunk 1, page 2, paragraph 2."
+        },
+        {
+          "number": 201,
+          "prompt": "According to the book, which classical language has the stronger influence on everyday English?",
+          "answers": [
+            "Latin"
+          ],
+          "choices": [
+            "Latin",
+            "Greek",
+            "Arabic",
+            "Sanskrit"
+          ],
+          "explanation": "The textbook contrasts everyday English, which draws more heavily on Latin, with medical and scientific terms, which draw mostly on Greek. Source: book-index-full.json, chunk 1, page 1, paragraph 10."
+        },
+        {
+          "number": 202,
+          "prompt": "According to the book, more than two thirds of modern medical and scientific terms derive from which classical language?",
+          "answers": [
+            "Greek"
+          ],
+          "choices": [
+            "Greek",
+            "Latin",
+            "Arabic",
+            "Sanskrit"
+          ],
+          "explanation": "The textbook estimates that over two thirds of modern medical and scientific terms derive from ancient Greek. Source: book-index-full.json, chunk 1, page 1, paragraph 10."
+        },
+        {
+          "number": 203,
+          "prompt": "What proportion of medical terms does the textbook estimate comes from Greek and Latin combined?",
+          "answers": [
+            "over 90%"
+          ],
+          "choices": [
+            "over 90%",
+            "about two thirds",
+            "about half",
+            "all medical terms"
+          ],
+          "explanation": "This is the textbook’s estimate for terms from the two classical languages combined, not a newly measured statistic. Source: book-index-full.json, chunk 1, page 1, paragraph 8."
+        },
+        {
+          "number": 204,
+          "prompt": "In a medical dictionary’s etymology, what do the abbreviations Gr. and L. identify?",
+          "answers": [
+            "the source language"
+          ],
+          "choices": [
+            "the source language",
+            "the current clinical definition",
+            "the pronunciation",
+            "the grammatical gender"
+          ],
+          "explanation": "The book says Gr. and L. mark whether an etymological source is Greek or Latin. Source: book-index-full.json, chunk 2, page 5, paragraph 2."
+        },
+        {
+          "number": 205,
+          "prompt": "According to the textbook, how does learning Greek and Latin word elements help readers?",
+          "answers": [
+            "It helps recall terms and infer potential meanings of unfamiliar terms."
+          ],
+          "choices": [
+            "It helps recall terms and infer potential meanings of unfamiliar terms.",
+            "It replaces clinical diagnosis.",
+            "It translates every term precisely.",
+            "It removes the need to learn modern meanings."
+          ],
+          "explanation": "The text says memorizing word-element meanings helps recall terms and gives clues to unfamiliar terms. Source: book-index-full.json, chunk 2, page 5, paragraph 1."
+        },
+        {
+          "number": 206,
+          "prompt": "Which combining form refers to a cluster of grapes and is used in names for the uvula and certain clustered bacteria?",
+          "answers": [
+            "STAPHYL",
+            "STAPHYL/O",
+            "staphylo"
+          ],
+          "explanation": "STAPHYL comes from staphyle, meaning a cluster of grapes, and is used for the uvula and staphylococci because each resembles a grape cluster. Source: book-index-full.json, chunk 1, page 3, paragraph 2."
+        },
+        {
+          "number": 207,
+          "prompt": "In a common Latinization pattern, what Latin ending replaces Greek -on?",
+          "answers": [
+            "-um",
+            "um"
+          ],
+          "explanation": "The textbook gives Greek terminal -on becoming Latin -um, including brachion becoming brachium. Source: book-index-full.json, chunk 1, page 6, paragraph 2; chunk 3, page 5, paragraph 8."
+        },
+        {
+          "number": 208,
+          "prompt": "In a common Latinization pattern, what Latin ending often replaces Greek -os?",
+          "answers": [
+            "-us",
+            "us"
+          ],
+          "explanation": "The text says Greek nouns ending in -os often become -us and take Latin declensions. Source: book-index-full.json, chunk 3, page 5, paragraph 8; chunk 6, page 3, paragraph 14."
+        },
+        {
+          "number": 209,
+          "prompt": "Which Latin author replaced Greek karkinos with cancer to preserve the crab metaphor?",
+          "answers": [
+            "Celsus",
+            "Aulus Cornelius Celsus"
+          ],
+          "choices": [
+            "Celsus",
+            "Galen",
+            "Hippocrates",
+            "Vesalius"
+          ],
+          "explanation": "The textbook says Aulus Cornelius Celsus used Latin cancer in place of Greek karkinos to preserve the crab metaphor. Source: book-index-full.json, chunk 1, page 6, paragraph 5."
+        },
+        {
+          "number": 210,
+          "prompt": "What does word analysis combine to arrive at a medical term’s literal meaning?",
+          "answers": [
+            "word elements"
+          ],
+          "choices": [
+            "word elements",
+            "body systems",
+            "current symptoms",
+            "grammatical case endings"
+          ],
+          "explanation": "The textbook explains that analyzing a term’s word parts in a meaningful way yields its literal meaning; it cautions that this may not equal the current dictionary definition. Sources: book-index-full.json, chunk 2, page 19, paragraph 5; chunk 3, page 2, paragraph 8."
+        },
+        {
+          "number": 211,
+          "prompt": "To which centuries BC does the textbook trace Greek medicine’s longstanding influence on Western medicine and civilization?",
+          "answers": [
+            "the 5th and 4th centuries BC"
+          ],
+          "choices": [
+            "the 5th and 4th centuries BC",
+            "the 2nd century BC",
+            "the 11th–13th centuries AD",
+            "the 16th century AD"
+          ],
+          "explanation": "The chapter traces Greek medicine’s influence to the 5th and 4th centuries BC. Source: book-index-full.json, chunk 1, page 1, paragraph 10."
+        },
+        {
+          "number": 212,
+          "prompt": "In the chapter’s broad chronology, which period comes after the Middle Ages?",
+          "answers": [
+            "Renaissance"
+          ],
+          "choices": [
+            "Renaissance",
+            "Classical antiquity",
+            "Hellenistic period",
+            "Roman imperial period"
+          ],
+          "explanation": "The chapter identifies the Middle Ages as the medieval period and discusses the succeeding Renaissance era. Sources: book-index-full.json, chunk 1, page 6, paragraph 6; chunk 1, page 15, paragraph 4."
+        },
+        {
+          "number": 213,
+          "prompt": "Which modern English word derives from Greek arteria in the textbook’s examples?",
+          "answers": [
+            "artery"
+          ],
+          "explanation": "The text identifies artery as an Anglicized form of Latinized Greek arteria. Source: book-index-full.json, chunk 1, page 7, paragraph 8."
+        },
+        {
+          "number": 214,
+          "prompt": "Which modern English word derives from Latin vena in the textbook’s examples?",
+          "answers": [
+            "vein"
+          ],
+          "explanation": "The text gives vein as an Anglicized form of Latin vena. Source: book-index-full.json, chunk 1, page 7, paragraph 8."
+        },
+        {
+          "number": 215,
+          "prompt": "What genus is the species commonly known as the American cockroach classified in?",
+          "answers": [
+            "Periplaneta"
+          ],
+          "choices": [
+            "Periplaneta",
+            "Blattella",
+            "Blatta",
+            "Supella"
+          ],
+          "explanation": "The Entomological Society of America taxonomic table identifies the American cockroach as Periplaneta americana and lists Periplaneta as its genus. Source: ESA Common Names of Insects database, https://entsoc.org/publications/common-names?page=1&tid=COLEOPTERA&title=; Cockroach Species File, https://cockroach.speciesfile.org/otus/863225."
+        },
+        {
+          "number": 216,
+          "prompt": "According to a cockroach-genus etymology study, what does Periplaneta mean?",
+          "answers": [
+            "one who wanders"
+          ],
+          "choices": [
+            "one who wanders",
+            "one who burrows",
+            "one who forms clusters",
+            "one who lives outside"
+          ],
+          "explanation": "A study of cockroach genus etymologies reports that Burmeister derived Periplaneta from a Greek verb meaning to wander and translates the name as “one who wanders.” This is the study’s etymology; another secondary source offers a different analysis. Source: ETIMOLOGÍAS DE LOS GÉNEROS DE CUCARACHAS (BLATTODEA) DEL CONTINENTE AMERICANO, https://www.researchgate.net/publication/361823470_ETIMOLOGIAS_DE_LOS_GENEROS_DE_CUCARACHAS_BLATTODEA_DEL_CONTINENTE_AMERICANO."
+        },
+        {
+          "number": 217,
+          "prompt": "In a medical dictionary’s etymology, what does NL. identify?",
+          "answers": [
+            "New Latin"
+          ],
+          "choices": [
+            "New Latin",
+            "Medieval Latin",
+            "classical Latin",
+            "Greek"
+          ],
+          "explanation": "The textbook says etymologies use NL. for New Latin. Source: book-index-full.json, chunk 2, page 5, paragraph 2."
+        },
+        {
+          "number": 218,
+          "prompt": "According to the textbook, Greek medical texts in the Byzantine East were later translated into which two languages?",
+          "answers": [
+            "Syriac and Arabic",
+            "Arabic and Syriac"
+          ],
+          "choices": [
+            "Syriac and Arabic",
+            "Latin and Hebrew",
+            "Greek and Latin",
+            "Aramaic and Persian"
+          ],
+          "explanation": "The textbook says Greek medical texts in the Byzantine East were later translated into Syriac and Arabic, forming a foundation for learned medicine in the medieval Islamic period. Source: book-index-full.json, chunk 1, page 6, paragraph 6."
+        },
+        {
+          "number": 219,
+          "prompt": "What role did the writings of Greek and Roman physicians continue to play for centuries, despite many authors being pagan?",
+          "answers": [
+            "essential to the practice of medicine"
+          ],
+          "choices": [
+            "essential to the practice of medicine",
+            "rejected as unusable",
+            "limited to mythology",
+            "used only for religious rituals"
+          ],
+          "explanation": "The chapter says these physicians’ writings remained essential to medical practice for centuries despite many authors being pagan. Source: book-index-full.json, chunk 1, page 15, paragraph 4."
+        },
+        {
+          "number": 220,
+          "prompt": "Which term names an explanation that accounts for bodily parts through the purposes they serve?",
+          "answers": [
+            "teleology"
+          ],
+          "choices": [
+            "teleology",
+            "eponymy",
+            "inflection",
+            "evolutionary adaptation"
+          ],
+          "explanation": "The book describes Galen’s approach to anatomy as teleological; the APA Dictionary defines teleology as explaining phenomena in terms of their purposes. Sources: book-index-full.json, chunk 26, page 21, paragraph 3; APA Dictionary of Psychology, https://dictionary.apa.org/teleology."
+        },
+        {
+          "number": 221,
+          "prompt": "How does the textbook classify Celsus’s De medicina?",
+          "answers": [
+            "a Latin encyclopedia of Greek medicine"
+          ],
+          "choices": [
+            "a Latin encyclopedia of Greek medicine",
+            "a modern clinical trial",
+            "a Greek epic poem",
+            "a pharmacology handbook"
+          ],
+          "explanation": "The chapter calls Celsus the author of a Latin encyclopedia of Greek medicine and states that De medicina is the only one of his encyclopedic works preserved. Sources: book-index-full.json, chunk 1, page 6, paragraph 5; chunk 7, page 14, paragraph 12."
+        },
+        {
+          "number": 222,
+          "prompt": "In what language did Celsus write De medicina?",
+          "answers": [
+            "Latin"
+          ],
+          "choices": [
+            "Latin",
+            "Greek",
+            "Syriac",
+            "Arabic"
+          ],
+          "explanation": "The textbook describes De medicina as a Latin work. Sources: book-index-full.json, chunk 1, page 6, paragraph 5; chunk 7, page 14, paragraph 12."
+        },
+        {
+          "number": 223,
+          "prompt": "What is the English title given for De medicina?",
+          "answers": [
+            "On Medicine"
+          ],
+          "choices": [
+            "On Medicine",
+            "The Practice of Health",
+            "The Science of Disease",
+            "On Anatomy"
+          ],
+          "explanation": "The text gives the title as De medicina (On Medicine). Source: book-index-full.json, chunk 7, page 14, paragraph 12."
+        },
+        {
+          "number": 224,
+          "prompt": "How many books of medical practice follow the historical account in the proemium of De medicina?",
+          "answers": [
+            "8",
+            "eight"
+          ],
+          "choices": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "explanation": "The textbook says the proemium’s historical account is followed by eight books on the practice of medicine. Source: book-index-full.json, chunk 7, page 14, paragraph 12."
+        },
+        {
+          "number": 225,
+          "prompt": "Which book of De medicina covers dietetics and preserving health?",
+          "answers": [
+            "I",
+            "1"
+          ],
+          "choices": [
+            "I",
+            "II",
+            "III",
+            "IV"
+          ],
+          "explanation": "Book I of Celsus’s De medicina addresses dietetics and the preservation of health. Source: book-index-full.json, chunk 7, page 14, paragraph 12."
+        },
+        {
+          "number": 226,
+          "prompt": "Which book addresses signs and symptoms of disease?",
+          "answers": [
+            "II",
+            "2"
+          ],
+          "explanation": "Book II of De medicina addresses the signs and symptoms of disease. Source: book-index-full.json, chunk 7, page 14, paragraph 12.",
+          "choices": [
+            "II",
+            "I",
+            "III",
+            "IV"
+          ]
+        },
+        {
+          "number": 227,
+          "prompt": "Which books address surgery?",
+          "answers": [
+            "VII and VIII",
+            "7 and 8"
+          ],
+          "explanation": "Books VII and VIII of De medicina describe different types of surgery. Source: book-index-full.json, chunk 7, page 15, paragraph 2.",
+          "choices": [
+            "VII and VIII",
+            "I and II",
+            "III and IV",
+            "V and VI"
+          ]
+        },
+        {
+          "number": 228,
+          "prompt": "What Greek term for health corresponds to Latin sanitas in the Celsus lesson?",
+          "answers": [
+            "hygieia",
+            "hygeia",
+            "hygiea"
+          ],
+          "explanation": "Celsus says medicine promises the restoration of health (L. sanitas), termed hygieia in Greek; the same root supplies HYGIEN and HYGIEI. Source: book-index-full.json, chunk 7, page 15, paragraph 2."
+        },
+        {
+          "number": 229,
+          "prompt": "In Celsus’s comparison, agriculture promises food while medicine promises what?",
+          "answers": [
+            "health",
+            "restoration of health"
+          ],
+          "explanation": "Celsus compares agriculture, which promises food for healthy bodies, with medicine, which promises health for sick bodies (restoration of health). Source: book-index-full.json, chunk 7, page 14, paragraph 10; chunk 7, page 15, paragraph 2.",
+          "choices": [
+            "health",
+            "illness",
+            "pain",
+            "longevity"
+          ]
+        },
+        {
+          "number": 230,
+          "prompt": "According to the book, did any other work from Celsus’s encyclopedias survive?",
+          "answers": [
+            "no"
+          ],
+          "explanation": "Celsus wrote encyclopedias on agriculture, medicine, rhetoric, philosophy, law, and military practices, but only De medicina has been preserved. Source: book-index-full.json, chunk 7, page 14, paragraph 12.",
+          "choices": [
+            "yes",
+            "no"
+          ]
+        },
+        {
+          "number": 231,
+          "prompt": "Which art did Celsus compare with medicine at the beginning of the lesson?",
+          "answers": [
+            "agriculture"
+          ],
+          "explanation": "Celsus’s proemium likens the art of agriculture, which promises food for healthy bodies, to the art of medicine, which promises health for sick bodies. Source: book-index-full.json, chunk 7, page 14, paragraph 10.",
+          "choices": [
+            "agriculture",
+            "architecture",
+            "rhetoric",
+            "philosophy"
+          ]
+        },
+        {
+          "number": 232,
+          "prompt": "Which historical author is associated with Greek medicine in a Roman Latin encyclopedia?",
+          "answers": [
+            "Aulus Cornelius Celsus",
+            "Celsus"
+          ],
+          "explanation": "Aulus Cornelius Celsus, a 1st-century AD Roman author, wrote De medicina, a Latin encyclopedia of Greek medicine. Source: book-index-full.json, chunk 1, page 6, paragraph 5; chunk 7, page 14, paragraph 12.",
+          "choices": [
+            "Aulus Cornelius Celsus",
+            "Galen",
+            "Hippocrates",
+            "Asclepius"
+          ]
+        },
+        {
+          "number": 233,
+          "prompt": "What is an introductory preface called in the discussion of De medicina?",
+          "answers": [
+            "proemium",
+            "prooemium"
+          ],
+          "explanation": "The proemium is the prefatory remarks that open Book I of De medicina; it gives a historical account of Greek medicine before the eight books on medical practice. Source: book-index-full.json, chunk 7, page 14, paragraph 12."
+        },
+        {
+          "number": 234,
+          "prompt": "Which adjective describes medical writing drawn from both Greek and Arabic transmission?",
+          "answers": [
+            "Greco-Arabic",
+            "Greco Arabic"
+          ],
+          "explanation": "Greco-Arabic medicine refers to the translated Greek and Arabic medical tradition that Constantinus Africanus and others carried into Latin. The adjective names a transmission, not a single author. Source: book-index-full.json, chunk 1, page 7, paragraph 4.",
+          "choices": [
+            "Greco-Arabic",
+            "Greco-Roman",
+            "Greco-Latin",
+            "Arabic-Latin"
+          ]
+        },
+        {
+          "number": 235,
+          "prompt": "What kind of anatomical study compares animals to infer human structures?",
+          "answers": [
+            "comparative anatomy"
+          ],
+          "explanation": "After Herophilus and Erasistratus, anatomy relied on comparative anatomy based on animal dissection, which Galen used and which led to errors when applied to humans. Source: book-index-full.json, chunk 4, page 16, paragraph 3; chunk 4, page 16, paragraph 4.",
+          "choices": [
+            "comparative anatomy",
+            "physiology",
+            "pathology",
+            "histology"
+          ]
+        },
+        {
+          "number": 236,
+          "prompt": "What practice cuts into a dead body for anatomical investigation?",
+          "answers": [
+            "dissection",
+            "cadaveric dissection"
+          ],
+          "explanation": "Dissection is cutting open a cadaver for anatomical study; Herophilus and Erasistratus are said to have dissected human cadavers systematically. Source: book-index-full.json, chunk 4, page 12, paragraph 10.",
+          "choices": [
+            "dissection",
+            "vivisection",
+            "mummification",
+            "anatomical nomenclature"
+          ]
+        },
+        {
+          "number": 237,
+          "prompt": "What practice on living subjects is alleged of Herophilus and Erasistratus?",
+          "answers": [
+            "vivisection"
+          ],
+          "explanation": "The text says Herophilus and Erasistratus are said to have performed vivisections on condemned criminals; it presents this as an allegation. Source: book-index-full.json, chunk 4, page 12, paragraph 10.",
+          "choices": [
+            "vivisection",
+            "dissection",
+            "mummification",
+            "anatomical nomenclature"
+          ]
+        },
+        {
+          "number": 238,
+          "prompt": "Which of these was an early Alexandrian anatomist associated with systematic human dissection?",
+          "answers": [
+            "Herophilus",
+            "Erasistratus"
+          ],
+          "explanation": "Herophilus of Chalcedon and Erasistratus of Ceos systematically dissected human cadavers in Hellenistic Alexandria; either name is accepted. Source: book-index-full.json, chunk 4, page 12, paragraph 10.",
+          "choices": [
+            "Herophilus",
+            "Praxagoras",
+            "Diocles of Carystus",
+            "Aristotle"
+          ]
+        },
+        {
+          "number": 239,
+          "prompt": "Which early anatomist distinguished motor from sensory nerves in the book’s account?",
+          "answers": [
+            "Herophilus"
+          ],
+          "explanation": "Herophilus was the first to distinguish motor from sensory nerves. Source: book-index-full.json, chunk 4, page 13, paragraph 1.",
+          "choices": [
+            "Herophilus",
+            "Erasistratus",
+            "Galen",
+            "Aristotle"
+          ]
+        },
+        {
+          "number": 240,
+          "prompt": "Which early anatomist described the heart mechanically as a pump?",
+          "answers": [
+            "Erasistratus"
+          ],
+          "explanation": "Erasistratus portrayed the heart as a mechanical pump; the textbook says this came close to recognizing the circulation of blood, later demonstrated by Harvey. Source: book-index-full.json, chunk 4, page 13, paragraph 2.",
+          "choices": [
+            "Erasistratus",
+            "Herophilus",
+            "Galen",
+            "William Harvey"
+          ]
+        },
+        {
+          "number": 241,
+          "prompt": "Which Hellenistic city fostered those anatomical investigations?",
+          "answers": [
+            "Alexandria"
+          ],
+          "explanation": "Hellenistic Alexandria, Egypt, is named as the setting that allowed and induced these dissections. Source: book-index-full.json, chunk 4, page 15, paragraph 2.",
+          "choices": [
+            "Alexandria",
+            "Pergamum",
+            "Athens",
+            "Rome"
+          ]
+        },
+        {
+          "number": 242,
+          "prompt": "Which dynasty’s patronage supported that city’s scholarly institutions?",
+          "answers": [
+            "Ptolemies",
+            "Ptolemaic dynasty",
+            "the Ptolemies"
+          ],
+          "explanation": "The early Ptolemies wanted Alexandria to be the center of learning in the Greek world; Ptolemaic patronage funded the Museum and supplied the bodies for dissection. Source: book-index-full.json, chunk 4, page 15, paragraph 2.",
+          "choices": [
+            "Ptolemies",
+            "Seleucids",
+            "Antigonids",
+            "Attalids"
+          ]
+        },
+        {
+          "number": 243,
+          "prompt": "What school of medicine opposed dissection as irrelevant to observable treatment results?",
+          "answers": [
+            "Empiricists",
+            "Empiricism",
+            "the Empiricists"
+          ],
+          "explanation": "The Empiricists limited medical knowledge to observable clinical results (experience) and judged human dissection irrelevant to cures. Source: book-index-full.json, chunk 4, page 15, paragraph 3; chunk 4, page 16, paragraph 2.",
+          "choices": [
+            "Empiricists",
+            "Dogmatists",
+            "Methodists",
+            "Rationalists"
+          ]
+        },
+        {
+          "number": 244,
+          "prompt": "Around which century BC did the Empiricist movement discussed here develop? Enter a number.",
+          "answers": [
+            "3",
+            "3rd",
+            "third"
+          ],
+          "explanation": "The Empiricist position appeared during the mid 3rd century BC, so the answer is the 3rd century. Source: book-index-full.json, chunk 4, page 15, paragraph 3."
+        },
+        {
+          "number": 245,
+          "prompt": "Which philosopher’s animal dissections influenced later comparative anatomical inquiry?",
+          "answers": [
+            "Aristotle"
+          ],
+          "explanation": "Aristotle’s systematic animal dissections fed his biological studies, a step toward human dissection. Source: book-index-full.json, chunk 4, page 14, paragraph 3.",
+          "choices": [
+            "Aristotle",
+            "Herophilus",
+            "Erasistratus",
+            "Galen"
+          ]
+        },
+        {
+          "number": 246,
+          "prompt": "Which of these physicians was a contemporary of Aristotle mentioned alongside animal dissection?",
+          "answers": [
+            "Praxagoras",
+            "Diocles of Carystus",
+            "Diocles"
+          ],
+          "explanation": "Praxagoras and Diocles of Carystus are named as Aristotle’s medical contemporaries who drew conclusions from animal dissection; either is accepted. Source: book-index-full.json, chunk 4, page 14, paragraph 3.",
+          "choices": [
+            "Praxagoras",
+            "Herophilus",
+            "Galen",
+            "Ctesibius"
+          ]
+        },
+        {
+          "number": 247,
+          "prompt": "Which mathematician’s Elements is mentioned among Alexandria’s intellectual achievements?",
+          "answers": [
+            "Euclid"
+          ],
+          "explanation": "Euclid, whose Elements underlies geometric proofs, is named among the scientists drawn to Alexandria. Source: book-index-full.json, chunk 4, page 15, paragraph 2.",
+          "choices": [
+            "Euclid",
+            "Archimedes",
+            "Eratosthenes",
+            "Ptolemy"
+          ]
+        },
+        {
+          "number": 248,
+          "prompt": "Which inventor is associated with compressed air and pumps in that account?",
+          "answers": [
+            "Ctesibius"
+          ],
+          "explanation": "Ctesibius wrote the first treatise on compressed air and its use in pumps and was drawn to Alexandria. Source: book-index-full.json, chunk 4, page 15, paragraph 2.",
+          "choices": [
+            "Ctesibius",
+            "Heron of Alexandria",
+            "Archimedes",
+            "Euclid"
+          ]
+        },
+        {
+          "number": 249,
+          "prompt": "Which astronomer is associated with placing the sun at the center?",
+          "answers": [
+            "Aristarchus of Samos",
+            "Aristarchus"
+          ],
+          "explanation": "Aristarchus of Samos is famous for placing the sun at the center of the universe and was drawn to Alexandria. Source: book-index-full.json, chunk 4, page 15, paragraph 2.",
+          "choices": [
+            "Aristarchus of Samos",
+            "Ptolemy",
+            "Hipparchus",
+            "Aristotle"
+          ]
+        },
+        {
+          "number": 250,
+          "prompt": "What social concern made human dissection difficult in ancient Greek culture?",
+          "answers": [
+            "proper burial"
+          ],
+          "explanation": "Greek culture stressed proper funerary treatment of the body, so access to cadavers was limited to bodies deemed unworthy of burial. Source: book-index-full.json, chunk 4, page 14, paragraph 4.",
+          "choices": [
+            "proper burial",
+            "citizenship",
+            "military service",
+            "written records"
+          ]
+        },
+        {
+          "number": 251,
+          "prompt": "Which Egyptian practice provided a possible precedent for handling corpses?",
+          "answers": [
+            "embalming",
+            "mummification"
+          ],
+          "explanation": "The longstanding Egyptian practice of religious embalming of corpses may have provided a sociocultural precedent for the dissections. Source: book-index-full.json, chunk 4, page 15, paragraph 2.",
+          "choices": [
+            "embalming",
+            "sacrifice",
+            "ritual burial",
+            "papyrus preservation"
+          ]
+        },
+        {
+          "number": 252,
+          "prompt": "Which historian’s interpretation of Alexandrian dissection is discussed repeatedly?",
+          "answers": [
+            "Heinrich von Staden",
+            "von Staden"
+          ],
+          "explanation": "Heinrich von Staden’s argument about sociocultural factors in Hellenistic Alexandria is cited repeatedly in the history lesson. Source: book-index-full.json, chunk 4, page 13, paragraph 1; chunk 4, page 15, paragraph 2.",
+          "choices": [
+            "Heinrich von Staden",
+            "Vesalius",
+            "Galen",
+            "Harvey"
+          ]
+        },
+        {
+          "number": 253,
+          "prompt": "Did routine human dissection continue without interruption after Herophilus and Erasistratus? Answer yes or no.",
+          "answers": [
+            "no"
+          ],
+          "explanation": "After Herophilus and Erasistratus, neither their followers nor other ancient Greek anatomists practiced human dissection; it resumed in medieval universities (14th century AD). Source: book-index-full.json, chunk 4, page 15, paragraph 3; chunk 4, page 12, paragraph 10.",
+          "choices": [
+            "yes",
+            "no"
+          ]
+        },
+        {
+          "number": 254,
+          "prompt": "The original Greek anatome means what act?",
+          "answers": [
+            "dissection",
+            "the act of dissection"
+          ],
+          "explanation": "Anatomy comes from Greek anatome (ana, up + tome, cut), “the act of dissection”; today it also means the structures of the body and their study. Source: book-index-full.json, chunk 4, page 12, paragraph 9.",
+          "choices": [
+            "dissection",
+            "translation",
+            "healing",
+            "prediction"
+          ]
+        },
+        {
+          "number": 255,
+          "prompt": "What Latin intestinal name preserves the notion “twelve” from Herophilus’s terminology?",
+          "answers": [
+            "duodenum"
+          ],
+          "explanation": "Herophilus called the first part of the small intestine the dodekadaktylos (12 fingers), preserved in Latin duodenum (12). Source: book-index-full.json, chunk 4, page 13, paragraph 1."
+        },
+        {
+          "number": 256,
+          "prompt": "What Latin intestinal name preserves the notion “empty” or “fasting”?",
+          "answers": [
+            "jejunum"
+          ],
+          "explanation": "Herophilus called the next part of the small intestine the nestis (fasting, empty), preserved in Latin jejunum (empty). Source: book-index-full.json, chunk 4, page 13, paragraph 1."
+        },
+        {
+          "number": 257,
+          "prompt": "Which anatomical eponym preserves Herophilus’s description of a cranial venous confluence?",
+          "answers": [
+            "Torcular Herophili",
+            "torcular",
+            "Torcular of Herophilus"
+          ],
+          "explanation": "The Torcular Herophili is a confluence of cranial venous sinuses likened to a wine vat (Gr. lenos = L. torcular). Source: book-index-full.json, chunk 4, page 13, paragraph 2."
+        },
+        {
+          "number": 258,
+          "prompt": "What everyday object underlies calamus scriptorius?",
+          "answers": [
+            "reed pen",
+            "a reed pen",
+            "scribal reed"
+          ],
+          "explanation": "Herophilus likened a portion of the floor of the 4th ventricle to a reed pen (Gr. kalamos), hence Calamus scriptorius (L. scribal reed). Source: book-index-full.json, chunk 4, page 13, paragraph 2.",
+          "choices": [
+            "reed pen",
+            "stylus",
+            "brush",
+            "needle"
+          ]
+        },
+        {
+          "number": 259,
+          "prompt": "What was the stated purpose of medieval teaching dissections?",
+          "answers": [
+            "instructing students on preexisting physiological theories and anatomical descriptions",
+            "instructing students using preexisting descriptions"
+          ],
+          "explanation": "Medieval dissections instructed students on preexisting physiological theories and anatomical descriptions derived mostly from Galen; Vesalius later took a more investigative approach. Source: book-index-full.json, chunk 4, page 16, paragraph 4.",
+          "choices": [
+            "instructing students on preexisting physiological theories and anatomical descriptions",
+            "testing new theories against direct observations",
+            "training surgeons in operative procedures",
+            "demonstrating the causes of disease through experimentation"
+          ]
+        },
+        {
+          "number": 260,
+          "prompt": "What major source of error did Vesalius find in Galenic anatomy?",
+          "answers": [
+            "animal dissection",
+            "reliance on animal dissection",
+            "animal anatomy"
+          ],
+          "explanation": "Vesalius showed that many anatomical errors arose because Galen used animals rather than human cadavers. Source: book-index-full.json, chunk 1, page 18, paragraph 4; chunk 4, page 16, paragraph 4.",
+          "choices": [
+            "animal dissection",
+            "human dissection",
+            "humoral theory",
+            "anatomical nomenclature"
+          ]
+        },
+        {
+          "number": 261,
+          "prompt": "What year was Vesalius’s Fabrica published?",
+          "answers": [
+            "1543",
+            "1543 AD",
+            "1543 CE"
+          ],
+          "explanation": "Vesalius printed De humani corporis fabrica in 1543 AD. Source: book-index-full.json, chunk 1, page 18, paragraph 4.",
+          "choices": [
+            "1543",
+            "1453",
+            "1540",
+            "1563"
+          ]
+        },
+        {
+          "number": 262,
+          "prompt": "Which later physician’s circulation research is compared with Erasistratus’s pump conception?",
+          "answers": [
+            "William Harvey",
+            "Harvey"
+          ],
+          "explanation": "Erasistratus’s pump concept came close to circulation; William Harvey’s 1628 De motu cordis later demonstrated continuous circulation. Source: book-index-full.json, chunk 4, page 13, paragraph 2; chunk 20, page 12, paragraph 3.",
+          "choices": [
+            "William Harvey",
+            "Erasistratus",
+            "Galen",
+            "Vesalius"
+          ]
+        },
+        {
+          "number": 263,
+          "prompt": "Which century AD is associated with Harvey’s circulation work? Enter a number.",
+          "answers": [
+            "17",
+            "17th",
+            "seventeenth"
+          ],
+          "explanation": "Harvey published De motu cordis in 1628, which is the 17th century AD. Source: book-index-full.json, chunk 20, page 12, paragraph 3."
+        },
+        {
+          "number": 264,
+          "prompt": "Which country contains the city of Alexandria discussed here?",
+          "answers": [
+            "Egypt"
+          ],
+          "explanation": "The text places Herophilus and Erasistratus in Hellenistic Alexandria, Egypt. Source: book-index-full.json, chunk 4, page 15, paragraph 2.",
+          "choices": [
+            "Egypt",
+            "Greece",
+            "Italy",
+            "Turkey"
+          ]
+        },
+        {
+          "number": 265,
+          "prompt": "Which historical period describes Herophilus and Erasistratus’s Alexandria?",
+          "answers": [
+            "Hellenistic"
+          ],
+          "explanation": "Hellenistic Alexandria, under the early Ptolemies, is the setting for Herophilus and Erasistratus. Source: book-index-full.json, chunk 4, page 15, paragraph 2.",
+          "choices": [
+            "Hellenistic",
+            "Classical Greek",
+            "Roman Imperial",
+            "Byzantine"
+          ]
+        },
+        {
+          "number": 266,
+          "prompt": "Does the book give fully consistent exact dates for Herophilus across its chapters? Answer yes or no.",
+          "answers": [
+            "no"
+          ],
+          "explanation": "Herophilus is dated 335–280 BC in one section and c. 330–260 BC in another, so the book’s dates are approximate and not fully consistent. Source: book-index-full.json, chunk 1, page 2, paragraph 3; chunk 4, page 12, paragraph 10.",
+          "choices": [
+            "yes",
+            "no"
+          ]
+        },
+        {
+          "number": 267,
+          "prompt": "The 1895 Nomina anatomica cut over 50,000 human anatomical names to 5,528. What naming problem did it address?",
+          "answers": [
+            "Too many overlapping names for the same structures",
+            "redundancy",
+            "inconsistency",
+            "redundancy and inconsistency"
+          ],
+          "explanation": "The Nomina anatomica reduced the number of human anatomical names from over 50,000 to 5,528 and required Latin. The textbook gives the numbers; the redundancy reading is an inference from them. Source: book-index-full.json, chunk 4, page 18, paragraph 6.",
+          "choices": [
+            "Too many overlapping names for the same structures",
+            "No Latin terminology existed",
+            "No illustrations accompanied anatomical names",
+            "Authors did not cite their sources"
+          ]
+        },
+        {
+          "number": 268,
+          "prompt": "Which Latin title names the international human-anatomy nomenclature that followed the 1895 Nomina anatomica?",
+          "answers": [
+            "Terminologia anatomica"
+          ],
+          "explanation": "The textbook lists Terminologia anatomica as the international nomenclature for human anatomy, following the precedent of the 1895 Nomina anatomica. Source: book-index-full.json, chunk 4, page 18, paragraph 6.",
+          "choices": [
+            "Terminologia anatomica",
+            "Nomina anatomica veterinaria",
+            "De humani corporis fabrica",
+            "Hippocratic Corpus"
+          ]
+        },
+        {
+          "number": 269,
+          "prompt": "What is the Latin title of the veterinary-anatomy nomenclature named in the book?",
+          "answers": [
+            "Nomina anatomica veterinaria"
+          ],
+          "explanation": "Nomina anatomica veterinaria is the international nomenclature for veterinary anatomy, also written in grammatically correct Latin. Source: book-index-full.json, chunk 4, page 18, paragraph 6.",
+          "choices": [
+            "Nomina anatomica veterinaria",
+            "Terminologia anatomica",
+            "Nomina anatomica",
+            "De humani corporis fabrica"
+          ]
+        },
+        {
+          "number": 270,
+          "prompt": "Were anatomy’s Greek origins erased by its later use of Latin names? Answer yes or no.",
+          "answers": [
+            "no"
+          ],
+          "explanation": "The text says many Greek terms used by Herophilus, Erasistratus, and Galen are still in use, Latinized or translated, even though anatomy’s language is Latin. Source: book-index-full.json, chunk 4, page 18, paragraph 4.",
+          "choices": [
+            "yes",
+            "no"
+          ]
+        },
+        {
+          "number": 271,
+          "prompt": "Which early anatomist’s discoveries included the choroid plexus according to the book?",
+          "answers": [
+            "Herophilus"
+          ],
+          "explanation": "Herophilus differentiated the membranes of the eye, 7 of 12 cranial nerve pairs, and the choroid plexus. Source: book-index-full.json, chunk 4, page 13, paragraph 1.",
+          "choices": [
+            "Herophilus",
+            "Erasistratus",
+            "Galen",
+            "Aristotle"
+          ]
+        },
+        {
+          "number": 272,
+          "prompt": "Which early anatomist’s theories included junctions between arteries and veins?",
+          "answers": [
+            "Erasistratus"
+          ],
+          "explanation": "Erasistratus proposed junctions (Gr. sunanastomoses) between arteries and veins. Source: book-index-full.json, chunk 4, page 13, paragraph 2.",
+          "choices": [
+            "Erasistratus",
+            "Herophilus",
+            "Galen",
+            "William Harvey"
+          ]
+        },
+        {
+          "number": 273,
+          "prompt": "In the historical account, what term describes knowledge based on observable results?",
+          "answers": [
+            "experience",
+            "empirical experience"
+          ],
+          "explanation": "The Empiricists held that medical knowledge should rest solely on experience (Gr. empeiria), limited to observable clinical results. Source: book-index-full.json, chunk 4, page 15, paragraph 3; chunk 4, page 16, paragraph 2.",
+          "choices": [
+            "experience",
+            "theory",
+            "tradition",
+            "speculation"
+          ]
+        },
+        {
+          "number": 274,
+          "prompt": "What broad field did Aristotle study through animal dissections?",
+          "answers": [
+            "biology",
+            "biological studies"
+          ],
+          "explanation": "Aristotle’s biological studies, including systematic animal dissections, were a step toward human dissection. Source: book-index-full.json, chunk 4, page 14, paragraph 3.",
+          "choices": [
+            "biology",
+            "medicine",
+            "astronomy",
+            "geometry"
+          ]
+        },
+        {
+          "number": 275,
+          "prompt": "Which of these two practices occurred earlier?",
+          "answers": [
+            "Alexandrian human dissection",
+            "Alexandrian dissection"
+          ],
+          "explanation": "Herophilus and Erasistratus (3rd century BC) dissected human cadavers long before annual anatomies entered Italian university curricula in the 14th century AD. Source: book-index-full.json, chunk 4, page 12, paragraph 10.",
+          "choices": [
+            "Alexandrian human dissection",
+            "medieval Italian annual anatomies"
+          ]
+        },
+        {
+          "number": 276,
+          "prompt": "Which of these two authors’ work appeared later?",
+          "answers": [
+            "Vesalius's Fabrica",
+            "Fabrica",
+            "Vesalius"
+          ],
+          "explanation": "Vesalius printed the Fabrica in 1543 AD, challenging Galenic anatomy that had dominated for centuries. Source: book-index-full.json, chunk 1, page 18, paragraph 4.",
+          "choices": [
+            "Vesalius's Fabrica",
+            "Galen’s anatomical writings"
+          ]
+        },
+        {
+          "number": 277,
+          "prompt": "Which resource does this app use as the main source of its Chapter 0 history facts?",
+          "answers": [
+            "the textbook",
+            "book",
+            "the book"
+          ],
+          "explanation": "This is an app-meta question, not a textbook fact: Chapter 0 questions are a study aid built from the supplied book, with source locations in the explanations. Not independently verified against the book.",
+          "choices": [
+            "the textbook",
+            "lecture slides",
+            "a journal article",
+            "a web encyclopedia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "symbols",
+      "title": "Asclepius, mythology and medical symbols",
+      "instructions": "Identify people and symbols. Mythological claims are labeled as stories, not documented events.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Which god’s rod has one snake around an unwinged staff?",
+          "answers": [
+            "Asclepius",
+            "Aesculapius"
+          ],
+          "explanation": "The Rod of Asclepius has a longstanding medical association. Source: 1.pdf, scan pages 8–15.",
+          "choices": [
+            "Asclepius",
+            "Hermes",
+            "Apollo",
+            "Zeus"
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "Which god’s caduceus is usually shown with two snakes and wings?",
+          "answers": [
+            "Hermes",
+            "Mercury"
+          ],
+          "explanation": "Hermes is called Mercury in Roman mythology. Source: 1.pdf, scan pages 8–15.",
+          "choices": [
+            "Hermes",
+            "Asclepius",
+            "Apollo",
+            "Zeus"
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "In myth, who was Asclepius’s divine father?",
+          "answers": [
+            "Apollo"
+          ],
+          "explanation": "Apollo rescued the infant and placed him with Chiron. Source: 1.pdf, scan pages 8–15.",
+          "choices": [
+            "Apollo",
+            "Zeus",
+            "Poseidon",
+            "Hermes"
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "Who is the mother of Asclepius in the main version recounted?",
+          "answers": [
+            "Coronis"
+          ],
+          "explanation": "The book also notes Arsinoe in other versions. Source: 1.pdf, scan pages 8–15.",
+          "choices": [
+            "Coronis",
+            "Arsinoe",
+            "Hera",
+            "Athena"
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "Which centaur taught Asclepius medicine?",
+          "answers": [
+            "Chiron"
+          ],
+          "explanation": "The mythical education included herbs and surgery. Source: 1.pdf, scan pages 8–15.",
+          "choices": [
+            "Chiron",
+            "Asclepius",
+            "Apollo",
+            "Machaon"
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "Which god killed Asclepius with a thunderbolt in the myth?",
+          "answers": [
+            "Zeus"
+          ],
+          "explanation": "The story presents a conflict over mortals escaping death. Source: 1.pdf, scan pages 8–15.",
+          "choices": [
+            "Zeus",
+            "Apollo",
+            "Hades",
+            "Poseidon"
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "Which god of the underworld feared losing souls in one version?",
+          "answers": [
+            "Hades"
+          ],
+          "explanation": "This is one mythic explanation for the conflict. Source: 1.pdf, scan pages 8–15.",
+          "choices": [
+            "Hades",
+            "Zeus",
+            "Apollo",
+            "Hermes"
+          ]
+        },
+        {
+          "number": 8,
+          "prompt": "Name the son of Asclepius associated with wound surgery.",
+          "answers": [
+            "Machaon"
+          ],
+          "explanation": "Later commentators distinguished his role from his brother’s. Source: 1.pdf, scan pages 8–15.",
+          "choices": [
+            "Machaon",
+            "Podalirius",
+            "Chiron",
+            "Asclepius"
+          ]
+        },
+        {
+          "number": 9,
+          "prompt": "Name the son of Asclepius associated with diet and healing herbs.",
+          "answers": [
+            "Podalirius",
+            "Podalirus"
+          ],
+          "explanation": "The brothers are depicted on the Royal College of Surgeons’ arms. Source: 1.pdf, scan pages 8–15.",
+          "choices": [
+            "Podalirius",
+            "Machaon",
+            "Chiron",
+            "Asclepius"
+          ]
+        },
+        {
+          "number": 10,
+          "prompt": "Which king’s wound did Machaon treat in the Trojan story?",
+          "answers": [
+            "Menelaus"
+          ],
+          "explanation": "The broken arrow in later imagery represents wound healing. Source: 1.pdf, scan pages 8–15.",
+          "choices": [
+            "Menelaus",
+            "Agamemnon",
+            "Odysseus",
+            "Achilles"
+          ]
+        },
+        {
+          "number": 11,
+          "prompt": "According to the book, in whose army did Machaon and Podalirius serve at Troy?",
+          "answers": [
+            "Agamemnon"
+          ],
+          "explanation": "The book draws this association from epic tradition. Source: 1.pdf, scan pages 8–15.",
+          "choices": [
+            "Agamemnon",
+            "Priam",
+            "Odysseus",
+            "Achilles"
+          ]
+        },
+        {
+          "number": 12,
+          "prompt": "Give the plural of Asclepeion, the name for a sanctuary of Asclepius.",
+          "answers": [
+            "Asclepeia",
+            "Asclepieia"
+          ],
+          "explanation": "The plural is Asclepeia; the book gives the singular as Asclepeion. Source: 1.pdf, scan pages 8–15."
+        },
+        {
+          "number": 13,
+          "prompt": "What was the sleeping practice used to seek a healing dream called?",
+          "answers": [
+            "incubation"
+          ],
+          "explanation": "The sanctuary ritual culminated in lying down for a dream. Source: 1.pdf, scan pages 8–15.",
+          "choices": [
+            "incubation",
+            "libation",
+            "sacrifice",
+            "purification"
+          ]
+        },
+        {
+          "number": 14,
+          "prompt": "What was the sacred sleeping building called?",
+          "answers": [
+            "abaton"
+          ],
+          "explanation": "The book glosses it as the untrodden place. Source: 1.pdf, scan pages 8–15.",
+          "choices": [
+            "abaton",
+            "tholos",
+            "pronaos",
+            "temenos"
+          ]
+        },
+        {
+          "number": 15,
+          "prompt": "What lineage of physicians claimed descent from Asclepius?",
+          "answers": [
+            "Asclepiades"
+          ],
+          "explanation": "Hippocrates was later connected with this lineage. Source: 1.pdf, scan pages 8–15.",
+          "choices": [
+            "Asclepiades",
+            "Hippocratics",
+            "Empiricists",
+            "Ptolemies"
+          ]
+        },
+        {
+          "number": 16,
+          "prompt": "What Latin/Roman name corresponds to Hermes?",
+          "answers": [
+            "Mercury"
+          ],
+          "explanation": "The caduceus belongs to the messenger god. Source: 1.pdf, scan pages 8–15.",
+          "choices": [
+            "Mercury",
+            "Apollo",
+            "Zeus",
+            "Mars"
+          ]
+        },
+        {
+          "number": 17,
+          "prompt": "Which sixteenth-century printer used a caduceus device with a dove?",
+          "answers": [
+            "Johann Froben",
+            "Froben"
+          ],
+          "explanation": "Printing medical texts helped associate the emblem with medicine. Source: 1.pdf, scan pages 8–15.",
+          "choices": [
+            "Johann Froben",
+            "Aldus Manutius",
+            "William Caxton",
+            "Johannes Gutenberg"
+          ]
+        },
+        {
+          "number": 18,
+          "prompt": "Name either of the two early physicians the book credits with first using the caduceus as a medical emblem.",
+          "answers": [
+            "William Butts",
+            "John Caius"
+          ],
+          "explanation": "The book places both in sixteenth-century England. Source: 1.pdf, scan pages 8–15.",
+          "choices": [
+            "William Butts",
+            "John Churchill",
+            "Johann Froben",
+            "Andreas Vesalius"
+          ]
+        },
+        {
+          "number": 19,
+          "prompt": "Which nineteenth-century medical publisher promoted the caduceus image?",
+          "answers": [
+            "John Churchill",
+            "Churchill"
+          ],
+          "explanation": "His use preceded the twentieth-century military adoption. Source: 1.pdf, scan pages 8–15.",
+          "choices": [
+            "John Churchill",
+            "Johann Froben",
+            "William Butts",
+            "John Caius"
+          ]
+        },
+        {
+          "number": 20,
+          "prompt": "In which year did the U.S. Army Medical Corps adopt the caduceus?",
+          "answers": [
+            "1902"
+          ],
+          "explanation": "The adoption helped spread the emblem in the United States. Source: 1.pdf, scan pages 8–15.",
+          "choices": [
+            "1902",
+            "1802",
+            "1909",
+            "1920"
+          ]
+        },
+        {
+          "number": 21,
+          "prompt": "How many snakes are on the Rod of Asclepius?",
+          "answers": [
+            "1",
+            "one"
+          ],
+          "explanation": "This distinguishes it from the caduceus. Source: 1.pdf, scan pages 8–15.",
+          "choices": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "number": 22,
+          "prompt": "How many snakes are on the usual medical caduceus?",
+          "answers": [
+            "2",
+            "two"
+          ],
+          "explanation": "It is also typically winged. Source: 1.pdf, scan pages 8–15.",
+          "choices": [
+            "2",
+            "1",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "number": 23,
+          "prompt": "Which goddess personifying Health belongs to Asclepius’s retinue of healing goddesses?",
+          "answers": [
+            "Hygeia",
+            "Hygieia"
+          ],
+          "explanation": "The caption associates her with health. Source: 1.pdf, scan pages 8–15.",
+          "choices": [
+            "Hygeia",
+            "Panacea",
+            "Iaso",
+            "Hecate"
+          ]
+        },
+        {
+          "number": 24,
+          "prompt": "Which goddess personifying “Cure all” belongs to Asclepius’s retinue of healing goddesses?",
+          "answers": [
+            "Panacea"
+          ],
+          "explanation": "Her name survives in the word panacea. Source: 1.pdf, scan pages 8–15.",
+          "choices": [
+            "Panacea",
+            "Hygeia",
+            "Iaso",
+            "Hecate"
+          ]
+        },
+        {
+          "number": 25,
+          "prompt": "Which goddess personifying “Curing” belongs to Asclepius’s retinue of healing goddesses?",
+          "answers": [
+            "Iaso"
+          ],
+          "explanation": "The caption groups her with Hygeia and Panacea. Source: 1.pdf, scan pages 8–15.",
+          "choices": [
+            "Iaso",
+            "Hygeia",
+            "Panacea",
+            "Hecate"
+          ]
+        },
+        {
+          "number": 26,
+          "prompt": "Which of Hermes’s roles did critics cite when objecting to the caduceus as a medical emblem?",
+          "answers": [
+            "god of merchants",
+            "merchants",
+            "commerce"
+          ],
+          "explanation": "Critics contrasted his associations with Asclepius’s medical role. Source: 1.pdf, scan pages 8–15.",
+          "choices": [
+            "god of merchants",
+            "messenger of the gods",
+            "patron of shepherds",
+            "god of athletics"
+          ]
+        },
+        {
+          "number": 27,
+          "prompt": "What other role of Hermes, also cited by critics of the caduceus, involved the dead?",
+          "answers": [
+            "conductor of souls",
+            "conducting souls to the underworld",
+            "guide of souls"
+          ],
+          "explanation": "The book uses this to explain another objection to the emblem. Source: 1.pdf, scan pages 8–15.",
+          "choices": [
+            "conductor of souls",
+            "messenger of the gods",
+            "patron of shepherds",
+            "god of athletics"
+          ]
+        },
+        {
+          "number": 28,
+          "prompt": "Was the caduceus as longstanding a medical emblem as the Rod of Asclepius? Answer yes or no.",
+          "answers": [
+            "no"
+          ],
+          "explanation": "Its medical association developed much later. Source: 1.pdf, scan pages 8–15.",
+          "choices": [
+            "yes",
+            "no"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "title": "Chemistry, pharmacy and the history of skin",
+      "instructions": "These questions concern historical theories and naming, not treatment advice.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Which philosopher described attraction and repulsion as love and strife?",
+          "answers": [
+            "Empedocles"
+          ],
+          "explanation": "The terms expressed opposing physical forces in a naturalistic account. Source: 11.pdf, pages 1, 8–13; 12.pdf, pages 13–16; 13.pdf, pages 9–11.",
+          "choices": [
+            "Empedocles",
+            "Alcmaeon",
+            "Democritus",
+            "Aristotle"
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "Who described health as equality among powers and disease as one power’s domination?",
+          "answers": [
+            "Alcmaeon of Croton",
+            "Alcmaeon"
+          ],
+          "explanation": "The political metaphors were isonomia and monarchia. Source: 11.pdf, pages 1, 8–13; 12.pdf, pages 13–16; 13.pdf, pages 9–11.",
+          "choices": [
+            "Alcmaeon of Croton",
+            "Empedocles",
+            "Democritus",
+            "Aristotle"
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "Give the plural of the Greek term dynamis (power, quality).",
+          "answers": [
+            "dynameis"
+          ],
+          "explanation": "The plural is dynameis; the singular is dynamis. Source: 11.pdf, pages 1, 8–13; 12.pdf, pages 13–16; 13.pdf, pages 9–11."
+        },
+        {
+          "number": 4,
+          "prompt": "Name the philosopher linked with uncuttable matter and the void.",
+          "answers": [
+            "Democritus",
+            "Democritus of Abdera"
+          ],
+          "explanation": "Atomon is the source of atom, although ancient and modern theories differ. Source: 11.pdf, pages 1, 8–13; 12.pdf, pages 13–16; 13.pdf, pages 9–11.",
+          "choices": [
+            "Democritus",
+            "Empedocles",
+            "Aristotle",
+            "Alcmaeon"
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "What does atomon literally suggest?",
+          "answers": [
+            "uncuttable",
+            "indivisible"
+          ],
+          "explanation": "This is the historical word picture behind atom. Source: 11.pdf, pages 1, 8–13; 12.pdf, pages 13–16; 13.pdf, pages 9–11.",
+          "choices": [
+            "uncuttable",
+            "unseen",
+            "unlimited",
+            "unassembled"
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "What Greek word for rudimentary elements also referred to alphabet letters?",
+          "answers": [
+            "stoicheia"
+          ],
+          "explanation": "Its uses connect material elements with basic components of a system. Source: 11.pdf, pages 1, 8–13; 12.pdf, pages 13–16; 13.pdf, pages 9–11.",
+          "choices": [
+            "stoicheia",
+            "dynameis",
+            "pharmakon",
+            "atomon"
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "Which four elements form the classical scheme?",
+          "answers": [
+            "earth, water, air, fire",
+            "earth water air fire",
+            "earth, air, fire, water"
+          ],
+          "explanation": "The scheme differs from the modern chemical periodic table. Source: 11.pdf, pages 1, 8–13; 12.pdf, pages 13–16; 13.pdf, pages 9–11.",
+          "choices": [
+            "earth, water, air, fire",
+            "earth, water, air, metal",
+            "earth, water, fire, aether",
+            "earth, air, fire, metal"
+          ]
+        },
+        {
+          "number": 8,
+          "prompt": "In Aristotle’s elemental scheme, fire is hot and what?",
+          "answers": [
+            "dry"
+          ],
+          "explanation": "These are historical paired qualities. Source: 11.pdf, pages 1, 8–13; 12.pdf, pages 13–16; 13.pdf, pages 9–11.",
+          "choices": [
+            "dry",
+            "wet",
+            "cold",
+            "light"
+          ]
+        },
+        {
+          "number": 9,
+          "prompt": "In Aristotle’s scheme, air is hot and what?",
+          "answers": [
+            "wet",
+            "moist"
+          ],
+          "explanation": "Air was assigned heat and moisture. Source: 11.pdf, pages 1, 8–13; 12.pdf, pages 13–16; 13.pdf, pages 9–11.",
+          "choices": [
+            "wet",
+            "dry",
+            "cold",
+            "heavy"
+          ]
+        },
+        {
+          "number": 10,
+          "prompt": "Which medieval author’s Liber abaci helped popularize Hindu-Arabic numerals in the West?",
+          "answers": [
+            "Leonardo of Pisa",
+            "Fibonacci"
+          ],
+          "explanation": "The book gives approximate dates of 1180–1250. Source: 11.pdf, pages 1, 8–13; 12.pdf, pages 13–16; 13.pdf, pages 9–11.",
+          "choices": [
+            "Leonardo of Pisa",
+            "Avicenna",
+            "Constantinus Africanus",
+            "Galen"
+          ]
+        },
+        {
+          "number": 11,
+          "prompt": "What Greek term for drugs, medicines or poisons is the singular source of PHARMAC-?",
+          "answers": [
+            "pharmakon"
+          ],
+          "explanation": "Its range did not coincide with the modern category of chemically defined drugs. Source: 11.pdf, pages 1, 8–13; 12.pdf, pages 13–16; 13.pdf, pages 9–11.",
+          "choices": [
+            "pharmakon",
+            "stoicheia",
+            "dynamis",
+            "derma"
+          ]
+        },
+        {
+          "number": 12,
+          "prompt": "Which second-century BC author wrote Theriaca and Alexipharmaca?",
+          "answers": [
+            "Nicander of Colophon",
+            "Nicander"
+          ],
+          "explanation": "The poems discuss poisons and antidotes. Source: 11.pdf, pages 1, 8–13; 12.pdf, pages 13–16; 13.pdf, pages 9–11.",
+          "choices": [
+            "Nicander of Colophon",
+            "Dioscorides",
+            "Theophrastus",
+            "Galen"
+          ]
+        },
+        {
+          "number": 13,
+          "prompt": "Which poem by Nicander concerns poisons from venomous animals?",
+          "answers": [
+            "Theriaca"
+          ],
+          "explanation": "Its title derives from therion, wild beast. Source: 11.pdf, pages 1, 8–13; 12.pdf, pages 13–16; 13.pdf, pages 9–11.",
+          "choices": [
+            "Theriaca",
+            "Alexipharmaca",
+            "De materia medica",
+            "The Use of the Parts"
+          ]
+        },
+        {
+          "number": 14,
+          "prompt": "Which poem by Nicander concerns antidotes to poisons?",
+          "answers": [
+            "Alexipharmaca"
+          ],
+          "explanation": "It is paired with Theriaca in the history lesson. Source: 11.pdf, pages 1, 8–13; 12.pdf, pages 13–16; 13.pdf, pages 9–11.",
+          "choices": [
+            "Alexipharmaca",
+            "Theriaca",
+            "De materia medica",
+            "The Use of the Parts"
+          ]
+        },
+        {
+          "number": 15,
+          "prompt": "Who wrote De materia medica in the first century AD?",
+          "answers": [
+            "Dioscorides"
+          ],
+          "explanation": "It catalogs medicinal materials and their claimed properties. Source: 11.pdf, pages 1, 8–13; 12.pdf, pages 13–16; 13.pdf, pages 9–11.",
+          "choices": [
+            "Dioscorides",
+            "Nicander",
+            "Theophrastus",
+            "Galen"
+          ]
+        },
+        {
+          "number": 16,
+          "prompt": "Did De materia medica mainly organize modern chemically isolated substances? Answer yes or no.",
+          "answers": [
+            "no"
+          ],
+          "explanation": "It treats plants, minerals and animals as medicinal materials. Source: 11.pdf, pages 1, 8–13; 12.pdf, pages 13–16; 13.pdf, pages 9–11.",
+          "choices": [
+            "yes",
+            "no"
+          ]
+        },
+        {
+          "number": 17,
+          "prompt": "Which botanist’s Enquiry into Plants is named among Dioscorides’s sources?",
+          "answers": [
+            "Theophrastus"
+          ],
+          "explanation": "The book gives approximate dates of 371–287 BC. Source: 11.pdf, pages 1, 8–13; 12.pdf, pages 13–16; 13.pdf, pages 9–11.",
+          "choices": [
+            "Theophrastus",
+            "Aristotle",
+            "Hippocrates",
+            "Galen"
+          ]
+        },
+        {
+          "number": 18,
+          "prompt": "What modern name for traditional formula-based preparations preserves Galen’s name?",
+          "answers": [
+            "Galenicals",
+            "Galenics"
+          ],
+          "explanation": "The term reflects his influential pharmaceutical writings. Source: 11.pdf, pages 1, 8–13; 12.pdf, pages 13–16; 13.pdf, pages 9–11.",
+          "choices": [
+            "Galenicals",
+            "tinctures",
+            "ointments",
+            "decoctions"
+          ]
+        },
+        {
+          "number": 19,
+          "prompt": "Which king of Pontus gives Mithridatum its name?",
+          "answers": [
+            "Mithridates VI",
+            "Mithridates"
+          ],
+          "explanation": "The book connects him with an alleged universal antidote. Source: 11.pdf, pages 1, 8–13; 12.pdf, pages 13–16; 13.pdf, pages 9–11.",
+          "choices": [
+            "Mithridates VI",
+            "Attalus III",
+            "Nero",
+            "Marcus Aurelius"
+          ]
+        },
+        {
+          "number": 20,
+          "prompt": "Which ruler of Pergamum (reigned 138–133 BC) is associated with alleged poison experiments?",
+          "answers": [
+            "Attalus III",
+            "Attalus the Third"
+          ],
+          "explanation": "The account gives his reign as 138–133 BC. Source: 11.pdf, pages 1, 8–13; 12.pdf, pages 13–16; 13.pdf, pages 9–11.",
+          "choices": [
+            "Attalus III",
+            "Mithridates VI",
+            "Nero",
+            "Marcus Aurelius"
+          ]
+        },
+        {
+          "number": 21,
+          "prompt": "What was the supposed purpose of Mithridatum?",
+          "answers": [
+            "antidote",
+            "universal antidote",
+            "antidote to poisons"
+          ],
+          "explanation": "This is a historical claim about the compound, not an endorsement of efficacy. Source: 11.pdf, pages 1, 8–13; 12.pdf, pages 13–16; 13.pdf, pages 9–11.",
+          "choices": [
+            "antidote",
+            "sedative",
+            "anesthetic",
+            "emetic"
+          ]
+        },
+        {
+          "number": 22,
+          "prompt": "Which legendary figure’s Cosmetics is associated with an alopecia recipe in Galen’s collection?",
+          "answers": [
+            "Cleopatra"
+          ],
+          "explanation": "The attribution helped lend the recipe authority. Source: 11.pdf, pages 1, 8–13; 12.pdf, pages 13–16; 13.pdf, pages 9–11.",
+          "choices": [
+            "Cleopatra",
+            "Aspasia",
+            "Sappho",
+            "Artemisia"
+          ]
+        },
+        {
+          "number": 23,
+          "prompt": "Did ancient drug categories always distinguish clearly between food and medicine? Answer yes or no.",
+          "answers": [
+            "no"
+          ],
+          "explanation": "The book’s wine example illustrates overlap. Source: 11.pdf, pages 1, 8–13; 12.pdf, pages 13–16; 13.pdf, pages 9–11.",
+          "choices": [
+            "yes",
+            "no"
+          ]
+        },
+        {
+          "number": 24,
+          "prompt": "Which ancient author described skin as fundamentally earthy?",
+          "answers": [
+            "Aristotle"
+          ],
+          "explanation": "This reflects elemental theory rather than modern tissue science. Source: 11.pdf, pages 1, 8–13; 12.pdf, pages 13–16; 13.pdf, pages 9–11.",
+          "choices": [
+            "Aristotle",
+            "Galen",
+            "Hippocrates",
+            "Theophrastus"
+          ]
+        },
+        {
+          "number": 25,
+          "prompt": "Which Greek word for skin also referred to hide or leather?",
+          "answers": [
+            "derma"
+          ],
+          "explanation": "Its verb ancestor derein referred to skinning or flaying. Source: 11.pdf, pages 1, 8–13; 12.pdf, pages 13–16; 13.pdf, pages 9–11.",
+          "choices": [
+            "derma",
+            "sarx",
+            "chiton",
+            "osteon"
+          ]
+        },
+        {
+          "number": 26,
+          "prompt": "Which Greek word distinguished flesh from derma?",
+          "answers": [
+            "sarx"
+          ],
+          "explanation": "The Latin comparison is cutis versus caro. Source: 11.pdf, pages 1, 8–13; 12.pdf, pages 13–16; 13.pdf, pages 9–11.",
+          "choices": [
+            "sarx",
+            "derma",
+            "chiton",
+            "osteon"
+          ]
+        },
+        {
+          "number": 27,
+          "prompt": "Which modern protein is shared by hair, nails and related outer structures?",
+          "answers": [
+            "keratin"
+          ],
+          "explanation": "The book contrasts a real material similarity with ancient elemental explanation. Source: 11.pdf, pages 1, 8–13; 12.pdf, pages 13–16; 13.pdf, pages 9–11.",
+          "choices": [
+            "keratin",
+            "collagen",
+            "elastin",
+            "melanin"
+          ]
+        },
+        {
+          "number": 28,
+          "prompt": "Which physician described hand skin as especially suited for touch?",
+          "answers": [
+            "Galen"
+          ],
+          "explanation": "His explanation used an ideal mixture of qualities. Source: 11.pdf, pages 1, 8–13; 12.pdf, pages 13–16; 13.pdf, pages 9–11.",
+          "choices": [
+            "Galen",
+            "Aristotle",
+            "Hippocrates",
+            "Dioscorides"
+          ]
+        },
+        {
+          "number": 29,
+          "prompt": "What everyday meaning did organon have?",
+          "answers": [
+            "tool",
+            "instrument",
+            "tool or instrument"
+          ],
+          "explanation": "The modern biological organ is a more specific structural concept. Source: 11.pdf, pages 1, 8–13; 12.pdf, pages 13–16; 13.pdf, pages 9–11.",
+          "choices": [
+            "tool",
+            "function",
+            "structure",
+            "tissue"
+          ]
+        },
+        {
+          "number": 30,
+          "prompt": "Which Alexandrian engineer made the hydraulis?",
+          "answers": [
+            "Ctesibius"
+          ],
+          "explanation": "This water-powered instrument is linked with the history of the musical organ. Source: 11.pdf, pages 1, 8–13; 12.pdf, pages 13–16; 13.pdf, pages 9–11.",
+          "choices": [
+            "Ctesibius",
+            "Heron of Alexandria",
+            "Archimedes",
+            "Euclid"
+          ]
+        },
+        {
+          "number": 31,
+          "prompt": "What is Galen’s divine-craftsman image of nature called?",
+          "answers": [
+            "Demiurge",
+            "demiurge"
+          ],
+          "explanation": "It expresses a purposive account rather than evolutionary adaptation. Source: 11.pdf, pages 1, 8–13; 12.pdf, pages 13–16; 13.pdf, pages 9–11.",
+          "choices": [
+            "Demiurge",
+            "logos",
+            "physis",
+            "dynamis"
+          ]
+        },
+        {
+          "number": 32,
+          "prompt": "What historical work of Galen concerns the purposes of bodily parts?",
+          "answers": [
+            "The Use of the Parts",
+            "De usu partium"
+          ],
+          "explanation": "The skin lesson uses it to discuss fingernails. Source: 11.pdf, pages 1, 8–13; 12.pdf, pages 13–16; 13.pdf, pages 9–11.",
+          "choices": [
+            "The Use of the Parts",
+            "De materia medica",
+            "Theriaca",
+            "De humani corporis fabrica"
+          ]
+        },
+        {
+          "number": 33,
+          "prompt": "Does Galen’s purposive account of fingernails amount to modern evolutionary theory? Answer yes or no.",
+          "answers": [
+            "no"
+          ],
+          "explanation": "Similar observations about function can rest on different explanations of origin. Source: 11.pdf, pages 1, 8–13; 12.pdf, pages 13–16; 13.pdf, pages 9–11.",
+          "choices": [
+            "yes",
+            "no"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,494 @@
+{
+  "chapter": 14.75,
+  "sourceFile": "frev_Chapter_14.pdf",
+  "label": "Ch. 14 Coverage Extras",
+  "title": "Ch. 14 Coverage Extras: Urinary System History, Anatomy, and Urine Terms",
+  "sections": [
+    {
+      "id": "urinary-history-extras",
+      "title": "History extras: Galen, uroscopy, and the Oath",
+      "instructions": "Short answers and multiple choice on history points from the Urinary System chapter that the main history quiz does not test.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Erasistratus’s followers argued that the blood’s watery residue, being heavy, “tends to run downwards” into the kidneys. Which Erasistratean “general principle,” summed up by a Latin phrase meaning “fear of empty spaces,” did Galen say failed to explain how urine separates from blood?",
+          "answers": [
+            "horror vacui"
+          ],
+          "explanation": "Galen notes that Erasistratus held that fluid tends to fill an empty space (horror vacui) but did not use it to explain the separation of urine from blood, and that the heavier-fluid argument also fails. Source: 38_14."
+        },
+        {
+          "number": 2,
+          "prompt": "According to Galen, Asclepiades of Bithynia claimed that the fluid a person drinks turns into a ______ that passes through invisible channels into the bladder, where it condenses into urine.",
+          "answers": [
+            "vapor",
+            "vapour"
+          ],
+          "explanation": "Galen reports that in Asclepiades’ account drink becomes a vapor, travels through imperceptible channels to the bladder (likened to a sponge), and condenses there, bypassing kidneys and ureters. Source: 38_15."
+        },
+        {
+          "number": 3,
+          "prompt": "Galen linked Asclepiades’ theory of urine production to the atomists, who held that all substances are made of indivisible particles separated by empty space. Which philosopher does the chapter name as an example of such an atomist?",
+          "answers": [
+            "Epicurus"
+          ],
+          "explanation": "Galen associates Asclepiades with atomists “such as Epicurus,” which is why he rejects narrow, invisible channels in favor of the broad, visible ureters. Source: 38_15.",
+          "choices": [
+            "Hippocrates",
+            "Epicurus",
+            "Aristotle",
+            "Plato"
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "In the chapter’s comparison of Galen and Asclepiades, which modern-science viewpoint, holding that nothing exists except matter and its movements, is said to fit Asclepiades’ “atomic” theory better than Galen’s?",
+          "answers": [
+            "Materialism"
+          ],
+          "explanation": "Although Galen’s anatomy of the urinary system is superior, Asclepiades’ physiological principles are closer to materialism. Source: 38_16.",
+          "choices": [
+            "Materialism",
+            "Vitalism",
+            "Humoralism",
+            "Teleology"
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "What is vitalism, as the chapter uses the term for Galen’s explanation of kidney function?",
+          "answers": [
+            "The belief that living organisms differ fundamentally from nonliving entities because they contain innate powers that explain their functions"
+          ],
+          "explanation": "Galen’s faculties (attracting watery fluid from the blood and excreting urine) are a vitalistic account; vitalism is often tied to ideas about the soul and body, which is part of why modern physiology abandoned it. Source: 38_14.",
+          "choices": [
+            "The belief that the same physical principles govern living and nonliving things",
+            "The belief that disease results from an imbalance of the four humors",
+            "The belief that nothing exists except matter and its movements",
+            "The belief that living organisms differ fundamentally from nonliving entities because they contain innate powers that explain their functions"
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "The chapter cautions against calling Galen’s ligation of a living animal’s ureters a true example of the experimental method. What is one reason it gives?",
+          "answers": [
+            "It was described as a demonstration to prove what Galen already believed, and he may never have performed it"
+          ],
+          "explanation": "The chapter says Galen’s demonstrations were meant to prove existing beliefs rather than discover something new, and that some results seem based on what he expected, so the account may be a thought experiment. Source: 38_15.",
+          "choices": [
+            "It used anesthesia, which ancient Greeks did not have",
+            "It showed that urine does not pass through the ureters",
+            "It was described as a demonstration to prove what Galen already believed, and he may never have performed it",
+            "It was carried out on human patients without consent"
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "In Hippocratic Aphorism IV.76, “small fleshy objects like hairs” discharged with thick urine are a sign that the substances come from which organs?",
+          "answers": [
+            "kidneys",
+            "the kidneys",
+            "kidney"
+          ],
+          "explanation": "Aphorism IV.76 uses material in the urine to locate the affected structure; Aphorism IV.72 links transparent, white urine to phrenitis. Source: 39_9.",
+          "choices": [
+            "stomach",
+            "kidneys",
+            "bladder",
+            "liver"
+          ]
+        },
+        {
+          "number": 8,
+          "prompt": "Isaac Israeli ben Solomon’s Arabic treatise Kitab al-Baul contained a urine hue classification chart, described as an important precursor to which medieval diagnostic diagram that typically showed about 20 colors of urine in matulae?",
+          "answers": [
+            "urine wheel",
+            "uroscopy wheel",
+            "the urine wheel",
+            "the uroscopy wheel"
+          ],
+          "explanation": "The uroscopy (urine) wheel typically had 20 urine colors, often depicted in matulae, each linked to particular pathologies; Fig. 14.5 is from Ketham’s Fasciculus Medicinae (1491). Source: 39_10, 39_13."
+        },
+        {
+          "number": 9,
+          "prompt": "Gilles de Corbeil’s De urinis is described as a 13th-century medical ______ on uroscopy.",
+          "answers": [
+            "poem"
+          ],
+          "explanation": "The chapter calls Gilles de Corbeil’s On Urine a medical poem; it lists meanings of green, white, livid, and wine-colored urine. Source: 39_10.",
+          "choices": [
+            "dictionary",
+            "law code",
+            "oath",
+            "poem"
+          ]
+        },
+        {
+          "number": 10,
+          "prompt": "What physiological belief was often used to justify the meanings physicians read into urine colors?",
+          "answers": [
+            "Urine was a byproduct of the coction of blood and so reflected the body’s humors"
+          ],
+          "explanation": "The chapter says that seeing urine as a byproduct of blood coction, connected to the humors, explained the colors. Source: 39_10–39_11.",
+          "choices": [
+            "Urine color came from the dye of the matula glass",
+            "Urine was a direct secretion of the brain",
+            "Urine was a byproduct of the coction of blood and so reflected the body’s humors",
+            "Urine was condensed vapor from the bladder wall"
+          ]
+        },
+        {
+          "number": 11,
+          "prompt": "Modern urinalysis is defined in the chapter as the chemical, physical, and ______ examination of urine.",
+          "answers": [
+            "microscopic"
+          ],
+          "explanation": "Urinalysis checks pH, specific gravity, glucose, albumin, protein, ketones, nitrites, bilirubin, urobilinogen, bacteria, blood and blood cells; uroscopy and urinalysis both let the physician “see” inside the patient. Source: 39_14–39_15.",
+          "choices": [
+            "surgical",
+            "microscopic",
+            "visual",
+            "historical"
+          ]
+        },
+        {
+          "number": 12,
+          "prompt": "Which anonymous biography attributed to Soranus (c. 2nd–4th century AD) contains the earliest mention of a “Hippocratic” oath, stating only that Hippocrates made his disciples swear it?",
+          "answers": [
+            "Life of Hippocrates"
+          ],
+          "explanation": "No other source mentions the Oath for over 600 years after Hippocrates, and Galen never mentions swearing it, so it was probably not written for all physicians. Source: 40_4.",
+          "choices": [
+            "Life of Hippocrates",
+            "On the Natural Faculties",
+            "On Medicine (De medicina)",
+            "Aphorisms"
+          ]
+        },
+        {
+          "number": 13,
+          "prompt": "Why does the chapter prefer to call the text simply “the Oath,” not “Hippocrates’ oath”?",
+          "answers": [
+            "There is insufficient evidence that Hippocrates wrote it"
+          ],
+          "explanation": "The chapter says the evidence for Hippocratic authorship is insufficient. Source: 40_3.",
+          "choices": [
+            "It was written in Latin, not Greek",
+            "It was sworn only by Roman physicians",
+            "It mentions no teacher or pupils",
+            "There is insufficient evidence that Hippocrates wrote it"
+          ]
+        },
+        {
+          "number": 14,
+          "prompt": "Read as a 5th–4th century BC text, the pledge to treat one’s teacher as a parent and his sons as brothers suggests what kind of oath?",
+          "answers": [
+            "An oath made to a teacher by someone outside the teacher’s family medical guild"
+          ],
+          "explanation": "Since a father’s trade was usually taught to his sons, the Oath seems to mark training opening up to outsiders. Source: 40_4.",
+          "choices": [
+            "A pledge to a hospital board",
+            "A licensing exam for surgeons",
+            "An oath made to a teacher by someone outside the teacher’s family medical guild",
+            "A universal code sworn by every Greek physician"
+          ]
+        },
+        {
+          "number": 15,
+          "prompt": "The chapter argues that the Oath’s “ceding” of cutting for stone is weak evidence for medical specialization because, in the 5th–4th centuries BC, specialization was ______.",
+          "answers": [
+            "practically nonexistent",
+            "nonexistent"
+          ],
+          "explanation": "Surgical ability depended on each physician’s skills and teachers; there were no medical universities or board certifications, and Celsus names famous lithotomists but not as a recognized specialty. Source: 40_4–40_5.",
+          "choices": [
+            "restricted to women",
+            "practically nonexistent",
+            "legally required",
+            "controlled by temples"
+          ]
+        },
+        {
+          "number": 16,
+          "prompt": "Celsus (De medicina VII.26) says lithotomy should be undertaken only in spring and on which patients?",
+          "answers": [
+            "A boy of about 9 to 14 years whose disease cannot be relieved otherwise"
+          ],
+          "explanation": "Celsus warns the operation is very dangerous, and the chapter infers that the age and season limits reflect who could survive, even though stones are more common in older patients. Source: 40_5.",
+          "choices": [
+            "A boy of about 9 to 14 years whose disease cannot be relieved otherwise",
+            "A healthy man of about 40 to 50 years who seeks the cure",
+            "An elderly man over 70 whose stones cause constant pain",
+            "A woman of childbearing age whose stones cannot be passed"
+          ]
+        },
+        {
+          "number": 17,
+          "prompt": "In Celsus’s account of lithotomy, how does the surgeon first move the stone to the neck of the bladder?",
+          "answers": [
+            "Two fingers of the left hand in the rectum, with the right hand on the hypogastrium"
+          ],
+          "explanation": "Two strong men hold the patient’s legs, there is no anesthesia, and the incision is a semilunar cut near the anus. Source: 40_5.",
+          "choices": [
+            "A silver catheter passed through the urethra",
+            "Sound waves aimed at the abdomen",
+            "Suction applied to the navel",
+            "Two fingers of the left hand in the rectum, with the right hand on the hypogastrium"
+          ]
+        },
+        {
+          "number": 18,
+          "prompt": "The Oath’s “destructive pessary” (Greek phthorion) was a suppository or tampon impregnated with organic material. The chapter says it is named to forbid one method of causing ______.",
+          "answers": [
+            "abortion"
+          ],
+          "explanation": "The phthorion could inflame the vagina and used caustic materials such as rue; the Oath links it with the poison ban by “likewise.” Source: 40_7.",
+          "choices": [
+            "menstruation",
+            "sterility",
+            "abortion",
+            "infection"
+          ]
+        },
+        {
+          "number": 19,
+          "prompt": "The chapter reads the Oath’s ban on giving a deadly drug “if asked” as most likely forbidding what?",
+          "answers": [
+            "Telling a person how to make a poison"
+          ],
+          "explanation": "The chapter says euthanasia was not commonly practiced by Greek physicians; physicians were experts in pharmaka and poisons, and fear of poisoning was common. Source: 40_6–40_7.",
+          "choices": [
+            "Treating slaves",
+            "Telling a person how to make a poison",
+            "Assisting painless suicide",
+            "Refusing payment"
+          ]
+        },
+        {
+          "number": 20,
+          "prompt": "The “lithotomy position” shown in Fig. 14.6 (Alghisi, 1707) is still used in gynecological, rectal, and urological procedures. How is the patient placed?",
+          "answers": [
+            "Supine with thighs abducted and flexed toward the abdomen"
+          ],
+          "explanation": "Source: 40_6 figure caption.",
+          "choices": [
+            "Supine with thighs abducted and flexed toward the abdomen",
+            "Prone with legs together",
+            "Seated upright with knees extended",
+            "On one side with arms raised"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urinary-terms-extras",
+      "title": "Anatomy and term extras",
+      "instructions": "Type the term or choose the best answer. These cover chapter material not tested elsewhere.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Two ureters and one urethra open into the bladder, and these three openings outline a triangle called the ______.",
+          "answers": [
+            "trigone"
+          ],
+          "explanation": "The trigone (L. trigonum) comes from Greek trigonos, “three angles.” Source: 39_4."
+        },
+        {
+          "number": 2,
+          "prompt": "Which vessel carries blood cells and proteins, which stay in the glomerulus, out of Bowman’s capsule before it becomes the renal vein?",
+          "answers": [
+            "efferent arteriole",
+            "the efferent arteriole",
+            "efferent"
+          ],
+          "explanation": "The afferent arteriole enters Bowman’s capsule and forms the glomerulus; larger molecules exit via the efferent arteriole (Fig. 14.3). Source: 39_5, 39_6.",
+          "choices": [
+            "collecting duct",
+            "efferent arteriole",
+            "afferent arteriole",
+            "interlobular artery"
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "How is urine leaving the ureters into the bladder kept from flowing backward when the bladder contracts?",
+          "answers": [
+            "The slit-like ureteral openings (ostia) act like valves"
+          ],
+          "explanation": "Urine enters the bladder via slit-like orifices called ostia (L. ostium), whose shape acts as a valve. Source: 39_3.",
+          "choices": [
+            "The slit-like ureteral openings (ostia) act like valves",
+            "The trigone closes the urethra",
+            "The renal papillae contract",
+            "The calices reverse their peristalsis"
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "The root UR can represent urine (Greek ouron) or “tail” (Greek oura). Words that share spelling but not meaning are called ______.",
+          "answers": [
+            "homomorphs",
+            "homomorph"
+          ],
+          "explanation": "The chapter calls UR a homomorph for this reason. Source: 39_15.",
+          "choices": [
+            "synonyms",
+            "antonyms",
+            "eponyms",
+            "homomorphs"
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "Which waste is formed in the liver from the deamination of amino acids and is the primary nitrogenous waste in urine?",
+          "answers": [
+            "urea"
+          ],
+          "explanation": "Uric acid, a crystalline product of purine metabolism, is second; creatine is a waste of muscle metabolism. Source: 39_15–39_16.",
+          "choices": [
+            "creatine",
+            "albumin",
+            "urea",
+            "uric acid"
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "Urine is about what percentage water, with the solid remainder mostly nitrogenous?",
+          "answers": [
+            "95%"
+          ],
+          "explanation": "Average urine output is about 1.4 L per day, 95% water and 5% solid waste. Source: 39_15.",
+          "choices": [
+            "50%",
+            "95%",
+            "75%",
+            "60%"
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "Retention or suppression of urine (also called uroschesis), built on ISCH, “to hold back,” is called ______.",
+          "answers": [
+            "ischuria"
+          ],
+          "explanation": "It may be caused by stricture of the urinary tubules; narrowing of the urethra is urethrostenosis. Source: 39_16."
+        },
+        {
+          "number": 8,
+          "prompt": "With respect to urine flow, what do the terms antegrade and retrograde mean?",
+          "answers": [
+            "Forward with the flow; backward against the flow"
+          ],
+          "explanation": "Retrograde comes from gradi, “to step,” and the planets, asteres planetai, “wandering stars,” got their name from antegrade and retrograde motion. Source: 39_16–39_18.",
+          "choices": [
+            "Scanty; excessive",
+            "Before sleep; after sleep",
+            "Inward to the kidney; outward to the bladder",
+            "Forward with the flow; backward against the flow"
+          ]
+        },
+        {
+          "number": 9,
+          "prompt": "Scanty urine production is called ______.",
+          "answers": [
+            "oliguria"
+          ],
+          "explanation": "Oliguria is a scanty amount of urine production, built with the suffix -URIA. Source: 39_16."
+        },
+        {
+          "number": 10,
+          "prompt": "Painful or difficult urination is called ______.",
+          "answers": [
+            "dysuria"
+          ],
+          "explanation": "Source: 39_16."
+        },
+        {
+          "number": 11,
+          "prompt": "Pus in the urine is called ______.",
+          "answers": [
+            "pyuria"
+          ],
+          "explanation": "Source: 39_16."
+        },
+        {
+          "number": 12,
+          "prompt": "Excessive concentration of calcium in the urine is called ______.",
+          "answers": [
+            "hypercalciuria"
+          ],
+          "explanation": "Source: 39_14."
+        },
+        {
+          "number": 13,
+          "prompt": "Excessive ketones in the urine are called ______.",
+          "answers": [
+            "ketonuria"
+          ],
+          "explanation": "Source: 39_14."
+        },
+        {
+          "number": 14,
+          "prompt": "A low specific gravity of urine is termed ______ (from Greek sthenos, “strength”).",
+          "answers": [
+            "hyposthenuria"
+          ],
+          "explanation": "High specific gravity is hypersthenuria. Source: 39_15, 39_19."
+        },
+        {
+          "number": 15,
+          "prompt": "Dialysis is based on an ancient Greek word. What does it mean, in contrast to the suffix LYSIS?",
+          "answers": [
+            "Loosening one from another, or separating"
+          ],
+          "explanation": "The chapter notes it is not simply “dissolution”; dialysis separates wastes and fluids from the blood through a semipermeable membrane. Source: 40_10.",
+          "choices": [
+            "Loosening one from another, or separating",
+            "Breaking down a tissue",
+            "Washing the bladder",
+            "Crushing a stone"
+          ]
+        },
+        {
+          "number": 16,
+          "prompt": "Distention of the renal pelvis and calyces due to obstructed outflow is called ______.",
+          "answers": [
+            "hydronephrosis"
+          ],
+          "explanation": "Source: 40_10."
+        },
+        {
+          "number": 17,
+          "prompt": "A kidney disease with severe protein loss leading to hypoproteinemia and edema is called ______.",
+          "answers": [
+            "nephrosis"
+          ],
+          "explanation": "Nephrosclerosis, a different disease, is hardening of kidney tissue. Source: 40_10."
+        },
+        {
+          "number": 18,
+          "prompt": "Surgical breaking of a stone with a forceps called a lithoclast is ______.",
+          "answers": [
+            "lithoclasty"
+          ],
+          "explanation": "Lithotripsy is usually by sound waves; litholapaxy is breaking and immediate washing out. Source: 40_8–40_9."
+        },
+        {
+          "number": 19,
+          "prompt": "What is a catheter, and through which passage is a urinary catheter typically introduced?",
+          "answers": [
+            "A flexible tubular device; through the urethra into the bladder"
+          ],
+          "explanation": "It removes or injects fluids; the word is from Greek kathiemi, “send down.” Source: 40_9, 40_11.",
+          "choices": [
+            "A flexible tubular device; through the urethra into the bladder",
+            "A crushing forceps; through the ureter",
+            "A stone cutter; through the rectum",
+            "A filter; through the renal artery"
+          ]
+        }
+      ]
+    }
+  ]
+}

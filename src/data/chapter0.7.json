@@ -1,0 +1,458 @@
+{
+  "chapter": 0.7,
+  "sourceFile": "book_Chapter_2.pdf + declension-review.html + good-pluralization-and-declensions-3.html",
+  "title": "LATIN DECLENSION TABLE WORKSHEET",
+  "sections": [
+    {
+      "id": "latin-declension-table",
+      "mode": "declension-table",
+      "title": "Fill the complete Latin declension table",
+      "instructions": "Fill the four cells under each column, then check that column. Read the ten columns left to right: 1st feminine; 2nd masculine and neuter; 3rd consonant-stem masculine/feminine and neuter; 3rd i-stem masculine/feminine and neuter; 4th masculine and neuter; 5th feminine. Macrons are optional. The dash means the nominative singular varies. This table covers nominative and genitive, singular and plural.",
+      "mnemonic": {
+        "sentence": "Few men nap; many folks nap; merry friends nap mid-noon Fridays.",
+        "columnCues": [
+          "Few",
+          "men",
+          "nap",
+          "many folks",
+          "nap",
+          "merry friends",
+          "nap",
+          "mid",
+          "noon",
+          "Fridays"
+        ],
+        "rows": [
+          {
+            "label": "Nom. sing.",
+            "cues": [
+              "Anna",
+              "uses,",
+              "um,",
+              "various",
+              "very",
+              "vivid",
+              "violet",
+              "USBs",
+              "under",
+              "escalators."
+            ]
+          },
+          {
+            "label": "Gen. sing.",
+            "cues": [
+              "Aesop’s",
+              "Irish",
+              "iguana",
+              "is",
+              "isolated",
+              "inside",
+              "island shelters;",
+              "ushers",
+              "use",
+              "eyesight."
+            ]
+          },
+          {
+            "label": "Nom. plur.",
+            "cues": [
+              "Aesop’s",
+              "iron",
+              "appliance",
+              "escaped",
+              "after",
+              "Esther;",
+              "Ian",
+              "used",
+              "“ooh-ah!”",
+              "expressions."
+            ]
+          },
+          {
+            "label": "Gen. plur.",
+            "cues": [
+              "Aesop’s",
+              "old",
+              "owls",
+              "uncover",
+              "umbrellas;",
+              "Irish",
+              "iguanas",
+              "use",
+              "unusual",
+              "exits."
+            ]
+          }
+        ]
+      },
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "1st declension — feminine",
+          "answers": [
+            "a, ae, ae, arum"
+          ],
+          "tableAnswers": [
+            "a",
+            "ae",
+            "ae",
+            "arum"
+          ],
+          "explanation": "The first-declension feminine column is -a, -ae, -ae, -arum for nominative singular, genitive singular, nominative plural and genitive plural. Source: 3.pdf, pages 8–9."
+        },
+        {
+          "number": 2,
+          "prompt": "2nd declension — masculine",
+          "answers": [
+            "us, i, i, orum"
+          ],
+          "tableAnswers": [
+            "us",
+            "i",
+            "i",
+            "orum"
+          ],
+          "explanation": "The second-declension masculine column is -us, -i, -i, -orum. Example: musculus, musculi, musculi, musculorum. Source: 3.pdf, pages 8–9."
+        },
+        {
+          "number": 3,
+          "prompt": "2nd declension — neuter",
+          "answers": [
+            "um, i, a, orum"
+          ],
+          "tableAnswers": [
+            "um",
+            "i",
+            "a",
+            "orum"
+          ],
+          "explanation": "The second-declension neuter column is -um, -i, -a, -orum. Example: brachium, brachii, brachia, brachiorum. Source: 3.pdf, pages 8–9."
+        },
+        {
+          "number": 4,
+          "prompt": "3rd declension consonant stem — masculine/feminine",
+          "answers": [
+            "—, is, es, um",
+            "varies, is, es, um",
+            "-, is, es, um"
+          ],
+          "tableAnswers": [
+            "—",
+            "is",
+            "es",
+            "um"
+          ],
+          "explanation": "Third-declension consonant-stem masculine/feminine nominative singular endings vary; genitive singular is -is, nominative plural -es and genitive plural -um. Source: the supplied declension chart."
+        },
+        {
+          "number": 5,
+          "prompt": "3rd declension consonant stem — neuter",
+          "answers": [
+            "—, is, a, um",
+            "varies, is, a, um",
+            "-, is, a, um"
+          ],
+          "tableAnswers": [
+            "—",
+            "is",
+            "a",
+            "um"
+          ],
+          "explanation": "Third-declension consonant-stem neuter nominative singular endings vary; genitive singular is -is, nominative plural -a and genitive plural -um. Source: the supplied declension chart."
+        },
+        {
+          "number": 9,
+          "prompt": "3rd declension i-stem — masculine/feminine",
+          "answers": [
+            "—, is, es, ium",
+            "varies, is, es, ium",
+            "-, is, es, ium"
+          ],
+          "tableAnswers": [
+            "—",
+            "is",
+            "es",
+            "ium"
+          ],
+          "explanation": "For third-declension i-stems, the regular nominative plural is -ēs (occasionally -īs) and the genitive plural is -ium; nominative singular forms vary by stem. Source: Allen and Greenough §§73–77, Dickinson College Commentaries: https://dcc.dickinson.edu/grammar/latin/3rd-declension-summary-i-stem-forms."
+        },
+        {
+          "number": 10,
+          "prompt": "3rd declension i-stem — neuter",
+          "answers": [
+            "—, is, ia, ium",
+            "varies, is, ia, ium",
+            "-, is, ia, ium"
+          ],
+          "tableAnswers": [
+            "—",
+            "is",
+            "ia",
+            "ium"
+          ],
+          "explanation": "Third-declension neuter i-stems take -ia in the nominative/accusative plural and -ium in the genitive plural; their nominative singular forms vary by stem. Source: Allen and Greenough §68, Dickinson College Commentaries: https://dcc.dickinson.edu/grammar/latin/3rd-declension-pure-i-stem-n."
+        },
+        {
+          "number": 6,
+          "prompt": "4th declension — masculine",
+          "answers": [
+            "us, us, us, uum"
+          ],
+          "tableAnswers": [
+            "us",
+            "us",
+            "us",
+            "uum"
+          ],
+          "explanation": "The fourth-declension masculine column is -us, -us, -us, -uum. The vowel length distinguishes these forms from second-declension -us nouns. Source: 3.pdf, pages 8–9."
+        },
+        {
+          "number": 7,
+          "prompt": "4th declension — neuter",
+          "answers": [
+            "u, us, ua, uum"
+          ],
+          "tableAnswers": [
+            "u",
+            "us",
+            "ua",
+            "uum"
+          ],
+          "explanation": "The fourth-declension neuter column is -u, -us, -ua, -uum. Example: genu, genus, genua, genuum. Source: 3.pdf, pages 8–9."
+        },
+        {
+          "number": 8,
+          "prompt": "5th declension — feminine",
+          "answers": [
+            "es, ei, es, erum"
+          ],
+          "tableAnswers": [
+            "es",
+            "ei",
+            "es",
+            "erum"
+          ],
+          "explanation": "The fifth-declension feminine column is -es, -ei, -es, -erum. Example: facies, faciei, facies, facierum. Source: 3.pdf, pages 8–9."
+        }
+      ]
+    },
+    {
+      "id": "latin-pluralization-table",
+      "mode": "pluralization-table",
+      "title": "Singular and plural ending patterns",
+      "instructions": "Complete every row from memory. Each row mixes a singular ending, its plural ending, a singular example and its plural example. The patterns and examples follow the book's review table; spelling variants in parentheses are part of the pattern.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Pattern 1",
+          "answers": [
+            "a | ae | vertebra | vertebrae"
+          ],
+          "tableAnswers": [
+            "a",
+            "ae",
+            "vertebra",
+            "vertebrae"
+          ],
+          "explanation": "Singular -a commonly becomes plural -ae. The book's example is vertebra → vertebrae."
+        },
+        {
+          "number": 2,
+          "prompt": "Pattern 2",
+          "answers": [
+            "ax (ex, ix) | aces (ices) | thorax (apex, fornix) | thoraces (apices, fornices)"
+          ],
+          "tableAnswers": [
+            "ax (ex, ix)",
+            "aces (ices)",
+            "thorax (apex, fornix)",
+            "thoraces (apices, fornices)"
+          ],
+          "explanation": "Words ending in -ax, -ex or -ix use plural -aces or -ices. The examples are thorax → thoraces, apex → apices and fornix → fornices."
+        },
+        {
+          "number": 3,
+          "prompt": "Pattern 3",
+          "answers": [
+            "en | ina | foramen | foramina"
+          ],
+          "tableAnswers": [
+            "en",
+            "ina",
+            "foramen",
+            "foramina"
+          ],
+          "explanation": "Singular -en becomes plural -ina. The example is foramen → foramina."
+        },
+        {
+          "number": 4,
+          "prompt": "Pattern 4",
+          "answers": [
+            "is | es | diagnosis | diagnoses"
+          ],
+          "tableAnswers": [
+            "is",
+            "es",
+            "diagnosis",
+            "diagnoses"
+          ],
+          "explanation": "Singular -is becomes plural -es. The example is diagnosis → diagnoses."
+        },
+        {
+          "number": 5,
+          "prompt": "Pattern 5",
+          "answers": [
+            "itis | itides | arthritis | arthritides"
+          ],
+          "tableAnswers": [
+            "itis",
+            "itides",
+            "arthritis",
+            "arthritides"
+          ],
+          "explanation": "The medical ending -itis becomes -itides in the plural. The example is arthritis → arthritides."
+        },
+        {
+          "number": 6,
+          "prompt": "Pattern 6",
+          "answers": [
+            "ons (ens, ans) | ontes (entes, antes) | pons (dens, albicans) | pontes (dentes, albicantes)"
+          ],
+          "tableAnswers": [
+            "ons (ens, ans)",
+            "ontes (entes, antes)",
+            "pons (dens, albicans)",
+            "pontes (dentes, albicantes)"
+          ],
+          "explanation": "The -ons pattern, including -ens and -ans variants, becomes -ontes, -entes or -antes. The examples are pons → pontes, dens → dentes and albicans → albicantes."
+        },
+        {
+          "number": 7,
+          "prompt": "Pattern 7",
+          "answers": [
+            "oma | omata | neuroma | neuromata"
+          ],
+          "tableAnswers": [
+            "oma",
+            "omata",
+            "neuroma",
+            "neuromata"
+          ],
+          "explanation": "The Greek-derived ending -oma becomes -omata in the plural. The example is neuroma → neuromata."
+        },
+        {
+          "number": 8,
+          "prompt": "Pattern 8",
+          "answers": [
+            "on | a | phenomenon | phenomena"
+          ],
+          "tableAnswers": [
+            "on",
+            "a",
+            "phenomenon",
+            "phenomena"
+          ],
+          "explanation": "The book's -on pattern changes to plural -a. Its example is phenomenon → phenomena."
+        },
+        {
+          "number": 9,
+          "prompt": "Pattern 9",
+          "answers": [
+            "um | a | brachium | brachia"
+          ],
+          "tableAnswers": [
+            "um",
+            "a",
+            "brachium",
+            "brachia"
+          ],
+          "explanation": "Latin second-declension neuter nouns ending in -um change to plural -a. The book's example is brachium → brachia."
+        },
+        {
+          "number": 10,
+          "prompt": "Pattern 10",
+          "answers": [
+            "us | i | fungus | fungi"
+          ],
+          "tableAnswers": [
+            "us",
+            "i",
+            "fungus",
+            "fungi"
+          ],
+          "explanation": "The book's Latin -us pattern changes to plural -i. Its example is fungus → fungi."
+        },
+        {
+          "number": 11,
+          "prompt": "Pattern 11",
+          "answers": [
+            "ma | mata | stoma | stomata"
+          ],
+          "tableAnswers": [
+            "ma",
+            "mata",
+            "stoma",
+            "stomata"
+          ],
+          "explanation": "Greek-derived nouns ending in -ma use plural -mata. The example is stoma → stomata."
+        },
+        {
+          "number": 12,
+          "prompt": "Pattern 12",
+          "answers": [
+            "nx | nges | phalanx | phalanges"
+          ],
+          "tableAnswers": [
+            "nx",
+            "nges",
+            "phalanx",
+            "phalanges"
+          ],
+          "explanation": "The -nx pattern changes to -nges in the plural. The example is phalanx → phalanges."
+        },
+        {
+          "number": 13,
+          "prompt": "Pattern 13",
+          "answers": [
+            "us (4th) | us | sinus | sinus"
+          ],
+          "tableAnswers": [
+            "us (4th)",
+            "us",
+            "sinus",
+            "sinus"
+          ],
+          "explanation": "Sinus is a fourth-declension masculine noun (dictionary form sinus, -ūs); the masculine/feminine nominative plural ending is -ūs. Without macrons, both nominative forms are written sinus. Sources: Lewis and Short via Perseus Scaife Atlas: https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionary-entries.atlas_v1:lat.ls.perseus-eng2-n44418/; Allen and Greenough’s fourth-declension chart: https://dcc.dickinson.edu/sites/default/files/4th_decl_nouns.pdf."
+        },
+        {
+          "number": 14,
+          "prompt": "Pattern 14",
+          "answers": [
+            "ur | ora | femur | femora"
+          ],
+          "tableAnswers": [
+            "ur",
+            "ora",
+            "femur",
+            "femora"
+          ],
+          "explanation": "The Latin neuter ending -ur changes to plural -ora. The example is femur → femora."
+        },
+        {
+          "number": 15,
+          "prompt": "Pattern 15",
+          "answers": [
+            "yx | yces | calyx | calyces"
+          ],
+          "tableAnswers": [
+            "yx",
+            "yces",
+            "calyx",
+            "calyces"
+          ],
+          "explanation": "The dictionary lists calyx, calycis as a third-declension noun and gives calyces as its nominative and accusative plural. Source: Missouri Botanical Garden, A Grammatical Dictionary of Botanical Latin: https://www.mobot.org/mobot/latindict/keyDetail.aspx?keyWord=Calyx."
+        }
+      ]
+    }
+  ]
+}

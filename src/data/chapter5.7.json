@@ -1,0 +1,2405 @@
+{
+  "chapter": 5.7,
+  "sourceFile": "11.pdf",
+  "title": "TEST 2 NUMBERS: Greek & Latin Numerals, Cardinals, Ordinals, Dates & Calendar",
+  "sections": [
+    {
+      "id": "greek-cardinal-numbers",
+      "title": "GREEK CARDINAL NUMBERS",
+      "instructions": "Give the Arabic number for each Greek word element, then supply the element for each number.",
+      "questions": [
+        {
+          "number": 1,
+          "origin": "greek",
+          "prompt": "HEN/O = ________________________",
+          "answers": [
+            "1",
+            "one"
+          ],
+          "explanation": "HEN/O is the Greek cardinal word element for one (Gr. hen). Examples: henotic, henogeneis. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "number": 2,
+          "origin": "greek",
+          "prompt": "MON/O = ________________________",
+          "answers": [
+            "1",
+            "one",
+            "alone",
+            "single"
+          ],
+          "explanation": "MON/O is the Greek cardinal word element for one, alone, single (Gr. monos). Examples: monoblepsia, monandrous. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "number": 3,
+          "origin": "greek",
+          "prompt": "DY/O = ________________________",
+          "answers": [
+            "2",
+            "two"
+          ],
+          "explanation": "DY/O is the Greek cardinal word element for two, a pair (Gr. dyo). Examples: dyad, dyaster. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "number": 4,
+          "origin": "greek",
+          "prompt": "TRI/O = ________________________",
+          "answers": [
+            "3",
+            "three"
+          ],
+          "explanation": "TRI/O is the Greek cardinal word element for three (Gr. treis). Examples: trigastric, triactinal. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        {
+          "number": 5,
+          "origin": "greek",
+          "prompt": "TETR/A = ________________________",
+          "answers": [
+            "4",
+            "four"
+          ],
+          "explanation": "TETR/A is the Greek cardinal word element for four (Gr. tetra). Examples: tetrablastic, tetrad. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ]
+        },
+        {
+          "number": 6,
+          "origin": "greek",
+          "prompt": "PENT/A = ________________________",
+          "answers": [
+            "5",
+            "five"
+          ],
+          "explanation": "PENT/A is the Greek cardinal word element for five (Gr. pente). Examples: pentabasic, pentadactyl. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "4",
+            "5",
+            "6",
+            "7"
+          ]
+        },
+        {
+          "number": 7,
+          "origin": "greek",
+          "prompt": "HEX/A = ________________________",
+          "answers": [
+            "6",
+            "six"
+          ],
+          "explanation": "HEX/A is the Greek cardinal word element for six (Gr. hex). Examples: hexapoda, hexahedron. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ]
+        },
+        {
+          "number": 8,
+          "origin": "greek",
+          "prompt": "HEPT/A = ________________________",
+          "answers": [
+            "7",
+            "seven"
+          ],
+          "explanation": "HEPT/A is the Greek cardinal word element for seven (Gr. hepta). Examples: heptachromic, heptagynous. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ]
+        },
+        {
+          "number": 9,
+          "origin": "greek",
+          "prompt": "OCT/A = ________________________",
+          "answers": [
+            "8",
+            "eight"
+          ],
+          "explanation": "OCT/A is the Greek cardinal word element for eight (Gr. okto). Examples: octaploid, octopus. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "7",
+            "8",
+            "9",
+            "10"
+          ]
+        },
+        {
+          "number": 10,
+          "origin": "greek",
+          "prompt": "ENNE/A = ________________________",
+          "answers": [
+            "9",
+            "nine"
+          ],
+          "explanation": "ENNE/A is the Greek cardinal word element for nine (Gr. ennea). Examples: enneagon, enneaphylla. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "8",
+            "9",
+            "10",
+            "11"
+          ]
+        },
+        {
+          "number": 11,
+          "origin": "greek",
+          "prompt": "DEC/A = ________________________",
+          "answers": [
+            "10",
+            "ten"
+          ],
+          "explanation": "DEC/A is the Greek cardinal word element for ten (Gr. deka). Examples: decagram, decapod. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "9",
+            "10",
+            "11",
+            "12"
+          ]
+        },
+        {
+          "number": 12,
+          "origin": "greek",
+          "prompt": "HENDEC/A = ________________________",
+          "answers": [
+            "11",
+            "eleven"
+          ],
+          "explanation": "HENDEC/A is the Greek cardinal word element for eleven (Gr. hendeka). Examples: hendecahedron, hendecagon. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "10",
+            "11",
+            "12",
+            "13"
+          ]
+        },
+        {
+          "number": 13,
+          "origin": "greek",
+          "prompt": "DODEC/A = ________________________",
+          "answers": [
+            "12",
+            "twelve"
+          ],
+          "explanation": "DODEC/A is the Greek cardinal word element for twelve (Gr. dodeka). Examples: dodecahedron, dodekagynus. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "11",
+            "12",
+            "13",
+            "14"
+          ]
+        },
+        {
+          "number": 14,
+          "origin": "greek",
+          "prompt": "HECAT/O = ________________________",
+          "answers": [
+            "100",
+            "one hundred",
+            "hundred"
+          ],
+          "explanation": "HECAT/O is the Greek cardinal word element for one hundred (Gr. hekaton). Examples: hecatomeric, hectogram. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "10",
+            "100",
+            "1000",
+            "12"
+          ]
+        },
+        {
+          "number": 15,
+          "origin": "greek",
+          "prompt": "CHILI/A = ________________________",
+          "answers": [
+            "1000",
+            "1,000",
+            "one thousand",
+            "thousand"
+          ],
+          "explanation": "CHILI/A is the Greek cardinal word element for one thousand (Gr. chilioi). Examples: chiliad, kilometer. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "100",
+            "1000",
+            "10000",
+            "12"
+          ]
+        },
+        {
+          "number": 16,
+          "origin": "greek",
+          "prompt": "MYRI/A = ________________________",
+          "answers": [
+            "10000",
+            "10,000",
+            "ten thousand",
+            "innumerable"
+          ],
+          "explanation": "MYRI/A is the Greek cardinal word element for ten thousand, innumerable (Gr. myrioi). Examples: myriapoda, myriad. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "1000",
+            "10000",
+            "100",
+            "12"
+          ]
+        },
+        {
+          "number": 17,
+          "origin": "greek",
+          "prompt": "Greek cardinal word element for \"one\" = ________________________",
+          "answers": [
+            "hen",
+            "hen-",
+            "hen/o",
+            "heno",
+            "mon",
+            "mon-",
+            "mon/o",
+            "mono"
+          ],
+          "explanation": "HEN/O (Gr. hen) is the first Greek element for one; the book also lists MON/O as \"one, alone, single\", so either is accepted here. Examples: henotic, henogeneis. Source: 11.pdf, Ch. 5, p. 2."
+        },
+        {
+          "number": 18,
+          "origin": "greek",
+          "prompt": "Greek cardinal word element for \"one, alone, single\" = ________________________",
+          "answers": [
+            "mon",
+            "mon-",
+            "mon/o",
+            "mono"
+          ],
+          "explanation": "MON/O (Gr. monos). Examples: monoblepsia, monandrous. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 19,
+          "origin": "greek",
+          "prompt": "Greek cardinal word element for \"two, a pair\" = ________________________",
+          "answers": [
+            "dy",
+            "dy-",
+            "dy/o",
+            "dyo"
+          ],
+          "explanation": "DY/O (Gr. dyo). Examples: dyad, dyaster. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 20,
+          "origin": "greek",
+          "prompt": "Greek cardinal word element for \"three\" = ________________________",
+          "answers": [
+            "tri",
+            "tri-",
+            "tri/o",
+            "trio"
+          ],
+          "explanation": "TRI/O (Gr. treis). Examples: trigastric, triactinal. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 21,
+          "origin": "greek",
+          "prompt": "Greek cardinal word element for \"four\" = ________________________",
+          "answers": [
+            "tetr",
+            "tetr-",
+            "tetr/a",
+            "tetra"
+          ],
+          "explanation": "TETR/A (Gr. tetra). Examples: tetrablastic, tetrad. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 22,
+          "origin": "greek",
+          "prompt": "Greek cardinal word element for \"five\" = ________________________",
+          "answers": [
+            "pent",
+            "pent-",
+            "pent/a",
+            "penta"
+          ],
+          "explanation": "PENT/A (Gr. pente). Examples: pentabasic, pentadactyl. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 23,
+          "origin": "greek",
+          "prompt": "Greek cardinal word element for \"six\" = ________________________",
+          "answers": [
+            "hex",
+            "hex-",
+            "hex/a",
+            "hexa"
+          ],
+          "explanation": "HEX/A (Gr. hex). Examples: hexapoda, hexahedron. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 24,
+          "origin": "greek",
+          "prompt": "Greek cardinal word element for \"seven\" = ________________________",
+          "answers": [
+            "hept",
+            "hept-",
+            "hept/a",
+            "hepta"
+          ],
+          "explanation": "HEPT/A (Gr. hepta). Examples: heptachromic, heptagynous. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 25,
+          "origin": "greek",
+          "prompt": "Greek cardinal word element for \"eight\" = ________________________",
+          "answers": [
+            "oct",
+            "oct-",
+            "oct/a",
+            "octa"
+          ],
+          "explanation": "OCT/A (Gr. okto). Examples: octaploid, octopus. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 26,
+          "origin": "greek",
+          "prompt": "Greek cardinal word element for \"nine\" = ________________________",
+          "answers": [
+            "enne",
+            "enne-",
+            "enne/a",
+            "ennea"
+          ],
+          "explanation": "ENNE/A (Gr. ennea). Examples: enneagon, enneaphylla. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 27,
+          "origin": "greek",
+          "prompt": "Greek cardinal word element for \"ten\" = ________________________",
+          "answers": [
+            "dec",
+            "dec-",
+            "dec/a",
+            "deca"
+          ],
+          "explanation": "DEC/A (Gr. deka). Examples: decagram, decapod. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 28,
+          "origin": "greek",
+          "prompt": "Greek cardinal word element for \"eleven\" = ________________________",
+          "answers": [
+            "hendec",
+            "hendec-",
+            "hendec/a",
+            "hendeca"
+          ],
+          "explanation": "HENDEC/A (Gr. hendeka). Examples: hendecahedron, hendecagon. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 29,
+          "origin": "greek",
+          "prompt": "Greek cardinal word element for \"twelve\" = ________________________",
+          "answers": [
+            "dodec",
+            "dodec-",
+            "dodec/a",
+            "dodeca"
+          ],
+          "explanation": "DODEC/A (Gr. dodeka). Examples: dodecahedron, dodekagynus. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 30,
+          "origin": "greek",
+          "prompt": "Greek cardinal word element for \"one hundred\" = ________________________",
+          "answers": [
+            "hecat",
+            "hecat-",
+            "hecat/o",
+            "hecato"
+          ],
+          "explanation": "HECAT/O (Gr. hekaton). Examples: hecatomeric, hectogram. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 31,
+          "origin": "greek",
+          "prompt": "Greek cardinal word element for \"one thousand\" = ________________________",
+          "answers": [
+            "chili",
+            "chili-",
+            "chili/a",
+            "chilia"
+          ],
+          "explanation": "CHILI/A (Gr. chilioi). Examples: chiliad, kilometer. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 32,
+          "origin": "greek",
+          "prompt": "Greek cardinal word element for \"ten thousand, innumerable\" = ________________________",
+          "answers": [
+            "myri",
+            "myri-",
+            "myri/a",
+            "myria"
+          ],
+          "explanation": "MYRI/A (Gr. myrioi). Examples: myriapoda, myriad. Source: 11.pdf, Ch. 5."
+        }
+      ]
+    },
+    {
+      "id": "greek-ordinal-numbers",
+      "title": "GREEK ORDINAL NUMBERS",
+      "instructions": "Give the ordinal for each Greek word element, then supply the element.",
+      "questions": [
+        {
+          "number": 1,
+          "origin": "greek",
+          "prompt": "PROT/O = ________________________",
+          "answers": [
+            "1st",
+            "first"
+          ],
+          "explanation": "PROT/O is the Greek ordinal word element for first (1st) (Gr. protos). Examples: prototype, protogyny. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "1st",
+            "2nd",
+            "3rd",
+            "4th"
+          ]
+        },
+        {
+          "number": 2,
+          "origin": "greek",
+          "prompt": "DEUTER/O = ________________________",
+          "answers": [
+            "2nd",
+            "second"
+          ],
+          "explanation": "DEUTER/O is the Greek ordinal word element for second (2nd) (Gr. deuteros). Examples: deuteroplasm, deuterostome. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "1st",
+            "2nd",
+            "3rd",
+            "4th"
+          ]
+        },
+        {
+          "number": 3,
+          "origin": "greek",
+          "prompt": "TRIT/O = ________________________",
+          "answers": [
+            "3rd",
+            "third"
+          ],
+          "explanation": "TRIT/O is the Greek ordinal word element for third (3rd) (Gr. tritos). Examples: tritanopia, tritocone. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "1st",
+            "2nd",
+            "3rd",
+            "4th"
+          ]
+        },
+        {
+          "number": 4,
+          "origin": "greek",
+          "prompt": "TETART/O = ________________________",
+          "answers": [
+            "4th",
+            "fourth"
+          ],
+          "explanation": "TETART/O is the Greek ordinal word element for fourth (4th) (Gr. tetartos). Examples: tetartanopia, tetartohedral. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "1st",
+            "2nd",
+            "3rd",
+            "4th"
+          ]
+        },
+        {
+          "number": 5,
+          "origin": "greek",
+          "prompt": "Greek ordinal word element for \"first (1st)\" = ________________________",
+          "answers": [
+            "prot",
+            "prot-",
+            "prot/o",
+            "proto"
+          ],
+          "explanation": "PROT/O (Gr. protos). Examples: prototype, protogyny. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 6,
+          "origin": "greek",
+          "prompt": "Greek ordinal word element for \"second (2nd)\" = ________________________",
+          "answers": [
+            "deuter",
+            "deuter-",
+            "deuter/o",
+            "deutero"
+          ],
+          "explanation": "DEUTER/O (Gr. deuteros). Examples: deuteroplasm, deuterostome. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 7,
+          "origin": "greek",
+          "prompt": "Greek ordinal word element for \"third (3rd)\" = ________________________",
+          "answers": [
+            "trit",
+            "trit-",
+            "trit/o",
+            "trito"
+          ],
+          "explanation": "TRIT/O (Gr. tritos). Examples: tritanopia, tritocone. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 8,
+          "origin": "greek",
+          "prompt": "Greek ordinal word element for \"fourth (4th)\" = ________________________",
+          "answers": [
+            "tetart",
+            "tetart-",
+            "tetart/o",
+            "tetarto"
+          ],
+          "explanation": "TETART/O (Gr. tetartos). Examples: tetartanopia, tetartohedral. Source: 11.pdf, Ch. 5."
+        }
+      ]
+    },
+    {
+      "id": "greek-alphabet-numerals",
+      "title": "GREEK LETTERS AS NUMBERS (ISOPSEPHY)",
+      "instructions": "Give the Arabic number value of each Greek letter used as a numeral.",
+      "questions": [
+        {
+          "number": 1,
+          "origin": "greek",
+          "prompt": "Greek numeral value of Alpha = ________________________",
+          "answers": [
+            "1"
+          ],
+          "explanation": "Alpha = 1. The archaic letters digamma (6), koppa (90) and sampi (900) bring the 24 classical letters up to the 27 the number system needs. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "number": 2,
+          "origin": "greek",
+          "prompt": "Greek numeral value of Beta = ________________________",
+          "answers": [
+            "2"
+          ],
+          "explanation": "Beta = 2. The archaic letters digamma (6), koppa (90) and sampi (900) bring the 24 classical letters up to the 27 the number system needs. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "number": 3,
+          "origin": "greek",
+          "prompt": "Greek numeral value of Gamma = ________________________",
+          "answers": [
+            "3"
+          ],
+          "explanation": "Gamma = 3. The archaic letters digamma (6), koppa (90) and sampi (900) bring the 24 classical letters up to the 27 the number system needs. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        {
+          "number": 4,
+          "origin": "greek",
+          "prompt": "Greek numeral value of Delta = ________________________",
+          "answers": [
+            "4"
+          ],
+          "explanation": "Delta = 4. The archaic letters digamma (6), koppa (90) and sampi (900) bring the 24 classical letters up to the 27 the number system needs. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ]
+        },
+        {
+          "number": 5,
+          "origin": "greek",
+          "prompt": "Greek numeral value of Epsilon = ________________________",
+          "answers": [
+            "5"
+          ],
+          "explanation": "Epsilon = 5. The archaic letters digamma (6), koppa (90) and sampi (900) bring the 24 classical letters up to the 27 the number system needs. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "4",
+            "5",
+            "6",
+            "7"
+          ]
+        },
+        {
+          "number": 6,
+          "origin": "greek",
+          "prompt": "Greek numeral value of Digamma = ________________________",
+          "answers": [
+            "6"
+          ],
+          "explanation": "Digamma = 6. The archaic letters digamma (6), koppa (90) and sampi (900) bring the 24 classical letters up to the 27 the number system needs. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ]
+        },
+        {
+          "number": 7,
+          "origin": "greek",
+          "prompt": "Greek numeral value of Zeta = ________________________",
+          "answers": [
+            "7"
+          ],
+          "explanation": "Zeta = 7. The archaic letters digamma (6), koppa (90) and sampi (900) bring the 24 classical letters up to the 27 the number system needs. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ]
+        },
+        {
+          "number": 8,
+          "origin": "greek",
+          "prompt": "Greek numeral value of Eta = ________________________",
+          "answers": [
+            "8"
+          ],
+          "explanation": "Eta = 8. The archaic letters digamma (6), koppa (90) and sampi (900) bring the 24 classical letters up to the 27 the number system needs. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "7",
+            "8",
+            "9",
+            "10"
+          ]
+        },
+        {
+          "number": 9,
+          "origin": "greek",
+          "prompt": "Greek numeral value of Theta = ________________________",
+          "answers": [
+            "9"
+          ],
+          "explanation": "Theta = 9. The archaic letters digamma (6), koppa (90) and sampi (900) bring the 24 classical letters up to the 27 the number system needs. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "8",
+            "9",
+            "10",
+            "20"
+          ]
+        },
+        {
+          "number": 10,
+          "origin": "greek",
+          "prompt": "Greek numeral value of Iota = ________________________",
+          "answers": [
+            "10"
+          ],
+          "explanation": "Iota = 10. The archaic letters digamma (6), koppa (90) and sampi (900) bring the 24 classical letters up to the 27 the number system needs. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "9",
+            "10",
+            "20",
+            "30"
+          ]
+        },
+        {
+          "number": 11,
+          "origin": "greek",
+          "prompt": "Greek numeral value of Kappa = ________________________",
+          "answers": [
+            "20"
+          ],
+          "explanation": "Kappa = 20. The archaic letters digamma (6), koppa (90) and sampi (900) bring the 24 classical letters up to the 27 the number system needs. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "10",
+            "20",
+            "30",
+            "40"
+          ]
+        },
+        {
+          "number": 12,
+          "origin": "greek",
+          "prompt": "Greek numeral value of Lambda = ________________________",
+          "answers": [
+            "30"
+          ],
+          "explanation": "Lambda = 30. The archaic letters digamma (6), koppa (90) and sampi (900) bring the 24 classical letters up to the 27 the number system needs. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "20",
+            "30",
+            "40",
+            "50"
+          ]
+        },
+        {
+          "number": 13,
+          "origin": "greek",
+          "prompt": "Greek numeral value of Mu = ________________________",
+          "answers": [
+            "40"
+          ],
+          "explanation": "Mu = 40. The archaic letters digamma (6), koppa (90) and sampi (900) bring the 24 classical letters up to the 27 the number system needs. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "30",
+            "40",
+            "50",
+            "60"
+          ]
+        },
+        {
+          "number": 14,
+          "origin": "greek",
+          "prompt": "Greek numeral value of Nu = ________________________",
+          "answers": [
+            "50"
+          ],
+          "explanation": "Nu = 50. The archaic letters digamma (6), koppa (90) and sampi (900) bring the 24 classical letters up to the 27 the number system needs. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "40",
+            "50",
+            "60",
+            "70"
+          ]
+        },
+        {
+          "number": 15,
+          "origin": "greek",
+          "prompt": "Greek numeral value of Xi = ________________________",
+          "answers": [
+            "60"
+          ],
+          "explanation": "Xi = 60. The archaic letters digamma (6), koppa (90) and sampi (900) bring the 24 classical letters up to the 27 the number system needs. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "50",
+            "60",
+            "70",
+            "80"
+          ]
+        },
+        {
+          "number": 16,
+          "origin": "greek",
+          "prompt": "Greek numeral value of Omicron = ________________________",
+          "answers": [
+            "70"
+          ],
+          "explanation": "Omicron = 70. The archaic letters digamma (6), koppa (90) and sampi (900) bring the 24 classical letters up to the 27 the number system needs. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "60",
+            "70",
+            "80",
+            "90"
+          ]
+        },
+        {
+          "number": 17,
+          "origin": "greek",
+          "prompt": "Greek numeral value of Pi = ________________________",
+          "answers": [
+            "80"
+          ],
+          "explanation": "Pi = 80. The archaic letters digamma (6), koppa (90) and sampi (900) bring the 24 classical letters up to the 27 the number system needs. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "70",
+            "80",
+            "90",
+            "100"
+          ]
+        },
+        {
+          "number": 18,
+          "origin": "greek",
+          "prompt": "Greek numeral value of Koppa = ________________________",
+          "answers": [
+            "90"
+          ],
+          "explanation": "Koppa = 90. The archaic letters digamma (6), koppa (90) and sampi (900) bring the 24 classical letters up to the 27 the number system needs. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "80",
+            "90",
+            "100",
+            "200"
+          ]
+        },
+        {
+          "number": 19,
+          "origin": "greek",
+          "prompt": "Greek numeral value of Rho = ________________________",
+          "answers": [
+            "100"
+          ],
+          "explanation": "Rho = 100. The archaic letters digamma (6), koppa (90) and sampi (900) bring the 24 classical letters up to the 27 the number system needs. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "90",
+            "100",
+            "200",
+            "300"
+          ]
+        },
+        {
+          "number": 20,
+          "origin": "greek",
+          "prompt": "Greek numeral value of Sigma = ________________________",
+          "answers": [
+            "200"
+          ],
+          "explanation": "Sigma = 200. The archaic letters digamma (6), koppa (90) and sampi (900) bring the 24 classical letters up to the 27 the number system needs. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "100",
+            "200",
+            "300",
+            "400"
+          ]
+        },
+        {
+          "number": 21,
+          "origin": "greek",
+          "prompt": "Greek numeral value of Tau = ________________________",
+          "answers": [
+            "300"
+          ],
+          "explanation": "Tau = 300. The archaic letters digamma (6), koppa (90) and sampi (900) bring the 24 classical letters up to the 27 the number system needs. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "200",
+            "300",
+            "400",
+            "500"
+          ]
+        },
+        {
+          "number": 22,
+          "origin": "greek",
+          "prompt": "Greek numeral value of Upsilon = ________________________",
+          "answers": [
+            "400"
+          ],
+          "explanation": "Upsilon = 400. The archaic letters digamma (6), koppa (90) and sampi (900) bring the 24 classical letters up to the 27 the number system needs. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "300",
+            "400",
+            "500",
+            "600"
+          ]
+        },
+        {
+          "number": 23,
+          "origin": "greek",
+          "prompt": "Greek numeral value of Phi = ________________________",
+          "answers": [
+            "500"
+          ],
+          "explanation": "Phi = 500. The archaic letters digamma (6), koppa (90) and sampi (900) bring the 24 classical letters up to the 27 the number system needs. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "400",
+            "500",
+            "600",
+            "700"
+          ]
+        },
+        {
+          "number": 24,
+          "origin": "greek",
+          "prompt": "Greek numeral value of Chi = ________________________",
+          "answers": [
+            "600"
+          ],
+          "explanation": "Chi = 600. The archaic letters digamma (6), koppa (90) and sampi (900) bring the 24 classical letters up to the 27 the number system needs. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "500",
+            "600",
+            "700",
+            "800"
+          ]
+        },
+        {
+          "number": 25,
+          "origin": "greek",
+          "prompt": "Greek numeral value of Psi = ________________________",
+          "answers": [
+            "700"
+          ],
+          "explanation": "Psi = 700. The archaic letters digamma (6), koppa (90) and sampi (900) bring the 24 classical letters up to the 27 the number system needs. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "600",
+            "700",
+            "800",
+            "900"
+          ]
+        },
+        {
+          "number": 26,
+          "origin": "greek",
+          "prompt": "Greek numeral value of Omega = ________________________",
+          "answers": [
+            "800"
+          ],
+          "explanation": "Omega = 800. The archaic letters digamma (6), koppa (90) and sampi (900) bring the 24 classical letters up to the 27 the number system needs. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "600",
+            "700",
+            "800",
+            "900"
+          ]
+        },
+        {
+          "number": 27,
+          "origin": "greek",
+          "prompt": "Greek numeral value of Sampi = ________________________",
+          "answers": [
+            "900"
+          ],
+          "explanation": "Sampi = 900. The archaic letters digamma (6), koppa (90) and sampi (900) bring the 24 classical letters up to the 27 the number system needs. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "600",
+            "700",
+            "800",
+            "900"
+          ]
+        },
+        {
+          "number": 28,
+          "origin": "greek",
+          "prompt": "How many numeral signs does the Greek alphabetic (Milesian) system use for values 1 through 999?",
+          "answers": [
+            "27"
+          ],
+          "choices": [
+            "24",
+            "25",
+            "27",
+            "30"
+          ],
+          "explanation": "The system uses 24 Greek letters plus three additional numeral signs, for 27 total. Source: Chrisomalis, Numerical Notation: A Comparative History (Cambridge University Press, 2010), pp. 134–35."
+        },
+        {
+          "number": 29,
+          "origin": "greek",
+          "prompt": "In the Greek alphabetic numeral system, which value is represented by koppa (qoppa)?",
+          "answers": [
+            "90"
+          ],
+          "choices": [
+            "6",
+            "60",
+            "900",
+            "90"
+          ],
+          "explanation": "Koppa (also spelled qoppa) represents 90; digamma/vau represents 6, and san/sampi represents 900. Source: Chrisomalis, Numerical Notation: A Comparative History (Cambridge University Press, 2010), pp. 134–35."
+        },
+        {
+          "number": 30,
+          "origin": "greek",
+          "prompt": "What is the ancient Greek practice of adding the numerical values of letters in a word called?",
+          "answers": [
+            "isopsephy"
+          ],
+          "explanation": "Isopsephy: Gr. isos (equal) + psephos (pebble), the practice of summing the numeral values of a word's letters. The chapter's name-value exercise (p. 1) uses the same idea. Source: 11.pdf, Ch. 5, p. 1.",
+          "choices": [
+            "isopsephy",
+            "gematria",
+            "acrophony",
+            "onomastics"
+          ]
+        },
+        {
+          "number": 31,
+          "origin": "greek",
+          "prompt": "Suetonius says Nero's name and the phrase 'murdered his own mother' add up to the same number in Greek. What is it?",
+          "answers": [
+            "1005"
+          ],
+          "explanation": "Nero (50+5+100+800+50) and the phrase 'Idian meteran apekteine' both sum to 1005. Source: Suetonius, Nero 39.2; not found in the chapter OCR text.",
+          "choices": [
+            "1000",
+            "1005",
+            "1050",
+            "1500"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "latin-cardinal-numbers",
+      "title": "LATIN CARDINAL NUMBERS",
+      "instructions": "Give the Arabic number for each Latin word element, then supply the element for each number.",
+      "questions": [
+        {
+          "number": 1,
+          "origin": "latin",
+          "prompt": "UN/I = ________________________",
+          "answers": [
+            "1",
+            "one"
+          ],
+          "explanation": "UN/I is the Latin cardinal word element for one (L. unus). Examples: unilateral, unified. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "number": 2,
+          "origin": "latin",
+          "prompt": "DU/O = ________________________",
+          "answers": [
+            "2",
+            "two"
+          ],
+          "explanation": "DU/O is the Latin cardinal word element for two (L. duo). Examples: duogenarian, duplex. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "number": 3,
+          "origin": "latin",
+          "prompt": "TRI = ________________________",
+          "answers": [
+            "3",
+            "three"
+          ],
+          "explanation": "TRI is the Latin cardinal word element for three (L. tres, tria). Examples: triceps, trident. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "number": 4,
+          "origin": "latin",
+          "prompt": "QUADR/I = ________________________",
+          "answers": [
+            "4",
+            "four"
+          ],
+          "explanation": "QUADR/I is the Latin cardinal word element for four (L. quattuor). Examples: quadrangle, quadriplegic. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        {
+          "number": 5,
+          "origin": "latin",
+          "prompt": "QUINQU/E = ________________________",
+          "answers": [
+            "5",
+            "five"
+          ],
+          "explanation": "QUINQU/E is the Latin cardinal word element for five (L. quinque). Examples: quinquevalent, quinquefolia. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ]
+        },
+        {
+          "number": 6,
+          "origin": "latin",
+          "prompt": "SEX/A = ________________________",
+          "answers": [
+            "6",
+            "six"
+          ],
+          "explanation": "SEX/A is the Latin cardinal word element for six (L. sex). Examples: sexagenarian, sexipara. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "4",
+            "5",
+            "6",
+            "7"
+          ]
+        },
+        {
+          "number": 7,
+          "origin": "latin",
+          "prompt": "SEPT/I = ________________________",
+          "answers": [
+            "7",
+            "seven"
+          ],
+          "explanation": "SEPT/I is the Latin cardinal word element for seven (L. septem). Examples: septivalent, septennial. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ]
+        },
+        {
+          "number": 8,
+          "origin": "latin",
+          "prompt": "OCT/O = ________________________",
+          "answers": [
+            "8",
+            "eight"
+          ],
+          "explanation": "OCT/O is the Latin cardinal word element for eight (L. octo). Examples: octaploidy, octipara. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ]
+        },
+        {
+          "number": 9,
+          "origin": "latin",
+          "prompt": "NOV/I = ________________________",
+          "answers": [
+            "9",
+            "nine"
+          ],
+          "explanation": "NOV/I is the Latin cardinal word element for nine (L. novem). Examples: November, novennial. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "7",
+            "8",
+            "9",
+            "10"
+          ]
+        },
+        {
+          "number": 10,
+          "origin": "latin",
+          "prompt": "DEC/A = ________________________",
+          "answers": [
+            "10",
+            "ten"
+          ],
+          "explanation": "DEC/A is the Latin cardinal word element for ten (L. decem). Examples: December, decimal. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "8",
+            "9",
+            "10",
+            "11"
+          ]
+        },
+        {
+          "number": 11,
+          "origin": "latin",
+          "prompt": "CENT/O = ________________________",
+          "answers": [
+            "100",
+            "one hundred",
+            "hundred"
+          ],
+          "explanation": "CENT/O is the Latin cardinal word element for one hundred (L. centum). Examples: centimeter, centenary. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "10",
+            "100",
+            "1000",
+            "12"
+          ]
+        },
+        {
+          "number": 12,
+          "origin": "latin",
+          "prompt": "MILL/I = ________________________",
+          "answers": [
+            "1000",
+            "1,000",
+            "one thousand",
+            "thousand"
+          ],
+          "explanation": "MILL/I is the Latin cardinal word element for one thousand (L. mille). Examples: millipede, millimeter. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "100",
+            "1000",
+            "10000",
+            "10"
+          ]
+        },
+        {
+          "number": 13,
+          "origin": "latin",
+          "prompt": "Latin cardinal word element for \"one\" = ________________________",
+          "answers": [
+            "un",
+            "un-",
+            "un/i",
+            "uni"
+          ],
+          "explanation": "UN/I (L. unus). Examples: unilateral, unified. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 14,
+          "origin": "latin",
+          "prompt": "Latin cardinal word element for \"two\" = ________________________",
+          "answers": [
+            "du",
+            "du-",
+            "du/o",
+            "duo"
+          ],
+          "explanation": "DU/O (L. duo). Examples: duogenarian, duplex. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 15,
+          "origin": "latin",
+          "prompt": "Latin cardinal word element for \"three\" = ________________________",
+          "answers": [
+            "tri",
+            "tri-"
+          ],
+          "explanation": "TRI (L. tres, tria). Examples: triceps, trident. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 16,
+          "origin": "latin",
+          "prompt": "Latin cardinal word element for \"four\" = ________________________",
+          "answers": [
+            "quadr",
+            "quadr-",
+            "quadr/i",
+            "quadri"
+          ],
+          "explanation": "QUADR/I (L. quattuor). Examples: quadrangle, quadriplegic. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 17,
+          "origin": "latin",
+          "prompt": "Latin cardinal word element for \"five\" = ________________________",
+          "answers": [
+            "quinqu",
+            "quinqu-",
+            "quinqu/e",
+            "quinque"
+          ],
+          "explanation": "QUINQU/E (L. quinque). Examples: quinquevalent, quinquefolia. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 18,
+          "origin": "latin",
+          "prompt": "Latin cardinal word element for \"six\" = ________________________",
+          "answers": [
+            "sex",
+            "sex-",
+            "sex/a",
+            "sexa"
+          ],
+          "explanation": "SEX/A (L. sex). Examples: sexagenarian, sexipara. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 19,
+          "origin": "latin",
+          "prompt": "Latin cardinal word element for \"seven\" = ________________________",
+          "answers": [
+            "sept",
+            "sept-",
+            "sept/i",
+            "septi"
+          ],
+          "explanation": "SEPT/I (L. septem). Examples: septivalent, septennial. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 20,
+          "origin": "latin",
+          "prompt": "Latin cardinal word element for \"eight\" = ________________________",
+          "answers": [
+            "oct",
+            "oct-",
+            "oct/o",
+            "octo"
+          ],
+          "explanation": "OCT/O (L. octo). Examples: octaploidy, octipara. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 21,
+          "origin": "latin",
+          "prompt": "Latin cardinal word element for \"nine\" = ________________________",
+          "answers": [
+            "nov",
+            "nov-",
+            "nov/i",
+            "novi"
+          ],
+          "explanation": "NOV/I (L. novem). Examples: November, novennial. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 22,
+          "origin": "latin",
+          "prompt": "Latin cardinal word element for \"ten\" = ________________________",
+          "answers": [
+            "dec",
+            "dec-",
+            "dec/a",
+            "deca"
+          ],
+          "explanation": "DEC/A (L. decem). Examples: December, decimal. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 23,
+          "origin": "latin",
+          "prompt": "Latin cardinal word element for \"one hundred\" = ________________________",
+          "answers": [
+            "cent",
+            "cent-",
+            "cent/o",
+            "cento"
+          ],
+          "explanation": "CENT/O (L. centum). Examples: centimeter, centenary. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 24,
+          "origin": "latin",
+          "prompt": "Latin cardinal word element for \"one thousand\" = ________________________",
+          "answers": [
+            "mill",
+            "mill-",
+            "mill/i",
+            "milli"
+          ],
+          "explanation": "MILL/I (L. mille). Examples: millipede, millimeter. Source: 11.pdf, Ch. 5."
+        }
+      ]
+    },
+    {
+      "id": "latin-ordinal-numbers",
+      "title": "LATIN ORDINAL NUMBERS",
+      "instructions": "Give the ordinal for each Latin word element, then supply the element.",
+      "questions": [
+        {
+          "number": 1,
+          "origin": "latin",
+          "prompt": "PRIM/I = ________________________",
+          "answers": [
+            "1st",
+            "first"
+          ],
+          "explanation": "PRIM/I is the Latin ordinal word element for first (1st) (L. primus). Examples: primate, primordial. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "1st",
+            "2nd",
+            "3rd",
+            "4th"
+          ]
+        },
+        {
+          "number": 2,
+          "origin": "latin",
+          "prompt": "SECUND/I = ________________________",
+          "answers": [
+            "2nd",
+            "second"
+          ],
+          "explanation": "SECUND/I is the Latin ordinal word element for second (2nd) (L. secundus). Examples: secundigravida, secundiflorus. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "1st",
+            "2nd",
+            "3rd",
+            "4th"
+          ]
+        },
+        {
+          "number": 3,
+          "origin": "latin",
+          "prompt": "TERTI/A = ________________________",
+          "answers": [
+            "3rd",
+            "third"
+          ],
+          "explanation": "TERTI/A is the Latin ordinal word element for third (3rd) (L. tertius). Examples: tertiary, tertian. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "1st",
+            "2nd",
+            "3rd",
+            "4th"
+          ]
+        },
+        {
+          "number": 4,
+          "origin": "latin",
+          "prompt": "QUART/A = ________________________",
+          "answers": [
+            "4th",
+            "fourth"
+          ],
+          "explanation": "QUART/A is the Latin ordinal word element for fourth (4th) (L. quartus). Examples: quartan, quartile. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "2nd",
+            "3rd",
+            "4th",
+            "5th"
+          ]
+        },
+        {
+          "number": 5,
+          "origin": "latin",
+          "prompt": "QUINT/A = ________________________",
+          "answers": [
+            "5th",
+            "fifth"
+          ],
+          "explanation": "QUINT/A is the Latin ordinal word element for fifth (5th) (L. quintus). Examples: quintuplet, quintisternal. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "3rd",
+            "4th",
+            "5th",
+            "6th"
+          ]
+        },
+        {
+          "number": 6,
+          "origin": "latin",
+          "prompt": "SEXT/I = ________________________",
+          "answers": [
+            "6th",
+            "sixth"
+          ],
+          "explanation": "SEXT/I is the Latin ordinal word element for sixth (6th) (L. sextus). Examples: sextipara, sextuplet. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "4th",
+            "5th",
+            "6th",
+            "7th"
+          ]
+        },
+        {
+          "number": 7,
+          "origin": "latin",
+          "prompt": "SEPTIM/A = ________________________",
+          "answers": [
+            "7th",
+            "seventh"
+          ],
+          "explanation": "SEPTIM/A is the Latin ordinal word element for seventh (7th) (L. septimus). Examples: septimal, septuplet. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "5th",
+            "6th",
+            "7th",
+            "8th"
+          ]
+        },
+        {
+          "number": 8,
+          "origin": "latin",
+          "prompt": "OCTAV/O = ________________________",
+          "answers": [
+            "8th",
+            "eighth"
+          ],
+          "explanation": "OCTAV/O is the Latin ordinal word element for eighth (8th) (L. octavus). Examples: octave, octavo. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "6th",
+            "7th",
+            "8th",
+            "9th"
+          ]
+        },
+        {
+          "number": 9,
+          "origin": "latin",
+          "prompt": "NON/A = ________________________",
+          "answers": [
+            "9th",
+            "ninth"
+          ],
+          "explanation": "NON/A is the Latin ordinal word element for ninth (9th) (L. nonus). Examples: nonagenarian, nonagon. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "7th",
+            "8th",
+            "9th",
+            "10th"
+          ]
+        },
+        {
+          "number": 10,
+          "origin": "latin",
+          "prompt": "DECIM/O = ________________________",
+          "answers": [
+            "10th",
+            "tenth"
+          ],
+          "explanation": "DECIM/O is the Latin ordinal word element for tenth (10th) (L. decimus). Examples: hexadecimal, decimate. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "8th",
+            "9th",
+            "10th",
+            "11th"
+          ]
+        },
+        {
+          "number": 11,
+          "origin": "latin",
+          "prompt": "Latin ordinal word element for \"first (1st)\" = ________________________",
+          "answers": [
+            "prim",
+            "prim-",
+            "prim/i",
+            "primi"
+          ],
+          "explanation": "PRIM/I (L. primus). Examples: primate, primordial. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 12,
+          "origin": "latin",
+          "prompt": "Latin ordinal word element for \"second (2nd)\" = ________________________",
+          "answers": [
+            "secund",
+            "secund-",
+            "secund/i",
+            "secundi"
+          ],
+          "explanation": "SECUND/I (L. secundus). Examples: secundigravida, secundiflorus. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 13,
+          "origin": "latin",
+          "prompt": "Latin ordinal word element for \"third (3rd)\" = ________________________",
+          "answers": [
+            "terti",
+            "terti-",
+            "terti/a",
+            "tertia"
+          ],
+          "explanation": "TERTI/A (L. tertius). Examples: tertiary, tertian. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 14,
+          "origin": "latin",
+          "prompt": "Latin ordinal word element for \"fourth (4th)\" = ________________________",
+          "answers": [
+            "quart",
+            "quart-",
+            "quart/a",
+            "quarta"
+          ],
+          "explanation": "QUART/A (L. quartus). Examples: quartan, quartile. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 15,
+          "origin": "latin",
+          "prompt": "Latin ordinal word element for \"fifth (5th)\" = ________________________",
+          "answers": [
+            "quint",
+            "quint-",
+            "quint/a",
+            "quinta"
+          ],
+          "explanation": "QUINT/A (L. quintus). Examples: quintuplet, quintisternal. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 16,
+          "origin": "latin",
+          "prompt": "Latin ordinal word element for \"sixth (6th)\" = ________________________",
+          "answers": [
+            "sext",
+            "sext-",
+            "sext/i",
+            "sexti"
+          ],
+          "explanation": "SEXT/I (L. sextus). Examples: sextipara, sextuplet. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 17,
+          "origin": "latin",
+          "prompt": "Latin ordinal word element for \"seventh (7th)\" = ________________________",
+          "answers": [
+            "septim",
+            "septim-",
+            "septim/a",
+            "septima"
+          ],
+          "explanation": "SEPTIM/A (L. septimus). Examples: septimal, septuplet. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 18,
+          "origin": "latin",
+          "prompt": "Latin ordinal word element for \"eighth (8th)\" = ________________________",
+          "answers": [
+            "octav",
+            "octav-",
+            "octav/o",
+            "octavo"
+          ],
+          "explanation": "OCTAV/O (L. octavus). Examples: octave, octavo. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 19,
+          "origin": "latin",
+          "prompt": "Latin ordinal word element for \"ninth (9th)\" = ________________________",
+          "answers": [
+            "non",
+            "non-",
+            "non/a",
+            "nona"
+          ],
+          "explanation": "NON/A (L. nonus). Examples: nonagenarian, nonagon. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 20,
+          "origin": "latin",
+          "prompt": "Latin ordinal word element for \"tenth (10th)\" = ________________________",
+          "answers": [
+            "decim",
+            "decim-",
+            "decim/o",
+            "decimo"
+          ],
+          "explanation": "DECIM/O (L. decimus). Examples: hexadecimal, decimate. Source: 11.pdf, Ch. 5."
+        }
+      ]
+    },
+    {
+      "id": "roman-numerals",
+      "title": "ROMAN NUMERALS",
+      "instructions": "Give the Arabic number for each Roman numeral, or answer the question.",
+      "questions": [
+        {
+          "number": 1,
+          "origin": "latin",
+          "prompt": "Roman numeral I = ________________________",
+          "answers": [
+            "1"
+          ],
+          "explanation": "I = 1. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "1",
+            "5",
+            "10",
+            "50"
+          ]
+        },
+        {
+          "number": 2,
+          "origin": "latin",
+          "prompt": "Roman numeral V = ________________________",
+          "answers": [
+            "5"
+          ],
+          "explanation": "V = 5. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "1",
+            "5",
+            "10",
+            "50"
+          ]
+        },
+        {
+          "number": 3,
+          "origin": "latin",
+          "prompt": "Roman numeral X = ________________________",
+          "answers": [
+            "10"
+          ],
+          "explanation": "X = 10. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "1",
+            "5",
+            "10",
+            "50"
+          ]
+        },
+        {
+          "number": 4,
+          "origin": "latin",
+          "prompt": "Roman numeral L = ________________________",
+          "answers": [
+            "50"
+          ],
+          "explanation": "L = 50. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "1",
+            "5",
+            "10",
+            "50"
+          ]
+        },
+        {
+          "number": 5,
+          "origin": "latin",
+          "prompt": "Roman numeral C = ________________________",
+          "answers": [
+            "100"
+          ],
+          "explanation": "C = 100. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "50",
+            "100",
+            "500",
+            "1000"
+          ]
+        },
+        {
+          "number": 6,
+          "origin": "latin",
+          "prompt": "Roman numeral D = ________________________",
+          "answers": [
+            "500"
+          ],
+          "explanation": "D = 500. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "50",
+            "100",
+            "500",
+            "1000"
+          ]
+        },
+        {
+          "number": 7,
+          "origin": "latin",
+          "prompt": "Roman numeral M = ________________________",
+          "answers": [
+            "1000"
+          ],
+          "explanation": "M = 1000. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "50",
+            "100",
+            "500",
+            "1000"
+          ]
+        },
+        {
+          "number": 8,
+          "origin": "latin",
+          "prompt": "VII = ________________________",
+          "answers": [
+            "7"
+          ],
+          "explanation": "V + I + I = 7. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ]
+        },
+        {
+          "number": 9,
+          "origin": "latin",
+          "prompt": "CCLXVI = ________________________",
+          "answers": [
+            "266"
+          ],
+          "explanation": "100 + 100 + 50 + 10 + 5 + 1 = 266. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 10,
+          "origin": "latin",
+          "prompt": "MCMXXVI = ________________________",
+          "answers": [
+            "1926"
+          ],
+          "explanation": "M (1000) + CM (900) + XX (20) + VI (6) = 1926. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 11,
+          "origin": "latin",
+          "prompt": "iii = ________________________",
+          "answers": [
+            "3"
+          ],
+          "explanation": "Lowercase numerals are used in prescriptions: iii tab. = 3 tablets. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "2",
+            "3",
+            "4",
+            "6"
+          ]
+        },
+        {
+          "number": 12,
+          "origin": "latin",
+          "prompt": "vi = ________________________",
+          "answers": [
+            "6"
+          ],
+          "explanation": "vi gtt = 6 drops. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "4",
+            "5",
+            "6",
+            "7"
+          ]
+        },
+        {
+          "number": 13,
+          "origin": "latin",
+          "prompt": "xvi = ________________________",
+          "answers": [
+            "16"
+          ],
+          "explanation": "xvi tab. = 16 tablets. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "14",
+            "15",
+            "16",
+            "26"
+          ]
+        },
+        {
+          "number": 14,
+          "origin": "latin",
+          "prompt": "iv = ________________________",
+          "answers": [
+            "4"
+          ],
+          "explanation": "iv = 5 - 1 = 4 (subtraction notation). Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "4",
+            "6",
+            "9",
+            "14"
+          ]
+        },
+        {
+          "number": 15,
+          "origin": "latin",
+          "prompt": "MCDXXV = ________________________",
+          "answers": [
+            "1425"
+          ],
+          "explanation": "M (1000) + CD (400) + XX (20) + V (5) = 1425. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 16,
+          "origin": "latin",
+          "prompt": "xi = ________________________",
+          "answers": [
+            "11"
+          ],
+          "explanation": "xi suppositories = 11 suppositories. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "9",
+            "11",
+            "12",
+            "16"
+          ]
+        },
+        {
+          "number": 17,
+          "origin": "latin",
+          "prompt": "XL = ________________________",
+          "answers": [
+            "40"
+          ],
+          "explanation": "XL = 50 - 10 = 40, as in XL Olympiad. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "14",
+            "40",
+            "60",
+            "90"
+          ]
+        },
+        {
+          "number": 18,
+          "origin": "latin",
+          "prompt": "MMXVII = ________________________",
+          "answers": [
+            "2017"
+          ],
+          "explanation": "MM (2000) + X (10) + VII (7) = 2017. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 19,
+          "origin": "latin",
+          "prompt": "When two different values use additive Roman numeral notation, which value is written first?",
+          "answers": [
+            "The larger value"
+          ],
+          "choices": [
+            "The larger value",
+            "The smaller value",
+            "Either value may come first",
+            "The values are subtracted"
+          ],
+          "explanation": "In additive notation, the larger unit precedes the smaller one, and the values are added. Source: 11.pdf, Ch. 5, p. 1."
+        },
+        {
+          "number": 20,
+          "origin": "latin",
+          "prompt": "Which list contains the six standard Roman numerals that use subtractive notation?",
+          "answers": [
+            "IV, IX, XL, XC, CD, CM"
+          ],
+          "choices": [
+            "IV, IX, XL, XC, CD, CM",
+            "IV, IX, LX, XC, CD, CM",
+            "IV, IX, XL, XC, DC, CM",
+            "IV, IX, XL, XC, CD, MM"
+          ],
+          "explanation": "The six forms are IV (4), IX (9), XL (40), XC (90), CD (400), and CM (900). Source: 11.pdf, Ch. 5, p. 1."
+        },
+        {
+          "number": 21,
+          "origin": "latin",
+          "prompt": "Roman numerals are still used in pharmaceutical ______.",
+          "answers": [
+            "prescriptions",
+            "prescription"
+          ],
+          "explanation": "The source notes lowercase Roman numerals in prescriptions (iii tab.). Source: 11.pdf, Ch. 5, p. 1."
+        },
+        {
+          "number": 22,
+          "origin": "latin",
+          "prompt": "Which book by Leonardo of Pisa popularized the Hindu-Arabic number system in the Latin-speaking West?",
+          "answers": [
+            "Liber abaci"
+          ],
+          "explanation": "Leonardo of Pisa (c. 1180-1250) published Liber abaci. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "Ab urbe condita",
+            "Liber abaci",
+            "Naturalis Historia",
+            "De medicina"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "greek-latin-adverbs-numbers",
+      "title": "GREEK AND LATIN NUMERICAL ADVERBS (TIMES)",
+      "instructions": "Give the meaning of each adverb, or fill in the blank.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "BIS = ________________________",
+          "answers": [
+            "two times",
+            "twice",
+            "2 times"
+          ],
+          "explanation": "BIS (L. bis) means two times. Examples: bisacromial, bisaxillary. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "once",
+            "three times",
+            "four times",
+            "two times"
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "TRIS = ________________________",
+          "answers": [
+            "three times",
+            "3 times",
+            "thrice"
+          ],
+          "explanation": "TRIS (Gr. tris) means three times. Examples: tris(ethylenediamine) cobalt. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "three times",
+            "once",
+            "two times",
+            "four times"
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "TER = ________________________",
+          "answers": [
+            "three times",
+            "3 times",
+            "thrice"
+          ],
+          "explanation": "TER (L. ter) means three times. Examples: tertian. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "once",
+            "three times",
+            "two times",
+            "four times"
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "TETRAKIS = ________________________",
+          "answers": [
+            "four times",
+            "4 times"
+          ],
+          "explanation": "TETRAKIS (Gr. tetrakis) means four times. Examples: tetrakis(triphenylphosphine) palladium(0). Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "once",
+            "two times",
+            "four times",
+            "three times"
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "QUATER = ________________________",
+          "answers": [
+            "four times",
+            "4 times"
+          ],
+          "explanation": "QUATER (L. quater) means four times. Examples: quaternary. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "once",
+            "two times",
+            "three times",
+            "four times"
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "In coordination nomenclature, which multiplicative prefix indicates three identical complex ligands whose names are placed in parentheses?",
+          "answers": [
+            "tris"
+          ],
+          "explanation": "Tris indicates three identical complex ligand expressions. Simple ligands generally use tri- or tetra- instead. Sources: book/11.pdf, p. 5; IUPAC Red Book, coordination nomenclature.",
+          "choices": [
+            "tris",
+            "bis",
+            "ter",
+            "tetrakis"
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "In coordination nomenclature, which multiplicative prefix indicates four identical complex ligands whose names are placed in parentheses?",
+          "answers": [
+            "tetrakis"
+          ],
+          "explanation": "Tetrakis indicates four identical complex ligand expressions. Simple ligands generally use tri- or tetra- instead. Sources: book/11.pdf, p. 5; IUPAC Red Book, coordination nomenclature.",
+          "choices": [
+            "bis",
+            "tetrakis",
+            "tris",
+            "quater"
+          ]
+        },
+        {
+          "number": 8,
+          "prompt": "BID stands for ________ in die (twice a day).",
+          "answers": [
+            "bis"
+          ],
+          "explanation": "bis in die. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 9,
+          "prompt": "TID stands for ________ in die (three times a day).",
+          "answers": [
+            "ter"
+          ],
+          "explanation": "ter in die. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 10,
+          "prompt": "QID stands for ________ in die (four times a day).",
+          "answers": [
+            "quater",
+            "quattuor"
+          ],
+          "explanation": "QUATER is the Latin adverb meaning four times; QID expands as quater in die (UCL Prescription Writing Quick Reference Guide). The course text (p. 8) prints \"quattuor in die\", so quattuor is also accepted here. Source: 11.pdf, Ch. 5, pp. 5, 8."
+        }
+      ]
+    },
+    {
+      "id": "dates-times-calendar",
+      "title": "DATES, TIMES AND THE ROMAN CALENDAR",
+      "instructions": "Answer from the book's calendar and numbers-in-time material.",
+      "questions": [
+        {
+          "number": 1,
+          "origin": "latin",
+          "prompt": "The Calendar of Romulus had how many months?",
+          "answers": [
+            "10",
+            "ten"
+          ],
+          "explanation": "Romulus' legendary calendar had 10 months. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "7",
+            "8",
+            "10",
+            "9"
+          ]
+        },
+        {
+          "number": 2,
+          "origin": "latin",
+          "prompt": "The Calendar of Romulus began with which month?",
+          "answers": [
+            "March",
+            "Martius"
+          ],
+          "explanation": "It began with March. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "January",
+            "April",
+            "December",
+            "March"
+          ]
+        },
+        {
+          "number": 3,
+          "origin": "latin",
+          "prompt": "September was which numbered month of the Calendar of Romulus?",
+          "answers": [
+            "7",
+            "7th",
+            "seventh"
+          ],
+          "explanation": "September (L. septem, seven) was 7th. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "7",
+            "10",
+            "8",
+            "9"
+          ]
+        },
+        {
+          "number": 4,
+          "origin": "latin",
+          "prompt": "October was which numbered month of the Calendar of Romulus?",
+          "answers": [
+            "8",
+            "8th",
+            "eighth"
+          ],
+          "explanation": "October (L. octo, eight) was 8th. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "10",
+            "8",
+            "7",
+            "9"
+          ]
+        },
+        {
+          "number": 5,
+          "origin": "latin",
+          "prompt": "November was which numbered month of the Calendar of Romulus?",
+          "answers": [
+            "9",
+            "9th",
+            "ninth"
+          ],
+          "explanation": "November (L. novem, nine) was 9th. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "10",
+            "7",
+            "9",
+            "8"
+          ]
+        },
+        {
+          "number": 6,
+          "origin": "latin",
+          "prompt": "December was which numbered month of the Calendar of Romulus?",
+          "answers": [
+            "10",
+            "10th",
+            "tenth"
+          ],
+          "explanation": "December (L. decem, ten) was 10th. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "7",
+            "8",
+            "9",
+            "10"
+          ]
+        },
+        {
+          "number": 7,
+          "origin": "latin",
+          "prompt": "According to the course notes, which month did the Roman Republic calendar make the first month of the year?",
+          "answers": [
+            "January"
+          ],
+          "explanation": "The course account identifies January as the first month of the Roman Republic calendar. Source: book/11.pdf, p. 8.",
+          "choices": [
+            "January",
+            "March",
+            "February",
+            "September"
+          ]
+        },
+        {
+          "number": 8,
+          "origin": "latin",
+          "prompt": "Compared with the legendary ten-month Calendar of Romulus, how many additional months did the later twelve-month Roman calendar have?",
+          "answers": [
+            "2",
+            "two"
+          ],
+          "explanation": "The course contrasts the ten-month Calendar of Romulus with the later twelve-month calendar: twelve minus ten is two. Source: book/11.pdf, p. 8.",
+          "choices": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "number": 9,
+          "origin": "latin",
+          "prompt": "Which month was the seventh month of the Calendar of Romulus, a calendar that began in March?",
+          "answers": [
+            "September"
+          ],
+          "explanation": "September was the seventh month in the Calendar of Romulus, which began in March; its name comes from Latin septem, \"seven.\" Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 10,
+          "origin": "latin",
+          "prompt": "Which month was the eighth month of the Calendar of Romulus, a calendar that began in March?",
+          "answers": [
+            "October"
+          ],
+          "explanation": "October was the eighth month in the Calendar of Romulus, which began in March; its name comes from Latin octo, \"eight.\" Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 11,
+          "origin": "latin",
+          "prompt": "Which month was the ninth month of the Calendar of Romulus, a calendar that began in March?",
+          "answers": [
+            "November"
+          ],
+          "explanation": "November was the ninth month in the Calendar of Romulus, which began in March; its name comes from Latin novem, \"nine.\" Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 12,
+          "origin": "latin",
+          "prompt": "Which month was the tenth month of the Calendar of Romulus, a calendar that began in March?",
+          "answers": [
+            "December"
+          ],
+          "explanation": "December was the tenth month in the Calendar of Romulus, which began in March; its name comes from Latin decem, \"ten.\" Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 13,
+          "origin": "latin",
+          "prompt": "Our word 'mile' comes from the Roman 'mille passuum', which is how many paces?",
+          "answers": [
+            "1000",
+            "1,000",
+            "one thousand"
+          ],
+          "explanation": "L. mille = thousand; a Roman mile was 1000 paces, counted every other step. Source: 11.pdf, Ch. 5.",
+          "choices": [
+            "100",
+            "500",
+            "1000",
+            "2000"
+          ]
+        },
+        {
+          "number": 14,
+          "origin": "latin",
+          "prompt": "In the classical untreated P. malariae (quartan) pattern, about how many hours separate fever attacks?",
+          "answers": [
+            "72 hours"
+          ],
+          "choices": [
+            "48 hours",
+            "96 hours",
+            "120 hours",
+            "72 hours"
+          ],
+          "explanation": "Classical quartan malaria caused by P. malariae has fever attacks about 72 hours apart; this periodic pattern is seldom seen today. Counting the attack day as day 1 gives the traditional “fourth-day” name. Sources: 11.pdf, Ch. 5, p. 7; NCBI Bookshelf, https://www.ncbi.nlm.nih.gov/books/NBK215619/."
+        },
+        {
+          "number": 15,
+          "origin": "latin",
+          "prompt": "In the classical untreated P. vivax or P. ovale (tertian) pattern, about how many hours separate fever attacks?",
+          "answers": [
+            "48 hours"
+          ],
+          "choices": [
+            "48 hours",
+            "24 hours",
+            "36 hours",
+            "72 hours"
+          ],
+          "explanation": "Classical tertian malaria caused by P. vivax or P. ovale has fever attacks about 48 hours apart; this periodic pattern is seldom seen today. The book gives tertian as an example of tertius (third). Sources: 11.pdf, Ch. 5, p. 7; NCBI Bookshelf, https://www.ncbi.nlm.nih.gov/books/NBK215619/."
+        },
+        {
+          "number": 16,
+          "origin": "latin",
+          "prompt": "Which Latin cardinal numeral means four?",
+          "answers": [
+            "quattuor"
+          ],
+          "choices": [
+            "quattuor",
+            "quater",
+            "tres",
+            "quinque"
+          ],
+          "explanation": "QUATTUOR is the Latin cardinal numeral for four; QUATER is the adverb meaning four times. The course example on p. 8 prints quattuor in die for QID, which conflicts with the standard expansion quater in die confirmed by UCL. Source: 11.pdf, Ch. 5, pp. 5, 8; UCL Prescription Writing Quick Reference Guide."
+        },
+        {
+          "number": 17,
+          "origin": "latin",
+          "prompt": "Roman numerals are still used on ________ faces, in dates and in prescriptions.",
+          "answers": [
+            "clock",
+            "clocks"
+          ],
+          "explanation": "Clock faces, dates, ornate enumerations and prescription doses. Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 18,
+          "origin": "latin",
+          "prompt": "Write the year 2017 in Roman numerals.",
+          "answers": [
+            "MMXVII"
+          ],
+          "explanation": "MM (2000) + X (10) + VII (7). Source: 11.pdf, Ch. 5."
+        },
+        {
+          "number": 19,
+          "origin": "latin",
+          "prompt": "Write the year 1425 in Roman numerals.",
+          "answers": [
+            "MCDXXV"
+          ],
+          "explanation": "M + CD + XX + V. Source: 11.pdf, Ch. 5."
+        }
+      ]
+    }
+  ]
+}

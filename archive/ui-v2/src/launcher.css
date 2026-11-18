@@ -1,0 +1,20 @@
+/* Search launcher: a sheet with one big input, grouped results and a key hint line. */
+dialog.launcher { width: min(680px, calc(100vw - 20px)); margin-top: 12vh; }
+@media (max-width: 620px) { dialog.launcher { margin-top: auto; height: min(90dvh, 640px); } }
+.lc-bar { display: flex; align-items: center; gap: 12px; padding: 14px 20px; border-bottom: 1px solid var(--line); background: var(--surface-2); }
+.lc-bar > svg { width: 26px; height: 26px; color: var(--green); }
+.lc-input { flex: 1 1 0; min-width: 0; min-height: 48px; border: 0; background: none; font: 700 clamp(1.2rem, 1rem + 1vw, 1.6rem) var(--font); font-stretch: 108%; color: var(--text); outline: none; -webkit-appearance: none; appearance: none; }
+.lc-input::placeholder { color: var(--muted); font-weight: 600; }
+.lc-input::-webkit-search-cancel-button { display: none; }
+.lc-bar:focus-within { box-shadow: inset 0 -4px 0 var(--green); }
+.lc-list { padding: 8px 12px 14px; flex: 1 1 auto; }
+.lc-head { font: 700 0.72rem/1 var(--font); letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); padding: 14px 8px 6px; }
+.lc-opt { cursor: pointer; padding: 8px 8px; border-top: 0; border-radius: 14px; }
+.lc-opt .row-icon { width: 34px; height: 34px; border-radius: 10px; }
+.lc-opt:hover { background: var(--surface-2); }
+.lc-opt.is-active { background: var(--green); color: var(--green-ink); }
+.lc-opt.is-active .row-icon { background: var(--green-ink); color: var(--green); }
+.lc-opt.is-active small { color: inherit; }
+.lc-foot { display: flex; gap: 18px; padding: 10px 20px; border-top: 1px solid var(--line); background: var(--surface-2); font-size: 0.8rem; color: var(--muted); }
+.lc-loading { padding: 8px; }
+@media (hover: none) { .lc-foot { display: none; } }

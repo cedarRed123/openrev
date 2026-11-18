@@ -1,0 +1,327 @@
+{
+  "chapter": 11.9,
+  "sourceFile": "chapter10.json + chapter11.json",
+  "title": "TEST 5 CRAM REVIEW: Ch. 10, Ch. 11 — Nervous System and Psychology + Eye, Ear, and Special Senses",
+  "sections": [
+    {
+      "id": "cram-ch10",
+      "title": "Cram: Chapter 10 — Nervous System and Psychology",
+      "instructions": "A condensed, high-yield sweep of Chapter 10 (Nervous System and Psychology) pulled from its own Final Review — for a last pass before the test, not first-time learning.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Translate the Latin anatomical phrase \"Nervi cranii\".",
+          "answers": [
+            "Nerves of the skull"
+          ],
+          "explanation": "Nervi is the nominative plural of nervus (nerve); cranii is the genitive singular of cranium (skull), so the phrase literally means \"nerves of the skull,\" i.e., the cranial nerves.",
+          "choices": [
+            "Nerves of the skull",
+            "Nerve of the skull",
+            "Skulls of the nerves",
+            "Nerves of the brain"
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "What is the meaning of the loan word \"Ictus\"?",
+          "answers": [
+            "Stroke/attack"
+          ],
+          "explanation": "Latin ictus means \"a blow or stroke,\" used for a sudden attack such as a seizure or cerebrovascular stroke.",
+          "choices": [
+            "Stroke/attack",
+            "Deep sleep",
+            "Forgetfulness",
+            "Mind"
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "Give the nominative plural of the loan word \"Sulcus\".",
+          "answers": [
+            "Sulci"
+          ],
+          "explanation": "Second-declension masculine nouns ending in -us form the nominative plural in -i."
+        },
+        {
+          "number": 4,
+          "prompt": "Break the term \"Leptocephalia\" into its word elements (P = prefix, R = root, CF = combining form, S = suffix) and give its literal meaning.",
+          "answers": [
+            "Lepto- (P) + cephal (R) + -ia (S) = Condition of a small/thin head"
+          ],
+          "explanation": "Lepto- is a prefix meaning thin or small; combined with cephal- (head) and the suffix -ia (condition), the term describes an abnormally small or narrow head."
+        },
+        {
+          "number": 5,
+          "prompt": "Build the medical term that means: surgical incision into a portion of the skull containing the brain.",
+          "answers": [
+            "Craniotomy"
+          ],
+          "explanation": "Crani/o is the combining form for the skull, and -tomy means surgical incision into; the vowel o is kept since -tomy begins with a consonant."
+        },
+        {
+          "number": 6,
+          "prompt": "Give the combining form for the structure labeled A in the brain figure.",
+          "answers": [
+            "pont/o"
+          ],
+          "explanation": "Label A's leader line ends in the middle of the brainstem tube, below the top of the brainstem that is already separately labeled \"Mesencephalon\" (midbrain) and above the lowest part of the brainstem; that middle bulge is the pons, so the combining form is pont/o (L. pons, bridge).",
+          "image": {
+            "src": "/figures/ch10-identification-combining-forms.f1b8f0b8003c.webp",
+            "alt": "Sagittal section of the head and brain with points A through G marked."
+          }
+        },
+        {
+          "number": 7,
+          "prompt": "Translate the Latin anatomical phrase \"Gyri cerebri\".",
+          "answers": [
+            "Convolutions of the cerebrum"
+          ],
+          "explanation": "Gyri is the nominative plural of gyrus (convolution); cerebri is the genitive singular of cerebrum, giving \"gyri of the cerebrum.\"",
+          "choices": [
+            "Convolutions of the cerebrum",
+            "Convolution of the cerebrum",
+            "Grooves of the cerebrum",
+            "Convolutions of the cerebellum"
+          ]
+        },
+        {
+          "number": 8,
+          "prompt": "What is the meaning of the loan word \"Phasis\"?",
+          "answers": [
+            "Speech"
+          ],
+          "explanation": "Greek phasis relates to speech/utterance, the root behind terms like aphasia and dysphasia.",
+          "choices": [
+            "Speech",
+            "Movement",
+            "Body",
+            "Membrane"
+          ]
+        },
+        {
+          "number": 9,
+          "prompt": "Give the nominative plural of the loan word \"Soma\".",
+          "answers": [
+            "Somata"
+          ],
+          "explanation": "Greek neuter nouns ending in -ma form their plural in -mata."
+        },
+        {
+          "number": 10,
+          "prompt": "Break the term \"Meningitis\" into its word elements (P = prefix, R = root, CF = combining form, S = suffix) and give its literal meaning.",
+          "answers": [
+            "Mening- (R) + -itis (S) = Inflammation of the meninges"
+          ],
+          "explanation": "The suffix -itis always means inflammation; mening- is the root for the membranes covering the brain and spinal cord."
+        },
+        {
+          "number": 11,
+          "prompt": "Build the medical term that means: surgical removal of part of the cerebellum.",
+          "answers": [
+            "Cerebellectomy"
+          ],
+          "explanation": "The suffix -ectomy means surgical removal/excision, attached directly to cerebell- since the suffix begins with a vowel."
+        },
+        {
+          "number": 12,
+          "prompt": "Give the combining form for the structure labeled B in the brain figure.",
+          "answers": [
+            "cerebell/o"
+          ],
+          "explanation": "Label B's leader line runs into the folded, leaf-patterned tissue tucked beneath the occipital lobe and behind the fourth ventricle; that is the cerebellum, so the combining form is cerebell/o (L. cerebellum, little brain).",
+          "image": {
+            "src": "/figures/ch10-identification-combining-forms.f1b8f0b8003c.webp",
+            "alt": "Sagittal section of the head and brain with points A through G marked."
+          }
+        },
+        {
+          "number": 13,
+          "prompt": "Build the medical term that means: surgical drilling of a hole into the skull.",
+          "answers": [
+            "Trepanation"
+          ],
+          "explanation": "Trepan/o (Gr. trypanon, a borer) means borer/drilling, and -ation names the process; ancient trepans (trephines) were used to bore into the cranium."
+        }
+      ]
+    },
+    {
+      "id": "cram-ch11",
+      "title": "Cram: Chapter 11 — Eye, Ear, and Special Senses",
+      "instructions": "A condensed, high-yield sweep of Chapter 11 (Eye, Ear, and Special Senses) pulled from its own Final Review — for a last pass before the test, not first-time learning.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Translate the Latin anatomical phrase \"Lens oculi\".",
+          "answers": [
+            "Lens of the eye"
+          ],
+          "explanation": "Oculi is the genitive singular of oculus (eye), so lens oculi literally translates as 'lens of the eye.'",
+          "choices": [
+            "Lens of the eye",
+            "Lenses of the eye",
+            "Eye of the lens",
+            "Lens of the ear"
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "What does the Latin word \"Cera\" mean?",
+          "answers": [
+            "Wax"
+          ],
+          "explanation": "Cera is the Latin word for wax, the root behind terms such as ceruminous and cerumen.",
+          "choices": [
+            "Wax",
+            "Tear",
+            "Oil",
+            "Pus"
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "Give the nominative plural of the loan word \"Stigma\".",
+          "answers": [
+            "Stigmata"
+          ],
+          "explanation": "Greek neuter nouns ending in -ma form their plural with -mata, so stigma becomes stigmata."
+        },
+        {
+          "number": 4,
+          "prompt": "Break the term \"Sinistraural\" into its word elements (P = prefix, R = root, CF = combining form, S = suffix) and give its literal meaning.",
+          "answers": [
+            "Sinistr/o (CF) + aur- (R) + -al (S) = Pertaining to the left ear"
+          ],
+          "explanation": "Sinistr/o means left and -al means pertaining to, so the term describes something pertaining to the left ear."
+        },
+        {
+          "number": 5,
+          "prompt": "Build the medical term that means: inflammation of the retina caused by light.",
+          "answers": [
+            "Photoretinitis"
+          ],
+          "explanation": "Phot/o (light) combines with retin/o (retina) and -itis (inflammation) to name light-induced inflammation of the retina."
+        },
+        {
+          "number": 6,
+          "prompt": "Give the combining form for the structure labeled A in the eye figure.",
+          "answers": [
+            "CILI/O"
+          ],
+          "explanation": "Label A's two leader lines both run to the lower eyelash line on the external eye inset; cili/o is the combining form for eyelash (also used for the ciliary body in other contexts).",
+          "image": {
+            "src": "/figures/ch11-identification-eye.cbbe1cd49d3d.webp",
+            "alt": "External eye inset and cross-section of the eyeball with points A through F marked."
+          }
+        },
+        {
+          "number": 7,
+          "prompt": "Give the combining form for the structure labeled A in the ear figure.",
+          "answers": [
+            "AURICUL/O"
+          ],
+          "explanation": "Label A's leader line runs to the outer ear flap at the top left of the ear cross-section (the auricle/pinna); auricul/o (also pinn/o) is the combining form for the auricle. The external auditory canal, reached by the leader line of label E, is the meat/o structure.",
+          "image": {
+            "src": "/figures/ch11-identification-ear.e938df2172be.webp",
+            "alt": "Cross-section of the outer, middle, and inner ear with points A through E marked."
+          }
+        },
+        {
+          "number": 8,
+          "prompt": "Translate the Latin anatomical phrase \"Arteriae conjunctivae\".",
+          "answers": [
+            "Arteries of the conjunctiva"
+          ],
+          "explanation": "Arteriae is the nominative plural of arteria (artery), and conjunctivae is genitive singular of conjunctiva, giving 'arteries of the conjunctiva.'",
+          "choices": [
+            "Arteries of the conjunctiva",
+            "Artery of the conjunctiva",
+            "Conjunctiva of the arteries",
+            "Arteries of the cornea"
+          ]
+        },
+        {
+          "number": 9,
+          "prompt": "What is the meaning of the loan word \"Tinnitus\"?",
+          "answers": [
+            "Ringing (in the ears)"
+          ],
+          "explanation": "Tinnitus derives from Latin tinnire, 'to ring,' describing the perception of ringing or buzzing in the ears.",
+          "choices": [
+            "Ringing (in the ears)",
+            "Dizziness (spinning sensation)",
+            "Hearing loss",
+            "Ear pain"
+          ]
+        },
+        {
+          "number": 10,
+          "prompt": "Give the nominative plural of the loan word \"Stapes\".",
+          "answers": [
+            "Stapedes"
+          ],
+          "explanation": "Stapes is a third-declension noun (genitive stapedis), so it pluralizes like pes/pedes, giving stapedes."
+        },
+        {
+          "number": 11,
+          "prompt": "Break the term \"Malleoincudal\" into its word elements (P = prefix, R = root, CF = combining form, S = suffix) and give its literal meaning.",
+          "answers": [
+            "Malle/o (CF) + incud- (R) + -al (S) = Pertaining to the malleus and incus"
+          ],
+          "explanation": "Malle/o refers to the malleus (hammer bone) and incud- to the incus (anvil bone); -al makes it an adjective meaning pertaining to both."
+        },
+        {
+          "number": 12,
+          "prompt": "Build the medical term that means: surgical removal of part of the stirrup.",
+          "answers": [
+            "Stapedectomy"
+          ],
+          "explanation": "Staped/o refers to the stapes (stirrup bone) and -ectomy means surgical removal."
+        },
+        {
+          "number": 13,
+          "prompt": "What does the combining form MYRI/O mean?",
+          "answers": [
+            "Ten thousand, innumerable"
+          ],
+          "explanation": "Greek myrioi means ten thousand, as in myriad and myriapoda.",
+          "choices": [
+            "Ten thousand, innumerable",
+            "One hundred",
+            "One thousand",
+            "Ten"
+          ]
+        },
+        {
+          "number": 14,
+          "prompt": "What does the combining form DECIM/O mean?",
+          "answers": [
+            "Tenth (10th)"
+          ],
+          "explanation": "Latin decimus means 10th, as in hexadecimal and decimate.",
+          "choices": [
+            "Tenth (10th)",
+            "Hundredth",
+            "Eleventh",
+            "Half"
+          ]
+        },
+        {
+          "number": 15,
+          "prompt": "What does the combining form GE/O mean?",
+          "answers": [
+            "Earth"
+          ],
+          "explanation": "Greek ge means earth, one of the four classical elements (earth, water, fire, air); seen in geology.",
+          "choices": [
+            "Earth",
+            "Water",
+            "Fire",
+            "Air"
+          ]
+        }
+      ]
+    }
+  ]
+}

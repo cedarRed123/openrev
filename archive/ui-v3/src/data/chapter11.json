@@ -1,0 +1,1721 @@
+{
+  "chapter": 11,
+  "sourceFile": "frev_Chapter_11.pdf",
+  "title": "FINAL REVIEW",
+  "sections": [
+    {
+      "id": "anatomical-latin-translation",
+      "title": "ANATOMICAL LATIN AND LOAN WORDS",
+      "instructions": "Translate the following:",
+      "example": {
+        "prompt": "dorsum nasi",
+        "answer": "Back of the nose"
+      },
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Lens oculi",
+          "answers": [
+            "Lens of the eye"
+          ],
+          "explanation": "Oculi is the genitive singular of oculus (eye), so lens oculi literally translates as 'lens of the eye.'",
+          "choices": [
+            "Lens of the eye",
+            "Lens of the cornea",
+            "Lid of the eye",
+            "Eye of the lens"
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "Arteriae conjunctivae",
+          "answers": [
+            "Arteries of the conjunctiva"
+          ],
+          "explanation": "Arteriae is the nominative plural of arteria (artery), and conjunctivae is genitive singular of conjunctiva, giving 'arteries of the conjunctiva.'",
+          "choices": [
+            "Arteries of the conjunctiva",
+            "Arteries of the eyelid",
+            "Artery of the conjunctiva",
+            "Veins of the conjunctiva"
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "Nervi corneae",
+          "answers": [
+            "Nerves of the cornea"
+          ],
+          "explanation": "Nervi is nominative plural of nervus (nerve), and corneae is genitive singular of cornea, giving 'nerves of the cornea.'",
+          "choices": [
+            "Nerves of the cornea",
+            "Nerve of the cornea",
+            "Nerves of the retina",
+            "Cornea of the nerves"
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "Incus auris mediae",
+          "answers": [
+            "Incus of the middle ear"
+          ],
+          "explanation": "Auris mediae is the genitive of auris media (middle ear), so the phrase means 'incus (anvil bone) of the middle ear.'",
+          "choices": [
+            "Incus of the middle ear",
+            "Malleus of the middle ear",
+            "Incus of the inner ear",
+            "Stapes of the middle ear"
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "Fenestra cochleae",
+          "answers": [
+            "Window of the cochlea"
+          ],
+          "explanation": "Cochleae is genitive singular of cochlea, so fenestra cochleae literally means 'window of the cochlea' (the round/oval window).",
+          "choices": [
+            "Window of the cochlea",
+            "Window of the vestibule",
+            "Snail of the window",
+            "Window of the ear"
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "Sacculus vestibuli",
+          "answers": [
+            "Little sac of the vestibule"
+          ],
+          "explanation": "Sacculus is a diminutive of saccus (bag) meaning 'little sac,' and vestibuli is genitive of vestibulum, giving 'little sac of the vestibule.'",
+          "choices": [
+            "Little sac of the vestibule",
+            "Little sac of the cochlea",
+            "Little window of the vestibule",
+            "Vestibule of the little sac"
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "Myringa auris",
+          "answers": [
+            "Eardrum of the ear"
+          ],
+          "explanation": "Myringa denotes the tympanic membrane (eardrum), and auris (genitive) means 'of the ear,' giving 'eardrum of the ear.'",
+          "choices": [
+            "Eardrum of the ear",
+            "Canal of the ear",
+            "Wax of the ear",
+            "Lobe of the ear"
+          ]
+        },
+        {
+          "number": 8,
+          "prompt": "Meatus auris",
+          "answers": [
+            "Passage/canal of the ear"
+          ],
+          "explanation": "Meatus means passage or canal, and auris (genitive) means 'of the ear,' giving 'passage/canal of the ear.'",
+          "choices": [
+            "Passage/canal of the ear",
+            "Eardrum of the ear",
+            "Window of the ear",
+            "Wing of the ear"
+          ]
+        },
+        {
+          "number": 9,
+          "prompt": "Palpebra superior",
+          "answers": [
+            "Upper eyelid"
+          ],
+          "explanation": "Palpebra is 'eyelid,' and superior is the adjective 'upper,' agreeing with the feminine noun to give 'upper eyelid.'",
+          "choices": [
+            "Upper eyelid",
+            "Lower eyelid",
+            "Upper eyebrow",
+            "Upper eyelash"
+          ]
+        },
+        {
+          "number": 10,
+          "prompt": "Pupilla iridis",
+          "answers": [
+            "Pupil of the iris"
+          ],
+          "explanation": "Iridis is the genitive singular of iris, iridis, giving 'pupil of the iris.'",
+          "choices": [
+            "Pupil of the iris",
+            "Iris of the pupil",
+            "Pupils of the iris",
+            "Lens of the iris"
+          ]
+        },
+        {
+          "number": 11,
+          "prompt": "Auris media",
+          "answers": [
+            "Middle ear"
+          ],
+          "explanation": "Media is the feminine form of the adjective medius (middle) agreeing with auris, giving 'middle ear.'",
+          "choices": [
+            "Middle ear",
+            "Outer ear",
+            "Inner ear",
+            "Middle eye"
+          ]
+        },
+        {
+          "number": 12,
+          "prompt": "Labyrinthus externus",
+          "answers": [
+            "External labyrinth"
+          ],
+          "explanation": "Externus is the masculine adjective 'external/outer' agreeing with labyrinthus, giving 'external labyrinth.'",
+          "choices": [
+            "External labyrinth",
+            "Internal labyrinth",
+            "Middle labyrinth",
+            "External vestibule"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomical-loan-words-meaning",
+      "title": "ANATOMICAL LATIN AND LOAN WORDS",
+      "instructions": "Based on the vocabulary, give the meaning of these loan words:",
+      "example": {
+        "prompt": "Edema",
+        "answer": "Swelling"
+      },
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Cera",
+          "answers": [
+            "Wax"
+          ],
+          "explanation": "Cera is the Latin word for wax, the root behind terms such as ceruminous and cerumen.",
+          "choices": [
+            "Wax",
+            "Sound",
+            "Tube",
+            "Chamber"
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "Tinnitus",
+          "answers": [
+            "Ringing (in the ears)"
+          ],
+          "explanation": "Tinnitus derives from Latin tinnire, 'to ring,' describing the perception of ringing or buzzing in the ears.",
+          "choices": [
+            "Ringing (in the ears)",
+            "Dizziness",
+            "Sense of smell",
+            "Hearing loss"
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "Phone",
+          "answers": [
+            "Voice/sound"
+          ],
+          "explanation": "Phone comes from Greek phone, meaning 'voice' or 'sound,' the root in words like telephone and dysphonia.",
+          "choices": [
+            "Voice/sound",
+            "Wax",
+            "Chamber",
+            "Tube"
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "Camera",
+          "answers": [
+            "Chamber"
+          ],
+          "explanation": "Camera is Latin for 'chamber' or 'room,' as seen in camera oculi (chamber of the eye).",
+          "choices": [
+            "Chamber",
+            "Wax",
+            "Voice/sound",
+            "Wing"
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "Nystagmus",
+          "answers": [
+            "Involuntary rhythmic eye movement"
+          ],
+          "explanation": "Nystagmus derives from Greek nystagmos ('nodding/drowsiness'), now applied to involuntary, rhythmic oscillation of the eyes.",
+          "choices": [
+            "Involuntary rhythmic eye movement",
+            "Dilation of the pupil",
+            "Sense of smell",
+            "Ringing (in the ears)"
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "Pinna",
+          "answers": [
+            "Wing/external ear (auricle)"
+          ],
+          "explanation": "Pinna is Latin for 'wing' or 'feather,' applied to the wing-shaped visible part of the external ear.",
+          "choices": [
+            "Wing/external ear (auricle)",
+            "Snail-shaped cavity (cochlea)",
+            "Passage leading to the eardrum",
+            "Little sac (saccule)"
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "Osphresis",
+          "answers": [
+            "Sense of smell"
+          ],
+          "explanation": "Osphresis derives from Greek osphresis, meaning the sense or act of smelling.",
+          "choices": [
+            "Sense of smell",
+            "Sense of hearing",
+            "Ringing (in the ears)",
+            "Involuntary rhythmic eye movement"
+          ]
+        },
+        {
+          "number": 8,
+          "prompt": "Cerumen",
+          "answers": [
+            "Earwax"
+          ],
+          "explanation": "Cerumen derives from cera (wax), naming the waxy secretion produced in the ear canal.",
+          "choices": [
+            "Earwax",
+            "Ringing (in the ears)",
+            "Wing/external ear (auricle)",
+            "Chamber"
+          ]
+        },
+        {
+          "number": 9,
+          "prompt": "Salpinx",
+          "answers": [
+            "Tube"
+          ],
+          "explanation": "Salpinx is Greek for 'trumpet,' applied to tube-shaped structures such as the auditory (Eustachian) or uterine tube.",
+          "choices": [
+            "Tube",
+            "Wing",
+            "Voice/sound",
+            "Chamber"
+          ]
+        },
+        {
+          "number": 10,
+          "prompt": "Mydriasis",
+          "answers": [
+            "Dilation of the pupil"
+          ],
+          "explanation": "Mydriasis derives from Greek mydriasis, denoting abnormal widening or dilation of the pupil.",
+          "choices": [
+            "Dilation of the pupil",
+            "Constriction of the pupil",
+            "Involuntary rhythmic eye movement",
+            "Sense of smell"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomical-latin-plurals",
+      "title": "ANATOMICAL LATIN AND LOAN WORDS",
+      "instructions": "Provide the plural form for the following loan words:",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Stigma",
+          "answers": [
+            "Stigmata"
+          ],
+          "explanation": "Greek neuter nouns ending in -ma form their plural with -mata, so stigma becomes stigmata."
+        },
+        {
+          "number": 2,
+          "prompt": "Stapes",
+          "answers": [
+            "Stapedes"
+          ],
+          "explanation": "Stapes is a third-declension noun (genitive stapedis), so it pluralizes like pes/pedes, giving stapedes."
+        },
+        {
+          "number": 3,
+          "prompt": "Auricula",
+          "answers": [
+            "Auriculae"
+          ],
+          "explanation": "First-declension Latin nouns ending in -a form their plural with -ae, so auricula becomes auriculae."
+        },
+        {
+          "number": 4,
+          "prompt": "Palpebra",
+          "answers": [
+            "Palpebrae"
+          ],
+          "explanation": "First-declension -a nouns pluralize to -ae, so palpebra becomes palpebrae."
+        },
+        {
+          "number": 5,
+          "prompt": "Salpinx",
+          "answers": [
+            "Salpinges"
+          ],
+          "explanation": "Greek nouns ending in -inx (genitive -ingos) pluralize with -inges, matching meninx/meninges, so salpinx becomes salpinges."
+        },
+        {
+          "number": 6,
+          "prompt": "Sclera",
+          "answers": [
+            "Sclerae"
+          ],
+          "explanation": "First-declension -a nouns pluralize to -ae, so sclera becomes sclerae."
+        },
+        {
+          "number": 7,
+          "prompt": "Macula",
+          "answers": [
+            "Maculae"
+          ],
+          "explanation": "First-declension -a nouns pluralize to -ae, so macula becomes maculae."
+        },
+        {
+          "number": 8,
+          "prompt": "Supercilium",
+          "answers": [
+            "Supercilia"
+          ],
+          "explanation": "Second-declension neuter nouns ending in -ium form their plural with -ia, so supercilium becomes supercilia."
+        },
+        {
+          "number": 9,
+          "prompt": "Retina",
+          "answers": [
+            "Retinae"
+          ],
+          "explanation": "First-declension -a nouns pluralize to -ae, so retina becomes retinae."
+        },
+        {
+          "number": 10,
+          "prompt": "Labyrinthus",
+          "answers": [
+            "Labyrinthi"
+          ],
+          "explanation": "Second-declension masculine nouns ending in -us form their plural with -i, so labyrinthus becomes labyrinthi."
+        }
+      ]
+    },
+    {
+      "id": "word-analysis",
+      "title": "WORD ANALYSIS",
+      "instructions": "Break these compound words into their word elements (i.e. P = prefix, R = root, CF = combining form, S = suffix), and then provide a literal meaning for the term. Be sure to differentiate between nouns and adjectives in your “translations”:",
+      "example": {
+        "prompt": "Acheiropodia\nOlecranoid\nCubital\nParanasal",
+        "answer": "Acheiropodia = A- (P) + cheir/o (CF) + pod (R) + -ia (S) = Condition without hands and feet\nOlecranoid = Olecran- (R) + -oid (S) = Resembling an elbow\nCubital = Cubit- (R) + -al (S) = Pertaining to the elbow\nParanasal = Para- (P) + nas- (R) + -al (S) = Pertaining to alongside the nose"
+      },
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Sinistraural",
+          "answers": [
+            "Sinistr/o (CF) + aur- (R) + -al (S) = Pertaining to the left ear"
+          ],
+          "explanation": "Sinistr/o means left and -al means pertaining to, so the term describes something pertaining to the left ear."
+        },
+        {
+          "number": 2,
+          "prompt": "Malleoincudal",
+          "answers": [
+            "Malle/o (CF) + incud- (R) + -al (S) = Pertaining to the malleus and incus"
+          ],
+          "explanation": "Malle/o refers to the malleus (hammer bone) and incud- to the incus (anvil bone); -al makes it an adjective meaning pertaining to both."
+        },
+        {
+          "number": 3,
+          "prompt": "Protanopia",
+          "answers": [
+            "Prot- (P) + an- (P) + -opia (S) = Condition of absent first (red) color vision"
+          ],
+          "explanation": "Prot- means first, an- means without, and -opia denotes a vision condition, together naming the absence of red (first) color perception."
+        },
+        {
+          "number": 4,
+          "prompt": "Photophobia",
+          "answers": [
+            "Phot/o (CF) + -phobia (S) = Condition of fear of light"
+          ],
+          "explanation": "Phot/o means light and -phobia means abnormal fear, so photophobia is an abnormal fear/intolerance of light."
+        },
+        {
+          "number": 5,
+          "prompt": "Cataractogenic",
+          "answers": [
+            "Cataract/o (CF) + -genic (S) = Pertaining to producing a cataract"
+          ],
+          "explanation": "Cataract/o refers to a cataract and -genic means producing/originating, so the adjective describes something that causes cataracts."
+        },
+        {
+          "number": 6,
+          "prompt": "Glaucoma",
+          "answers": [
+            "Glauc- (R) + -oma (S) = Condition of gray/bluish-green clouding (of the eye)"
+          ],
+          "explanation": "Glauc- means gray or bluish-green and -oma here denotes a mass/condition, historically describing the clouded appearance of the affected eye."
+        },
+        {
+          "number": 7,
+          "prompt": "Pterygium",
+          "answers": [
+            "Pteryg- (R) + -ium (S) = Structure resembling a wing"
+          ],
+          "explanation": "Pteryg- means wing and -ium forms a noun naming a structure, describing the wing-shaped growth on the conjunctiva/cornea."
+        },
+        {
+          "number": 8,
+          "prompt": "Presbyacusia",
+          "answers": [
+            "Presby- (P) + acus- (R) + -ia (S) = Condition of hearing loss due to old age"
+          ],
+          "explanation": "Presby- means old age and acus- relates to hearing, so the term names age-related hearing loss."
+        },
+        {
+          "number": 9,
+          "prompt": "Astereognosis",
+          "answers": [
+            "A- (P) + stere/o (CF) + gnosis (S) = Condition of inability to perceive form/shape by touch"
+          ],
+          "explanation": "A- means without, stere/o means solid/three-dimensional, and gnosis means knowledge/perception, so the term is loss of the ability to recognize objects by touch."
+        },
+        {
+          "number": 10,
+          "prompt": "Amblyopia",
+          "answers": [
+            "Ambly- (R) + -opia (S) = Condition of dull/dim vision"
+          ],
+          "explanation": "Ambly- means dull and -opia denotes a vision condition, together meaning dullness of vision (lazy eye)."
+        },
+        {
+          "number": 11,
+          "prompt": "Anisocoria",
+          "answers": [
+            "An- (P) + iso- (P) + cor- (R) + -ia (S) = Condition of unequal pupils"
+          ],
+          "explanation": "An- means not, iso- means equal, and cor- refers to the pupil, so the term describes unequal pupil size."
+        },
+        {
+          "number": 12,
+          "prompt": "Retinoschisis",
+          "answers": [
+            "Retin/o (CF) + -schisis (S) = Splitting of the retina"
+          ],
+          "explanation": "Retin/o means retina and -schisis means splitting/fissure, so the term names a splitting apart of retinal layers."
+        },
+        {
+          "number": 13,
+          "prompt": "Blepharochalasia",
+          "answers": [
+            "Blephar/o (CF) + chalas- (R) + -ia (S) = Condition of relaxation/laxity of the eyelid"
+          ],
+          "explanation": "Blephar/o means eyelid and chalas- means relaxation/slackening, so the term describes lax, sagging eyelid skin."
+        },
+        {
+          "number": 14,
+          "prompt": "Oxygeusia",
+          "answers": [
+            "Oxy- (P) + geus- (R) + -ia (S) = Condition of unusually acute/sharp taste"
+          ],
+          "explanation": "Oxy- means sharp/acute and geus- relates to taste, so the term names an abnormally heightened sense of taste."
+        },
+        {
+          "number": 15,
+          "prompt": "Cacosmia",
+          "answers": [
+            "Cac/o (CF) + osm- (R) + -ia (S) = Condition of bad/distorted smell"
+          ],
+          "explanation": "Cac/o means bad and osm- relates to smell, so the term describes perceiving foul or distorted odors."
+        },
+        {
+          "number": 16,
+          "prompt": "Scotopia",
+          "answers": [
+            "Scot/o (CF) + -opia (S) = Vision in the dark/dim light"
+          ],
+          "explanation": "Scot/o means darkness and -opia denotes a vision condition, so the term names dim-light (night) vision."
+        },
+        {
+          "number": 17,
+          "prompt": "Ectropion",
+          "answers": [
+            "Ec- (P) + trop- (R) + -ion (S) = Condition of turning outward"
+          ],
+          "explanation": "Ec- means out and trop- means turning, so the term describes the eyelid margin turning outward."
+        },
+        {
+          "number": 18,
+          "prompt": "Ceruminolysis",
+          "answers": [
+            "Cerumin/o (CF) + -lysis (S) = Breakdown/dissolution of earwax"
+          ],
+          "explanation": "Cerumin/o means earwax and -lysis means breakdown/destruction, so the term names the dissolving of earwax."
+        },
+        {
+          "number": 19,
+          "prompt": "Atresia",
+          "answers": [
+            "A- (P) + tres- (R) + -ia (S) = Condition of absence of a normal opening"
+          ],
+          "explanation": "A- means without and tres- relates to an opening/perforation, so the term names the congenital absence of a normal passage."
+        },
+        {
+          "number": 20,
+          "prompt": "Bathagnosis",
+          "answers": [
+            "Bath/o (CF) + gnosis (S) = Condition of impaired perception of depth/pressure"
+          ],
+          "explanation": "Bath/o means depth/pressure and gnosis means perception, so the term describes impaired ability to perceive depth or pressure sensation."
+        },
+        {
+          "number": 21,
+          "prompt": "Salpingemphraxis",
+          "answers": [
+            "Salping- (R) + em- (P) + phraxis (S) = Obstruction within a tube"
+          ],
+          "explanation": "Salping- refers to a tube (e.g., the auditory tube), em- means in, and phraxis means stoppage/obstruction, giving 'plugging within the tube.'"
+        },
+        {
+          "number": 22,
+          "prompt": "Acousmatamnesia",
+          "answers": [
+            "Acousmat- (R) + amnesia (S) = Loss of memory for sounds"
+          ],
+          "explanation": "Acousmat- relates to sound perception and amnesia means loss of memory, so the term names an inability to remember sounds."
+        },
+        {
+          "number": 23,
+          "prompt": "Dacryadenalgia",
+          "answers": [
+            "Dacry- (R) + aden- (R) + -algia (S) = Pain of the lacrimal (tear) gland"
+          ],
+          "explanation": "Dacry- means tear and aden- means gland, with -algia meaning pain, giving pain in the tear-producing gland."
+        },
+        {
+          "number": 24,
+          "prompt": "Interpalpebral",
+          "answers": [
+            "Inter- (P) + palpebr- (R) + -al (S) = Pertaining to between the eyelids"
+          ],
+          "explanation": "Inter- means between and palpebr- means eyelid, with -al forming the adjective 'pertaining to.'"
+        },
+        {
+          "number": 25,
+          "prompt": "Ophthalmitis",
+          "answers": [
+            "Ophthalm- (R) + -itis (S) = Inflammation of the eye"
+          ],
+          "explanation": "Ophthalm- means eye and -itis always denotes inflammation."
+        },
+        {
+          "number": 26,
+          "prompt": "Bicameral",
+          "answers": [
+            "Bi- (P) + camer- (R) + -al (S) = Pertaining to having two chambers"
+          ],
+          "explanation": "Bi- means two and camer- means chamber, with -al forming the adjective 'pertaining to.'"
+        },
+        {
+          "number": 27,
+          "prompt": "Tactometer",
+          "answers": [
+            "Tact/o (CF) + -meter (S) = Instrument for measuring touch"
+          ],
+          "explanation": "Tact/o means touch and -meter means instrument for measuring."
+        },
+        {
+          "number": 28,
+          "prompt": "Myringotomy",
+          "answers": [
+            "Myring/o (CF) + -tomy (S) = Incision into the eardrum"
+          ],
+          "explanation": "Myring/o means eardrum (tympanic membrane) and -tomy means incision/cutting into."
+        },
+        {
+          "number": 29,
+          "prompt": "Otorrhea",
+          "answers": [
+            "Ot/o (CF) + -rrhea (S) = Discharge from the ear"
+          ],
+          "explanation": "Ot/o means ear and -rrhea means flow/discharge."
+        },
+        {
+          "number": 30,
+          "prompt": "Baryphonia",
+          "answers": [
+            "Bary- (P) + phon- (R) + -ia (S) = Condition of a heavy/deep voice"
+          ],
+          "explanation": "Bary- means heavy and phon- relates to voice/sound, naming an abnormally heavy or deep voice."
+        },
+        {
+          "number": 31,
+          "prompt": "Adipocere",
+          "answers": [
+            "Adip/o (CF) + cere- (R) = Wax-like fat"
+          ],
+          "explanation": "Adip/o means fat and cere- means wax, so the term names a waxy, fat-like substance formed during tissue decomposition."
+        },
+        {
+          "number": 32,
+          "prompt": "Keratocele",
+          "answers": [
+            "Kerat/o (CF) + -cele (S) = Protrusion/hernia of the cornea"
+          ],
+          "explanation": "Kerat/o means cornea and -cele means hernia/protrusion."
+        },
+        {
+          "number": 33,
+          "prompt": "Hyalitis",
+          "answers": [
+            "Hyal- (R) + -itis (S) = Inflammation of the vitreous (glass-like) body"
+          ],
+          "explanation": "Hyal- means glassy/vitreous and -itis means inflammation."
+        },
+        {
+          "number": 34,
+          "prompt": "Maculopathy",
+          "answers": [
+            "Macul/o (CF) + -pathy (S) = Disease of the macula"
+          ],
+          "explanation": "Macul/o means macula (spot on the retina) and -pathy means disease."
+        },
+        {
+          "number": 35,
+          "prompt": "Iridoplegia",
+          "answers": [
+            "Irid/o (CF) + -plegia (S) = Paralysis of the iris"
+          ],
+          "explanation": "Irid/o means iris and -plegia means paralysis."
+        },
+        {
+          "number": 36,
+          "prompt": "Cycloparesis",
+          "answers": [
+            "Cycl/o (CF) + -paresis (S) = Partial paralysis of the ciliary body"
+          ],
+          "explanation": "Cycl/o refers to the ciliary body (ciliary muscle ring) and -paresis means partial/slight paralysis."
+        },
+        {
+          "number": 37,
+          "prompt": "Aphakia",
+          "answers": [
+            "A- (P) + phak- (R) + -ia (S) = Condition of absence of the lens"
+          ],
+          "explanation": "A- means without and phak- means lens, naming the condition of a missing lens."
+        },
+        {
+          "number": 38,
+          "prompt": "Gustometry",
+          "answers": [
+            "Gust/o (CF) + -metry (S) = Process of measuring taste"
+          ],
+          "explanation": "Gust/o means taste and -metry means process of measuring."
+        },
+        {
+          "number": 39,
+          "prompt": "Meiosis",
+          "answers": [
+            "Mei- (R) + -osis (S) = Condition of becoming smaller"
+          ],
+          "explanation": "Mei- means less/smaller and -osis denotes a condition, describing constriction (e.g., of the pupil) or reduction division of chromosomes."
+        },
+        {
+          "number": 40,
+          "prompt": "Macrotia",
+          "answers": [
+            "Macr/o (CF) + ot- (R) + -ia (S) = Condition of abnormally large ears"
+          ],
+          "explanation": "Macr/o means large and ot- means ear, naming abnormally enlarged external ears."
+        }
+      ]
+    },
+    {
+      "id": "word-synthesis",
+      "title": "WORD SYNTHESIS",
+      "instructions": "Add the appropriate suffix to the root. Add a combining vowel if needed. The common usage is given in the key, but there may be more than one answer. Consult your medical dictionary for common usage.",
+      "example": {
+        "prompt": "Resembling muscle",
+        "answer": "Myoid"
+      },
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Inflammation of the retina caused by light",
+          "answers": [
+            "Photoretinitis"
+          ],
+          "explanation": "Phot/o (light) combines with retin/o (retina) and -itis (inflammation) to name light-induced inflammation of the retina."
+        },
+        {
+          "number": 2,
+          "prompt": "Surgical removal of part of the stirrup",
+          "answers": [
+            "Stapedectomy"
+          ],
+          "explanation": "Staped/o refers to the stapes (stirrup bone) and -ectomy means surgical removal."
+        },
+        {
+          "number": 3,
+          "prompt": "Pertaining to the tear and nose",
+          "answers": [
+            "Dacryonasal"
+          ],
+          "explanation": "Dacry/o means tear (lacrimal) and nas- means nose; -al makes it the adjective 'pertaining to.'"
+        },
+        {
+          "number": 4,
+          "prompt": "Condition of split/cleft eyelid",
+          "answers": [
+            "Blepharoschisis"
+          ],
+          "explanation": "Blephar/o means eyelid and -schisis means splitting/fissure."
+        },
+        {
+          "number": 5,
+          "prompt": "Pertaining to a window",
+          "answers": [
+            "Fenestral"
+          ],
+          "explanation": "Fenestr- means window (as in fenestra cochleae) and -al means pertaining to."
+        },
+        {
+          "number": 6,
+          "prompt": "Inflammation of the maze-like structure of the ear",
+          "answers": [
+            "Labyrinthitis"
+          ],
+          "explanation": "Labyrinth/o refers to the labyrinth (inner ear) and -itis means inflammation."
+        },
+        {
+          "number": 7,
+          "prompt": "Fear of the night",
+          "answers": [
+            "Nyctophobia"
+          ],
+          "explanation": "Nyct/o means night and -phobia means abnormal fear."
+        },
+        {
+          "number": 8,
+          "prompt": "Pertaining to water/water-like",
+          "answers": [
+            "Hyaloid"
+          ],
+          "explanation": "Hyal/o means glassy/water-clear and -oid means resembling."
+        },
+        {
+          "number": 9,
+          "prompt": "Pertaining to beyond sound",
+          "answers": [
+            "Ultrasonic"
+          ],
+          "explanation": "Ultra- means beyond and son- refers to sound, with -ic meaning pertaining to; the term names frequencies beyond the range of human hearing."
+        },
+        {
+          "number": 10,
+          "prompt": "Expansion/dilation of the sclera",
+          "answers": [
+            "Sclerectasia"
+          ],
+          "explanation": "Scler/o means sclera and -ectasia means dilation/stretching."
+        },
+        {
+          "number": 11,
+          "prompt": "Partial paralysis of the ciliary body",
+          "answers": [
+            "Cycloparesis"
+          ],
+          "explanation": "Cycl/o refers to the ciliary body and -paresis means partial/slight paralysis."
+        },
+        {
+          "number": 12,
+          "prompt": "Surgical removal of an eyelash",
+          "answers": [
+            "Cilectomy"
+          ],
+          "explanation": "Cili/o means eyelash and -ectomy means surgical removal."
+        },
+        {
+          "number": 13,
+          "prompt": "Pain in the vestibule",
+          "answers": [
+            "Vestibulalgia"
+          ],
+          "explanation": "Vestibul/o means vestibule and -algia means pain."
+        },
+        {
+          "number": 14,
+          "prompt": "Instrument for measuring a meatus (opening/passageway)",
+          "answers": [
+            "Meatometer"
+          ],
+          "explanation": "Meat/o means passageway/opening (meatus) and -meter means instrument for measuring."
+        },
+        {
+          "number": 15,
+          "prompt": "Far-sighted",
+          "answers": [
+            "Hyperopia"
+          ],
+          "explanation": "Hyper- means excessive/beyond and -opia means a vision condition, describing vision focused beyond the near point (farsightedness)."
+        },
+        {
+          "number": 16,
+          "prompt": "Pertaining to the right eye",
+          "answers": [
+            "Dextrocular"
+          ],
+          "explanation": "Dextr/o means right and ocul- means eye, with -ar meaning pertaining to."
+        },
+        {
+          "number": 17,
+          "prompt": "Fear of being sent somewhere",
+          "answers": [
+            "Hodophobia"
+          ],
+          "explanation": "Hod/o means road/journey and -phobia means abnormal fear, naming a fear of travel or being sent away."
+        },
+        {
+          "number": 18,
+          "prompt": "Resembling a snail shell",
+          "answers": [
+            "Cochleoid"
+          ],
+          "explanation": "Cochle/o means cochlea (spiral, snail-shell-shaped) and -oid means resembling."
+        },
+        {
+          "number": 19,
+          "prompt": "Process of measuring vision",
+          "answers": [
+            "Optometry"
+          ],
+          "explanation": "Opt/o means vision and -metry means process of measuring."
+        },
+        {
+          "number": 20,
+          "prompt": "Inflammation of the mastoid",
+          "answers": [
+            "Mastoiditis"
+          ],
+          "explanation": "Mastoid/o means mastoid (process of the temporal bone) and -itis means inflammation."
+        }
+      ]
+    },
+    {
+      "id": "identification-eye",
+      "title": "IDENTIFICATION",
+      "instructions": "Give the combining forms used for the following anatomical parts.",
+      "figure": {
+        "src": "/figures/ch11-identification-eye.cbbe1cd49d3d.webp",
+        "alt": "External eye inset and cross-section of the eyeball with points A through F marked.",
+        "caption": "Eye, external view and cross-section, Final Review Ch. 11"
+      },
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "A = _______________________",
+          "answers": [
+            "CILI/O"
+          ],
+          "explanation": "Label A's two leader lines both run to the lower eyelash line on the external eye inset; cili/o is the combining form for eyelash (also used for the ciliary body in other contexts)."
+        },
+        {
+          "number": 2,
+          "prompt": "B = _______________________",
+          "answers": [
+            "PHAC/O"
+          ],
+          "explanation": "Label B's leader line runs to the lens, seated between the anterior and posterior chambers near the ciliary muscle (M. ciliaris); phac/o (also phak/o) is the combining form for lens."
+        },
+        {
+          "number": 3,
+          "prompt": "C = _______________________",
+          "answers": [
+            "SUPERCILI/O"
+          ],
+          "explanation": "Label C's leader line runs to the eyebrow, at the outer/upper fringe above the eyelash line on the external eye inset; supercili/o is the combining form for eyebrow."
+        },
+        {
+          "number": 4,
+          "prompt": "D = _______________________",
+          "answers": [
+            "SCLER/O"
+          ],
+          "explanation": "Label D's leader line runs to the outer fibrous coat of the eyeball, positioned before the choroid and retina layers in the cross-section; scler/o is the combining form for sclera."
+        },
+        {
+          "number": 5,
+          "prompt": "E = _______________________",
+          "answers": [
+            "COR/O"
+          ],
+          "explanation": "Label E's leader line runs to the pupil (the dark circle) on the external eye inset; cor/o (also core/o, pupill/o) is a combining form for pupil."
+        },
+        {
+          "number": 6,
+          "prompt": "F = _______________________",
+          "answers": [
+            "CORNE/O"
+          ],
+          "explanation": "Label F's leader line runs to the clear curved structure in front of the pupil and anterior chamber, right beside where 'Pupilla' is separately labeled; corne/o (also kerat/o) is the combining form for cornea."
+        }
+      ]
+    },
+    {
+      "id": "identification-ear",
+      "title": "IDENTIFICATION",
+      "figure": {
+        "src": "/figures/ch11-identification-ear.e938df2172be.webp",
+        "alt": "Cross-section of the outer, middle, and inner ear with points A through E marked.",
+        "caption": "Ear, cross-section, Final Review Ch. 11"
+      },
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "A = _______________________",
+          "answers": [
+            "AURICUL/O"
+          ],
+          "explanation": "Label A's leader line runs to the outermost visible part of the ear, the auricle (pinna); auricul/o (also pinn/o) is its combining form."
+        },
+        {
+          "number": 2,
+          "prompt": "B = _______________________",
+          "answers": [
+            "TYMPAN/O"
+          ],
+          "explanation": "Label B's leader line runs up through the air-filled middle ear cavity toward the ossicles, near the auditory tube and internal carotid artery; tympan/o is the combining form for the tympanic (middle ear) cavity."
+        },
+        {
+          "number": 3,
+          "prompt": "C = _______________________",
+          "answers": [
+            "VESTIBUL/O"
+          ],
+          "explanation": "Label C's leader line runs to the vestibule of the inner ear, adjacent to the vestibular nerve; vestibul/o is the combining form for vestibule."
+        },
+        {
+          "number": 4,
+          "prompt": "D = _______________________",
+          "answers": [
+            "STAPEDI/O"
+          ],
+          "explanation": "Label D's leader line runs to the stapes, the third ossicle sitting between the incus and the oval window; stapedi/o is the combining form for stapes."
+        },
+        {
+          "number": 5,
+          "prompt": "E = _______________________",
+          "answers": [
+            "MEAT/O"
+          ],
+          "explanation": "Label E's leader line runs into the external auditory canal leading toward the eardrum; meat/o is the combining form for a passageway/canal (the acoustic meatus)."
+        }
+      ]
+    },
+    {
+      "id": "greek-number-word-elements",
+      "title": "GREEK NUMBER WORD ELEMENTS",
+      "instructions": "Give the number indicated by each Greek combining form:",
+      "example": {
+        "prompt": "MON/O",
+        "answer": "One"
+      },
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "HEN/O = ________________________",
+          "answers": [
+            "One"
+          ],
+          "explanation": "Greek hen means one, an alternate to mon/o, seen in terms like henotic and henogenesis.",
+          "choices": [
+            "One",
+            "Two",
+            "Three",
+            "Ten",
+            "Eleven"
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "HENDEC/A = ________________________",
+          "answers": [
+            "Eleven"
+          ],
+          "explanation": "Greek hendeka means eleven, as in hendecagon (an eleven-sided/angled figure).",
+          "choices": [
+            "Eleven",
+            "Ten",
+            "Twelve",
+            "One hundred",
+            "Nine"
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "DODEC/A = ________________________",
+          "answers": [
+            "Twelve"
+          ],
+          "explanation": "Greek dodeka means twelve, as in dodecahedron (a twelve-faced solid).",
+          "choices": [
+            "Twelve",
+            "Eleven",
+            "Ten",
+            "Two",
+            "One hundred"
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "HECAT/O = ________________________",
+          "answers": [
+            "One hundred"
+          ],
+          "explanation": "Greek hekaton means one hundred (also HECT/O), as in hecatomeric and hectogram.",
+          "choices": [
+            "One hundred",
+            "One thousand",
+            "Ten",
+            "Twelve",
+            "Ten thousand, innumerable"
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "CHILI/O = ________________________",
+          "answers": [
+            "One thousand"
+          ],
+          "explanation": "Greek chilioi means one thousand (also KIL/O), as in chiliad and kilometer.",
+          "choices": [
+            "One thousand",
+            "One hundred",
+            "Ten thousand, innumerable",
+            "Eleven",
+            "Twelve"
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "MYRI/O = ________________________",
+          "answers": [
+            "Ten thousand, innumerable"
+          ],
+          "explanation": "Greek myrioi means ten thousand, as in myriad and myriapoda (an arthropod subphylum whose species have anywhere from fewer than 10 to 750 legs).",
+          "choices": [
+            "Ten thousand, innumerable",
+            "One hundred",
+            "One thousand",
+            "Eleven",
+            "Twelve"
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "DEUTER/O = ________________________",
+          "answers": [
+            "Second"
+          ],
+          "explanation": "Greek deuteros means second, as in deuteroplasm and deuteropathy.",
+          "choices": [
+            "Second",
+            "First",
+            "Third",
+            "Fourth, one fourth"
+          ]
+        },
+        {
+          "number": 8,
+          "prompt": "TRIT/O = ________________________",
+          "answers": [
+            "Third"
+          ],
+          "explanation": "Greek tritos means third, as in tritanopia (absence of the third/blue color vision) and tritocone.",
+          "choices": [
+            "Third",
+            "Second",
+            "First",
+            "Fourth, one fourth"
+          ]
+        },
+        {
+          "number": 9,
+          "prompt": "TETART/O = ________________________",
+          "answers": [
+            "Fourth, one fourth"
+          ],
+          "explanation": "Greek tetartos means fourth, as in tetartanopia (loss of one fourth of the visual field) and tetartohedral.",
+          "choices": [
+            "Fourth, one fourth",
+            "Second",
+            "Third",
+            "First"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "latin-number-word-elements",
+      "title": "LATIN NUMBER WORD ELEMENTS",
+      "instructions": "Give the number indicated by each Latin combining form:",
+      "example": {
+        "prompt": "UN/I",
+        "answer": "One"
+      },
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "SEX/A = ________________________",
+          "answers": [
+            "Six"
+          ],
+          "explanation": "Latin sex means six (not to be confused with 'sex' meaning gender), as in sexagenarian and sexipara.",
+          "choices": [
+            "Six",
+            "Four",
+            "Seven",
+            "Eight",
+            "Five"
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "SEPT/I = ________________________",
+          "answers": [
+            "Seven"
+          ],
+          "explanation": "Latin septem means seven, as in septivalent and septennial.",
+          "choices": [
+            "Seven",
+            "Six",
+            "Eight",
+            "Nine",
+            "Five"
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "NOV/I = ________________________",
+          "answers": [
+            "Nine"
+          ],
+          "explanation": "Latin novem means nine, as in november and novennial.",
+          "choices": [
+            "Nine",
+            "Seven",
+            "Eight",
+            "Ten",
+            "Six"
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "MILL/I = ________________________",
+          "answers": [
+            "One thousand"
+          ],
+          "explanation": "Latin mille means one thousand, as in millipede and millimeter.",
+          "choices": [
+            "One thousand",
+            "One hundred",
+            "Ten",
+            "Ten thousand",
+            "One"
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "PRIM/I = ________________________",
+          "answers": [
+            "First, one"
+          ],
+          "explanation": "Latin primus means 1st, as in primate and primordial.",
+          "choices": [
+            "First, one",
+            "Second (2nd)",
+            "Third (3rd)",
+            "Ten",
+            "Last"
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "SECUND/I = ________________________",
+          "answers": [
+            "Second (2nd)"
+          ],
+          "explanation": "Latin secundus means 2nd, as in secundigravida (a woman in her second pregnancy) and secundiflorus.",
+          "choices": [
+            "Second (2nd)",
+            "First, one",
+            "Third (3rd)",
+            "Fourth (4th)",
+            "Fifth (5th)"
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "QUART/A = ________________________",
+          "answers": [
+            "Fourth (4th)"
+          ],
+          "explanation": "Latin quartus means 4th, as in quartan and quartile.",
+          "choices": [
+            "Fourth (4th)",
+            "Third (3rd)",
+            "Fifth (5th)",
+            "Second (2nd)",
+            "Sixth (6th)"
+          ]
+        },
+        {
+          "number": 8,
+          "prompt": "QUINT/A = ________________________",
+          "answers": [
+            "Fifth (5th)"
+          ],
+          "explanation": "Latin quintus means 5th, as in quintuplet and quintisternal.",
+          "choices": [
+            "Fifth (5th)",
+            "Fourth (4th)",
+            "Sixth (6th)",
+            "Third (3rd)",
+            "Second (2nd)"
+          ]
+        },
+        {
+          "number": 9,
+          "prompt": "SEXT/I = ________________________",
+          "answers": [
+            "Sixth (6th)"
+          ],
+          "explanation": "Latin sextus means 6th, as in sextipara and sextuplet.",
+          "choices": [
+            "Sixth (6th)",
+            "Fifth (5th)",
+            "Seventh (7th)",
+            "Fourth (4th)",
+            "Eighth (8th)"
+          ]
+        },
+        {
+          "number": 10,
+          "prompt": "SEPTIM/A = ________________________",
+          "answers": [
+            "Seventh (7th)"
+          ],
+          "explanation": "Latin septimus means 7th, as in septimal and septuplet.",
+          "choices": [
+            "Seventh (7th)",
+            "Sixth (6th)",
+            "Eighth (8th)",
+            "Ninth (9th)",
+            "Fifth (5th)"
+          ]
+        },
+        {
+          "number": 11,
+          "prompt": "OCTAV/A = ________________________",
+          "answers": [
+            "Eighth (8th)"
+          ],
+          "explanation": "Latin octavus means 8th, as in octave and octavo.",
+          "choices": [
+            "Eighth (8th)",
+            "Seventh (7th)",
+            "Ninth (9th)",
+            "Sixth (6th)",
+            "Fifth (5th)"
+          ]
+        },
+        {
+          "number": 12,
+          "prompt": "NON/A = ________________________",
+          "answers": [
+            "Ninth (9th)"
+          ],
+          "explanation": "Latin nonus means 9th (not to be confused with the negative prefix non-), as in nonagenarian and nonagon.",
+          "choices": [
+            "Ninth (9th)",
+            "Eighth (8th)",
+            "Tenth (10th)",
+            "Seventh (7th)",
+            "Sixth (6th)"
+          ]
+        },
+        {
+          "number": 13,
+          "prompt": "DECIM/O = ________________________",
+          "answers": [
+            "Tenth (10th)"
+          ],
+          "explanation": "Latin decimus means 10th, as in hexadecimal and decimate.",
+          "choices": [
+            "Tenth (10th)",
+            "Ninth (9th)",
+            "Eighth (8th)",
+            "Seventh (7th)",
+            "Second (2nd)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elements-and-qualities-combining-forms",
+      "title": "COMBINING FORMS: THE FOUR ELEMENTS AND CHEMISTRY",
+      "instructions": "Give the meaning of the following combining forms, drawn from the ancient Greek four elements/qualities and the etymology of chemical elements:",
+      "example": {
+        "prompt": "HYDR/O",
+        "answer": "Water"
+      },
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "PSYCHR/O = ________________________",
+          "answers": [
+            "Cold"
+          ],
+          "explanation": "Greek psychros means cold, one of the four qualities (hot, cold, wet, dry) ancient Greek philosophers and physicians used to explain the four elements and the four humors; seen in psychrometer.",
+          "choices": [
+            "Cold",
+            "Hot",
+            "Wet",
+            "Dry"
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "HYGR/O = ________________________",
+          "answers": [
+            "Wet"
+          ],
+          "explanation": "Greek hygros means wet, one of the four classical qualities; seen in hygrometer (an instrument for measuring humidity).",
+          "choices": [
+            "Wet",
+            "Dry",
+            "Cold",
+            "Hot"
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "DYNAM/O = ________________________",
+          "answers": [
+            "Power, force"
+          ],
+          "explanation": "Greek dynamis means power; Aristotle's belief in the four qualities (dynameis) was fundamental to his theory of the four elements. Seen in dynamometer and isodynamic.",
+          "choices": [
+            "Power, force",
+            "Heat, temperature",
+            "Sound",
+            "Weight, pressure"
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "STOICHI/O = ________________________",
+          "answers": [
+            "Element"
+          ],
+          "explanation": "Greek stoicheia (the rudimentary parts of a whole) is preserved in the combining form STOICHI/O for 'element,' as in stoichiometry.",
+          "choices": [
+            "Element",
+            "Earth",
+            "Water",
+            "Fire"
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "GE/O = ________________________",
+          "answers": [
+            "Earth"
+          ],
+          "explanation": "Greek ge means earth, one of Empedocles' and Aristotle's four classical elements (earth, water, fire, air); seen in geology.",
+          "choices": [
+            "Earth",
+            "Water",
+            "Fire, fever",
+            "Air"
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "PHOSPH/O = ________________________",
+          "answers": [
+            "Phosphorus, light-bearing"
+          ],
+          "explanation": "Greek phosphoros means light bringer/morning star; phosphorus was named 'light bearer' because it emits light. Seen in phosphorescent.",
+          "choices": [
+            "Phosphorus, light-bearing",
+            "Green, chlorine",
+            "Foul-smelling; bromine",
+            "Moon; selenium"
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "SELEN/O = ________________________",
+          "answers": [
+            "Moon; selenium"
+          ],
+          "explanation": "Greek selene means moon; the element selenium was named for the moon because it was confused with tellurium ('earth'). Seen in selenology.",
+          "choices": [
+            "Moon; selenium",
+            "Green, chlorine",
+            "Sun",
+            "Foul-smelling; bromine"
+          ]
+        },
+        {
+          "number": 8,
+          "prompt": "BROM/O = ________________________",
+          "answers": [
+            "Foul-smelling; bromine"
+          ],
+          "explanation": "Greek bromos means foul smelling; bromine was named for its foul odor. Seen in bromhidrosis.",
+          "choices": [
+            "Foul-smelling; bromine",
+            "Moon; selenium",
+            "Hidden, covered",
+            "Phosphorus, light-bearing"
+          ]
+        },
+        {
+          "number": 9,
+          "prompt": "CRYPT/O = ________________________",
+          "answers": [
+            "Hidden, covered"
+          ],
+          "explanation": "Greek kryptos means hidden/covered (also KRYPT/O); krypton was named for the difficulty in discovering it. Seen in cryptorchidism and cryptic.",
+          "choices": [
+            "Hidden, covered",
+            "Foreign, strange",
+            "Rose, red",
+            "Foul-smelling; bromine"
+          ]
+        },
+        {
+          "number": 10,
+          "prompt": "RHOD/O = ________________________",
+          "answers": [
+            "Rose, red"
+          ],
+          "explanation": "Greek rhodon means rose-colored; rhodium was named for the color of its solutions. Seen in rhodopsin.",
+          "choices": [
+            "Rose, red",
+            "Hidden, covered",
+            "Foreign, strange",
+            "Green, chlorine"
+          ]
+        },
+        {
+          "number": 11,
+          "prompt": "XEN/O = ________________________",
+          "answers": [
+            "Foreign, strange"
+          ],
+          "explanation": "Greek xenon means foreign/strange; the element xenon was the last of a series of gases to be discovered. Seen in xenophobia and heteroxenous.",
+          "choices": [
+            "Foreign, strange",
+            "Hidden, covered",
+            "Rose, red",
+            "Moon; selenium"
+          ]
+        },
+        {
+          "number": 12,
+          "prompt": "THALL/O = ________________________",
+          "answers": [
+            "Young branch, shoot; simple plants (fungi, lichens, algae)"
+          ],
+          "explanation": "Greek thallos means young shoot or branch; thallium was named for the green line visible in its spectrum. Seen in thallophyte.",
+          "choices": [
+            "Young branch, shoot; simple plants (fungi, lichens, algae)",
+            "Ray, radiation; actinium",
+            "Smell, odor; osmium",
+            "Weight, pressure; heavy, dull"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-context-terminology",
+      "title": "IN CONTEXT",
+      "instructions": "Based on the context, answer the following questions:",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "A tricameral parliament has three ______________.",
+          "answers": [
+            "Chambers"
+          ],
+          "explanation": "Camer- means chamber, and tri- means three, so a tricameral body has three chambers.",
+          "choices": [
+            "Chambers",
+            "Wings",
+            "Legs",
+            "Hands"
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "Cilia and flagella are fundamental units of motion in cellular biology. Cilia are ____________-like projections.",
+          "answers": [
+            "Eyelash"
+          ],
+          "explanation": "Cili/o is the combining form for eyelash, and cellular cilia are named for their resemblance to tiny eyelashes.",
+          "choices": [
+            "Eyelash",
+            "Wing",
+            "Tooth",
+            "Finger"
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "Utricularia graminifolia are small perennial carnivorous plants that belong to the genus Utricularia; the root UTRICUL in their name indicates they have a ____________-like structure.",
+          "answers": [
+            "Sac/bladder"
+          ],
+          "explanation": "Utricul- means little sac or bladder (a diminutive of uterus/uter), describing the plant's bladder-like trapping structures.",
+          "choices": [
+            "Sac/bladder",
+            "Stone",
+            "Wing",
+            "Tube"
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "Crickets, grasshoppers and locusts belong to the Order of orthoptera, which means that they have ________________.",
+          "answers": [
+            "Straight wings"
+          ],
+          "explanation": "Orth/o means straight and -ptera means wings, describing the straight forewings of this insect order.",
+          "choices": [
+            "Straight wings",
+            "Straight legs",
+            "Hard wings",
+            "Two wings"
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "Intrusive, Uplift, and Erosional History of the Northern Sierra Nevada batholith\nBased on the word element -LITH in batholith, this paper is about _____________. The word element BATH/O indicates that it is associated with _______________.",
+          "answers": [
+            "Rocks; depth"
+          ],
+          "explanation": "-Lith means stone/rock, so a batholith study concerns rock formations, and bath/o means depth, since a batholith is a deep-seated igneous rock mass.",
+          "choices": [
+            "Rocks; depth",
+            "Rock; height",
+            "Mountain; depth",
+            "Mineral; heat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-context-case-study",
+      "title": "IN CONTEXT",
+      "instructions": "Case Study\nPt is a 69-year-old diabetic male, a retired chemist, who awoke with ophthalmalgia, photophobia, and amblyopia in the L eye.\nOcular hx: myopia and presbyopia, corrected. Bilateral cataracts s/p uncomplicated R cataract surgery (pseudophakia) two months ago, uncomplicated; L cataract surgery (pseudophakia) two days ago.\nOcular Medications: Prednisolone acetate 1% 4×/day L eye, Polytrim 4×/day L eye;\nPast Medical History: Type 2 diabetes mellitus – on oral medication. No neuropathy or nephropathy. Hypertension – mild. On single oral medication.\nPast Family Ocular History: Negative for macular degeneration, glaucoma, or other blinding diseases.\nVisual Acuity (cc): OD: 20/30\nOS: 20/80 (20/25 post-operative day #1–2days ago)\nExtraocular Movements: No nystagmus.\nRead the following case study and answer the questions:",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Pt is experiencing dull vision and eye pain.",
+          "answers": [
+            "True"
+          ],
+          "explanation": "Amblyopia means dull vision and ophthalmalgia means eye pain, both listed as presenting symptoms.",
+          "choices": [
+            "True",
+            "False"
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "Pt has a history of near-sightedness and diminished vision due to old age.",
+          "answers": [
+            "True"
+          ],
+          "explanation": "Myopia means near-sightedness and presbyopia means age-related decline in near vision, both listed in the ocular history.",
+          "choices": [
+            "True",
+            "False"
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "Pt has fake lenses in both eyes.",
+          "answers": [
+            "True"
+          ],
+          "explanation": "Pseudophakia (pseudo- false + phak- lens + -ia) means an artificial lens implant, noted for both the right and left cataract surgeries.",
+          "choices": [
+            "True",
+            "False"
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "Pt is having involuntary movement of his eyes.",
+          "answers": [
+            "False"
+          ],
+          "explanation": "The case explicitly states 'No nystagmus,' so there is no involuntary eye movement.",
+          "choices": [
+            "True",
+            "False"
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "Pt’s family history includes macular degeneration and glaucoma.",
+          "answers": [
+            "False"
+          ],
+          "explanation": "The family ocular history is stated as 'Negative for macular degeneration, glaucoma, or other blinding diseases.'",
+          "choices": [
+            "True",
+            "False"
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "Pt’s visual acuity in the right eye is 20/30.",
+          "answers": [
+            "True"
+          ],
+          "explanation": "Visual Acuity (cc) lists OD (right eye, oculus dexter) as 20/30.",
+          "choices": [
+            "True",
+            "False"
+          ]
+        }
+      ]
+    }
+  ]
+}

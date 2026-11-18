@@ -1,0 +1,1316 @@
+[
+  {
+    "id": "`aihorde`",
+    "name": "AI Horde",
+    "category": "No-auth Providers",
+    "baseUrl": "https://api.`aihorde`.com/v1",
+    "isKeyless": true,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://aihorde.net)",
+    "notes": "No API key required — uses AI Horde's documented anonymous key. Adding a free aihorde.net key is optional and only buys higher queue priority (kudos)."
+  },
+  {
+    "id": "`auggie`",
+    "name": "Augment (Auggie CLI)",
+    "category": "No-auth Providers",
+    "baseUrl": "https://api.`auggie`.com/v1",
+    "isKeyless": true,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://augmentcode.com)",
+    "notes": "No API key stored by OmniRoute. Install the Auggie CLI and run `auggie login` on this machine, then OmniRoute spawns it locally for each request."
+  },
+  {
+    "id": "`chipotle`",
+    "name": "Chipotle Pepper AI (Free)",
+    "category": "No-auth Providers",
+    "baseUrl": "https://api.`chipotle`.com/v1",
+    "isKeyless": true,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://amelia.chipotle.com)",
+    "notes": "No credentials required. Uses Chipotle's public support chatbot via reverse-engineered SockJS/STOMP protocol."
+  },
+  {
+    "id": "`cloudflare-playground`",
+    "name": "Cloudflare AI Playground",
+    "category": "No-auth Providers",
+    "baseUrl": "https://api.`cloudflare-playground`.com/v1",
+    "isKeyless": true,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://playground.ai.cloudflare.com)",
+    "notes": "No credentials required — anonymous browser sessions over a reverse-engineered cf_agent WebSocket protocol (Playwright transport)."
+  },
+  {
+    "id": "`codex-app-server`",
+    "name": "OpenAI Codex (App-Server)",
+    "category": "No-auth Providers",
+    "baseUrl": "https://api.`codex-app-server`.com/v1",
+    "isKeyless": true,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://developers.openai.com/codex/cli)",
+    "notes": "No token stored by OmniRoute. The Codex CLI app-server manages its own ChatGPT sign-in (~/.codex/auth.json, auto-refreshed). Use “Sign in with ChatGPT” if the CLI is not yet authenticated."
+  },
+  {
+    "id": "`devin-cli-agentic`",
+    "name": "Devin CLI Agentic Bridge",
+    "category": "No-auth Providers",
+    "baseUrl": "https://api.`devin-cli-agentic`.com/v1",
+    "isKeyless": true,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://docs.devin.ai/work-with-devin/devin-cli)",
+    "notes": "Authentication is owned by the official Devin CLI in its isolated bridge volume."
+  },
+  {
+    "id": "`duckduckgo-web`",
+    "name": "DuckDuckGo AI Chat",
+    "category": "No-auth Providers",
+    "baseUrl": "https://api.`duckduckgo-web`.com/v1",
+    "isKeyless": true,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://duckduckgo.com/duckchat)",
+    "notes": "No credentials required — DuckDuckGo AI Chat is anonymous and free."
+  },
+  {
+    "id": "`felo-web`",
+    "name": "Felo",
+    "category": "No-auth Providers",
+    "baseUrl": "https://api.`felo-web`.com/v1",
+    "isKeyless": true,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://felo.ai)",
+    "notes": "No credentials required — Felo is a free, no-signup chat/search aggregator."
+  },
+  {
+    "id": "`opencode`",
+    "name": "OpenCode Free",
+    "category": "No-auth Providers",
+    "baseUrl": "https://api.`opencode`.com/v1",
+    "isKeyless": true,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://opencode.ai)",
+    "notes": "No API key required — uses OpenCode's public free endpoint."
+  },
+  {
+    "id": "`theoldllm`",
+    "name": "The Old LLM (Free)",
+    "category": "No-auth Providers",
+    "baseUrl": "https://api.`theoldllm`.com/v1",
+    "isKeyless": true,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://theoldllm.vercel.app)",
+    "notes": "No credentials required. The executor auto-generates access tokens via an embedded Playwright browser instance."
+  },
+  {
+    "id": "`uncloseai`",
+    "name": "UncloseAI",
+    "category": "No-auth Providers",
+    "baseUrl": "https://api.`uncloseai`.com/v1",
+    "isKeyless": true,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://uncloseai.com)",
+    "notes": "No auth required. API accepts any non-empty string as key for identification. If older built-in models return 404, use Available Models → Import from /models or Auto-Sync; verified live model: solidrust/Hermes-3-Llama-3.1-8B-AWQ."
+  },
+  {
+    "id": "`veoaifree-web`",
+    "name": "Veo AI Free",
+    "category": "No-auth Providers",
+    "baseUrl": "https://api.`veoaifree-web`.com/v1",
+    "isKeyless": true,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://veoaifree.com)",
+    "notes": "No auth required. Rate limited to 6 requests/hour per IP."
+  },
+  {
+    "id": "`zcode`",
+    "name": "ZCode (GLM Coding Plan)",
+    "category": "No-auth Providers",
+    "baseUrl": "https://api.`zcode`.com/v1",
+    "isKeyless": true,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://zcode.z.ai)",
+    "notes": "No API key stored by OmniRoute. The local ZCode app-server uses the existing builtin:zai-coding-plan login."
+  },
+  {
+    "id": "`kiro`",
+    "name": "Kiro AI",
+    "category": "OAuth Providers",
+    "baseUrl": "https://api.`kiro`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "—",
+    "notes": "Free tier: 50 credits/month (~25K–100K tokens). ⚠️ Kiro ToS prohibits third-party proxy/harness use."
+  },
+  {
+    "id": "`agentrouter`",
+    "name": "AgentRouter",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`agentrouter`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://agentrouter.org)",
+    "notes": "$200 free credits on signup - multi-model routing gateway"
+  },
+  {
+    "id": "`aimlapi`",
+    "name": "AI/ML API",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`aimlapi`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://aimlapi.com)",
+    "notes": "Free tier paused (2026) — AI/ML API is now pay-as-you-go only (min $20 top-up); no recurring free credits."
+  },
+  {
+    "id": "`ainative`",
+    "name": "AINative Studio",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`ainative`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://ainative.studio)",
+    "notes": "Create a free API key at ainative.studio (no card), then paste it here as a Bearer token."
+  },
+  {
+    "id": "`aion`",
+    "name": "Aion Labs",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`aion`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://www.aionlabs.ai)",
+    "notes": "Create a free API key at aionlabs.ai (no card), then paste it here as a Bearer token."
+  },
+  {
+    "id": "`anyapi`",
+    "name": "AnyAPI AI",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`anyapi`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://anyapi.ai)",
+    "notes": "Free plan: 100,000 ANY Tokens/day and 100 RPM for eligible Free/Basic models; no credit card required."
+  },
+  {
+    "id": "`api-airforce`",
+    "name": "Api.airforce",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`api-airforce`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://api.airforce)",
+    "notes": "55 free tier models including Grok-3, Claude 3.7, Qwen3, Kimi-K2, Gemini 2.5 Flash, DeepSeek-V3"
+  },
+  {
+    "id": "`auriko`",
+    "name": "Auriko",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`auriko`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://www.auriko.ai)",
+    "notes": "Free plan publishes 1,000 Platform RPM and 10,000 BYOK RPM. Platform inference still passes through provider cost; this is not a free-token pool or unlimited free inference."
+  },
+  {
+    "id": "`baseten`",
+    "name": "Baseten",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`baseten`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://baseten.co)",
+    "notes": "$30 free trial credits for GPU inference"
+  },
+  {
+    "id": "`bluesminds`",
+    "name": "BluesMinds",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`bluesminds`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://www.bluesminds.com)",
+    "notes": "Free daily pi credits — supports 200+ models including GPT-4o, GPT-4.1, Claude Sonnet 4.5, Gemini 2.0 Flash, DeepSeek V4, Qwen, Kimi K2"
+  },
+  {
+    "id": "`bytez`",
+    "name": "Bytez",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`bytez`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://bytez.com)",
+    "notes": "$1 free credits, refreshes every 4 weeks"
+  },
+  {
+    "id": "`cerebras`",
+    "name": "Cerebras",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`cerebras`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://inference.cerebras.ai)",
+    "notes": "Free Trial: 1M tokens/day, 30K TPM, 5 RPM — no credit card."
+  },
+  {
+    "id": "`charm-hyper`",
+    "name": "Charm Hyper",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`charm-hyper`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://hyper.charm.land)",
+    "notes": "100 free monthly Hypercredits on signup"
+  },
+  {
+    "id": "`cloudcode-one`",
+    "name": "CloudCode.ONE",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`cloudcode-one`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://cloudcode.one)",
+    "notes": "Published free models include glm-4.7-flash and glm-4.6v-flash; no numeric quota is published, and key creation may require credit or a coupon."
+  },
+  {
+    "id": "`cohere`",
+    "name": "Cohere",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`cohere`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://cohere.com)",
+    "notes": "Free Trial: 1,000 API calls/month for testing, no credit card required"
+  },
+  {
+    "id": "`deepinfra`",
+    "name": "DeepInfra",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`deepinfra`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://deepinfra.com)",
+    "notes": "Free signup credits for API testing and model exploration"
+  },
+  {
+    "id": "`deepseek`",
+    "name": "DeepSeek",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`deepseek`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://platform.deepseek.com)",
+    "notes": "5M free tokens on signup - no credit card required"
+  },
+  {
+    "id": "`dgrid`",
+    "name": "DGrid",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`dgrid`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://dgrid.ai)",
+    "notes": "DGrid Free Models Router: 10 requests/minute and 100 requests/day. A $5 lifetime top-up unlocks up to 20 requests/minute and 1,000 requests/day."
+  },
+  {
+    "id": "`dxnt`",
+    "name": "DXNT / DX Token",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`dxnt`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://www.dxnt.com)",
+    "notes": "Free accounts are documented at 100 calls/day; the quota may increase through invitations and can vary by account."
+  },
+  {
+    "id": "`electronhub`",
+    "name": "Electron Hub",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`electronhub`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://www.electronhub.ai)",
+    "notes": "Free plan: 5 RPM, $0.25 weekly credits and 10 Neutrinos/day for :free models; family budgets also apply."
+  },
+  {
+    "id": "`fastrouter`",
+    "name": "FastRouter",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`fastrouter`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://fastrouter.ai)",
+    "notes": "Models with the :free suffix allow 10 requests/day per organization and model; availability may change."
+  },
+  {
+    "id": "`featherless-ai`",
+    "name": "Featherless AI",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`featherless-ai`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://featherless.ai)",
+    "notes": "Free tier available — no credit card required"
+  },
+  {
+    "id": "`fireworks`",
+    "name": "Fireworks AI",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`fireworks`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://fireworks.ai)",
+    "notes": "$1 free starter credits on signup for API testing"
+  },
+  {
+    "id": "`freebuff`",
+    "name": "Freebuff",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`freebuff`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://freebuff.com)",
+    "notes": "Enter Freebuff / Codebuff Auth Token (obtained via CLI login or automated harvester)."
+  },
+  {
+    "id": "`freeinference`",
+    "name": "FreeInference",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`freeinference`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://freeinference.org)",
+    "notes": "Free research access without a card; non-Harvard applicants require manual approval and no numeric quota is publicly guaranteed."
+  },
+  {
+    "id": "`freemodel-dev`",
+    "name": "FreeModel.dev",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`freemodel-dev`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://freemodel.dev)",
+    "notes": "$300 free credits on signup — no credit card required. Access GPT-5.4 and GPT-5.5 (OpenAI's latest flagship models) through an OpenAI-compatible API."
+  },
+  {
+    "id": "`freetheai`",
+    "name": "FreeTheAi",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`freetheai`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://freetheai.xyz)",
+    "notes": "Join the FreeTheAi Discord to get your free API key."
+  },
+  {
+    "id": "`friendliai`",
+    "name": "FriendliAI",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`friendliai`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://friendli.ai)",
+    "notes": "Free tier for serverless inference — no credit card required"
+  },
+  {
+    "id": "`gemini`",
+    "name": "Gemini (Google AI Studio)",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`gemini`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://aistudio.google.com)",
+    "notes": "Free tier available through Google AI Studio; current per-model quotas and regional limits apply"
+  },
+  {
+    "id": "`gitlawb`",
+    "name": "Gitlawb Opengateway (MiMo)",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`gitlawb`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://opengateway.gitlawb.com)",
+    "notes": "Free MiMo (xiaomi/mimo-v2.5) revoked 2026-05 — Opengateway is now a pay-as-you-go credit gateway; no recurring free model."
+  },
+  {
+    "id": "`gitlawb-gmi`",
+    "name": "Gitlawb Opengateway (GMI Cloud)",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`gitlawb-gmi`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://opengateway.gitlawb.com)",
+    "notes": "Free Nemotron promo ended 2026-06 — the GMI Cloud route is now pay-as-you-go credit only."
+  },
+  {
+    "id": "`groq`",
+    "name": "Groq",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`groq`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://groq.com)",
+    "notes": "Free tier: 30 RPM / 14.4K RPD — no credit card"
+  },
+  {
+    "id": "`helyxai`",
+    "name": "Helyx AI",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`helyxai`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://helyxai.space)",
+    "notes": "Operational Free plan documents 100,000 tokens/day; the site's separate 2M+ marketing claim conflicts and is not treated as a quota guarantee."
+  },
+  {
+    "id": "`huggingface`",
+    "name": "HuggingFace",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`huggingface`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://huggingface.co)",
+    "notes": "Free Inference API for thousands of models (Whisper, VITS, SDXL…)"
+  },
+  {
+    "id": "`inception`",
+    "name": "Inception",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`inception`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://docs.inceptionlabs.ai)",
+    "notes": "10M free tokens on signup, no credit card required."
+  },
+  {
+    "id": "`inference-net`",
+    "name": "Inference.net",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`inference-net`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://inference.net)",
+    "notes": "$25 free credits on signup plus research grants available"
+  },
+  {
+    "id": "`internlm`",
+    "name": "InternLM (Intern-S1)",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`internlm`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://internlm.intern-ai.org.cn/)",
+    "notes": "Free monthly quota ~1M input / 3M output tokens (~10 RPM)"
+  },
+  {
+    "id": "`literouter`",
+    "name": "LiteRouter",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`literouter`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://literouter.com)",
+    "notes": "Free model variants use the :free suffix; daily credit limits vary by model and free input is capped at 5,000 tokens."
+  },
+  {
+    "id": "`llm-kiwi`",
+    "name": "LLM.Kiwi",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`llm-kiwi`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://llm.kiwi)",
+    "notes": "Free plan exposes auto and hrLLM; the published 40 requests/hour limit applies to hrLLM."
+  },
+  {
+    "id": "`llmgateway`",
+    "name": "LLM Gateway",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`llmgateway`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://llmgateway.io)",
+    "notes": "Hosted Free plan: free-priced models are limited to 5 requests per 10 minutes when the account has no credits."
+  },
+  {
+    "id": "`logfare`",
+    "name": "Logfare",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`logfare`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://logfare.ai)",
+    "notes": "Create a free account at https://logfare.ai/register (username/password, no email verification) to get an instant API key, then paste it here as a Bearer token."
+  },
+  {
+    "id": "`longcat`",
+    "name": "LongCat AI",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`longcat`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://longcat.chat/platform/docs)",
+    "notes": "Free: one-time 10M-token grant after account signup + KYC verification (LongCat-2.0). One-time only — not a recurring daily/monthly allowance."
+  },
+  {
+    "id": "`magnific`",
+    "name": "Magnific",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`magnific`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://www.magnific.com)",
+    "notes": "Get an API key at magnific.com/user/api-keys (header x-magnific-api-key). Legacy Freepik developer keys still work."
+  },
+  {
+    "id": "`meganova-ai`",
+    "name": "MegaNova AI",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`meganova-ai`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://meganova.ai)",
+    "notes": "Free signup without a card. Published Tier 1 per-model quotas total 550 requests/day; they are not a shared global pool, and paid overage can apply if enabled."
+  },
+  {
+    "id": "`mistral`",
+    "name": "Mistral",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`mistral`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://mistral.ai)",
+    "notes": "Free Experiment tier: rate-limited access to all models, no credit card required"
+  },
+  {
+    "id": "`mixlayer`",
+    "name": "Mixlayer",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`mixlayer`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://www.mixlayer.com)",
+    "notes": "The qwen/qwen3.5-4b-free model is free for prototyping and rate-limited; no fixed public RPM or daily quota is confirmed."
+  },
+  {
+    "id": "`mnn-ai`",
+    "name": "MNN AI",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`mnn-ai`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://mnnai.ru)",
+    "notes": "Free plan: $1 monthly credits, 10 RPM and access only to models marked Free."
+  },
+  {
+    "id": "`modelscope`",
+    "name": "ModelScope",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`modelscope`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://modelscope.cn)",
+    "notes": "Free tier via ModelScope API-Inference — Alibaba account required."
+  },
+  {
+    "id": "`morph`",
+    "name": "Morph",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`morph`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://morphllm.com)",
+    "notes": "Free tier: 250K credits/month, $0"
+  },
+  {
+    "id": "`naga-ai`",
+    "name": "Naga AI",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`naga-ai`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://naga.ac)",
+    "notes": "Models marked :free are publicly listed, but no numeric quota is confirmed. Naga's policy warns that free-tier prompts and outputs may be collected or used for training."
+  },
+  {
+    "id": "`nara`",
+    "name": "NaraRouter",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`nara`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://bynara.id)",
+    "notes": "Get a free API key via NaraRouter's Telegram channel, then paste it here as a Bearer token."
+  },
+  {
+    "id": "`navy`",
+    "name": "NavyAI",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`navy`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://api.navy)",
+    "notes": "Create a free API key from the NavyAI dashboard, then paste it here as a Bearer token."
+  },
+  {
+    "id": "`nscale`",
+    "name": "nScale",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`nscale`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://nscale.com)",
+    "notes": "$5 free credits on signup for inference testing"
+  },
+  {
+    "id": "`nvidia`",
+    "name": "NVIDIA NIM",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`nvidia`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://build.nvidia.com)",
+    "notes": "Free dev access: ~40 RPM, 70+ models (Kimi K2.5, GLM 4.7, DeepSeek V3.2...)"
+  },
+  {
+    "id": "`ofoxai`",
+    "name": "OfoxAI",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`ofoxai`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://ofox.ai)",
+    "notes": "The current catalog advertises 10+ free models without a public numeric quota; review upstream provenance, retention and training terms before production use."
+  },
+  {
+    "id": "`openference-api`",
+    "name": "Openference API",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`openference-api`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://openference.com)",
+    "notes": "Free plan: 3-day trial with open-source models — no credit card required"
+  },
+  {
+    "id": "`openrouter`",
+    "name": "OpenRouter",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`openrouter`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://openrouter.ai)",
+    "notes": "Free models at $0/token with :free suffix - 20 RPM / 200 RPD"
+  },
+  {
+    "id": "`openvecta`",
+    "name": "OpenVecta",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`openvecta`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://openvecta.com)",
+    "notes": "Free credits on signup for OpenAI-compatible inference across LLMs, embeddings, and reasoning models"
+  },
+  {
+    "id": "`pioneer`",
+    "name": "Pioneer AI",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`pioneer`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://pioneer.ai)",
+    "notes": "$75 free usage credits — no credit card required"
+  },
+  {
+    "id": "`poixe-ai`",
+    "name": "Poixe AI",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`poixe-ai`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://poixe.com)",
+    "notes": "Current public free limits are small and model-group specific: 2 RPM/5 RPD for large-cup models and 20 RPM/50 RPD for small-cup models."
+  },
+  {
+    "id": "`pollinations`",
+    "name": "Pollinations AI",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`pollinations`.com/v1",
+    "isKeyless": true,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://pollinations.ai)",
+    "notes": "Anonymous/keyless access to the documented free models is best-effort. Local v3.8.50 verification (2026-07-31) returned 401 via OmniRoute and Cloudflare 1010 on direct upstream probes from the same network. Premium models still require a Pollinations API key from enter.pollinations.ai."
+  },
+  {
+    "id": "`poolside`",
+    "name": "Poolside",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`poolside`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://poolside.ai)",
+    "notes": "Laguna S 2.1 and XS 2.1 are free during Preview; no public numeric quota is published."
+  },
+  {
+    "id": "`requesty`",
+    "name": "Requesty",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`requesty`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://requesty.ai)",
+    "notes": "Free tier ~200 requests/day - multi-model routing gateway (300+ models)"
+  },
+  {
+    "id": "`routeway`",
+    "name": "Routeway",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`routeway`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://routeway.ai)",
+    "notes": "Create a free API key at routeway.ai, then paste it here as a Bearer token."
+  },
+  {
+    "id": "`sambanova`",
+    "name": "SambaNova",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`sambanova`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://sambanova.ai)",
+    "notes": "$5 free credits on signup (30-day validity), no credit card required"
+  },
+  {
+    "id": "`sarvam`",
+    "name": "Sarvam AI",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`sarvam`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://docs.sarvam.ai)",
+    "notes": "₹1,000 in free signup credits — never expire"
+  },
+  {
+    "id": "`scaleway`",
+    "name": "Scaleway AI",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`scaleway`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://www.scaleway.com/en/docs/ai-data/generative-apis/)",
+    "notes": "1M free tokens for new accounts — EU/GDPR compliant (Paris), Qwen3 235B & Llama 70B"
+  },
+  {
+    "id": "`siliconflow`",
+    "name": "SiliconFlow",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`siliconflow`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://cloud.siliconflow.com)",
+    "notes": "$1 free credits plus currently listed $0 models after identity verification; availability and limits may change"
+  },
+  {
+    "id": "`speka`",
+    "name": "Speka AI",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`speka`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://speka.me)",
+    "notes": "Free plan: $1 monthly usage, 10 RPM, one API key and access to open models and the playground; no card required."
+  },
+  {
+    "id": "`tokenreply`",
+    "name": "TokenReply",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`tokenreply`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://www.tokenreply.com)",
+    "notes": "Free-tagged models have model- and campaign-specific daily limits; no fixed global free quota is published."
+  },
+  {
+    "id": "`typhoon`",
+    "name": "Typhoon",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`typhoon`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://docs.opentyphoon.ai)",
+    "notes": "Free API key with a 5 req/s and 200 req/m rate limit."
+  },
+  {
+    "id": "`unorouter`",
+    "name": "UnoRouter",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`unorouter`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://unorouter.ai)",
+    "notes": "Models with the :free suffix do not debit balance; limit is 1 request/minute per free model per user."
+  },
+  {
+    "id": "`void-ai`",
+    "name": "Void AI",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`void-ai`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://voidai.app)",
+    "notes": "The public model catalog marks some models with a free plan requirement, but access is conditional and no numeric quota is confirmed."
+  },
+  {
+    "id": "`yolo-auto`",
+    "name": "Yolo-Auto",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`yolo-auto`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://yolo-auto.com)",
+    "notes": "Free API access is request-limited and intended for testing; no numeric daily quota is published and free access is not promised indefinitely."
+  },
+  {
+    "id": "`zerolimitai`",
+    "name": "ZeroLimitAI",
+    "category": "API Key Providers",
+    "baseUrl": "https://api.`zerolimitai`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://www.zerolimitai.com)",
+    "notes": "Temporary free trial is advertised, but official pages conflict between 3 and 7 days; a 100-calls/day claim is not treated as permanent."
+  },
+  {
+    "id": "`speechmatics`",
+    "name": "Speechmatics",
+    "category": "Audio-only Providers",
+    "baseUrl": "https://api.`speechmatics`.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "default"
+    ],
+    "website": "[link](https://www.speechmatics.com)",
+    "notes": "Free tier — 8 hours/month, no credit card required. Batch (async) mode only."
+  },
+  {
+    "id": "opencode-zen",
+    "name": "OpenCode Zen",
+    "baseUrl": "https://opencode.ai/api/v1",
+    "isKeyless": true,
+    "hasFree": true,
+    "defaultModels": [
+      "deepseek-v4",
+      "nemotron-3"
+    ],
+    "category": "Featured Free Compute",
+    "notes": "Curated free-tier inference endpoint"
+  },
+  {
+    "id": "kilocode",
+    "name": "Kilo Code",
+    "baseUrl": "https://api.kilo.ai/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "kilo-free",
+      "deepseek-coder"
+    ],
+    "category": "Featured Free Compute",
+    "notes": "Curated free-tier inference endpoint"
+  },
+  {
+    "id": "requesty",
+    "name": "Requesty Router",
+    "baseUrl": "https://router.requesty.ai/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "auto",
+      "deepseek/deepseek-r1:free"
+    ],
+    "category": "Featured Free Compute",
+    "notes": "Curated free-tier inference endpoint"
+  },
+  {
+    "id": "siliconflow",
+    "name": "SiliconFlow",
+    "baseUrl": "https://api.siliconflow.cn/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "Qwen/Qwen2.5-7B-Instruct",
+      "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B"
+    ],
+    "category": "Featured Free Compute",
+    "notes": "Curated free-tier inference endpoint"
+  },
+  {
+    "id": "zai-glm",
+    "name": "Z.AI GLM (Zhipu)",
+    "baseUrl": "https://open.bigmodel.cn/api/paas/v4",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "glm-4-flash",
+      "glm-4-flashx"
+    ],
+    "category": "Featured Free Compute",
+    "notes": "Curated free-tier inference endpoint"
+  },
+  {
+    "id": "baidu-ernie",
+    "name": "Baidu ERNIE Speed",
+    "baseUrl": "https://aip.baidubce.com/rpc/2.0/ai_custom/v1/wenxinworkshop/chat",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "ernie-speed-128k",
+      "ernie-lite-8k"
+    ],
+    "category": "Featured Free Compute",
+    "notes": "Curated free-tier inference endpoint"
+  },
+  {
+    "id": "qoder-ai",
+    "name": "Qoder AI",
+    "baseUrl": "https://api.qoder.ai/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "qoder-free"
+    ],
+    "category": "Featured Free Compute",
+    "notes": "Curated free-tier inference endpoint"
+  },
+  {
+    "id": "pollinations",
+    "name": "Pollinations AI (Keyless)",
+    "baseUrl": "https://text.pollinations.ai/openai",
+    "isKeyless": true,
+    "hasFree": true,
+    "defaultModels": [
+      "openai",
+      "mistral",
+      "qwen"
+    ],
+    "category": "Featured Free Compute",
+    "notes": "Curated free-tier inference endpoint"
+  },
+  {
+    "id": "cloudflare-ai",
+    "name": "Cloudflare Workers AI",
+    "baseUrl": "https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "@cf/meta/llama-3.1-8b-instruct",
+      "@cf/qwen/qwen2.5-7b-instruct"
+    ],
+    "category": "Featured Free Compute",
+    "notes": "Curated free-tier inference endpoint"
+  },
+  {
+    "id": "nvidia-nim",
+    "name": "NVIDIA NIM",
+    "baseUrl": "https://integrate.api.nvidia.com/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "meta/llama-3.1-70b-instruct",
+      "deepseek-ai/deepseek-r1"
+    ],
+    "category": "Featured Free Compute",
+    "notes": "Curated free-tier inference endpoint"
+  },
+  {
+    "id": "cerebras",
+    "name": "Cerebras Inference",
+    "baseUrl": "https://api.cerebras.ai/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "llama3.1-70b",
+      "llama3.1-8b"
+    ],
+    "category": "Featured Free Compute",
+    "notes": "Curated free-tier inference endpoint"
+  },
+  {
+    "id": "openrouter",
+    "name": "OpenRouter (Free Tiers)",
+    "baseUrl": "https://openrouter.ai/api/v1",
+    "isKeyless": false,
+    "hasFree": true,
+    "defaultModels": [
+      "google/gemini-2.0-flash-exp:free",
+      "meta-llama/llama-3.3-70b-instruct:free",
+      "deepseek/deepseek-r1:free"
+    ],
+    "category": "Featured Free Compute",
+    "notes": "Curated free-tier inference endpoint"
+  }
+]

@@ -1,0 +1,42 @@
+/* Review: the tally head, one item on the stage, the end receipt. Tokens only. */
+.review-item { display: grid; gap: 22px; }
+.review-item.has-figure { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); align-items: start; }
+.review-figure { position: sticky; top: calc(var(--bar-h) + 12px); display: block; background: var(--panel-2); border-radius: var(--r1); padding: 8px; }
+.review-figure img { display: block; width: 100%; height: auto; border-radius: 4px; }
+@media (max-width: 760px) { .review-item.has-figure { grid-template-columns: 1fr; } .review-figure { position: static; } }
+.review-body, .review-word { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.review-from { font: 600 1.05rem/1.2 var(--display); letter-spacing: 0.02em; color: var(--green); }
+.review-prompt { font: 500 clamp(1.3rem, 1.1rem + 1vw, 1.75rem)/1.45 var(--read); max-width: 46ch; }
+.review-input { font-size: 1.25rem; min-height: 58px; }
+.review-choices { display: grid; gap: 8px; }
+.review-choice { display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 10px 14px; border: 2px solid var(--rule-strong); border-radius: var(--r1); background: var(--panel); cursor: pointer; font-size: 1.08rem; }
+.review-choice:hover { background: var(--panel-2); }
+.review-choice:has(input:checked) { border-color: var(--green); background: var(--green-wash); }
+.review-choice input { width: 20px; height: 20px; accent-color: var(--green); flex: none; }
+.review-choice.is-right { border-color: var(--good); background: var(--good-wash); }
+.review-choice.is-wrong { border-color: var(--bad); background: var(--bad-wash); }
+.review-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.review-note { animation: review-pop 0.25s cubic-bezier(0.3, 1.5, 0.5, 1); }
+@keyframes review-pop { from { transform: scale(0.97); } }
+@media (prefers-reduced-motion: reduce) { .review-note { animation: none; } }
+
+/* A word: the term alone in the middle of the card, the answer under it once asked for. */
+.review-word { align-items: center; text-align: center; min-height: min(56vh, 460px); justify-content: center; }
+.review-term { font: 500 clamp(2.4rem, 1.5rem + 4vw, 4.2rem)/1.08 var(--title); letter-spacing: -0.02em; overflow-wrap: anywhere; }
+.review-meaning { font: 500 1.5rem/1.4 var(--read); }
+.review-reveal { display: flex; flex-direction: column; gap: 6px; padding: 16px 18px; background: var(--green-wash); border-radius: var(--r1); align-self: stretch; }
+.review-word .review-actions { justify-content: center; align-self: stretch; }
+.review-word .review-actions .button { flex: 1 1 200px; max-width: 320px; }
+
+/* The receipt: what the session was, tick by tick, then what happens next. */
+.review-receipt { display: flex; flex-direction: column; gap: 20px; }
+.review-receipt h2 { font-size: 1.2rem; }
+.review-back { display: flex; flex-wrap: wrap; gap: 6px 24px; margin-top: 8px; }
+.review-back li { display: flex; align-items: baseline; gap: 8px; color: var(--ink-2); }
+.review-back strong { font: 600 1.5rem/1 var(--display); color: var(--ink); }
+.review-missed ul { display: flex; flex-direction: column; }
+.review-missed li { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 4px 18px; padding: 10px 0; border-top: 1px solid var(--rule); }
+.review-missed li span { color: var(--ink-2); }
+@media (max-width: 560px) { .review-missed li { grid-template-columns: 1fr; } }
+.review-end-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+@media (max-width: 560px) { .review-end-actions .button { flex: 1 1 100%; } .stage-top { flex-wrap: wrap; } .stage-top > .button { margin-left: auto; } .stage-top .tally { order: 3; flex-basis: 100%; } }

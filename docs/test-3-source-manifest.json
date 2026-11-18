@@ -1,0 +1,178 @@
+{
+  "chapter": 7.95,
+  "status": "complete",
+  "pendingArchives": [],
+  "pendingQuestionNumbers": [],
+  "images": [
+    {
+      "file": "course-files/test-3-practice/IMG_1670.jpeg",
+      "sourceQuestionNumber": 1,
+      "sha256": "b5e4c133eaa72e40180d9288794c976e954af1da71d13cebfe35ac57cff11ec2"
+    },
+    {
+      "file": "course-files/test-3-practice/IMG_1671.jpeg",
+      "sourceQuestionNumber": 2,
+      "sha256": "97fe93f3e029083936ddeca3702013c65188e269b3d4c7580f1e879fad270ffd"
+    },
+    {
+      "file": "course-files/test-3-practice/IMG_1672.jpeg",
+      "sourceQuestionNumber": 2,
+      "sha256": "a67274cb5754f7bcd11800a738437c697dea09df87ae2daae940ab1d9cccbdcb"
+    },
+    {
+      "file": "course-files/test-3-practice/IMG_1673.jpeg",
+      "sourceQuestionNumber": 3,
+      "sha256": "c2556a72ec84023032b4b804e0ac9e9cf8600ca26bc454cc1b7bdb08608fa0a8"
+    },
+    {
+      "file": "course-files/test-3-practice/IMG_1674.jpeg",
+      "sourceQuestionNumber": 4,
+      "sha256": "cc8103fba74b19deb87d825ca71cb36566d02e233b716b6417658e19ef2058eb"
+    },
+    {
+      "file": "course-files/test-3-practice/IMG_1675.jpeg",
+      "sourceQuestionNumber": 5,
+      "sha256": "b8710d761b9b69599f9c9beebdd94e8db00af9503ac5b4542d9c961adf5ff412"
+    },
+    {
+      "file": "course-files/test-3-practice/IMG_1676.jpeg",
+      "sourceQuestionNumber": 5,
+      "sha256": "fe433d403281fc21eb1dee79a2cd66a8ca96e161f22688c994108b314b1ff27c"
+    },
+    {
+      "file": "course-files/test-3-practice/IMG_1677.jpeg",
+      "sourceQuestionNumber": 6,
+      "sha256": "e90d377e311c36f4cd8352c3f4e67bb8f3e20d44a32920f9b2307ff793182ba8"
+    },
+    {
+      "file": "course-files/test-3-practice/IMG_1678.jpeg",
+      "sourceQuestionNumber": 7,
+      "sha256": "2945c07ab507a9ba20e773cf4e64b323e9a16a7b212114e8409a40ff4d17d836"
+    },
+    {
+      "file": "course-files/test-3-practice/IMG_1679.jpeg",
+      "sourceQuestionNumber": 8,
+      "sha256": "5ffc99a6500c1270f0b6ca648524714438d2506be0afe529da2fe88b6855e7b6"
+    },
+    {
+      "file": "course-files/test-3-practice/IMG_1680.jpeg",
+      "sourceQuestionNumber": 9,
+      "sha256": "51669c27510a3b0cdd71c419ce8a79edbe86e8c2ac584bcff59c6c91f74e0f6f"
+    },
+    {
+      "file": "course-files/test-3-practice/IMG_1681.jpeg",
+      "sourceQuestionNumber": 10,
+      "sha256": "9b27843f6a825329f2c6153b1c56989477ce961259faa11ad09514609fcb0845"
+    },
+    {
+      "file": "course-files/test-3-practice/IMG_1682.jpeg",
+      "sourceQuestionNumber": 11,
+      "sha256": "8ef7237cad87b077f43f69edd5dc042fdc8867a106025822faf080bbffdc3579"
+    },
+    {
+      "file": "course-files/test-3-practice/IMG_1683.jpeg",
+      "sourceQuestionNumber": 12,
+      "sha256": "c9fa5f62d98e3fa87eb49708dfad097e96b3bdcdef015df759b2d077abaa7f75"
+    },
+    {
+      "file": "course-files/test-3-practice/IMG_1684.jpeg",
+      "sourceQuestionNumber": 13,
+      "sha256": "455f7c78349a9bb7d7c83e966d82cf5bf82b0a4ab09556a0c3b7f78563260f5d"
+    },
+    {
+      "file": "course-files/test-3-practice/IMG_1685.jpeg",
+      "sourceQuestionNumber": 14,
+      "sha256": "6c5147024fda89f4369f3d896d79af74f1a54e734b1ea9e62c1e1a61921b12ef"
+    },
+    {
+      "file": "course-files/test-3-practice/IMG_1686.jpeg",
+      "sourceQuestionNumber": 15,
+      "sha256": "5f049eb5f7da540c604e9b59dda4cd80fb15d229a7ec41d2b7e698f34e597424"
+    },
+    {
+      "file": "course-files/test-3-practice/IMG_1687.jpeg",
+      "sourceQuestionNumber": 16,
+      "sha256": "5f4636f42864ae3ecd33b98cdd1b4c0bc9750900ddc033f6d5b890081efa6ebe"
+    },
+    {
+      "file": "course-files/test-3-practice/IMG_1688.jpeg",
+      "sourceQuestionNumber": 17,
+      "sha256": "8e77f6abec3e08b134fe87a3145234dd9c04f22755b34a2630b79a41b28bab85"
+    },
+    {
+      "file": "course-files/test-3-practice/IMG_1689.jpeg",
+      "sourceQuestionNumber": 18,
+      "sha256": "4cdc3095f6d154770e1626599e931b7df5cc155bf66a4d2c5d405e0a5b2a24f9"
+    },
+    {
+      "file": "course-files/test-3-practice/IMG_1690.jpeg",
+      "sourceQuestionNumber": 19,
+      "sha256": "20565e939483e5ad3c871a276c835d2e94e35643353ce3590d5df650c1b774db"
+    },
+    {
+      "file": "course-files/test-3-practice/IMG_1691.jpeg",
+      "sourceQuestionNumber": 20,
+      "sha256": "f6fe0b09898058c22de6c1fb7f4989a9d1a0ce657f3a331cb6cf559951cf605a"
+    },
+    {
+      "file": "course-files/test-3-practice/IMG_1692.jpeg",
+      "sourceQuestionNumber": 21,
+      "sha256": "db3b00304e19b8a2a3100a661486c8308d0faf1f4fd00bb58a0e86c5d5df6ff6"
+    },
+    {
+      "file": "course-files/test-3-practice/IMG_1693.jpeg",
+      "sourceQuestionNumber": 22,
+      "sha256": "a009e087ced918c5555f3ec7caea595136bc9d12f5e84ce7f22f3057d7a1c651"
+    },
+    {
+      "file": "course-files/test-3-practice/IMG_1694.jpeg",
+      "sourceQuestionNumber": 23,
+      "sha256": "4df918ffcf1c2d5e91a5084c6c9683b8cca7bcf1c4066ea0da7441ee5e5829df"
+    },
+    {
+      "file": "course-files/test-3-practice/IMG_1695.jpeg",
+      "sourceQuestionNumber": 24,
+      "sha256": "110880369fb41b45eaea549dc392f5809c5989eff55c234955e4633e4e2b85ef"
+    },
+    {
+      "file": "course-files/test-3-practice/IMG_1696.jpeg",
+      "sourceQuestionNumber": 25,
+      "sha256": "f96547fbcdec4923fe3f05861fb21c1253bce421b5c334a1b1bb838a9cb8797e"
+    },
+    {
+      "file": "course-files/test-3-practice/IMG_1699.jpeg",
+      "sourceQuestionNumber": 26,
+      "sha256": "09f1bd87a1dcfb68991224ff4cc899f1c5ad16f5d01f72e4c80a21f334618fb3"
+    },
+    {
+      "file": "course-files/test-3-practice/IMG_1700.jpeg",
+      "sourceQuestionNumber": 27,
+      "sha256": "06704c41e55ba4fa28d532f518e6d1c5809732ac0c74f98a5eda677aa14837d5"
+    },
+    {
+      "file": "course-files/test-3-practice/IMG_1704.jpeg",
+      "sourceQuestionNumber": 28,
+      "sha256": "2484d9a054889201bb572eee30c812a839a2073958df9495416b0b4c22523f3d"
+    },
+    {
+      "file": "course-files/test-3-practice/IMG_1705.jpeg",
+      "sourceQuestionNumber": 29,
+      "sha256": "1d2a00653642056be3e3a7bd5110829d897561a738f435995b3d11e0c1a7316e"
+    },
+    {
+      "file": "course-files/test-3-practice/IMG_1706.jpeg",
+      "sourceQuestionNumber": 29,
+      "sha256": "1496da3c2bd0a3da48d83ac83112389cdcf6d66e111ae65fbc35feef787f9eb8"
+    },
+    {
+      "file": "course-files/test-3-practice/IMG_1707.jpeg",
+      "sourceQuestionNumber": 30,
+      "sha256": "ff5125ccee55d03b92f1b751b7eb0caf4388bad8f05db8af4e028bf06280a60c"
+    },
+    {
+      "file": "course-files/test-3-practice/IMG_1708.jpeg",
+      "sourceQuestionNumber": 30,
+      "sha256": "762adba5f06f21bd3a0abe274538e540714dd6845589ec42c3d6d8a7846cc6e4"
+    }
+  ]
+}

@@ -1,0 +1,592 @@
+{
+  "chapter": 5.8,
+  "sourceFile": "8.pdf + 9.pdf + 10.pdf + 11.pdf + 12.pdf",
+  "title": "TEST 2 HISTORY: Celsus, Hippocratic Case Notes & the Four Elements",
+  "sections": [
+    {
+      "id": "celsus",
+      "title": "Celsus: preservation of health, diagnosis and surgery",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Which 1st-century AD Roman author wrote De medicina, a major encyclopedic source for ancient Greek medical theory?",
+          "answers": [
+            "Celsus",
+            "Aulus Cornelius Celsus"
+          ],
+          "explanation": "Celsus wrote De medicina in Latin, preserving a great deal of earlier Greek medical thought. Source: 8.pdf, page 14.",
+          "choices": [
+            "Celsus",
+            "Galen",
+            "Hippocrates",
+            "Asclepiades"
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "In De medicina, Celsus distinguishes the healthy regimen of the homo sanus from that of the ______.",
+          "answers": [
+            "homo imbecillus",
+            "imbecillus",
+            "weak human"
+          ],
+          "explanation": "Celsus contrasts the healthy person (homo sanus) with the weak person (homo imbecillus), who needs a different regimen. Source: 8.pdf, page 14.",
+          "choices": [
+            "homo imbecillus",
+            "homo senex",
+            "homo sapiens",
+            "homo medicus"
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "According to Celsus, what four factors should be considered when tailoring a healthy regimen to an individual?",
+          "answers": [
+            "kind of body, sex, age, and time of year",
+            "genus corporis, sexus, aetas, tempus anni"
+          ],
+          "explanation": "Celsus lists genus corporis (kind of body), sexus (sex), aetas (age), and tempus anni (time of year) as the variables a physician must weigh. Source: 8.pdf, page 14.",
+          "choices": [
+            "kind of body, sex, age, and time of year",
+            "Diet, exercise, sleep, and occupation",
+            "Age, geography, diet, and medical treatment",
+            "Sex, body weight, sleep, and time of day"
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "Greek prognosis literally means “foreknowledge,” while Greek diagnosis means “______.”",
+          "answers": [
+            "discernment"
+          ],
+          "explanation": "Pro- means before or in advance and gnosis means knowledge, giving prognosis (foreknowledge); dia- means through or apart, giving diagnosis (discernment). Source: 8.pdf, page 23.",
+          "choices": [
+            "discernment",
+            "Inflammation",
+            "Measurement",
+            "Healing"
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "Celsus tells a story about the physician Asclepiades recognizing that a man being carried in a funeral procession was not actually ______.",
+          "answers": [
+            "dead"
+          ],
+          "explanation": "Celsus uses this anecdote to argue that misread signs of death reflect the prognosticator's error, not a flaw in the art of medicine itself. Source: 8.pdf, pages 23–24.",
+          "choices": [
+            "dead",
+            "Asleep",
+            "Wounded",
+            "Feverish"
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "Celsus divides disease into two main species based on duration and onset: acute (Gr. oxys, sharp/swift) and ______ (Gr. chronos, time).",
+          "answers": [
+            "chronic"
+          ],
+          "explanation": "Acute diseases have quick onset and severe pain; chronic diseases are long-lasting and deep-seated. Source: 8.pdf, page 24.",
+          "choices": [
+            "chronic",
+            "Latent",
+            "Episodic",
+            "Remitting"
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "In Books VII and VIII of De medicina, Celsus claims which “third part of medicine” cures by the hand?",
+          "answers": [
+            "surgery"
+          ],
+          "explanation": "Celsus describes surgery as the branch of medicine that acts most visibly, “curing by the hand.” Source: 9.pdf, page 20.",
+          "choices": [
+            "surgery",
+            "Dietetics",
+            "Pharmacy",
+            "Diagnosis"
+          ]
+        },
+        {
+          "number": 8,
+          "prompt": "Which Egyptian city does Celsus credit as an important center for the ancient teaching of surgery?",
+          "answers": [
+            "Alexandria"
+          ],
+          "explanation": "Celsus names Alexandria, Egypt, and surgeons such as Philoxenus who taught there. Source: 9.pdf, page 20.",
+          "choices": [
+            "Alexandria",
+            "Memphis",
+            "Thebes",
+            "Heliopolis"
+          ]
+        },
+        {
+          "number": 9,
+          "prompt": "In the passage where attendants restrain a conscious patient who cries out during surgery, which modern method of preventing operative pain is absent?",
+          "answers": [
+            "anesthesia",
+            "anaesthesia"
+          ],
+          "explanation": "The course passage describes restraining conscious patients during painful surgery, illustrating the absence of modern anesthesia. Source: book/9.pdf, p. 20.",
+          "choices": [
+            "anesthesia",
+            "Antiseptic technique",
+            "Antibiotics",
+            "Radiography"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hippocratic-epidemics",
+      "title": "Hippocratic Epidemics and the Greek alphabet as numbers",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "The seven books of the Hippocratic Epidemics were written by a single author.",
+          "answers": [
+            "False"
+          ],
+          "choices": [
+            "True",
+            "False"
+          ],
+          "explanation": "Scholars see the seven books of the Epidemics as three groups of treatises by different, itinerant Greek physicians, not one author. Source: 10.pdf, page 10."
+        },
+        {
+          "number": 2,
+          "prompt": "What modern scholarly term describes a day-by-day account of one patient’s signs and symptoms in the Hippocratic Epidemics?",
+          "answers": [
+            "case study",
+            "case studies"
+          ],
+          "explanation": "The Epidemics' patient-by-patient chronological records are the ancient ancestor of the modern case study/progress note. Source: 10.pdf, pages 10–11.",
+          "choices": [
+            "case study",
+            "Clinical trial",
+            "Prognosis",
+            "Prescription"
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "What ultimately happened to the patient Philiscus, whose case is recorded in Book I of the Epidemics?",
+          "answers": [
+            "He died",
+            "died on the sixth day"
+          ],
+          "explanation": "Philiscus's symptoms worsened over six days and he died around noon on the sixth day — an early, detailed example of clinical observation. Source: 10.pdf, page 11.",
+          "choices": [
+            "He died",
+            "He recovered",
+            "He left the city",
+            "He underwent surgery"
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "Besides sounds, the Greeks also used their 27 alphabetic signs (24 classical letters plus three archaic ones) to represent what?",
+          "answers": [
+            "numbers",
+            "number"
+          ],
+          "explanation": "Each Greek letter was assigned a numeric value, requiring three archaic letters beyond the 24-letter classical alphabet to cover all needed values. Source: 10.pdf, page 16.",
+          "choices": [
+            "numbers",
+            "Musical pitches",
+            "Diseases",
+            "Personal names"
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "The ancient Greek practice of adding up the numerical values of the letters in a word to reach a single number is called ______.",
+          "answers": [
+            "isopsephy"
+          ],
+          "explanation": "Isopsephy (Gr. isos, equal + psephos, pebble) let ancient writers treat words and phrases as numbers — Suetonius reports it was used to link Nero's name to the phrase “murdered his own mother,” both summing to 1005. Source: 10.pdf, pages 16–17.",
+          "choices": [
+            "isopsephy",
+            "Lexicography",
+            "Stoichiometry",
+            "Cryptography"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "four-elements",
+      "title": "The four classical elements and ancient pharmacology",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Which 5th-century BC philosopher from Croton argued that health is an “equal distribution” (isonomia) of the body's forces, and disease is the “dominion” (monarchia) of just one?",
+          "answers": [
+            "Alcmaeon",
+            "Alcmaeon of Croton"
+          ],
+          "explanation": "Alcmaeon's political metaphor — health as balance, disease as one force's tyranny — influenced later humoral theory. Source: 11.pdf, pages 8–9.",
+          "choices": [
+            "Alcmaeon",
+            "Hippocrates",
+            "Empedocles",
+            "Democritus"
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "The Hippocratic work On the Nature of Man links each of the four seasons to a predominant humor. Which humor is linked to winter?",
+          "answers": [
+            "Phlegm"
+          ],
+          "explanation": "On the Nature of Man pairs winter/cold with phlegm, spring/wet with blood, summer/hot with yellow bile, and fall/dry with black bile. Source: 11.pdf, page 9.",
+          "choices": [
+            "Phlegm",
+            "Blood",
+            "Black bile",
+            "Yellow bile"
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "The combining forms THERM/O, PSYCHR/O, HYGR/O, and XER/O in modern medicine descend from the four ancient qualities heat, cold, wet, and ______.",
+          "answers": [
+            "dry"
+          ],
+          "explanation": "These Greek quality-words (thermos, psychros, hygros, xeros) still supply everyday medical combining forms. Source: 11.pdf, page 9.",
+          "choices": [
+            "dry",
+            "Sweet",
+            "Heavy",
+            "Bitter"
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "Which philosopher held that the universe is made of an infinite number of indivisible “uncuttable” particles called atomon — the ancestor of our word “atom”?",
+          "answers": [
+            "Democritus",
+            "Democritus of Abdera"
+          ],
+          "explanation": "Democritus's atomon (“uncuttable”) is the direct linguistic ancestor of “atom.” Source: 11.pdf, page 9.",
+          "choices": [
+            "Democritus",
+            "Pythagoras",
+            "Aristotle",
+            "Thales"
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "Thales of Miletus argued that ______ (Gr. hydor) was the fundamental element of the universe.",
+          "answers": [
+            "water"
+          ],
+          "explanation": "Thales was a monist who considered water the arche, or first principle, of everything. Source: 11.pdf, page 9.",
+          "choices": [
+            "water",
+            "Fire",
+            "Air",
+            "Earth"
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "Which 2nd-century BC Greek poet-physician wrote Theriaca (on animal poisons) and Alexipharmaca (on antidotes)?",
+          "answers": [
+            "Nicander",
+            "Nicander of Colophon"
+          ],
+          "explanation": "Nicander's two poems catalog venomous creatures and their antidotes, an early landmark in toxicology. Source: 12.pdf, pages 13–14.",
+          "choices": [
+            "Nicander",
+            "Dioscorides",
+            "Theophrastus",
+            "Galen"
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "Written in the 1st century AD, Dioscorides' De materia medica catalogs the medicinal properties of roughly how many plants, minerals, and animals?",
+          "answers": [
+            "1,000",
+            "slightly more than 1,000",
+            "over 1000"
+          ],
+          "explanation": "De materia medica organized simple medications (pharmaka) by their properties (dynameis) such as warming, drying, or cooling. Source: 12.pdf, page 14.",
+          "choices": [
+            "1,000",
+            "100",
+            "500",
+            "5,000"
+          ]
+        },
+        {
+          "number": 8,
+          "prompt": "The Greek term pharmaka, source of the combining forms PHARMAC and PHARMACEUT, could refer to a medicine, a food, or a ______, depending on context.",
+          "answers": [
+            "poison"
+          ],
+          "explanation": "Ancient pharmaka spanned what we would now separate into food, medicine, and poison — the same wine could appear both in a healthy diet and in a list of remedies. Source: 12.pdf, page 13.",
+          "choices": [
+            "poison",
+            "Spice",
+            "Pigment",
+            "Resin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alexandrian-dissection",
+      "title": "Alexandrian origins of human dissection and the rise of anatomical Latin",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Which two Greek physicians of Hellenistic Alexandria are credited with systematic dissection of human cadavers before the practice was revived in medieval Europe?",
+          "answers": [
+            "Herophilus and Erasistratus",
+            "Herophilus of Chalcedon and Erasistratus of Ceos"
+          ],
+          "explanation": "Herophilus of Chalcedon (c. 330-260 BC) and his contemporary Erasistratus of Ceos (c. 315-240 BC) systematically dissected human cadavers in Alexandria. Source: frev_Chapter_4.pdf, page 12.",
+          "choices": [
+            "Herophilus and Erasistratus",
+            "Hippocrates and Galen",
+            "Aristotle and Theophrastus",
+            "Celsus and Soranus"
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "Systematic human dissection in medical education is traditionally traced to the 14th century AD, when annual anatomies became part of the curricula at the Italian universities of Padua and ______.",
+          "answers": [
+            "Bologna"
+          ],
+          "explanation": "Long before this, Herophilus and Erasistratus had already dissected human cadavers in Alexandria. Source: frev_Chapter_4.pdf, page 12.",
+          "choices": [
+            "Bologna",
+            "Pisa",
+            "Rome",
+            "Florence"
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "Herophilus and Erasistratus are described as infamous figures in the history of medicine because ancient sources accuse them of performing ______ on condemned criminals.",
+          "answers": [
+            "vivisections"
+          ],
+          "explanation": "This accusation, whether or not fully accurate, points to how far their investigations into the living and dead human body went. Source: frev_Chapter_4.pdf, page 12.",
+          "choices": [
+            "vivisections",
+            "Phlebotomies",
+            "Trepanations",
+            "Amputations"
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "Which modern historian of ancient medicine, cited in this chapter, argued that Herophilus's and Erasistratus's discoveries were remarkable given how hard it is to distinguish anatomical structures even for modern anatomists?",
+          "answers": [
+            "Heinrich von Staden"
+          ],
+          "explanation": "Von Staden is a leading modern scholar of Herophilus and early Alexandrian anatomy. Source: frev_Chapter_4.pdf, page 13.",
+          "choices": [
+            "Heinrich von Staden",
+            "Ludwig Edelstein",
+            "John Scarborough",
+            "Walter Pagel"
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "Herophilus was the first to distinguish between ______ and ______ nerves.",
+          "answers": [
+            "motor and sensory"
+          ],
+          "explanation": "Among his many discoveries, Herophilus differentiated 7 of the 12 pairs of cranial nerves and was the first to distinguish motor from sensory nerves. Source: frev_Chapter_4.pdf, page 13.",
+          "choices": [
+            "motor and sensory",
+            "Cranial and spinal",
+            "Somatic and autonomic",
+            "Voluntary and involuntary"
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "Herophilus's discovery of the epididymis and seminal vessels helped dispel Aristotle's belief that the testicles functioned as ______.",
+          "answers": [
+            "loom weights"
+          ],
+          "explanation": "Herophilus's anatomical work directly overturned an earlier Aristotelian misconception. Source: frev_Chapter_4.pdf, page 13.",
+          "choices": [
+            "loom weights",
+            "Surgical probes",
+            "Suture holders",
+            "Measuring rods"
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "Herophilus named the first part of the small intestine the dodekadaktylos (\"12 fingers\") and the next part the nestis (\"fasting\"); these Greek names are preserved in the modern Latin terms ______ and ______.",
+          "answers": [
+            "duodenum and jejunum"
+          ],
+          "explanation": "Duodenum (12) and jejunum (empty) are the direct Latin descendants of Herophilus's Greek terminology. Source: frev_Chapter_4.pdf, page 13.",
+          "choices": [
+            "duodenum and jejunum",
+            "Ileum and colon",
+            "Ileum and jejunum",
+            "Duodenum and ileum"
+          ]
+        },
+        {
+          "number": 8,
+          "prompt": "The Torcular Herophili, a confluence of cranial venous sinuses named for Herophilus, was likened by him to a ______ (Gr. lenos = L. torcular).",
+          "answers": [
+            "wine vat",
+            "wine press"
+          ],
+          "explanation": "Herophilus also compared the floor of the brain's 4th ventricle to a reed pen (Gr. kalamos), preserved today as the Calamus scriptorius. Source: frev_Chapter_4.pdf, page 13.",
+          "choices": [
+            "wine vat",
+            "Water pump",
+            "Grain storehouse",
+            "Bronze cauldron"
+          ]
+        },
+        {
+          "number": 9,
+          "prompt": "The course describes Erasistratus’s view of the heart as a mechanical ______ and his theory of junctions between arteries and veins; centuries later, who demonstrated the circulation of blood?",
+          "answers": [
+            "Pump; William Harvey"
+          ],
+          "explanation": "Erasistratus's mechanical model of the heart anticipated, but did not reach, Harvey's later discovery of circulation. Source: frev_Chapter_4.pdf, pages 13-14.",
+          "choices": [
+            "Pump; William Harvey",
+            "Bellows; Galen",
+            "Sieve; Aristotle",
+            "Lever; Vesalius"
+          ]
+        },
+        {
+          "number": 10,
+          "prompt": "Which philosopher's (384-322 BC) systematic dissections of animals were an important step toward human dissection, leading him to see a hierarchical relationship among living things with mankind at the apex?",
+          "answers": [
+            "Aristotle"
+          ],
+          "explanation": "Aristotle's biological studies, along with those of his medical contemporaries Praxagoras and Diocles of Carystus, relied on animal rather than human dissection. Source: frev_Chapter_4.pdf, page 14.",
+          "choices": [
+            "Aristotle",
+            "Theophrastus",
+            "Plato",
+            "Hippocrates"
+          ]
+        },
+        {
+          "number": 11,
+          "prompt": "Greek culture largely viewed human cadavers as ______ to the sacred and the living, which made human dissection culturally taboo.",
+          "answers": [
+            "pollutants"
+          ],
+          "explanation": "This taboo, rooted in beliefs about proper funerary treatment of the body, made access to human cadavers difficult outside of special circumstances. Source: frev_Chapter_4.pdf, pages 14-15.",
+          "choices": [
+            "pollutants",
+            "Sacred objects",
+            "Medical offerings",
+            "Legal evidence"
+          ]
+        },
+        {
+          "number": 12,
+          "prompt": "According to Heinrich von Staden, sociocultural factors unique to Hellenistic ______, Egypt -- including the Ptolemies' museum and its culture of scientific inquiry -- allowed Herophilus and Erasistratus to overcome Greek taboos against human dissection.",
+          "answers": [
+            "Alexandria"
+          ],
+          "explanation": "The Ptolemies' museum (Temple of the Muses), with its library, drew leading scientists to Alexandria and created a setting where human dissection could be practiced. Source: frev_Chapter_4.pdf, page 15.",
+          "choices": [
+            "Alexandria",
+            "Memphis",
+            "Thebes",
+            "Heliopolis"
+          ]
+        },
+        {
+          "number": 13,
+          "prompt": "Name the three scholars, besides Herophilus and Erasistratus, that the chapter says were drawn to Ptolemaic Alexandria: the mathematician who wrote Elements, the inventor who wrote on compressed air and pumps, and the astronomer who placed the sun at the center of the universe.",
+          "answers": [
+            "Euclid, Ctesibius, and Aristarchus of Samos"
+          ],
+          "explanation": "Euclid, Ctesibius, and Aristarchus of Samos exemplify the culture of intellectual competition and discovery in Alexandria that also fostered Herophilus's and Erasistratus's anatomical work. Source: frev_Chapter_4.pdf, page 15.",
+          "choices": [
+            "Euclid, Ctesibius, and Aristarchus of Samos",
+            "Euclid, Archimedes, and Ptolemy",
+            "Archimedes, Heron, and Hipparchus",
+            "Plato, Archimedes, and Ptolemy"
+          ]
+        },
+        {
+          "number": 14,
+          "prompt": "The rival school of physicians called the Empiricists (Gr. empeirikoi) derived cures from individual and collective empeiria. What does empeiria mean?",
+          "answers": [
+            "experience"
+          ],
+          "explanation": "The course glosses Greek empeiria as experience, emphasizing individual and collective observations rather than speculative hidden causes. Source: book/8.pdf, p. 9; frev_Chapter_4.pdf, pp. 15–16.",
+          "choices": [
+            "experience",
+            "Tradition",
+            "Analogy",
+            "Divine revelation"
+          ]
+        },
+        {
+          "number": 15,
+          "prompt": "After Herophilus and Erasistratus, comparative (animal-based) anatomy regained popularity in the 1st and 2nd centuries AD under which physician, whose writings dominated medieval anatomy for centuries?",
+          "answers": [
+            "Galen",
+            "Galen of Pergamum"
+          ],
+          "explanation": "Medieval medical schools mistakenly believed Galen had dissected humans, when his descriptions were actually based on animal dissection. Source: frev_Chapter_4.pdf, page 16.",
+          "choices": [
+            "Galen",
+            "Hippocrates",
+            "Erasistratus",
+            "Celsus"
+          ]
+        },
+        {
+          "number": 16,
+          "prompt": "Which 16th-century anatomist (1514–1564 AD) showed that many of Galen’s errors came from dissecting animals rather than humans, publishing De humani corporis fabrica in 1543?",
+          "answers": [
+            "Andreas Vesalius",
+            "Vesalius"
+          ],
+          "explanation": "Vesalius's investigative, hands-on approach to human dissection broke open Galenic anatomy and launched a flood of later anatomical discoveries. Source: frev_Chapter_4.pdf, page 16.",
+          "choices": [
+            "Andreas Vesalius",
+            "William Harvey",
+            "Galen",
+            "Mondino de’ Liuzzi"
+          ]
+        },
+        {
+          "number": 17,
+          "prompt": "The first international anatomical terminology system, the Nomina anatomica, was published in 1895 after a committee met in Basle, Switzerland; it reduced the number of human anatomical names from over 50,000 to about how many terms?",
+          "answers": [
+            "5,528"
+          ],
+          "explanation": "The Nomina anatomica standardized anatomical terminology and mandated that it be written in Latin, a precedent followed by later nomenclatures such as the Terminologia anatomica. Source: frev_Chapter_4.pdf, pages 17-18.",
+          "choices": [
+            "5,528",
+            "55,280",
+            "5,280",
+            "528"
+          ]
+        }
+      ]
+    }
+  ]
+}

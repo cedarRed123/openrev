@@ -1,0 +1,45 @@
+/* Home: the Today sheet (one sentence, one button), the road to the test, the week, folded lists. Tokens only. */
+.home { --page: 58rem; }
+.home-today { padding: clamp(24px, 5vw, 48px); display: flex; flex-direction: column; gap: 18px; }
+.home-date { color: var(--ink-2); }
+.home-today h1 { max-width: 20ch; }
+.home-today .also { margin-top: 6px; }
+.home-ghost { display: block; width: 220px; height: 60px; }
+/* How the loop works, for a learner who has not started: a real sequence, so it is numbered. */
+.home-how { counter-reset: how; display: grid; gap: 10px; padding-top: 16px; border-top: 1px solid var(--rule); }
+.home-how li { counter-increment: how; position: relative; padding-left: 2em; color: var(--ink-2); }
+.home-how li::before { content: counter(how); position: absolute; left: 0; top: 0; font: 700 1.2rem/1.3 var(--display); color: var(--green); }
+.home-how strong { color: var(--ink); font-weight: 600; }
+
+.home-route, .home-week { display: flex; flex-direction: column; gap: 14px; }
+.home-route h2 { font-size: 1.6rem; }
+.home-recall { display: flex; flex-direction: column; gap: 6px; }
+.home-recall small { color: var(--ink-2); font-size: 0.92rem; }
+
+.home-days { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; height: 96px; }
+.home-day { display: grid; grid-template-rows: 18px 1fr 20px; justify-items: center; gap: 2px; font-size: 0.8rem; color: var(--ink-2); }
+.home-day b { font: 600 0.9rem/1 var(--display); color: var(--ink); }
+.home-day i { align-self: end; width: 100%; height: var(--h); background: var(--panel-3); border-radius: 3px 3px 0 0; }
+.home-day.is-today i { background: var(--green); }
+.home-day.is-today span { color: var(--ink); font-weight: 700; }
+
+.home-tasks { display: flex; flex-direction: column; margin-top: 8px; }
+.home-task { display: flex; align-items: center; gap: 4px; border-top: 1px solid var(--rule); }
+.home-task:first-child { border-top: 0; }
+.home-task label { display: grid; place-items: center; width: 44px; height: 48px; flex: none; cursor: pointer; }
+.home-task input { width: 22px; height: 22px; accent-color: var(--green); cursor: pointer; }
+.home-task a { flex: 1; min-width: 0; padding: 8px 4px; color: inherit; text-decoration: none; font-weight: 600; }
+.home-task a:hover span { text-decoration: underline; }
+.home-task small { display: block; font-weight: 400; color: var(--ink-2); }
+.home-task.is-done a span { text-decoration: line-through; color: var(--ink-2); }
+.home-more { margin-top: 8px; border-top: 1px solid var(--rule); }
+.home-more summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-weight: 600; color: var(--green); }
+.home-bonus { margin-top: 12px; }
+
+/* The foot: everywhere else, as plain links set on the field. */
+.home-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; padding: 4px 2px; color: var(--field-ink); }
+.home-foot a, .home-foot button { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 10px; border: 0; border-radius: var(--r1); background: none; color: inherit; font-weight: 600; text-decoration: underline; text-decoration-color: var(--rule-strong); text-underline-offset: 4px; }
+.home-foot a:hover, .home-foot button:hover { background: var(--panel); }
+.home-who { margin-left: auto; padding: 0 10px; font-size: 0.92rem; opacity: 0.85; }
+@media (max-width: 640px) { .home-who { margin-left: 0; flex-basis: 100%; } }
+.home-task .home-late { color: var(--bad); font-weight: 700; }

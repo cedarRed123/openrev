@@ -1,0 +1,257 @@
+{
+  "chapter": 5.75,
+  "sourceFile": "frev_Chapter_5.pdf",
+  "label": "Ch. 5 Coverage Extras",
+  "title": "Ch. 5 Coverage Extras: Number Naming Rules, Element Name Rationales, and Prescription Conventions",
+  "sections": [
+    {
+      "id": "chemical-number-naming-rules",
+      "title": "Number Word Elements in Chemical Names",
+      "instructions": "Rules the chapter gives for how Greek and Latin number elements are used in chemical and scientific terms.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "In naming chemical compounds, which number word elements does the chapter say are borrowed from Latin and used instead of their Greek counterparts?",
+          "answers": [
+            "di- and non-"
+          ],
+          "explanation": "The chapter notes that the word elements di- (two) and non- (nine) come from Latin but are the ones used in chemical compound names, in place of the Greek equivalents (dy/o, enne/a). Source: 11.pdf, page 2.",
+          "choices": [
+            "tri- and tetra-",
+            "mono- and hexa-",
+            "di- and non-",
+            "penta- and octa-"
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "How does the chapter say chemical compound numbers from 11 to 19 are built (for example 18 = octadeca, 15 = pentadeca, 12 = dodeca)?",
+          "answers": [
+            "deka/deca is attached to the number element for the units digit"
+          ],
+          "explanation": "For chemical numbers 11-19, deka/deca is attached to the ordinal/number element (octa + deca = 18, penta + deca = 15). Source: 11.pdf, page 2.",
+          "choices": [
+            "A separate Latin suffix -gint- is added to the units element",
+            "deka/deca is attached to the number element for the units digit",
+            "The Greek cardinal for ten is placed after the Latin word for one",
+            "The number is written only as a Roman numeral in parentheses"
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "The chapter warns that Greek ordinal elements such as PROT/O (first) and TETART/O (fourth) are sometimes translated as ______ numbers instead of ordinal numbers.",
+          "answers": [
+            "cardinal"
+          ],
+          "explanation": "Greek ordinals (which give position or order) are sometimes rendered as cardinals (one, two, three, four) rather than 1st through 4th, so the context decides the translation. Source: 11.pdf, page 4.",
+          "choices": [
+            "cardinal",
+            "Roman",
+            "fractional",
+            "adverbial"
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "Which statement about the combining vowels of the Greek and Latin number elements is correct?",
+          "answers": [
+            "For many number roots the most common combining vowel is not O (for example TETR/A, UN/I, SEPT/I)."
+          ],
+          "explanation": "The chapter stresses that, unlike many other roots, the most common combining vowel for some number roots is not O, so the tables list varied vowels (TETR/A, PENT/A, UN/I, QUADR/I, SEPT/I, and so on). Source: 11.pdf, pages 2 and 6.",
+          "choices": [
+            "Every number root takes O as its combining vowel.",
+            "Number roots never use a combining vowel.",
+            "For many number roots the most common combining vowel is not O (for example TETR/A, UN/I, SEPT/I).",
+            "Only Latin number roots use a combining vowel, and it is always U."
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "The chapter explains that Greek multiplying adverbs such as TRIS and TETRAKIS are used in chemistry to show the number of ______ in a molecule, and that Latin BIS and TER also appear in prescription timing (BID, TID).",
+          "answers": [
+            "coordinating groups (ligands)",
+            "ligands",
+            "coordinating groups"
+          ],
+          "explanation": "In chemistry, Greek and Latin adverbs serve as prefixes indicating the number of coordinating groups or ligands within a molecule, and the Latin ones also appear in prescription timing: bis in die (BID), ter in die (TID). Source: 11.pdf, page 5.",
+          "choices": [
+            "coordinating groups (ligands)",
+            "electrons in the outer shell",
+            "isotopes of the element",
+            "hydrogen bonds"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "element-name-rationales",
+      "title": "Why the Elements Were Named",
+      "instructions": "The reasoning the chapter gives behind element names and their combining forms.",
+      "questions": [
+        {
+          "number": 6,
+          "prompt": "Which element was named \"acid creator\" because it was thought to be the element that formed acids?",
+          "answers": [
+            "Oxygen"
+          ],
+          "explanation": "Oxygen comes from Gr. oxys (acid, sharp, keen), named \"acid creator\" because it was believed to form acids. Hydrogen was \"water creator\" and nitrogen \"niter creator\". Source: 11.pdf, page 15.",
+          "choices": [
+            "Hydrogen",
+            "Oxygen",
+            "Nitrogen",
+            "Chlorine"
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "Selenium (from Gr. selene) is named for the moon. According to the chapter, why?",
+          "answers": [
+            "It was confused with tellurium, whose name meant \"earth.\""
+          ],
+          "explanation": "Selenium was named \"moon\" because it was confused with tellurium, a name meaning \"earth\". Source: 11.pdf, page 16.",
+          "choices": [
+            "Its crystals are crescent shaped in sunlight.",
+            "It glows faintly at night.",
+            "It was first found in meteorites from the moon.",
+            "It was confused with tellurium, whose name meant \"earth.\""
+          ]
+        },
+        {
+          "number": 8,
+          "prompt": "Krypton (Gr. kryptos, hidden) is named for what reason?",
+          "answers": [
+            "The difficulty of discovering it"
+          ],
+          "explanation": "Krypton is named for the difficulty of discovering it (hidden, covered); xenon (foreign, strange) was the last of a series of gases to be discovered. Source: 11.pdf, page 16.",
+          "choices": [
+            "It is buried deep in rocks",
+            "It gives off a hidden radiation",
+            "It is always found combined with other gases",
+            "The difficulty of discovering it"
+          ]
+        },
+        {
+          "number": 9,
+          "prompt": "Thallium (THALL/O, young branch or shoot) got its name from what feature?",
+          "answers": [
+            "The green line visible in its spectrum"
+          ],
+          "explanation": "Thallium is named for the green line visible in its spectrum, like a green shoot; THALL/O also appears in botany terms such as heterothallic. Source: 11.pdf, page 17.",
+          "choices": [
+            "The green line visible in its spectrum",
+            "Its use in plant fertilizers",
+            "Its discovery inside plant stems",
+            "Its branch-like crystals"
+          ]
+        },
+        {
+          "number": 10,
+          "prompt": "Which element's symbol K comes from a later Latin word (kalium) derived from the Arabic al qaliy, \"burnt ashes,\" the source of the word alkali?",
+          "answers": [
+            "Potassium"
+          ],
+          "explanation": "Potassium (K) is from later Latin kalium, from Arabic al qaliy (burnt ashes), which also gave us alkali; sodium (Na) is from natrium, the Latin name for a carbonate salt found in Egypt. Source: 12.pdf, page 1.",
+          "choices": [
+            "Sodium",
+            "Calcium",
+            "Potassium",
+            "Carbon"
+          ]
+        },
+        {
+          "number": 11,
+          "prompt": "The chapter says barium (from barytes, \"heavy spar\") gives two combining forms. Which one means weight or pressure, as in barometer and barotitis?",
+          "answers": [
+            "BAR/O"
+          ],
+          "explanation": "BARY/O (Gr. barys) means heavy or dull, as in baryglossia and baryphonia, while BAR/O (Gr. baros) means weight or pressure, as in barometer and barotitis. Source: 11.pdf, page 16 and 12.pdf, page 9.",
+          "choices": [
+            "BARY/O",
+            "BAR/O",
+            "BROM/O",
+            "CHROM/O"
+          ]
+        },
+        {
+          "number": 12,
+          "prompt": "The element titanium was named by the German chemist Martin Heinrich Klaproth from the Titans. In Greek myth, who were the Titans' parents?",
+          "answers": [
+            "Ouranos and Gaia"
+          ],
+          "explanation": "Titanium is derived from the Titans, children of Ouranos (Sky) and Gaia (Earth); TITAN/O now means titanium or an object or person of enormous size. Source: 12.pdf, page 2.",
+          "choices": [
+            "Ouranos and Gaia",
+            "Zeus and Hera",
+            "Cronus and Rhea",
+            "Prometheus and Athena"
+          ]
+        },
+        {
+          "number": 13,
+          "prompt": "When CALC/O refers to the element calcium, which combining vowel does it usually take? Give the combining form.",
+          "answers": [
+            "calci/o",
+            "CALCI/O",
+            "calci"
+          ],
+          "explanation": "CALC/O (L. calx, calcis, limestone, lime) usually takes the combining vowel I when it means calcium (calci/o); it is also a homograph with another Latin root meaning heel. Source: 12.pdf, page 2.",
+          "choices": [
+            "calci/o",
+            "calca/o",
+            "calcu/o",
+            "calce/o"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prescription-conventions",
+      "title": "Prescription Symbols and Conventions",
+      "instructions": "What the chapter says about the origin and layout of a written prescription.",
+      "questions": [
+        {
+          "number": 14,
+          "prompt": "Rx abbreviates the Latin imperative recipe (\"take\"). What happened to the word recipe in the early 1800s?",
+          "answers": [
+            "It came to mean instructions for preparing food, while Rx kept the original medical meaning."
+          ],
+          "explanation": "Recipe was once written at the head of prescriptions; in the early 1800s the word came to mean instructions for preparing food, while the symbol Rx retains the original medical meaning. Source: 13.pdf, page 2.",
+          "choices": [
+            "It was replaced by the word signa in all prescriptions.",
+            "It came to mean instructions for preparing food, while Rx kept the original medical meaning.",
+            "It became the Latin word for a pharmacist.",
+            "It was dropped from Latin and never used again."
+          ]
+        },
+        {
+          "number": 15,
+          "prompt": "On a prescription, the body identifies the drug's name, strength and quantity. What does the Sig. (Signa) portion provide?",
+          "answers": [
+            "Specific instructions for administering the medication"
+          ],
+          "explanation": "Signa is a second-person singular imperative from signare (\"to indicate\"); the Sig. portion gives the specific instructions for how the medication is to be administered. Source: 13.pdf, page 2.",
+          "choices": [
+            "The patient's diagnosis",
+            "The pharmacy's address",
+            "Specific instructions for administering the medication",
+            "The dosing history of earlier prescriptions"
+          ]
+        },
+        {
+          "number": 16,
+          "prompt": "In the chapter's prescription-translation exercises, how is a duration in days typically written?",
+          "answers": [
+            "With X before an Arabic number, e.g., X 5 d"
+          ],
+          "explanation": "The exercise notes that the duration of days is typically written with X before an Arabic number (X 5 d = for five days), and that Roman numerals in scripts are often lowercase. Source: 13.pdf, page 6.",
+          "choices": [
+            "With d before a Roman numeral, e.g., d v",
+            "With X before an Arabic number, e.g., X 5 d",
+            "With a slash after the number, e.g., 5/d",
+            "With q before a Roman numeral, e.g., q v"
+          ]
+        }
+      ]
+    }
+  ]
+}

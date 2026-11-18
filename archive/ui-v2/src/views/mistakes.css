@@ -1,0 +1,18 @@
+/* Mistakes to review: a count slab, then one slab per chapter. */
+.mk-count { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; padding: clamp(20px, 3vw, 32px); }
+.mk-count .num { color: var(--lime); font-size: clamp(4.5rem, 3rem + 7vw, 8rem); }
+.mk-count > div:nth-child(2) { flex: 1 1 200px; }
+.mk-count strong { font-size: 1.4rem; font-stretch: 112%; }
+.mk-count .seg { background: color-mix(in srgb, var(--deep), black 45%); border-color: transparent; }
+.mk-count .seg > button { color: color-mix(in srgb, var(--deep) 6%, white); }
+.mk-count .seg > [aria-pressed='true'] { background: var(--lime); color: var(--lime-ink); box-shadow: none; }
+.mk-group .card-title { align-items: flex-start; flex-wrap: wrap; }
+.mk-group h2 { font-size: 1.3rem; margin-top: 6px; }
+.mk-item { align-items: flex-start; padding: 14px 8px; }
+.mk-n { width: 40px; height: 40px; flex: none; border-radius: 12px; display: grid; place-items: center; background: var(--bad-soft); color: var(--bad); font-weight: 900; font-stretch: 115%; }
+.mk-prompt { display: block; font: 500 1.08rem/1.5 var(--font-read); margin: 2px 0 8px; }
+.mk-answers { display: flex; flex-wrap: wrap; gap: 6px; font-family: var(--font); }
+.mk-answers .chip { white-space: normal; height: auto; padding-block: 4px; }
+.mk-ok { width: 84px; height: 84px; border-radius: 50%; display: grid; place-items: center; background: var(--green-soft); color: var(--green); }
+.mk-ok svg { width: 44px; height: 44px; }
+.mk-list { list-style: none; margin: 0; padding: 0; }

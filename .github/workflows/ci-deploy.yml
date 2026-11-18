@@ -1,0 +1,76 @@
+name: CI and deploy
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: ci-deploy-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  VITE_FIREBASE_API_KEY: ${{ secrets.VITE_FIREBASE_API_KEY }}
+  VITE_FIREBASE_AUTH_DOMAIN: ${{ secrets.VITE_FIREBASE_AUTH_DOMAIN }}
+  VITE_FIREBASE_PROJECT_ID: ${{ secrets.VITE_FIREBASE_PROJECT_ID }}
+  VITE_FIREBASE_STORAGE_BUCKET: ${{ secrets.VITE_FIREBASE_STORAGE_BUCKET }}
+  VITE_FIREBASE_MESSAGING_SENDER_ID: ${{ secrets.VITE_FIREBASE_MESSAGING_SENDER_ID }}
+  VITE_FIREBASE_APP_ID: ${{ secrets.VITE_FIREBASE_APP_ID }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: node scripts/check-firebase-build.mjs
+      - run: node scripts/check-multiple-answers.mjs
+      - run: node --experimental-strip-types scripts/check-participation.mjs
+      - run: node --experimental-strip-types scripts/check-word-analysis-interaction.mjs
+      - run: node --experimental-strip-types scripts/check-quiz-async-explanation.mjs
+      - run: node --experimental-strip-types scripts/check-word-analysis-progress.mjs
+      - run: node scripts/check-scheduler.mjs
+      - run: node scripts/check-quiz-audit.mjs 7.95 --skip-coverage
+      - run: node scripts/check-flashcards.mjs
+      - run: node scripts/check-word-bank-numbers.mjs
+      - run: node --experimental-strip-types scripts/check-search.mjs
+      - run: node --experimental-strip-types scripts/check-live-releases.mjs
+      - run: node --experimental-strip-types scripts/check-ai-provider-settings.mjs
+      - run: node scripts/crossref-word-bank.mjs
+      - run: pnpm run build
+
+  deploy:
+    # Only main deploys; PRs just build.
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      # Rebuilt here rather than handed over as an artifact: the 1,388-file dist filled the Actions artifact storage quota.
+      - run: pnpm run build
+      - run: node scripts/hosting-release.mjs stamp
+      - uses: google-github-actions/auth@v2
+        with:
+          credentials_json: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+      # Storage (owner-only book files) needs the Blaze plan. Until then: skip `node scripts/upload-private.mjs` and the storage target.
+      - run: pnpm exec firebase deploy --project openrev-app --only hosting,firestore --non-interactive
+      - run: node scripts/hosting-release.mjs publish

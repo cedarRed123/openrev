@@ -1,0 +1,156 @@
+{
+  "chapter": 9.95,
+  "sourceFile": "User-supplied Test 4 sample question photographs",
+  "title": "Combined Practice Test",
+  "label": "Practice Test",
+  "sections": [
+    {
+      "id": "test-4-sample-questions",
+      "title": "Test 4 Sample Questions",
+      "instructions": "Answer the Test 4 sample questions transcribed from the supplied photographs. Original subject images are included with picture questions.",
+      "sources": [
+        {
+          "file": "course-files/test-4-practice/index.html",
+          "title": "Original Test 4 sample question images",
+          "note": "Includes the respiratory diagram, chest radiographs, and heart diagram used in picture questions. Text-only screenshots were transcribed into quiz questions."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "The combining form sphygm/o in sphygmomanometer means:",
+          "answers": ["Pulse"],
+          "explanation": "Sphygm/o means pulse.",
+          "choices": ["Pulse", "Pressure", "Chest", "Blood"]
+        },
+        {
+          "number": 2,
+          "prompt": "The combining form for the anatomical part in #4 is:",
+          "answers": ["Trache/o"],
+          "explanation": "Label 4 indicates the trachea; trache/o is its combining form.",
+          "image": {
+            "src": "course-files/test-4-practice/respiratory-system.jpeg",
+            "alt": "Labeled diagram of the larynx, trachea, bronchi, and lungs. Label 4 points to the trachea.",
+            "fullPage": true
+          },
+          "choices": ["Trache/o", "Bronch/o", "Pharyng/o", "Pneumon/o"]
+        },
+        {
+          "number": 3,
+          "prompt": "‘A breaking/disintegration of the cell nucleus’ is best termed:",
+          "answers": ["Karyoclastic"],
+          "explanation": "Kary/o means nucleus and -clastic means breaking or disintegration.",
+          "choices": ["Nucleophagic", "Karyoclastic", "Nucleomeric", "Nucleophoric"]
+        },
+        {
+          "number": 4,
+          "prompt": "Your patient has an URI of the ‘anatomical voice box’ and ‘rough/hoarse voice.’ The terms for these are:",
+          "answers": ["Laryngitis and trachyphonia"],
+          "explanation": "The larynx is the voice box; trachyphonia refers to a rough or hoarse voice.",
+          "choices": ["Pharyngitis and dysphonia", "Laryngitis and trachyphonia", "Bronchitis and dysphonia", "Trachitis and dyspnea"]
+        },
+        {
+          "number": 5,
+          "prompt": "The image reveals an incomplete expansion of the lung. The best term for this is:",
+          "answers": ["Atelectasis"],
+          "explanation": "Atelectasis is incomplete expansion or collapse of part or all of a lung.",
+          "image": {
+            "src": "course-files/test-4-practice/chest-xray.jpeg",
+            "alt": "Photograph of a screen showing frontal and lateral chest X-ray images.",
+            "fullPage": true
+          },
+          "choices": ["Atelectasis", "Asthma", "Emphysema", "Bronchiectasis"]
+        },
+        {
+          "number": 6,
+          "prompt": "Translate: Rami arteriae",
+          "answers": ["Branches of the artery"],
+          "explanation": "Rami means branches; arteriae means of the artery.",
+          "choices": ["Branches of the artery", "Branches of the arteries", "Branch of the artery"]
+        },
+        {
+          "number": 7,
+          "prompt": "What is the correct anatomical Latin term for #8 in the diagram:",
+          "answers": ["Ventriculus sinister"],
+          "explanation": "Label 8 points to the left ventricle, which is ventriculus sinister in anatomical Latin.",
+          "image": {
+            "src": "course-files/test-4-practice/heart-diagram.jpeg",
+            "alt": "Labeled cross-section diagram of the heart with numbered structures.",
+            "fullPage": true
+          },
+          "choices": ["Atrium dextrum", "Atrium sinistrum", "Ventriculus dexter", "Ventriculus sinister"]
+        },
+        {
+          "number": 8,
+          "prompt": "The opposite of tachypnea",
+          "answers": ["Bradypnea"],
+          "explanation": "Tachypnea is rapid breathing; bradypnea is abnormally slow breathing.",
+          "choices": ["Bradypnea", "Polypnea", "Hyperpnea", "Anapnea"]
+        },
+        {
+          "number": 9,
+          "prompt": "The watery fluid left over after the blood has coagulated/clotted is called:",
+          "answers": ["Serum"],
+          "explanation": "Serum is the fluid remaining after blood has clotted.",
+          "choices": ["Serum", "Plasma", "Thrombosis", "Staxis"]
+        },
+        {
+          "number": 10,
+          "prompt": "The loan word for ‘nostril’ is __________.",
+          "answers": ["Naris"],
+          "explanation": "Naris is the Latin loan word for nostril.",
+          "choices": ["Nasus", "Naris", "Antrum", "Ostium"]
+        },
+        {
+          "number": 13,
+          "prompt": "LEPID/O =",
+          "answers": ["SQUAM/O"],
+          "explanation": "Lepid/o and squam/o refer to a scale.",
+          "choices": ["SICC/O", "SQUAM/O", "SCABI/O", "MYCET/O"]
+        },
+        {
+          "number": 18,
+          "prompt": "Your patient has small, red/purple spots and a type of contagious bacterial infection of the skin. The pathological terms for these are:",
+          "answers": ["Petechia and impetigo"],
+          "explanation": "Petechiae are small red or purple spots; impetigo is a contagious bacterial skin infection.",
+          "choices": ["Alopecia and psoriasis", "Hemangioma and scabies", "Petechia and impetigo", "Fissure and pediculosis"]
+        },
+        {
+          "number": 19,
+          "prompt": "What is the correct pronunciation of phagedena?",
+          "answers": ["(faj″ĕ-dē′nă)"],
+          "explanation": "The correct pronunciation is the phonetic respelling shown in the keyed option.",
+          "choices": ["(fag-e-də-nā)", "(phaj-e-dē′nă)", "(faj″ĕ-dē′nă)"]
+        },
+        {
+          "number": 20,
+          "prompt": "What is the best term for the formation of sweat?",
+          "answers": ["Hidropoiesis"],
+          "explanation": "Hidropoiesis means formation or production of sweat.",
+          "choices": ["Sudoroplasty", "Hydrociliation", "Hidropoiesis"]
+        },
+        {
+          "number": 44,
+          "prompt": "Having two heads (origins) = ____________________",
+          "answers": ["Biceps"],
+          "explanation": "The bi- prefix means two; biceps describes a muscle with two heads or origins.",
+          "choices": ["Biceps", "Biventer", "Bifid", "Bivalent"]
+        },
+        {
+          "number": 45,
+          "prompt": "The root in astragalectomy means ____________.",
+          "answers": ["Ankle/talus"],
+          "explanation": "Astragal/o refers to the talus, an ankle bone.",
+          "choices": ["Elbow/cubitus", "Ankle/talus", "Knee cap/patella"]
+        },
+        {
+          "number": 46,
+          "prompt": "The root in medullitis means ____________.",
+          "answers": ["Bone marrow"],
+          "explanation": "Medull/o refers to the medulla or bone marrow.",
+          "choices": ["Growth", "Bone marrow", "Medial", "Body"]
+        }
+      ]
+    }
+  ]
+}

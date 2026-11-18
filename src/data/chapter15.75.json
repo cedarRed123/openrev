@@ -1,0 +1,643 @@
+{
+  "chapter": 15.75,
+  "sourceFile": "frev_Chapter_15.pdf",
+  "label": "Ch. 15 Coverage Extras",
+  "title": "Male and Female Reproductive Systems: Etymology and History Extras",
+  "sections": [
+    {
+      "id": "etymology-extras",
+      "title": "Etymology and word-building details",
+      "instructions": "Etymology, anatomical naming and word-building points from the Chapter 15 reading that the Final Review does not test.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Mons pubis (the fatty eminence above the genitalia) literally means \"mound of ________\".",
+          "answers": [
+            "Puberty"
+          ],
+          "explanation": "Classical Latin pubes was \"the sign of puberty\" (growth of pubic hair), so mons pubis is the \"mound of puberty.\" The synonym mons veneris means \"mound of Venus.\" Source: 42.pdf, page 16.",
+          "choices": [
+            "Puberty",
+            "The bladder",
+            "Shame",
+            "The egg"
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "The synonym mons veneris names the same structure as mons pubis; it literally means \"mound of ________\".",
+          "answers": [
+            "Venus"
+          ],
+          "explanation": "Venus was the Roman goddess associated with sex; the term ties puberty to the body maturing for sex. Source: 42.pdf, page 16.",
+          "choices": [
+            "Venus",
+            "Hymenaeus",
+            "Priapus",
+            "Hippocrates"
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "The alternative name for the vulva, pudendum, literally means:",
+          "answers": [
+            "Shameful thing"
+          ],
+          "explanation": "Pudendum literally means \"shameful thing.\" Vulva comes from Latin volva, a \"covering\" (also the womb in classical Latin). Pudendum is also used, less commonly, for male external genitalia. Source: 42.pdf, page 15.",
+          "choices": [
+            "Shameful thing",
+            "Covering",
+            "Little sheath",
+            "Mound of puberty"
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "Greek kolpos, the source of the root COLP, originally meant \"a fold or hollow.\" Which statement about its ancient use is correct?",
+          "answers": [
+            "It was not specific to the vagina; Galen used it for any sinus and added a \"female\" adjective when he meant the vagina"
+          ],
+          "explanation": "Latin vagina means scabbard/sheath, while kolpos (fold, hollow) was general; Galen had to specify the female kind of sinus. Source: 43.pdf, page 1.",
+          "choices": [
+            "It was not specific to the vagina; Galen used it for any sinus and added a \"female\" adjective when he meant the vagina",
+            "It was the standard Hippocratic word for the uterus only",
+            "It meant \"scabbard\" and gave rise to Latin vagina",
+            "It was used only for the male urethra"
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "Acleistocardia is a pathological condition in which a normally closed-off area of the heart is left ________.",
+          "answers": [
+            "Patent (open)"
+          ],
+          "explanation": "Kleiein (\"to shut\") gives CLEIST (\"closed\") and the surgical suffix -CLEISIS; a- negates it, so acleistocardia is a failure to close. Colpocleisis is surgical closure of the vagina. Source: 42.pdf, page 17.",
+          "choices": [
+            "Patent (open)",
+            "Inflamed",
+            "Enlarged",
+            "Hardened"
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "T or F: Because the hymen can be broken without intercourse and pregnancy can occur with an intact hymen, its presence or rupture cannot prove or disprove virginity.",
+          "answers": [
+            "True"
+          ],
+          "explanation": "The chapter calls the hymen-virginity link a mistaken belief; the name comes from Hymenaeus, the Greek god of weddings. Source: 42.pdf, page 17.",
+          "choices": [
+            "True",
+            "False"
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "In ancient Greek medicine the word orchis (\"testicle\") was also applied to which female structure?",
+          "answers": [
+            "The ovary"
+          ],
+          "explanation": "The later words OOPHOR/OVARI for \"egg\" reflect the idea, which arrived with the microscope, that the ovary is tied to egg-like cells. Source: 43.pdf, page 2.",
+          "choices": [
+            "The ovary",
+            "The uterine tube",
+            "The vagina",
+            "The breast"
+          ]
+        },
+        {
+          "number": 8,
+          "prompt": "The Latin ovarius, source of ovarium, originally named which object?",
+          "answers": [
+            "A counting device with eggs used by spectators at chariot races"
+          ],
+          "explanation": "An ovarius (egg holder/receptacle) let spectators follow a chariot's progress by the number of eggs shown. Source: 43.pdf, page 2.",
+          "choices": [
+            "A counting device with eggs used by spectators at chariot races",
+            "A clay votive offered to Asclepius",
+            "A basket for carrying eggs to market",
+            "A fertility charm worn by brides"
+          ]
+        },
+        {
+          "number": 9,
+          "prompt": "The uterine tubes are called the Fallopian tubes after which anatomist?",
+          "answers": [
+            "Gabriel Fallopius (1523-1562)"
+          ],
+          "explanation": "Fallopius is credited with \"discovering\" them; the tube is also called a salpinx because, like the Eustachian tube, it is long and trumpet-like. Source: 43.pdf, page 1.",
+          "choices": [
+            "Gabriel Fallopius (1523-1562)",
+            "Andreas Vesalius",
+            "Herophilus",
+            "Girolamo Fracastoro"
+          ]
+        },
+        {
+          "number": 10,
+          "prompt": "The adnexa of the uterus are the:",
+          "answers": [
+            "Ovaries and uterine tubes"
+          ],
+          "explanation": "Adnexa means accessory parts of an organ; for the uterus these are the uterine tubes and ovaries. Source: 43.pdf, page 1.",
+          "choices": [
+            "Ovaries and uterine tubes",
+            "Cervix and vagina",
+            "Labia and clitoris",
+            "Perimetrium and myometrium"
+          ]
+        },
+        {
+          "number": 11,
+          "prompt": "Prolonged menstruation with scanty bloody discharge (from Greek staxis, \"a dripping\") = ____________",
+          "answers": [
+            "Menostaxis"
+          ],
+          "explanation": "MEN + staxis; contrast menostasis (stasis, \"stoppage\": temporary suppression of menstruation). Source: 43.pdf, page 4."
+        },
+        {
+          "number": 12,
+          "prompt": "The orchid flower is named from orchis because of its:",
+          "answers": [
+            "Tuberous roots that resemble testicles"
+          ],
+          "explanation": "John Lindley used \"orchid\" in 1845 (School of Botany, 3rd ed.); the name reflects the roots, not the beautiful flowers. Source: 41.pdf, page 12.",
+          "choices": [
+            "Tuberous roots that resemble testicles",
+            "Bell-shaped blossoms",
+            "Pair of leaves",
+            "Habit of growing in pairs"
+          ]
+        },
+        {
+          "number": 13,
+          "prompt": "The cremaster muscle, associated with the spermatic cord, raises the testicles. Its name derives from a Greek word meaning:",
+          "answers": [
+            "The suspender"
+          ],
+          "explanation": "Do not confuse it with the root FUNICUL (\"cord\" or \"small rope\"), as in funiculitis (inflammation of the spermatic cord). Source: 41.pdf, page 14.",
+          "choices": [
+            "The suspender",
+            "The pouch",
+            "The rope",
+            "The squeezer"
+          ]
+        },
+        {
+          "number": 14,
+          "prompt": "Prostate comes from Latin prostare, meaning:",
+          "answers": [
+            "To stand before"
+          ],
+          "explanation": "The prostate is named for its position: it stands in front of the bladder. (Vas deferens, by contrast, means \"the carrying away vessel.\") Source: 41.pdf, page 14.",
+          "choices": [
+            "To stand before",
+            "To carry away",
+            "To bend",
+            "To hang"
+          ]
+        },
+        {
+          "number": 15,
+          "prompt": "The bulbourethral glands are also called the ________ glands.",
+          "answers": [
+            "Cowper"
+          ],
+          "explanation": "The root BULB marks their globe (plant-bulb) shape; they add a viscous, lubricating fluid to semen. Source: 41.pdf, page 14.",
+          "choices": [
+            "Cowper",
+            "Bartholin",
+            "Skene",
+            "Fallopian"
+          ]
+        },
+        {
+          "number": 16,
+          "prompt": "Brachytherapy is a form of radiation therapy used for prostate cancer. The root BRACHY (\"short\") fits because the radiation is placed:",
+          "answers": [
+            "Inside or close to the structure being treated"
+          ],
+          "explanation": "The Greek root BRACHY means \"short\" and appears in brachycephalic and brachycardia as well. Source: 41.pdf, page 16.",
+          "choices": [
+            "Inside or close to the structure being treated",
+            "In very short, rapid bursts",
+            "Only through the skin of the short axis",
+            "Only after the tumor has been removed"
+          ]
+        },
+        {
+          "number": 17,
+          "prompt": "Greek spadon meant \"eunuch\" and comes from the verb spaein, which means:",
+          "answers": [
+            "To tear, rend"
+          ],
+          "explanation": "The same idea underlies hypospadias, epispadias and paraspadias (penischisis: -SCHISIS, \"split\"), urethral openings displaced to the underside, top and side of the penis. Source: 41.pdf, page 18.",
+          "choices": [
+            "To tear, rend",
+            "To hide",
+            "To bend",
+            "To sheathe"
+          ]
+        },
+        {
+          "number": 18,
+          "prompt": "The root PHIM in phimosis comes from a little-used root meaning:",
+          "answers": [
+            "Muzzle"
+          ],
+          "explanation": "Phimosis is a narrowing of the prepuce opening that keeps the glans from sliding out of the foreskin. Source: 41.pdf, page 18.",
+          "choices": [
+            "Muzzle",
+            "Foreskin",
+            "Narrow",
+            "Sheath"
+          ]
+        },
+        {
+          "number": 19,
+          "prompt": "The word syphilis comes from the title and a character of a 16th-century poem by which Italian physician?",
+          "answers": [
+            "Girolamo Fracastoro"
+          ],
+          "explanation": "Fracastoro's Syphilis, sive Morbus Gallicus jokingly blames the disease on a shepherd, Syphilus, who insulted the sun god of Haiti. Source: 41.pdf, page 6.",
+          "choices": [
+            "Girolamo Fracastoro",
+            "Gabriel Fallopius",
+            "John Lindley",
+            "Ambroise Pare"
+          ]
+        },
+        {
+          "number": 20,
+          "prompt": "In the nymph/nymphomania word family, what is a nymph in insect development?",
+          "answers": [
+            "An immature stage in which wings and genitalia are not fully developed"
+          ],
+          "explanation": "Greek nymphe meant both a young bride and a lower female deity; the labia minora are also called nymphae. Source: 42.pdf, page 17.",
+          "choices": [
+            "An immature stage in which wings and genitalia are not fully developed",
+            "A fully winged adult female that is ready to lay eggs",
+            "A protective egg case in which the young develop",
+            "A legless larval stage that feeds only on plant tissue"
+          ]
+        },
+        {
+          "number": 21,
+          "prompt": "The suffix -TRIX in obstetrix (Latin \"midwife\") marks a:",
+          "answers": [
+            "Female practitioner"
+          ],
+          "explanation": "It parallels -OR for a male practitioner (compare dominatrix, genetrix). The root OBSTETR comes from obstare, \"to stand before.\" Source: 43.pdf, page 19.",
+          "choices": [
+            "Female practitioner",
+            "Male practitioner",
+            "Tool or instrument",
+            "Condition or disease"
+          ]
+        },
+        {
+          "number": 22,
+          "prompt": "The root OBSTETR derives from Latin obstare (\"to stand before\"). What does this reflect?",
+          "answers": [
+            "The Roman midwife's position in front of the woman giving birth"
+          ],
+          "explanation": "Soranus shows Roman women generally gave birth seated, on specially designed chairs. Source: 43.pdf, page 19.",
+          "choices": [
+            "The Roman midwife's position in front of the woman giving birth",
+            "The father standing guard at the door",
+            "The baby facing forward at delivery",
+            "The physician standing at the foot of a bed"
+          ]
+        },
+        {
+          "number": 23,
+          "prompt": "The Greek word pareunos, source of the suffix -PAREUNIA, literally meant:",
+          "answers": [
+            "Lying alongside"
+          ],
+          "explanation": "It was a euphemism for intercourse; dyspareunia is painful intercourse. (Coitus, by contrast, is con-, \"together,\" + itus, \"a going.\") Source: 43.pdf, page 20.",
+          "choices": [
+            "Lying alongside",
+            "Coming together",
+            "Painful",
+            "Unable"
+          ]
+        },
+        {
+          "number": 24,
+          "prompt": "Inability to have sexual intercourse (a- + -PAREUNIA) = ____________",
+          "answers": [
+            "Apareunia"
+          ],
+          "explanation": "The suffix -PAREUNIA is used for sexual intercourse: dyspareunia (painful) and apareunia (unable). Source: 43.pdf, page 20."
+        }
+      ]
+    },
+    {
+      "id": "history-extras",
+      "title": "Lessons from History: extra details",
+      "instructions": "Historical details from the Chapter 15 \"Lessons from History\" readings that the History quiz does not test.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "According to Celsus (De medicina VII.25), a surgery that created a new foreskin was done \"causa decorum,\" meaning its purpose was:",
+          "answers": [
+            "For the sake of what is fitting or proper (appearance)"
+          ],
+          "explanation": "The chapter says it was for esthetic purposes, reflecting the social value placed on the uncircumcised appearance. I Maccabees also describes Jews stretching the skin with a weight to hide circumcision. Source: 40.pdf, page 17.",
+          "choices": [
+            "For the sake of what is fitting or proper (appearance)",
+            "To cure urinary obstruction",
+            "To prevent infection",
+            "To treat impotence"
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "Greeks and Romans regarded a circumcised penis as abnormal and somewhat barbaric mainly because circumcision was understood as:",
+          "answers": [
+            "A marker of race or religion, closely tied to Jews"
+          ],
+          "explanation": "Samaritans, Egyptians and Nabateans also practiced it, but it was most associated with Jews; public nudity in gymnasia and baths made it visible. Source: 40.pdf, page 17.",
+          "choices": [
+            "A marker of race or religion, closely tied to Jews",
+            "A sign of a medical disorder",
+            "A punishment for crimes",
+            "A marker of military rank"
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "According to Airs, Waters, and Places, the impotence of the Scythians was caused by:",
+          "answers": [
+            "Cutting the vessels behind the ears in venesection, which were wrongly believed to be seminal vessels"
+          ],
+          "explanation": "The author rejects the Scythians' own divine explanation. Diogenes of Apollonia also placed seminal vessels by the ears, routing blood through the spinal marrow to the spermatic vessels as semen. Source: 41.pdf, page 2.",
+          "choices": [
+            "Cutting the vessels behind the ears in venesection, which were wrongly believed to be seminal vessels",
+            "A divine curse sent by the gods as punishment for wrongs done",
+            "Eating too little meat, so the body lacked strength to produce semen",
+            "Wearing women’s clothing, which was believed to soften the body over time"
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "Stevenson notes four types of Roman eunuch (spadones, thlibiae, thladiae and one more). Which type, made by cutting off the testicles and/or penis, could NOT pass on an inheritance?",
+          "answers": [
+            "Castrati"
+          ],
+          "explanation": "All but the castrati could pass on inheritance, \"the legal essence of Roman patriline.\" Source: 41.pdf, page 3.",
+          "choices": [
+            "Castrati",
+            "Spadones",
+            "Thlibiae",
+            "Thladiae"
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "In the chapter's reading of Soranus, which Roman eunuch category is thought to refer to men whose testicles were crushed, leaving them impotent?",
+          "answers": [
+            "Thladiae"
+          ],
+          "explanation": "Thlibiae (\"pressed\") seems to refer to undescended testicles (cryptorchidism); castrati had testicles and/or penis cut off; spadones appear to be those with a dysfunction leaving them impotent. Source: 41.pdf, page 3.",
+          "choices": [
+            "Thladiae",
+            "Thlibiae",
+            "Castrati",
+            "Spadones"
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "The Greek word from which \"eunuch\" derives means:",
+          "answers": [
+            "Bed guard"
+          ],
+          "explanation": "Eunuchs guarded and attended women in royal and aristocratic courts of the Levant and Mesopotamia, so Greek writers linked them to foreign, Eastern practices. Source: 41.pdf, page 2.",
+          "choices": [
+            "Bed guard",
+            "Without seed",
+            "Cut one",
+            "Gatekeeper"
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "Greek herm statues at crossroads and temples had bearded heads and erect penises. Their apotropaic function was to:",
+          "answers": [
+            "Avert evil and mark a boundary"
+          ],
+          "explanation": "Herms served as boundary markers (for example public to sacred space); head and penis symbolized power and virility. Source: 41.pdf, page 4.",
+          "choices": [
+            "Avert evil and mark a boundary",
+            "Cure impotence",
+            "Mark a burial",
+            "Show a god's age"
+          ]
+        },
+        {
+          "number": 8,
+          "prompt": "T or F: Greek statues of gods and heroes such as Herakles were typically shown with very large penises.",
+          "answers": [
+            "False"
+          ],
+          "explanation": "An overly large penis was viewed as a curse and a sign of hypersexual behavior (like Priapus). The Carmina Priapia also show Priapus as an impotent old god, suggesting the ancients saw impotence as part of old age. Source: 41.pdf, page 8.",
+          "choices": [
+            "True",
+            "False"
+          ]
+        },
+        {
+          "number": 9,
+          "prompt": "Galen explained the female genitalia as:",
+          "answers": [
+            "An inward projection of the same parts as the male, because women are colder"
+          ],
+          "explanation": "In On the Usefulness of the Parts, Galen imagines the male genitalia turned inward: scrotum as uteri, penis as the neck of the cavity, prepuce as the vagina. Heat pushed male parts outward; cold left female parts inside, an \"intended imperfection\" that made reproduction possible. Source: 42.pdf, page 5.",
+          "choices": [
+            "An inward projection of the same parts as the male, because women are colder",
+            "A separate organ system formed in a different way",
+            "Identical to male genitalia in every respect",
+            "A result of the womb moving upward"
+          ]
+        },
+        {
+          "number": 10,
+          "prompt": "Vesalius's Tabulae anatomicae sex draws female genital parts as almost analogous to male ones even though he dissected female bodies. The chapter takes this as evidence of the influence of:",
+          "answers": [
+            "Galen's isomorphic view"
+          ],
+          "explanation": "Seeing the figure is a reminder that received theory can shape what anatomists draw. Source: 42.pdf, page 5.",
+          "choices": [
+            "Galen's isomorphic view",
+            "Hippocratic fumigation",
+            "Soranus's contraception theory",
+            "Aretaeus of Cappadocia"
+          ]
+        },
+        {
+          "number": 11,
+          "prompt": "Hippocratic writers treated the breasts as evidence that females were inherently:",
+          "answers": [
+            "Moister and softer, which was used to justify excluding them from athletics and battle"
+          ],
+          "explanation": "Breasts were evidence of a woman's nature, not just sex. Airs, Waters, and Places says the Sauromatae cauterized the right breast of girls so strength shifted to the right arm and shoulder for javelin and bow. Source: 42.pdf, page 7.",
+          "choices": [
+            "Moister and softer, which was used to justify excluding them from athletics and battle",
+            "Hotter and stronger, which was used to justify their leading armies and athletic contests",
+            "More fertile in all seasons, which was used to justify early marriage and frequent childbearing",
+            "Free of humors, which was used to justify their exemption from bloodletting and purging"
+          ]
+        },
+        {
+          "number": 12,
+          "prompt": "The Hippocratic author of Superfetation, discussing twins, called the two \"pockets\" of the uterus:",
+          "answers": [
+            "Kerata (horns)"
+          ],
+          "explanation": "This horned uterus was later pictured in Byzantine and medieval gynecology illustrations, and Galen and Herophilus linked the horns to the uterine tubes. Words like aggos (\"vessel\") and askos (\"wineskin bag\") stress the womb's capacity to expand. Source: 42.pdf, page 8.",
+          "choices": [
+            "Kerata (horns)",
+            "Askoi (wineskins)",
+            "Aggoi (vessels)",
+            "Kolpoi (folds)"
+          ]
+        },
+        {
+          "number": 13,
+          "prompt": "T or F: Hippocratic authors typically described the uterus as \"wandering\" using the Greek verb planein.",
+          "answers": [
+            "False"
+          ],
+          "explanation": "They said it \"turns,\" \"rushes,\" \"touches,\" \"leaps upon\" and \"clings to.\" The \"wandering womb\" label came later. Source: 42.pdf, page 11.",
+          "choices": [
+            "True",
+            "False"
+          ]
+        },
+        {
+          "number": 14,
+          "prompt": "In Hippocratic gynecological theory, why did the uterus move within the body?",
+          "answers": [
+            "When dry, it was drawn toward moister organs; intercourse was thought to prevent this"
+          ],
+          "explanation": "The uterus was naturally anchored; the movement rested on the idea that women are inherently moist, making intercourse \"therapeutic\" for women of childbearing age. Source: 42.pdf, page 11.",
+          "choices": [
+            "When dry, it was drawn toward moister organs; intercourse was thought to prevent this",
+            "It was pulled upward by the moon each month; intercourse was thought to hold it in place",
+            "Its horns rotated during menstruation; intercourse was thought to rotate them back",
+            "It was pushed upward by the growing fetus; intercourse was thought to ease this"
+          ]
+        },
+        {
+          "number": 15,
+          "prompt": "Which statement best describes the two-seed system in the Hippocratic On Seed?",
+          "answers": [
+            "Both parents produce gone, and the parent whose gone is stronger or greater in volume determines features and the sex of the child"
+          ],
+          "explanation": "A stronger maternal gone yields a female child and vice versa, and whichever parent's body-part contribution is stronger appears in the child. Source: 43.pdf, page 15.",
+          "choices": [
+            "Both parents produce gone, and the parent whose gone is stronger or greater in volume determines features and the sex of the child",
+            "Only the father produces seed; the mother supplies the place",
+            "The mother's seed determines sex; the father's determines features",
+            "Seeds from the parents cancel each other out"
+          ]
+        },
+        {
+          "number": 16,
+          "prompt": "Galen's second stage of fetal development, meaning \"the thing conceived in the womb\" (amnion, chorion and flesh form after the first six days) = ____________",
+          "answers": [
+            "Kuema",
+            "Kyema"
+          ],
+          "explanation": "The four stages are gone, kuema, embryon, paidion. Source: 43.pdf, page 15."
+        },
+        {
+          "number": 17,
+          "prompt": "Galen's detailed accounts of fetal stages were written mainly to:",
+          "answers": [
+            "Address philosophical questions about the nature of semen and the soul"
+          ],
+          "explanation": "Linking liver, heart and brain to the soul's faculties suggests development moves from plant to animal to human. Source: 43.pdf, page 15.",
+          "choices": [
+            "Address philosophical questions about the nature of semen and the soul",
+            "Improve obstetric practice",
+            "Teach midwives delivery techniques",
+            "Justify abortion law"
+          ]
+        },
+        {
+          "number": 18,
+          "prompt": "In Soranus' On Gynecology, the third category of remedy, the ekbolion (literally \"what throws out\"), is:",
+          "answers": [
+            "An expulsive that separates a congealed seed from the uterus"
+          ],
+          "explanation": "Atokion = without labor (contraceptive); phthorion = destructive thing (abortive); ekbolion = expulsive, involving vigorous activity, warm baths and massage. Source: 43.pdf, page 16.",
+          "choices": [
+            "An expulsive that separates a congealed seed from the uterus",
+            "A contraceptive that stops the seed congealing",
+            "An abortive given as a suppository to bleed the woman",
+            "A purgative for birth defects"
+          ]
+        },
+        {
+          "number": 19,
+          "prompt": "Why did ancient law typically forbid a married woman to have an abortion without her husband's consent?",
+          "answers": [
+            "It would deprive the father of a potential heir and the state of a potential citizen"
+          ],
+          "explanation": "Soranus reports physicians disagreed: one camp banned abortives citing the Oath, the other allowed them only when parturition endangered the woman. Source: 43.pdf, page 16.",
+          "choices": [
+            "It would deprive the father of a potential heir and the state of a potential citizen",
+            "It would always prove fatal to the wife, so the husband had to decide on her behalf",
+            "It was forbidden by the Hippocratic Oath, which had the force of law in every city",
+            "It would offend the household gods, whom the husband served as priest of the home"
+          ]
+        },
+        {
+          "number": 20,
+          "prompt": "Latin prodigium and Greek teras, used for gross birth defects, suggest that such births were sometimes seen as:",
+          "answers": [
+            "Portents, monsters and omens"
+          ],
+          "explanation": "Natural explanations (misshapen womb, trauma, disturbed pneuma, problems with gone) did not improve treatment of these infants. Source: 43.pdf, page 16.",
+          "choices": [
+            "Portents, monsters and omens",
+            "Hereditary diseases",
+            "Signs of a healthy pregnancy",
+            "Punishments of the midwife"
+          ]
+        },
+        {
+          "number": 21,
+          "prompt": "According to Soranus, who made the final decision whether a newborn was reared or abandoned?",
+          "answers": [
+            "The parents"
+          ],
+          "explanation": "The midwife only advised, using criteria such as the mother's health in pregnancy, length of pregnancy, vigorous crying, and perfect, non-sluggish parts and senses. Source: 43.pdf, page 17.",
+          "choices": [
+            "The parents",
+            "The midwife",
+            "The physician",
+            "The magistrate"
+          ]
+        },
+        {
+          "number": 22,
+          "prompt": "Amundsen traces the modern idea that human value is inherent (rather than acquired by contributing to society) to which Judeo-Christian principle?",
+          "answers": [
+            "Imago Dei (Image of God)"
+          ],
+          "explanation": "Greek and Roman worth was tied to what a person could contribute. Clement of Alexandria and Augustine wrote against abortion and infanticide on imago Dei grounds. Source: 43.pdf, page 17.",
+          "choices": [
+            "Imago Dei (Image of God)",
+            "Habeas corpus",
+            "Primum non nocere",
+            "Causa decorum"
+          ]
+        }
+      ]
+    }
+  ]
+}

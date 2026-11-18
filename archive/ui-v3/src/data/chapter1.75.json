@@ -1,0 +1,296 @@
+{
+  "chapter": 1.75,
+  "sourceFile": "frev_Chapter_1.pdf",
+  "label": "Ch. 1 Coverage Extras",
+  "title": "Ch. 1 Coverage Extras: Historical Origins of Greek and Latin — Details Not Covered Elsewhere",
+  "sections": [
+    {
+      "id": "transmission",
+      "title": "Greek, Latin, and the Transmission of Medical Language",
+      "instructions": "Details from Chapter 1 on how Greek and Latin terms spread, were replaced, and were reused.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Many ancient Greek physicians were pagan. Why, according to the chapter, did medieval Islamic and Christian physicians still embrace Greek medicine?",
+          "answers": [
+            "They saw its teleological understanding of nature as consistent with their monotheistic religious teachings"
+          ],
+          "explanation": "The chapter says medieval Islamic medicine and the Christian world accepted Greek medicine because its teleological view of nature fit monotheistic teaching, despite the authors’ paganism. Source: 1.pdf, page 15.",
+          "choices": [
+            "They saw its teleological understanding of nature as consistent with their monotheistic religious teachings",
+            "Pagan religious rites were adopted into Christian and Islamic medical practice",
+            "Greek physicians had converted to monotheism before writing their texts",
+            "The Greek authors agreed on one single theory of disease and treatment"
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "After Rome conquered Greek lands, what happened to the traditional medicine of the Romans?",
+          "answers": [
+            "It was supplanted by Greek medical theories and practices"
+          ],
+          "explanation": "Employment opportunities drew many Greek physicians to Rome, and over time Greek theories and practices supplanted traditional Roman medicine; Greek terms were then translated into Latin. Source: 1.pdf, page 5.",
+          "choices": [
+            "It was supplanted by Greek medical theories and practices",
+            "It was preserved unchanged and taught alongside Greek medicine",
+            "It was translated into Greek and exported to the Greek world",
+            "It was banned by the emperor in favor of Arabic medicine"
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "Latin authors sometimes replaced a Greek medical term with a Latin word of equivalent meaning (for example cerebrum for Greek enkephalos). What was a lasting result of this practice?",
+          "answers": [
+            "Modern medicine has many Greek and Latin synonym pairs"
+          ],
+          "explanation": "Many Latin replacements did not displace the Greek terms, so both remain in use (for example labioplasty and cheiloplasty for lip surgery). Source: 1.pdf, page 6.",
+          "choices": [
+            "Modern medicine has many Greek and Latin synonym pairs",
+            "Greek terms were completely eliminated from medicine",
+            "Latin terms lost all descriptive meaning",
+            "Every medical term now has exactly one accepted root"
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "Celsus used Latin cancer instead of Greek karkinos “crab.” What did the crab metaphor convey in antiquity?",
+          "answers": [
+            "A burrowing, gnawing, grasping crab describing diseases that caused pernicious ulcers"
+          ],
+          "explanation": "Celsus kept the crab metaphor of a burrowing, gnawing, grasping animal used for diseases causing pernicious ulcers, which shows that Latin terms often retain ancient disease concepts. Source: 1.pdf, page 6.",
+          "choices": [
+            "A burrowing, gnawing, grasping crab describing diseases that caused pernicious ulcers",
+            "A hard shell protecting an internal organ",
+            "Sideways spread of disease between seasons",
+            "A sea creature whose bite caused fever"
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "What limited Western Europeans’ access to ancient Greek medical texts in the Middle Ages?",
+          "answers": [
+            "A sharp decline in knowledge of Greek, so only a few texts and parts of works in Latin translation were known"
+          ],
+          "explanation": "Knowledge of Greek declined sharply in the West, so learned physicians knew only a small number of Greek texts and parts of works translated into Latin, while the Byzantine East kept full access. Source: 1.pdf, page 6.",
+          "choices": [
+            "A sharp decline in knowledge of Greek, so only a few texts and parts of works in Latin translation were known",
+            "A legal ban on translating medical works",
+            "The destruction of every Greek manuscript",
+            "The adoption of Arabic as the language of European universities"
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "What effect did Renaissance Humanist educational reforms have on the formation of new English words?",
+          "answers": [
+            "They produced a preference for Latin and Greek words"
+          ],
+          "explanation": "Humanist reforms led to a preference for Latin and Greek words when forming new English words; Boorde’s Breviarie of Health (1547) shows anglicized Latin and Latinized Greek terms such as vein and artery. Source: 1.pdf, page 7.",
+          "choices": [
+            "They produced a preference for Latin and Greek words",
+            "They replaced Latin with Old English roots",
+            "They banned Greek from university study",
+            "They made medical writing exclusively vernacular"
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "Latin virus (“poison”) is used today for a small infectious agent that replicates inside living cells. What does this illustrate?",
+          "answers": [
+            "Modern medical English reuses Greek and Latin words in senses with no classical equivalent"
+          ],
+          "explanation": "The chapter gives virus as an example of a classical word whose modern usage has no classical equivalent: new meanings are built from the same ancient word stock. Source: 1.pdf, page 7.",
+          "choices": [
+            "Modern medical English reuses Greek and Latin words in senses with no classical equivalent",
+            "Classical authors already knew viruses as infectious agents",
+            "Latin words can never acquire new meanings",
+            "The modern sense is a transliteration of a Greek disease term"
+          ]
+        },
+        {
+          "number": 8,
+          "prompt": "What was a consequence of the rise of the vernacular and the decline of classical languages in academia?",
+          "answers": [
+            "A gulf between the technical language of medicine and everyday English"
+          ],
+          "explanation": "As authors turned to national languages and classical study declined, Latin became more a code for technical phrases (such as NPO and BID) and a gulf opened between medical and everyday language. Source: 1.pdf, page 8.",
+          "choices": [
+            "A gulf between the technical language of medicine and everyday English",
+            "Medicine stopped using Latin entirely",
+            "Everyday English adopted all medical terms unchanged",
+            "Greek replaced Latin as the language of anatomy"
+          ]
+        },
+        {
+          "number": 9,
+          "prompt": "International codes require anatomical and biological names, such as flexor pollicis longus and Toxicodendron radicans, to be written in which form?",
+          "answers": [
+            "Grammatically correct Latin"
+          ],
+          "explanation": "The codes of scientific nomenclature prescribe grammatically correct Latin, so Latin continues as a lingua franca of classification and a basic knowledge of Latin grammar remains useful. Source: 1.pdf, page 8.",
+          "choices": [
+            "Grammatically correct Latin",
+            "Transliterated classical Greek",
+            "The discoverer’s native language",
+            "Modern English with Latin endings optional"
+          ]
+        },
+        {
+          "number": 10,
+          "prompt": "A newly discovered organism has a vernacular name derived from a person or place not found in Latin. What do the nomenclature rules require?",
+          "answers": [
+            "The name is Latinized"
+          ],
+          "explanation": "Every newly discovered organism or anatomical structure receives a Latin name, and names from persons or places are Latinized, as americana in Periplaneta americana comes from Amerigo Vespucci. Source: 1.pdf, page 8.",
+          "choices": [
+            "The name is Latinized",
+            "The name is left in the vernacular form",
+            "The name is replaced by a Greek number",
+            "The name is written in Arabic script"
+          ]
+        },
+        {
+          "number": 11,
+          "prompt": "Periodontosis = peri- (_______) + odous (tooth) + -osis (condition). Give the meaning of peri-.",
+          "answers": [
+            "Around"
+          ],
+          "explanation": "The chapter builds periodontosis from Greek peri “around,” Greek odous “tooth,” and -osis “condition”; peri- also appears in Periplaneta. Source: 1.pdf, page 8."
+        }
+      ]
+    },
+    {
+      "id": "people-symbols",
+      "title": "Asclepius, Hermes, Hippocrates, and Galen",
+      "instructions": "Supporting details about healing cults, medical emblems, and ancient physicians from Chapter 1.",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "In ancient accounts of healing at Asclepius’ sanctuaries, a man lacking an eye dreamed that Asclepius poured a salve into the socket. What does the chapter conclude about such cures?",
+          "answers": [
+            "They were miraculous in nature but often effected through medical means"
+          ],
+          "explanation": "The testimonies describe cures that, though miraculous, often involved medical means such as salves; the chapter treats the stories as ancient testimony, not clinical records. Source: 1.pdf, page 11.",
+          "choices": [
+            "They were miraculous in nature but often effected through medical means",
+            "They were purely surgical procedures",
+            "They were always produced by prayer alone without any treatment",
+            "They proved that Asclepius was a historical physician"
+          ]
+        },
+        {
+          "number": 2,
+          "prompt": "Which detail in ancient healing accounts partly explains why a snake is associated with Asclepius’ staff?",
+          "answers": [
+            "Accounts in which a snake cured a suppliant by licking the injured part"
+          ],
+          "explanation": "The chapter says some accounts describe a snake healing the suppliant by licking the injured body part, which partially explains the snake on the staff. Source: 1.pdf, page 11.",
+          "choices": [
+            "Accounts in which a snake cured a suppliant by licking the injured part",
+            "Snakes were the main animals sacrificed in the abaton",
+            "Asclepius discovered snake venom as a drug",
+            "Hermes gave Asclepius a snake when he was deified"
+          ]
+        },
+        {
+          "number": 3,
+          "prompt": "What was the caduceus originally?",
+          "answers": [
+            "A herald’s wand carried by messenger gods such as Hermes"
+          ],
+          "explanation": "The caduceus is a herald’s wand used by messenger gods such as Hermes (Roman Mercury); its use as a medical emblem came much later and is often confused with the Rod of Asclepius. Source: 1.pdf, page 11.",
+          "choices": [
+            "A herald’s wand carried by messenger gods such as Hermes",
+            "The healing staff of Asclepius",
+            "A symbol of the Asclepiades’ lineage",
+            "A printer’s device invented by John Churchill"
+          ]
+        },
+        {
+          "number": 4,
+          "prompt": "What does the motto QUAE PROSUNT OMNIBUS ARTES on the coat of arms of the Royal College of Surgeons of England mean?",
+          "answers": [
+            "The arts which are of service to all"
+          ],
+          "explanation": "The college’s coat-of-arms caption quoted in the chapter translates the motto as “the arts which are of service to all”; the arms originally featured Machaon and Podalirius. Source: 1.pdf, page 11.",
+          "choices": [
+            "The arts which are of service to all",
+            "The healer cures the body and the soul",
+            "Art is long and life is short",
+            "First, do no harm"
+          ]
+        },
+        {
+          "number": 5,
+          "prompt": "Why was Hippocrates called “Hippocrates of Cos”?",
+          "answers": [
+            "To distinguish him from other Greek men named Hippocrates, marking his birth on the island of Cos"
+          ],
+          "explanation": "The title distinguished him from other Greek men with the same name and indicated birth on Cos, off the coast of present-day Turkey, where he is said to have taught. Source: 1.pdf, page 17.",
+          "choices": [
+            "To distinguish him from other Greek men named Hippocrates, marking his birth on the island of Cos",
+            "Because he wrote the Corpus on Cos",
+            "Because he was the physician to the kings of Cos",
+            "Because “Cos” is Greek for physician"
+          ]
+        },
+        {
+          "number": 6,
+          "prompt": "In later legends, how was the epithet “Asclepiad” applied to Hippocrates taken to mean?",
+          "answers": [
+            "That he was a direct descendant of Asclepius"
+          ],
+          "explanation": "Like other physicians he was called an Asclepiad after Asclepius, but later legends read this epithet as literal direct descent. Source: 1.pdf, page 17.",
+          "choices": [
+            "That he was a direct descendant of Asclepius",
+            "That he had trained in an Asclepeion abaton",
+            "That he was the first physician to use the Rod of Asclepius",
+            "That he wrote the Aphorisms"
+          ]
+        },
+        {
+          "number": 7,
+          "prompt": "Émile Littré’s 19th-century French translation of the Hippocratic Corpus was made obsolete before it was published. By what?",
+          "answers": [
+            "Radical changes in disease theory, particularly cellular pathologies"
+          ],
+          "explanation": "The chapter says radical changes in disease theory, particularly the notion of cellular pathologies, made Littré’s work obsolete before publication. Source: 1.pdf, page 17.",
+          "choices": [
+            "Radical changes in disease theory, particularly cellular pathologies",
+            "The discovery that the Corpus was written by Galen",
+            "A ban on translating Greek texts into French",
+            "The loss of the Greek manuscripts"
+          ]
+        },
+        {
+          "number": 8,
+          "prompt": "The Hippocratic Corpus covers a wide range of subjects. Which description fits the chapter’s account?",
+          "answers": [
+            "From broad theories of the body and disease to technical works on specific problems such as hemorrhoids and bone fractures"
+          ],
+          "explanation": "The chapter says the Corpus includes broad theories on the human body and disease as well as technical works on treating specific maladies such as hemorrhoids and bone fractures. Source: 1.pdf, page 2.",
+          "choices": [
+            "From broad theories of the body and disease to technical works on specific problems such as hemorrhoids and bone fractures",
+            "Only ethical principles, oaths, and rules of conduct for the physician’s relationship with patients",
+            "Mainly anatomical dissection reports with detailed descriptions of the organs of human cadavers",
+            "Chiefly drug recipes and prescriptions for remedies compounded from plants, minerals, and animals"
+          ]
+        },
+        {
+          "number": 9,
+          "prompt": "Galen anastomosis and the vein of Galen are cited in the chapter as evidence of what?",
+          "answers": [
+            "The far-reaching influence of Galen on modern medical terms"
+          ],
+          "explanation": "The chapter names “Galen anastomosis” (between the superior and inferior laryngeal nerve) and the vein of Galen as modern terms testifying to Galen’s influence. Source: 1.pdf, page 18.",
+          "choices": [
+            "The far-reaching influence of Galen on modern medical terms",
+            "Galen’s discovery that the nerves carry blood",
+            "The errors Vesalius found in Galen’s dissections",
+            "The Arabic origin of anatomical names"
+          ]
+        }
+      ]
+    }
+  ]
+}

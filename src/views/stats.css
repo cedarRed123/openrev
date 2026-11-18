@@ -1,0 +1,77 @@
+/* Progress: a sign with the filters and the headline flap figures, then one panel per chart or table. Tokens only. */
+.stats h2 { font-size: 1.35rem; }
+.stats-sign { align-items: center; }
+.stats-title { flex: 1 1 340px; min-width: 0; }
+.stats-filters { margin-top: 14px; }
+.stats-filters .picker { width: auto; min-width: 210px; }
+.stats-filters .tabs { background: var(--sign-2); border-color: var(--sign-dim); }
+.stats-filters .tabs > button { color: var(--sign-dim); border-right-color: var(--sign); }
+.stats-filters .tabs > [aria-pressed='true'] { background: var(--green); color: var(--green-ink); }
+.stats-figures { display: flex; flex-wrap: wrap; gap: 18px 36px; }
+.stats-figures .figure > small { color: var(--sign-dim); font-size: 1.05rem; display: flex; align-items: center; gap: 6px; max-width: 16em; }
+.stats-figures .figure > small svg { width: 16px; height: 16px; color: var(--sign-accent); flex: none; }
+.stats-accuracy .flaps > span { color: var(--sign-accent); }
+.stats-figures:empty { display: none; }
+@media (max-width: 720px) { .stats-figures .flaps { --flap: 2.8rem; } .stats-figures { gap: 14px 22px; } .stats-filters .picker { width: 100%; } }
+
+/* Live session strip. */
+.stats-live { display: flex; align-items: center; min-height: 56px; }
+.stats-live-active, .stats-live-idle { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; font-weight: 600; }
+.stats-live-idle { color: var(--ink-2); }
+.stats-live-dot { width: 14px; height: 14px; border-radius: 50%; background: var(--good); flex: none; animation: stats-pulse 1.6s ease-in-out infinite; }
+.stats-live-dot.is-idle { background: var(--rule-strong); animation: none; }
+@keyframes stats-pulse { 50% { scale: 1.45; } }
+
+/* Smaller headline figures. */
+.stats > .grid:empty { display: none; }
+.stats-fig { display: flex; flex-direction: column; gap: 4px; }
+.stats-fig-label { font: 600 1.05rem/1.2 var(--display); letter-spacing: 0.02em; color: var(--ink-2); }
+.stats-fig > b { font: 800 2.6rem/1 var(--display); font-variant-numeric: tabular-nums; }
+
+/* Charts. */
+.stats-chart { width: 100%; height: 300px; }
+#chart-calendar { height: 230px; }
+#chart-weekhour { height: 230px; }
+#chart-source { height: 250px; }
+#chart-chapters { height: 380px; }
+#chart-forecast { height: 260px; }
+#chart-grades { height: 280px; }
+.stats-chart[hidden] { display: none; }
+.stats .help { margin-top: 10px; line-height: 1.5; }
+
+/* Figures inside panels. */
+.stats-kpis { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; margin-bottom: 14px; }
+.stats-kpi { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px; border-radius: var(--r1); background: var(--panel-2); }
+.stats-kpi > span { font: 600 1rem/1.2 var(--display); letter-spacing: 0.02em; color: var(--ink-2); }
+.stats-kpi > b { font: 700 1.45rem/1.15 var(--display); font-variant-numeric: tabular-nums; }
+.stats-kpi--big { grid-column: span 2; background: var(--sign); color: var(--sign-ink); align-items: flex-start; }
+.stats-kpi--big > span { color: var(--sign-dim); }
+
+/* Grades: chart and summary beside the entry form. */
+.stats-grades-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 24px; }
+.stats-grades-left, .stats-grades-right { min-width: 0; }
+.stats-grade-row { cursor: text; }
+.stats-grade-list .board-row { padding-left: 14px; }
+.stats-grade-row.is-missing { box-shadow: inset 5px 0 0 var(--warn); }
+.stats-grade-input { display: flex; align-items: center; gap: 6px; font-weight: 700; }
+.stats-grade-input .textbox { width: 120px; }
+.stats-grade-proj { color: var(--info); font-weight: 600; }
+.stats-grade-list .is-future { color: var(--ink-2); }
+.stats-grade-list .board-row { grid-template-columns: auto minmax(0, 1fr) auto; }
+#stats-grades-status { margin-top: 12px; }
+@media (max-width: 1020px) { .stats-grades-grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* Tables. */
+.stats .grid-table td:first-child { max-width: 46ch; }
+.stats .grid-table td { vertical-align: middle; }
+@media (max-width: 620px) {
+  .stats-fig > b { font-size: 2.1rem; }
+  .stats-chart { height: 260px; }
+  #chart-chapters { height: 340px; }
+  .stats-kpi--big { grid-column: span 1; }
+}
+.stats-part { color: var(--field-ink); font-size: 1.3rem; padding: 10px 2px 0; }
+/* Forecast with no data yet: the note sits centred in the panel instead of leaving a blank box. */
+#stats-know > .panel:has(> #chart-forecast[hidden]) { display: flex; flex-direction: column; }
+#chart-forecast[hidden] + #stats-forecast-note { margin: auto; max-width: 42ch; text-align: center; line-height: 1.6; }
+#stats-forecast-note .button { margin-top: 14px; }

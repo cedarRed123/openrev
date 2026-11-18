@@ -1,0 +1,45 @@
+{
+  "chapter": 1,
+  "sourceFile": "book_Chapter_1.pdf",
+  "title": "HOW MEDICAL WORDS ARE BUILT",
+  "sections": [
+    {
+      "id": "key-concepts",
+      "title": "KEY CONCEPTS",
+      "instructions": "The book has no separate review worksheet for Chapter 1 (there is no frev_Chapter_1.pdf), so this chapter is built directly from the chapter's own teaching text on how medical vocabulary is assembled. Answer each question.",
+      "questions": [
+        { "number": 1, "prompt": "What term describes an animal, disease, organ, or function named after a particular person?", "answers": ["eponym"], "choices": ["eponym", "loan word", "derivative", "compound word"], "explanation": "Eponym comes from Gr. epi- (upon) + onyma (name). Alzheimer disease and Galenicals are both eponyms." },
+        { "number": 2, "prompt": "What term describes a Latin or Greek word adopted into English without significant spelling change, such as apex, genesis, or basis?", "answers": ["loan word"], "choices": ["loan word", "derivative", "eponym", "compound word"], "explanation": "A loan word keeps essentially the same spelling as its source language." },
+        { "number": 3, "prompt": "What term describes a word adopted from another language with a modified spelling, such as ocular from ocularis?", "answers": ["derivative"], "choices": ["derivative", "loan word", "eponym", "compound word"], "explanation": "A derivative differs from a loan word precisely because its spelling changes, often by dropping the inflectional ending or replacing it with a vernacular suffix." },
+        { "number": 4, "prompt": "What term describes a word formed by joining word elements, such as macrocephaly or semisulcus?", "answers": ["compound word"], "choices": ["compound word", "loan word", "derivative", "eponym"], "explanation": "Compound words are built from the three types of word elements: prefixes, roots, and suffixes." },
+        { "number": 5, "prompt": "Which label specifically means a word that did not exist in its source language(s)?", "answers": ["neologism"], "choices": ["neologism", "loan word", "derivative", "eponym"], "explanation": "Most medical compound words are neologisms — the ancient Greeks and Romans never actually used the exact compound term themselves." },
+        { "number": 6, "prompt": "What term describes different words that refer to the same thing, such as METR/O and HYSTER/O?", "answers": ["synonyms"], "choices": ["synonyms", "homographs", "antonyms", "homophones"], "explanation": "Greek and Latin word elements frequently coexist as synonyms in medical vocabulary, with no reason to prefer one over the other beyond common usage." },
+        { "number": 7, "prompt": "What term describes word elements spelled the same way but with unrelated meanings, such as PED/O for child versus PED/O for foot?", "answers": ["homographs"], "choices": ["homographs", "synonyms", "eponyms", "loan words"], "explanation": "Homographs arise when two etymologically unrelated words happen to end up spelled the same way." },
+        { "number": 8, "prompt": "When formulating a definition from a term's word elements, translate the suffix first, then the prefix, then the root(s).", "answers": ["True"], "choices": ["True", "False"], "explanation": "Example: peri-(prefix, around)/neur-(root, nerve)/-itis(suffix, inflammation) → perineuritis = inflammation around the nerve." },
+        { "number": 9, "prompt": "Which term describes suffixes such as -cle, -il, -ole, and -ule that indicate smallness?", "answers": ["diminutives"], "choices": ["diminutives", "prefixes", "inflections", "roots"], "explanation": "Example: arteriole = arteri-(artery) + -ole(little) = small artery." },
+        { "number": 10, "prompt": "What process represents letters from one writing system with letters from another, as when Greek θώραξ is written thorax?", "answers": ["transliteration"], "choices": ["transliteration", "translation", "derivation", "compounding"], "explanation": "Transliteration converts letters from one writing system into another; it does not by itself translate meaning or fix pronunciation." },
+        { "number": 11, "prompt": "Replacing a Greek term with an unrelated Latin synonym of the same meaning, such as enkephalos with cerebrum, is transliteration.", "answers": ["False"], "choices": ["True", "False"], "explanation": "That substitution is translation, not transliteration — the words share a meaning but not a letter sequence." },
+        { "number": 12, "prompt": "Which element name did Lavoisier introduce for a substance he believed essential to forming acids?", "answers": ["Oxygen"], "choices": ["Oxygen", "Hydrogen", "Nitrogen", "Carbon"], "explanation": "Lavoisier coined \"oxygène\" (OXY + -GEN, \"that which creates\") in the mistaken belief that oxygen was essential to forming acids." },
+        { "number": 13, "prompt": "A word element can have more than one valid meaning, so context and common sense often help determine the meaning in a compound term.", "answers": ["True"], "choices": ["True", "False"], "explanation": "PHREN can mean either \"mind\" or \"diaphragm\"; in phrenoptosis (a respiratory context) it means diaphragm, while in bradyphrenia (slowness of thought) it means mind." },
+        { "number": 14, "prompt": "A compound term's literal meaning from word analysis is always identical to its full technical or clinical definition.", "answers": ["False"], "choices": ["True", "False"], "explanation": "Melanoma literally means \"black tumor,\" but that literal meaning does not tell you the tumor is malignant — idiomatic and technical usage adds information beyond the literal word analysis." }
+      ]
+    },
+    {
+      "id": "identify-the-type",
+      "title": "IDENTIFY THE TYPE",
+      "instructions": "Classify each term using the answer choices.",
+      "questions": [
+        { "number": 1, "prompt": "Classify “apex” by word-formation type. Listed source: Latin apex, “top.”", "answers": ["Loan word"], "choices": ["Loan word", "Derivative", "Eponym", "Compound word"], "explanation": "Apex keeps its original Latin spelling exactly." },
+        { "number": 2, "prompt": "Classify “ocular” by word-formation type. Listed source: Latin ocularis, “pertaining to the eye.”", "answers": ["Derivative"], "choices": ["Derivative", "Loan word", "Eponym", "Compound word"], "explanation": "The inflectional ending -is is dropped, modifying the original spelling." },
+        { "number": 3, "prompt": "Classify “Alzheimer disease” by word-formation type.", "answers": ["Eponym"], "choices": ["Eponym", "Loan word", "Derivative", "Compound word"], "explanation": "The term is derived from the name of the person credited with its discovery." },
+        { "number": 4, "prompt": "Classify “macrocephaly” by word-formation type.", "answers": ["Compound word"], "choices": ["Compound word", "Loan word", "Derivative", "Eponym"], "explanation": "Macrocephaly is built by joining two Greek word elements together." },
+        { "number": 5, "prompt": "Classify “genesis” by word-formation type. Listed source: Greek genesis, “origin.”", "answers": ["Loan word"], "choices": ["Loan word", "Derivative", "Eponym", "Compound word"], "explanation": "Genesis keeps its original Greek spelling exactly." },
+        { "number": 6, "prompt": "Classify “artery” by word-formation type. Listed source: Greek arteria, “blood vessel/airway.”", "answers": ["Derivative"], "choices": ["Derivative", "Loan word", "Eponym", "Compound word"], "explanation": "The Greek ending is replaced with the vernacular English -y ending." },
+        { "number": 7, "prompt": "Classify “Galenical” by word-formation type.", "answers": ["Eponym"], "choices": ["Eponym", "Loan word", "Derivative", "Compound word"], "explanation": "Galenicals are medications combining herbs and organic material, named for Galen's influential drug recipes." },
+        { "number": 8, "prompt": "Classify “semisulcus” by word-formation type. Listed source elements: Latin semis and sulcus.", "answers": ["Compound word"], "choices": ["Compound word", "Loan word", "Derivative", "Eponym"], "explanation": "Semisulcus is built by joining two Latin word elements together." },
+        { "number": 9, "prompt": "Classify “fibril” by word-formation type. Listed source: Latin fibrilla, “small fiber.”", "answers": ["Derivative"], "choices": ["Derivative", "Loan word", "Eponym", "Compound word"], "explanation": "The Latin ending -a is dropped, modifying the original spelling." },
+        { "number": 10, "prompt": "Classify “ceratomandibular” by word-formation type.", "answers": ["Compound word"], "choices": ["Compound word", "Loan word", "Derivative", "Eponym"], "explanation": "This term mixes a Greek root and a Latin root into a single compound word." }
+      ]
+    }
+  ]
+}

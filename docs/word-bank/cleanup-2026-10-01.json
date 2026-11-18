@@ -1,0 +1,1460 @@
+{
+ "note": "Cards removed from the 2026-10-01 snapshot by the bad/fake/duplicate/irrelevant cleanup.",
+ "removed": [
+  {
+   "term": "-ax",
+   "meaning": "plural: -aces (-ex/-ix form -ices)",
+   "kind": "suffix",
+   "source": "reference",
+   "category": "duplicate",
+   "reason": "Same plural rule as the Wiley table row -ax (-ex, -ix).",
+   "keptAs": "-ax (-ex, -ix)|plural: -aces, -ices|suffix"
+  },
+  {
+   "term": "-tripsy",
+   "meaning": "crushing",
+   "kind": "suffix",
+   "source": "book",
+   "category": "duplicate",
+   "reason": "Same suffix -tripsy as card 118 (crush); 118 more complete.",
+   "keptAs": "-tripsy|to rub, crush|suffix"
+  },
+  {
+   "term": "Abarognosis",
+   "meaning": "Condition of without knowledge of weight",
+   "kind": "word",
+   "source": "reference",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Abarognosis|loss of the ability to sense weight (a- without + baro weight + gnosis knowledge)|word"
+  },
+  {
+   "term": "ad lib",
+   "meaning": "at pleasure, as desired",
+   "kind": "word",
+   "source": "reference",
+   "category": "duplicate",
+   "reason": "Same term and sense as card 165 'ad lib.', which is more complete.",
+   "keptAs": "ad lib.|Ad libitum — As desired (at pleasure)|medical abbreviation"
+  },
+  {
+   "term": "Aerostat",
+   "meaning": "Device for stopping the flow of air",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Aerostat|lighter-than-air craft that stays aloft in the air (aero- air + -stat standing, stationary)|word"
+  },
+  {
+   "term": "Allotropic",
+   "meaning": "Pertaining to another form/turning",
+   "kind": "word",
+   "source": "reference",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Allotropic|pertaining to an element existing in two or more distinct forms|word"
+  },
+  {
+   "term": "Anaerobic",
+   "meaning": "Pertaining to without air",
+   "kind": "word",
+   "source": "reference",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Anaerobic|living or occurring without oxygen (an- without + aer/o air)|word"
+  },
+  {
+   "term": "Anaphoresis",
+   "meaning": "Condition of carrying/moving upward",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Anaphoresis|flow of positively charged particles toward the anode in electrophoresis (ana- up + -phoresis carrying)|word"
+  },
+  {
+   "term": "Angiotome",
+   "meaning": "A surgical cutting device for a vessel",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Angiotome|instrument for cutting a vessel (angi/o vessel + -tome cutting); in embryology, the vascular part of a somite|word"
+  },
+  {
+   "term": "Anterior",
+   "meaning": "anterior",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Meaning just repeats the term."
+  },
+  {
+   "term": "Anus",
+   "meaning": "anus",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Meaning just repeats the term."
+  },
+  {
+   "term": "Aorta",
+   "meaning": "aorta",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Meaning just repeats the term."
+  },
+  {
+   "term": "Asthma",
+   "meaning": "asthma",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Meaning just repeats the term."
+  },
+  {
+   "term": "aur/o (gold)-",
+   "meaning": "gold",
+   "kind": "combining form",
+   "source": "book",
+   "category": "duplicate",
+   "reason": "Same term and sense as another card in batch.",
+   "keptAs": "aur/o-|gold|combining form"
+  },
+  {
+   "term": "auris",
+   "meaning": "ear",
+   "kind": "word",
+   "source": "reference",
+   "category": "duplicate",
+   "reason": "Same term and sense as another card in batch.",
+   "keptAs": "auris, auris|ear (f.), 3rd declension|word"
+  },
+  {
+   "term": "Axilla",
+   "meaning": "armpit",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Same term and sense as another card in batch.",
+   "keptAs": "axilla, -ae|armpit (f.), 1st declension|word"
+  },
+  {
+   "term": "bi-",
+   "meaning": "twice, two, double, twofold",
+   "kind": "prefix",
+   "source": "reference",
+   "category": "duplicate",
+   "reason": "Same term and sense as another card in batch.",
+   "keptAs": "bi-, bin-|twice, two, double, twofold|prefix"
+  },
+  {
+   "term": "brachium",
+   "meaning": "upper arm",
+   "kind": "word",
+   "source": "reference",
+   "category": "duplicate",
+   "reason": "Same term and sense as another card in batch.",
+   "keptAs": "brachium, -i|arm (n.), 2nd declension, plural brachia|word"
+  },
+  {
+   "term": "Brachycephalic",
+   "meaning": "Pertaining to a short head",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Brachycephalic|having a short, broad head|word"
+  },
+  {
+   "term": "Bradykinin",
+   "meaning": "Hormone of slow movement/action",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Bradykinin|vasodilating plasma kinin of nine linked amino acids (brady- slow + kinin)|word"
+  },
+  {
+   "term": "Cachexia",
+   "meaning": "Condition of a bad habit of body",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Cachexia|general wasting and ill health (kakos bad + hexis habit of body)|word"
+  },
+  {
+   "term": "Cacosmia",
+   "meaning": "Condition of bad/distorted smell",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Cacosmia|an unpleasant odor, or a distorted perception of smell|word"
+  },
+  {
+   "term": "Capillary",
+   "meaning": "capillary",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Meaning just repeats the term."
+  },
+  {
+   "term": "capit/o, cipit/o, ciput, ceps-",
+   "meaning": "head",
+   "kind": "combining form",
+   "source": "book",
+   "category": "duplicate",
+   "reason": "Same term and sense as another card in batch.",
+   "keptAs": "capit/o-|head|combining form"
+  },
+  {
+   "term": "Carotid",
+   "meaning": "carotid",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Meaning just repeats the term."
+  },
+  {
+   "term": "Catheter",
+   "meaning": "catheter",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Meaning just repeats the term."
+  },
+  {
+   "term": "Cecum",
+   "meaning": "cecum (caecum)",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Meaning just repeats the term."
+  },
+  {
+   "term": "Cerebellum",
+   "meaning": "cerebellum",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Meaning just repeats the term."
+  },
+  {
+   "term": "cervic/o, cervix-",
+   "meaning": "neck",
+   "kind": "combining form",
+   "source": "book",
+   "category": "duplicate",
+   "reason": "Same term and sense as another card in batch.",
+   "keptAs": "cervic/o-|neck; cervix of the uterus|combining form"
+  },
+  {
+   "term": "cervix",
+   "meaning": "neck",
+   "kind": "word",
+   "source": "reference",
+   "category": "duplicate",
+   "reason": "Same term and sense as another card in batch.",
+   "keptAs": "cervix, cervicis|neck (f.), 3rd declension, plural cervices|word"
+  },
+  {
+   "term": "Chymase",
+   "meaning": "Enzyme in chyme",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Chymase|enzyme in gastric juice that accelerates the action of pancreatic enzymes|word"
+  },
+  {
+   "term": "Colon",
+   "meaning": "colon",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Meaning just repeats the term."
+  },
+  {
+   "term": "con-",
+   "meaning": "with, together, complete (co-, col-, com-, cor-)",
+   "kind": "prefix",
+   "source": "reference",
+   "category": "duplicate",
+   "reason": "Same term and sense as another card in batch.",
+   "keptAs": "con-, col-, com-, co-, cor-|with, together, complete|prefix"
+  },
+  {
+   "term": "Conjunctiva",
+   "meaning": "conjunctiva",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Meaning just repeats the term."
+  },
+  {
+   "term": "corpus",
+   "meaning": "body",
+   "kind": "word",
+   "source": "reference",
+   "category": "duplicate",
+   "reason": "Same term and sense as another card in batch.",
+   "keptAs": "corpus, corporis|body (n.), 3rd declension, plural corpora|word"
+  },
+  {
+   "term": "Cortex",
+   "meaning": "Cortices",
+   "kind": "word",
+   "source": "quiz",
+   "category": "fake",
+   "reason": "Meaning is only the plural form, a parsing artifact; the Wiley Cortex card is kept."
+  },
+  {
+   "term": "Coxa",
+   "meaning": "Hip",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Same term and sense as another card in batch.",
+   "keptAs": "coxa, -ae|hip (f.), 1st declension, plural coxae|word"
+  },
+  {
+   "term": "Craniotomy",
+   "meaning": "A surgical incision into the head",
+   "kind": "word",
+   "source": "reference",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Craniotomy|surgical incision into the skull (cranium)|word"
+  },
+  {
+   "term": "cubitus",
+   "meaning": "elbow",
+   "kind": "word",
+   "source": "reference",
+   "category": "duplicate",
+   "reason": "Same term and sense as card 740 (more complete).",
+   "keptAs": "cubitus, -i|elbow (m.), 2nd declension|word"
+  },
+  {
+   "term": "Cystosarcoma",
+   "meaning": "Fleshy tumor of a sac (cyst)",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Cystosarcoma|sarcoma (connective-tissue tumor) containing cysts|word"
+  },
+  {
+   "term": "Diaphragm",
+   "meaning": "diaphragm",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Meaning just repeats the term."
+  },
+  {
+   "term": "dilat/o-",
+   "meaning": "expand",
+   "kind": "combining form",
+   "source": "book",
+   "category": "duplicate",
+   "reason": "Same term dilat/o- and sense as card 824.",
+   "keptAs": "dilat/o-|to spread out|combining form"
+  },
+  {
+   "term": "Diverticulum",
+   "meaning": "Small pouch off a tube",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Diverticulum|outpouching of the wall of a canal or organ|word"
+  },
+  {
+   "term": "Dyslexia",
+   "meaning": "Condition of difficulty with words/reading",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Dyslexia|impaired ability to read or interpret words (reading disorder)|word"
+  },
+  {
+   "term": "encephal/o, encephalon-",
+   "meaning": "brain",
+   "kind": "combining form",
+   "source": "book",
+   "category": "duplicate",
+   "reason": "Same element as card 890 with cleaner term.",
+   "keptAs": "encephal/o-|brain|combining form"
+  },
+  {
+   "term": "Endoplasm",
+   "meaning": "Formative substance within (a cell)",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Endoplasm|the central, more fluid portion of a cell's cytoplasm|word"
+  },
+  {
+   "term": "Enema",
+   "meaning": "enema",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Meaning just repeats the term."
+  },
+  {
+   "term": "Epidural",
+   "meaning": "Pertaining to upon/above the dura mater",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Epidural|on or outside the dura mater|word"
+  },
+  {
+   "term": "Epiglottis",
+   "meaning": "epiglottis",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Meaning just repeats the term."
+  },
+  {
+   "term": "eponym",
+   "meaning": "A term (for an animal, disease, organ, or function) derived from the name of a particular person",
+   "kind": "word",
+   "source": "reference",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "eponym|a term derived from the name of a person or place|word"
+  },
+  {
+   "term": "Esophagus",
+   "meaning": "esophagus",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Meaning just repeats the term."
+  },
+  {
+   "term": "et",
+   "meaning": "and",
+   "kind": "word",
+   "source": "reference",
+   "category": "duplicate",
+   "reason": "Same term and sense as abbreviation card 953.",
+   "keptAs": "et|Et — And|medical abbreviation"
+  },
+  {
+   "term": "Ethnography",
+   "meaning": "Process of recording race/culture",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Ethnography|systematic description of a people or culture|word"
+  },
+  {
+   "term": "Euthanasia",
+   "meaning": "Condition of a good death",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Euthanasia|intentional painless ending of life to relieve suffering (eu- good + thanatos death)|word"
+  },
+  {
+   "term": "Fasciculation",
+   "meaning": "Process affecting a small bundle (of muscle fibers)",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Fasciculation|involuntary twitch of a small bundle of muscle fibers|word"
+  },
+  {
+   "term": "feathers",
+   "meaning": "Light, horny epidermal outgrowths that form the external covering of birds",
+   "kind": "word",
+   "source": "reference",
+   "category": "irrelevant",
+   "reason": "Bird feathers definition, not medical terminology."
+  },
+  {
+   "term": "Feces",
+   "meaning": "feces",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Meaning just repeats the term."
+  },
+  {
+   "term": "fire",
+   "meaning": "In Empedocles' burning-stick example, the element observed alongside earth (carbon), water (moisture), and air (smoke)",
+   "kind": "word",
+   "source": "reference",
+   "category": "irrelevant",
+   "reason": "Empedocles burning-stick example, not a term."
+  },
+  {
+   "term": "Flexor digitorum longus",
+   "meaning": "The long muscle that flexes (bends) the digits (fingers/toes)",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Flexor digitorum longus|the long muscle that flexes (bends) the toes|word"
+  },
+  {
+   "term": "Glaucoma",
+   "meaning": "Condition of gray/bluish-green clouding (of the eye)",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Glaucoma|group of eye diseases with increased intraocular pressure (Gr. glaukos, gray-green)|word"
+  },
+  {
+   "term": "Gliocyte",
+   "meaning": "Glial cell; glue cell",
+   "kind": "word",
+   "source": "reference",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Gliocyte|glial cell (glia = glue)|word"
+  },
+  {
+   "term": "Glomerulus",
+   "meaning": "Little ball; tuft of capillaries",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Glomerulus|tuft of capillaries in the kidney nephron (little ball)|word"
+  },
+  {
+   "term": "Gluten",
+   "meaning": "gluten",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Gluten = gluten repeats the term."
+  },
+  {
+   "term": "Gonorrhea",
+   "meaning": "gonorrhea",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Gonorrhea = gonorrhea repeats the term."
+  },
+  {
+   "term": "Gynecology",
+   "meaning": "Study of the female (reproductive system)",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Gynecology|medical specialty concerned with women's health and the female reproductive system|word"
+  },
+  {
+   "term": "Gynecomastia",
+   "meaning": "Benign enlargement of glandular tissue of the male breast",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Gynecomastia|enlargement of breast tissue in males|word"
+  },
+  {
+   "term": "hallic/o, halluc/o-",
+   "meaning": "big toe",
+   "kind": "combining form",
+   "source": "book",
+   "category": "duplicate",
+   "reason": "Same sense as hallic/o- (big toe), messier term form.",
+   "keptAs": "hallic/o-|big toe|combining form"
+  },
+  {
+   "term": "Heparin",
+   "meaning": "Substance of/from the liver",
+   "kind": "word",
+   "source": "reference",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Heparin|anticoagulant drug (named for the liver, hepar + -in)|word"
+  },
+  {
+   "term": "Hernia",
+   "meaning": "hernia",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Hernia = hernia repeats the term."
+  },
+  {
+   "term": "Herpetic stomatitis",
+   "meaning": "Inflammation of the mouth pertaining to herpes",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Herpetic stomatitis|herpes simplex infection of the mouth with sores|word"
+  },
+  {
+   "term": "Hirsutism",
+   "meaning": "Condition of excessive hairiness",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Hirsutism|excessive body hair, especially male-pattern hair in women|word"
+  },
+  {
+   "term": "Hives",
+   "meaning": "Urticaria",
+   "kind": "word",
+   "source": "quiz",
+   "category": "backwards",
+   "reason": "English gloss as the term and the Wiley term as the meaning; Urticaria = Hives is kept.",
+   "keptAs": "Urticaria|Hives|word"
+  },
+  {
+   "term": "Holocrine",
+   "meaning": "Pertaining to complete secretion",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Holocrine|secretion in which the whole cell disintegrates to become the secretion|word"
+  },
+  {
+   "term": "Humerus",
+   "meaning": "humerus",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Humerus = humerus repeats the term."
+  },
+  {
+   "term": "hygr/o-",
+   "meaning": "wet, moist",
+   "kind": "combining form",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Same hygr/o- sense; 1253 more complete.",
+   "keptAs": "hygr/o-|moisture, wet, humidity|combining form"
+  },
+  {
+   "term": "Hyperlordosis",
+   "meaning": "Abnormal condition of excessive inward spinal curvature",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Hyperlordosis|excessive inward curvature of the lumbar spine|word"
+  },
+  {
+   "term": "Hypersthenuria",
+   "meaning": "Condition of excessive concentration (strength) in the urine",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Hypersthenuria|excretion of abnormally concentrated urine (high specific gravity)|word"
+  },
+  {
+   "term": "Hypertension",
+   "meaning": "Condition of excessive pressure/tension",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Hypertension|persistently elevated arterial blood pressure|word"
+  },
+  {
+   "term": "Hypogonadism",
+   "meaning": "Condition of diminished testicle/ovaries",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Hypogonadism|inadequate function or hormone production of the gonads (testes or ovaries)|word"
+  },
+  {
+   "term": "ID",
+   "meaning": "intradermal (abbreviation)",
+   "kind": "word",
+   "source": "reference",
+   "category": "duplicate",
+   "reason": "Same abbreviation ID intradermal.",
+   "keptAs": "ID|Intradermal|medical abbreviation"
+  },
+  {
+   "term": "IM",
+   "meaning": "intramuscular (abbreviation)",
+   "kind": "word",
+   "source": "reference",
+   "category": "duplicate",
+   "reason": "Same abbreviation IM intramuscular.",
+   "keptAs": "IM|Intramuscular|medical abbreviation"
+  },
+  {
+   "term": "Inferior",
+   "meaning": "inferior",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Inferior = inferior repeats the term."
+  },
+  {
+   "term": "Insanity",
+   "meaning": "Condition of unsound health/mind",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Insanity|legal term for a severe mental disorder (unsound mind)|word"
+  },
+  {
+   "term": "Insomnia",
+   "meaning": "Condition of not sleeping",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Insomnia|impaired amount or quality of sleep; inability to sleep|word"
+  },
+  {
+   "term": "Insulin",
+   "meaning": "Hormone made by the pancreatic islets; island hormone",
+   "kind": "word",
+   "source": "reference",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Insulin|pancreatic hormone that regulates blood glucose (made in the islets)|word"
+  },
+  {
+   "term": "Ischemia",
+   "meaning": "Condition of holding back/deficient blood supply",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Ischemia|deficient blood supply to a tissue (literally, holding back blood)|word"
+  },
+  {
+   "term": "iv",
+   "meaning": "intravenous (abbreviation); also Roman numeral 4",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Same abbreviation IV intravenous; 1365 more complete.",
+   "keptAs": "IV|Intravenous|medical abbreviation"
+  },
+  {
+   "term": "Jejunum",
+   "meaning": "Empty (middle part of the small intestine)",
+   "kind": "word",
+   "source": "reference",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "jejunum|middle part of the small intestine (literally, empty)|word"
+  },
+  {
+   "term": "Keratoderma",
+   "meaning": "Horny (keratinized) skin",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Keratoderma|abnormal thickening of the skin (horny skin)|word"
+  },
+  {
+   "term": "Ketoaciduria",
+   "meaning": "Condition of ketone acids in the urine",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Ketoaciduria|ketoacids in the urine (ketonuria)|word"
+  },
+  {
+   "term": "Lithogenesis",
+   "meaning": "Creation of a stone",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Lithogenesis|formation of stones (calculi)|word"
+  },
+  {
+   "term": "Lithotripsy",
+   "meaning": "Crushing of a stone",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Lithotripsy|crushing of stones, e.g. with shock waves|word"
+  },
+  {
+   "term": "Lithotripter",
+   "meaning": "Instrument that crushes/grinds a stone",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Lithotripter|device for breaking up kidney stones|word"
+  },
+  {
+   "term": "Lobotomy",
+   "meaning": "Incision into a lobe",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Lobotomy|surgical severing of nerve fibers in a brain lobe (literally, incision into a lobe)|word"
+  },
+  {
+   "term": "Lymphadenopathy",
+   "meaning": "Disease of the lymph glands",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Lymphadenopathy|disease or enlargement of the lymph nodes|word"
+  },
+  {
+   "term": "Mammogram",
+   "meaning": "Image or record of a breast",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Mammogram|radiographic image of the breast|word"
+  },
+  {
+   "term": "Mammography",
+   "meaning": "Process of recording the breast",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Mammography|radiographic imaging of the breast|word"
+  },
+  {
+   "term": "Maxilla",
+   "meaning": "maxilla",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Meaning just repeats the term."
+  },
+  {
+   "term": "Mediastinum",
+   "meaning": "mediastinum",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Meaning just repeats the term."
+  },
+  {
+   "term": "Megakaryocyte",
+   "meaning": "A large-nucleus cell",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Megakaryocyte|large bone-marrow cell that produces platelets|word"
+  },
+  {
+   "term": "Menopause",
+   "meaning": "Cessation of menstruation in older females",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Menopause|permanent cessation of menstruation|word"
+  },
+  {
+   "term": "meta-",
+   "meaning": "after, beyond, change",
+   "kind": "prefix",
+   "source": "reference",
+   "category": "duplicate",
+   "reason": "Same prefix as meta-, met- (card 1605), which is more complete.",
+   "keptAs": "meta-, met-|after, beyond, change|prefix"
+  },
+  {
+   "term": "Metatarsus",
+   "meaning": "metatarsus",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Meaning just repeats the term."
+  },
+  {
+   "term": "Mucus",
+   "meaning": "mucus",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Meaning just repeats the term."
+  },
+  {
+   "term": "Myxedema",
+   "meaning": "Swelling due to mucus (mucinous swelling)",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Myxedema|severe hypothyroidism with mucus-like (mucinous) swelling of the skin (myxa mucus + edema)|word"
+  },
+  {
+   "term": "Narcolepsy",
+   "meaning": "Seizure of sleep (sudden sleep attacks)",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Narcolepsy|sleep disorder with sudden, uncontrollable sleep attacks|word"
+  },
+  {
+   "term": "nasus",
+   "meaning": "nose",
+   "kind": "word",
+   "source": "reference",
+   "category": "duplicate",
+   "reason": "Same term nasus, same meaning as nasus, -i (card 1684), which is more complete.",
+   "keptAs": "nasus, -i|nose (m.), 2nd declension, plural nasi|word"
+  },
+  {
+   "term": "Nausea",
+   "meaning": "nausea",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Meaning just repeats the term."
+  },
+  {
+   "term": "Necrosis",
+   "meaning": "Condition of death",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Necrosis|death of cells or tissue|word"
+  },
+  {
+   "term": "neologism",
+   "meaning": "A new word not found in the parent language(s) from which it is derived",
+   "kind": "word",
+   "source": "reference",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "neologism|a newly coined word|word"
+  },
+  {
+   "term": "Neoplasia",
+   "meaning": "Condition of new formation/growth",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Neoplasia|new abnormal growth of tissue|word"
+  },
+  {
+   "term": "Nephrogram",
+   "meaning": "Record or image of a kidneys",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Nephrogram|radiographic image of the kidneys|word"
+  },
+  {
+   "term": "npo",
+   "meaning": "nothing by mouth",
+   "kind": "word",
+   "source": "reference",
+   "category": "duplicate",
+   "reason": "Same abbreviation NPO, same meaning as card 1754.",
+   "keptAs": "NPO|Nihil per os — Nothing by mouth|medical abbreviation"
+  },
+  {
+   "term": "ob-",
+   "meaning": "against, in the way, toward",
+   "kind": "prefix",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Same prefix ob- as ob-, oc-, op- (card 1776), which lists variants.",
+   "keptAs": "ob-, oc-, op-|against, in the way, facing|prefix"
+  },
+  {
+   "term": "Obstruction",
+   "meaning": "Against process of, condition of",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Obstruction|a blockage; literally the process of building against (ob- against + -ion process of, condition of)|word"
+  },
+  {
+   "term": "Odontoblast",
+   "meaning": "Immature tooth-forming cell",
+   "kind": "word",
+   "source": "reference",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Odontoblast|dentin-forming cell|word"
+  },
+  {
+   "term": "organum",
+   "meaning": "organ; tool",
+   "kind": "word",
+   "source": "reference",
+   "category": "duplicate",
+   "reason": "Same noun as organum, -i card, which is more complete.",
+   "keptAs": "organum, -i|organ (n.), 2nd declension, plural organa|word"
+  },
+  {
+   "term": "Osteoporosis",
+   "meaning": "Abnormal condition of porous bone",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Osteoporosis|loss of bone mass leaving porous, fragile bone|word"
+  },
+  {
+   "term": "pali-",
+   "meaning": "again, once more, backward",
+   "kind": "prefix",
+   "source": "reference",
+   "category": "duplicate",
+   "reason": "Same element as pali-, palin- card.",
+   "keptAs": "pali-, palin-|again, once more, backward|prefix"
+  },
+  {
+   "term": "Panic",
+   "meaning": "panic",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Meaning just repeats the term."
+  },
+  {
+   "term": "Pectus",
+   "meaning": "chest; breast",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Same noun as pectus, pectoris card.",
+   "keptAs": "pectus, pectoris|chest (n.), 3rd declension|word"
+  },
+  {
+   "term": "Penis",
+   "meaning": "penis",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Meaning just repeats the term."
+  },
+  {
+   "term": "Peritoneum",
+   "meaning": "peritoneum",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Meaning just repeats the term."
+  },
+  {
+   "term": "Pharmacopeia",
+   "meaning": "A book or compilation of drugs",
+   "kind": "word",
+   "source": "reference",
+   "category": "not-in-book-or-quiz",
+   "reason": "The term is in neither the Wiley book nor any course quiz."
+  },
+  {
+   "term": "Phlegm",
+   "meaning": "phlegm",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Meaning just repeats the term."
+  },
+  {
+   "term": "phor/o-",
+   "meaning": "bearing (*in psychology, a mental state in respect to emotional well being), carrying, bringing",
+   "kind": "combining form",
+   "source": "book",
+   "category": "duplicate",
+   "reason": "Same element and sense as other phor/o- card, which is more complete.",
+   "keptAs": "phor/o-|to bear, convey; (-phor, -phore) bearer; (-phoresis) transmission|combining form"
+  },
+  {
+   "term": "Phosphatase",
+   "meaning": "Enzyme that acts on phosphates",
+   "kind": "word",
+   "source": "reference",
+   "category": "not-in-book-or-quiz",
+   "reason": "The term is in neither the Wiley book nor any course quiz."
+  },
+  {
+   "term": "Photophobia",
+   "meaning": "Condition of fear of light",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Photophobia|abnormal fear of, or aversion to, light|word"
+  },
+  {
+   "term": "Polyhedral",
+   "meaning": "Pertaining to many sides",
+   "kind": "word",
+   "source": "reference",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Polyhedral|having many plane faces (many seats/bases)|word"
+  },
+  {
+   "term": "Polyp",
+   "meaning": "polyp",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Meaning just repeats the term."
+  },
+  {
+   "term": "Pons",
+   "meaning": "Pontes",
+   "kind": "word",
+   "source": "quiz",
+   "category": "fake",
+   "reason": "Meaning is only the plural form, a parsing artifact; the Wiley Pons card is kept."
+  },
+  {
+   "term": "Posterior",
+   "meaning": "posterior",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Meaning just repeats the term."
+  },
+  {
+   "term": "pr",
+   "meaning": "through the rectum, rectally",
+   "kind": "word",
+   "source": "reference",
+   "category": "duplicate",
+   "reason": "Same abbreviation and sense as PR.",
+   "keptAs": "PR|Per rectum — Through the rectum|medical abbreviation"
+  },
+  {
+   "term": "prae-",
+   "meaning": "before, in front of (Latin spelling of pre-)",
+   "kind": "prefix",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Same element as prae-, pre- card.",
+   "keptAs": "prae-, pre-|before, in front of|prefix"
+  },
+  {
+   "term": "Psychiatry",
+   "meaning": "Medical treatment of the mind",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Psychiatry|medical specialty treating mental disorders|word"
+  },
+  {
+   "term": "Pterygium",
+   "meaning": "Structure resembling a wing",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Pterygium|wing-shaped fibrovascular growth over the cornea|word"
+  },
+  {
+   "term": "Pulmonology",
+   "meaning": "Study of the lung",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Pulmonology|medical specialty of the lungs and respiratory system|word"
+  },
+  {
+   "term": "pv",
+   "meaning": "through the vagina, vaginally",
+   "kind": "word",
+   "source": "reference",
+   "category": "duplicate",
+   "reason": "Same abbreviation and sense as PV (2232).",
+   "keptAs": "PV|Per vaginam — Through the vagina|medical abbreviation"
+  },
+  {
+   "term": "Pyromania",
+   "meaning": "Obsession with fire",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Pyromania|compulsion to set fires|word"
+  },
+  {
+   "term": "Rachischisis",
+   "meaning": "Condition of a split (fissured) spine",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Rachischisis|fissure of the spinal column (spina bifida)|word"
+  },
+  {
+   "term": "Retina",
+   "meaning": "Net-like light-sensitive layer of the eye",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Retina|light-sensitive neural layer at the back of the eye|word"
+  },
+  {
+   "term": "Rhythm",
+   "meaning": "rhythm",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Meaning just repeats the term."
+  },
+  {
+   "term": "Roman numeral I",
+   "meaning": "1",
+   "kind": "word",
+   "source": "reference",
+   "category": "duplicate",
+   "reason": "Same value as the counting card I = one.",
+   "keptAs": "I|one|Roman numeral"
+  },
+  {
+   "term": "rx",
+   "meaning": "prescription",
+   "kind": "word",
+   "source": "reference",
+   "category": "duplicate",
+   "reason": "Same abbreviation and sense as Rx (2354).",
+   "keptAs": "Rx|Recipe — Prescription|medical abbreviation"
+  },
+  {
+   "term": "Saliva",
+   "meaning": "saliva",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Meaning just repeats the term."
+  },
+  {
+   "term": "Sepsis",
+   "meaning": "sepsis",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Meaning just repeats the term."
+  },
+  {
+   "term": "sl",
+   "meaning": "sublingual (under the tongue)",
+   "kind": "word",
+   "source": "reference",
+   "category": "duplicate",
+   "reason": "Same abbreviation and sense as SL (2470).",
+   "keptAs": "SL|Sub linguam — Sublingual|medical abbreviation"
+  },
+  {
+   "term": "Spasm",
+   "meaning": "spasm",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Meaning just repeats the term."
+  },
+  {
+   "term": "Spermatocele",
+   "meaning": "Tumor of the epididymis containing spermatozoa",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Spermatocele|cyst of the epididymis containing sperm|word"
+  },
+  {
+   "term": "Spina bifida",
+   "meaning": "Split (two-part) spine",
+   "kind": "word",
+   "source": "reference",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Spina bifida|neural-tube birth defect with incomplete closure of the spine (literally, split spine)|word"
+  },
+  {
+   "term": "Spondylolisthesis",
+   "meaning": "Condition of a slipped vertebra",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Spondylolisthesis|forward slipping of one vertebra over the one below|word"
+  },
+  {
+   "term": "Stasis",
+   "meaning": "Standing still; stoppage",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Stasis|stoppage or slowing of flow|word"
+  },
+  {
+   "term": "Steatorrhea",
+   "meaning": "Discharge (flow) of fat",
+   "kind": "word",
+   "source": "reference",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Steatorrhea|excess fat in the stool (steat/o fat + -rrhea flow)|word"
+  },
+  {
+   "term": "Stethoscope",
+   "meaning": "An instrument for examining the chest",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Stethoscope|instrument for listening to sounds within the body, esp. the chest|word"
+  },
+  {
+   "term": "Superior",
+   "meaning": "superior",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Meaning just repeats the term."
+  },
+  {
+   "term": "Syphilis",
+   "meaning": "syphilis",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Meaning just repeats the term."
+  },
+  {
+   "term": "Tabetic",
+   "meaning": "Pertaining to wasting",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Tabetic|pertaining to tabes (wasting), especially tabes dorsalis|word"
+  },
+  {
+   "term": "tachy-",
+   "meaning": "quick, rapid",
+   "kind": "combining form",
+   "source": "book",
+   "category": "duplicate",
+   "reason": "Same prefix tachy- as card 2617, which has the fuller meaning.",
+   "keptAs": "tachy-|rapid, quick, speed|prefix"
+  },
+  {
+   "term": "Teratogenic",
+   "meaning": "Pertaining to the creation of a birth defect",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Teratogenic|capable of causing birth defects|word"
+  },
+  {
+   "term": "Teratoma",
+   "meaning": "Germ cell tumor that may contain several different types of tissue",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Teratoma|germ-cell tumor containing several tissue types|word"
+  },
+  {
+   "term": "thorac/o, thorax-",
+   "meaning": "thorax",
+   "kind": "combining form",
+   "source": "book",
+   "category": "duplicate",
+   "reason": "Malformed 'thorac/o, thorax-' duplicates thorac/o- (card 2679).",
+   "keptAs": "thorac/o-|thorax, chest|combining form"
+  },
+  {
+   "term": "Trachea",
+   "meaning": "trachea",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Meaning just repeats the term."
+  },
+  {
+   "term": "Ulcer",
+   "meaning": "ulcer",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Meaning just repeats the term."
+  },
+  {
+   "term": "Ulna",
+   "meaning": "ulna",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Meaning just repeats the term."
+  },
+  {
+   "term": "Urobilin",
+   "meaning": "Substance (bile pigment) of urine",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Urobilin|urine pigment derived from bilirubin|word"
+  },
+  {
+   "term": "Uvula",
+   "meaning": "uvula",
+   "kind": "word",
+   "source": "book",
+   "category": "useless",
+   "reason": "Meaning just repeats the term."
+  },
+  {
+   "term": "Vulvodynia",
+   "meaning": "Pain of the vulva",
+   "kind": "word",
+   "source": "quiz",
+   "category": "duplicate",
+   "reason": "Merged into the restored card for the same term (Taber's wording kept: the term is in the Wiley book or a course quiz).",
+   "keptAs": "Vulvodynia|chronic vulvar pain|word"
+  }
+ ]
+}

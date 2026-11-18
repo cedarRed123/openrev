@@ -1,0 +1,39 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Any signed-in Google account may use the app, but only inside its own /users/{uid}.
+    // Owner-only material is gated on the one verified owner address.
+    function isAllowedEmail() {
+      return request.auth != null
+        && request.auth.token.email_verified == true
+        && request.auth.token.email.lower() == 'ntfishman@gmail.com';
+    }
+
+    // Everyone signs in with their own Google account and may touch only their own subtree.
+    match /users/{uid}/{allPaths=**} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+    }
+
+    // Book indexes, one per folder, so each class can carry its own textbook.
+    // Readable and writable only by the allowed owner, so scanned textbook
+    // content never becomes public the way a bundled asset would.
+    match /bookIndexes/{folderId} {
+      allow read, write: if isAllowedEmail();
+
+      match /docs/{docId} {
+        allow read, write: if isAllowedEmail();
+      }
+    }
+
+    // CI publishes only the current Hosting release SHA. Any signed-in user can listen
+    // to this document. Client SDKs cannot list the collection or write the marker.
+    match /appMetadata/release {
+      allow get: if request.auth != null;
+    }
+
+    // Everything outside these paths stays closed.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

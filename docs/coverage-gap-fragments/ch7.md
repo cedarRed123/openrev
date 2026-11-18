@@ -1,0 +1,30 @@
+## Book chapter 7 — Musculoskeletal System
+**Reviewed pages:** 16_5–16_21, 17_1–17_24, 18_1–18_22, 19_1–19_27, 20_1–20_5 (about 110 pages; image-only pages viewed: 5 — 16_16 long-bone figure, 17_2 Galen skeleton engraving, 18_6 lictor with fasces, 19_3 tree-splint plate, 19_15 fracture-type figure; the other figure-only pages, e.g. 17_16, 19_7, 19_17/19/21/25, were read from their captions in the OCR).
+**Actual structure (in order):**
+- General parts of the musculoskeletal system: bone, joint, ligament, cartilage/menisci, muscle, tendon, fascia, bursa (16_5–16_10; word-element table 16_11–16_13; review 16_14–16_15).
+- Parts of bones: head/neck/body, physis and its prefixes, marrow, periosteum/endosteum, foramen, lamina (16_15–16_20, Fig. 7.4 on 16_16–16_17).
+- Lessons from History: Galen’s Bones for Beginners (16_20–17_7, Figs. 7.5–7.7).
+- Skeletal bones: axial and appendicular Latin roots (17_8–17_17), word tables (17_18–17_24), review (18_1–18_2).
+- Parts and movements of muscles: types, belly, tendon, sarcomere, myofibers, fascicle, myo-sheaths (18_3–18_9, review 18_9–18_10).
+- Lessons from History: Muscles in ancient Greek medicine, naming conventions, Vesalius, action roots (18_10–19_2, Figs. 7.17–7.19).
+- Lessons from History: Orthopedics and Hippocratic medicine: Andry, On Fractures, On Joints, tools, spine, hip, foot, necrosis, arthritis (19_2–19_12, Figs. 7.20–7.24).
+- Orthopedic terms: general terms, fracture types (Fig. 7.25), spine pathologies, joint/bone/muscle pathologies (19_13–19_27), word table and review (20_1–20_5).
+**Already covered by the app:** Quiz 7 (Final Review) tests Latin translation, muscle-function phrases, plurals, about 50 word-analysis and 20 word-synthesis items on these roots, bone identification, SOAP notes, and directional terms; 7.8 "galen-bones-muscles" tests bones-before-muscles, skeletos, Alexandria, heart-not-a-muscle, ventricles, Andry and PEDIA; 7.9 repeats 15 Quiz 7 items. Terminology lessons (all 10, pages 16_10–20_5) already give the root lists, the Achilles etymology, fasces, Galen’s two-part muscle theory, masseter/sphincter, Vesalius, talipes/cavus/planus/varus/valgus, the fracture list and spine pathologies in summary form. History lessons cover Galen, fracture reduction, Mochlion/Pompeii, clubfoot, Andry, gout and necrosis at a general level.
+**Verified gaps:** (quiz = new `chapter7.75`, 78 questions in 5 sections; History/Terminology edits are guide appendices)
+
+| Item | Source evidence | Destination |
+|---|---|---|
+| Galen’s diarthrosis/synarthrosis, synovial = diarthrosis, three symphyses, syndesmos, synovia vs synovium, egg-white origin, Paracelsus | 16_6, 16_8 | Quiz 7.75 `joints-and-bone-parts` 1–6; History lesson "Galen’s anatomy of bones and muscles" guide (note: that lesson’s pages 16_5–16_9 are the joint pages, not the existing muscle text) |
+| Bones = earth; mouse/muscle; bursa money bag; Heister and Achilles; Statius; Demosthenes pebbles | 16_5, 16_6, 16_9, 16_10 | Quiz `joints-and-bone-parts` 7–12; History L1 guide |
+| Myelos dual meaning and Galen, red vs yellow marrow, apophysis/metaphysis, PHYT/PHYMA, bone shape classes | 16_15–16_18 | Quiz 13–17; Terminology "Word elements for joints, tendons, and bone parts" guide |
+| Ape/Barbary macaque skeleton, head-to-heel survey, lambdoid suture | 17_1 | Quiz `galen-skeleton-names` 1–3; History lesson "Fractures, dislocations, and practical orthopedics" guide |
+| Atlas not an ancient name, what Atlas held, 24 vertebrae, Geococcyx, korax raven, hebe, myle/MYL, astragalos die, perone brooch, phalanx battle formation, 56 phalanges | 17_3–17_6, 17_12, 17_15 | Quiz `galen-skeleton-names` 4–14; Terminology "Galen’s Greek names…" and "Anatomical Latin roots…" guides |
+| Striated types, insertion vs origin, myo-sheath hierarchy | 18_3–18_7, 18_9–18_10 review | Quiz `muscle-structure-and-naming` 1–3; Terminology "Word elements for muscle structure" guide |
+| Nerve vs tendon injury, psychikon pneuma, glossocomion, two-part muscle theory | 18_11–18_13 | Quiz 4–7; History lesson "Clubfoot, posture, and corrective devices" guide |
+| Masseteres in On Joints, sphincter/Sphinx, Vesalius action name, 1895 standardization, origin-then-insertion compounds, sternocleidomastoid, ligament naming, muscle adjectives | 18_13–18_18 | Quiz 8–16; Terminology "History and conventions of naming muscles" guide |
+| Cheirourgikos, Head Wounds, open/closed reduction, internal fixation, narthekes, sepsis, olisthanon, tools (mochlos, ostagra, osteotome, scamnon), kyphotic/lordotic regions, scoliosis side, hip dislocation in children, genu varum/valgum and hallux valgus, club foot, foot management, osteonecrosis, gutta/humors | 19_2–19_12, 19_24 | Quiz `hippocratic-orthopedics` 1–20; History lessons (clubfoot guide, gout/necrosis guide); Terminology "Muscle action roots and foot deformities" and "Spine, joint, and bone pathology terms" guides |
+| Fracture types (impacted, greenstick, avulsion, compound), sprain vs strain, reduction = leading back, prosthesis, DJD, podagra, 2.5 SD, frozen shoulder | 19_13–19_16, 20_4–20_5, 16_14 | Quiz `orthopedic-term-distinctions` 1–11; Terminology "Orthopedic terms…" and "Orthopedic word elements…" guides |
+| Andry/PEDIA, desmorrhexis, reductions already tested | 19_2, 19_14 | left out — already in 7.8 / Quiz 7 |
+| Bibliographic "Some Suggested Readings", tempus/gray-hair speculation, fibra’s classical meaning, Pechys unit of length, ~650 muscles, Popeye sign | 17_7, 18_13, 18_5, 17_5 | left out — trivia or bibliography |
+
+**Not verified / unavailable:** No OCR was garbled enough to need guessing. Figure-only pages other than the five listed were not opened as images; nothing was taken from them beyond their OCR captions. Two book inconsistencies were noted and not used: spondylosis is "degenerative changes" on 19_10 but "ankylosing of vertebrae" on 19_22; the History lesson guides for pages 16_5–16_9 and 16_20–17_1 describe muscle/Galen material that is not on those pages (existing text left unchanged; new sentences were appended for what the pages actually say). The lead must register `7.75` in schedule/playlist/folders.

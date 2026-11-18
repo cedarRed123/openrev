@@ -1,0 +1,6417 @@
+[
+ {
+  "term": "ARTHR",
+  "meaning": "joint",
+  "kind": "root",
+  "origin": "Gr. arthron, joint",
+  "examples": [
+   "arthralgia",
+   "osteoarthritis"
+  ],
+  "chunk": 2,
+  "page": 11,
+  "yfrac": 0.62
+ },
+ {
+  "term": "VEN",
+  "meaning": "vein",
+  "kind": "root",
+  "origin": "L. vena, vein",
+  "examples": [
+   "venectomy",
+   "intravenous"
+  ],
+  "chunk": 2,
+  "page": 11,
+  "yfrac": 0.65
+ },
+ {
+  "term": "CORPOR",
+  "meaning": "body",
+  "kind": "root",
+  "origin": "L. corpus, corporis, body",
+  "examples": [
+   "corporeal",
+   "bicorporate"
+  ],
+  "chunk": 2,
+  "page": 11,
+  "yfrac": 0.82
+ },
+ {
+  "term": "HEPAT",
+  "meaning": "liver",
+  "kind": "root",
+  "origin": "Gr. hepar, hepatos, liver",
+  "examples": [
+   "hepatitis",
+   "hepatalgia"
+  ],
+  "chunk": 2,
+  "page": 11,
+  "yfrac": 0.85
+ },
+ {
+  "term": "FER",
+  "meaning": "to bear, carry",
+  "kind": "root",
+  "origin": "L. ferre, latus, to bear, carry",
+  "examples": [
+   "seminiferous",
+   "sublation"
+  ],
+  "chunk": 2,
+  "page": 12,
+  "yfrac": 0.06
+ },
+ {
+  "term": "LAT",
+  "meaning": "to bear, carry",
+  "kind": "root",
+  "origin": "L. ferre, latus, to bear, carry",
+  "examples": [
+   "seminiferous",
+   "sublation"
+  ],
+  "chunk": 2,
+  "page": 12,
+  "yfrac": 0.06
+ },
+ {
+  "term": "SOM",
+  "meaning": "body",
+  "kind": "root",
+  "origin": "Gr. soma, somatos, body",
+  "examples": [
+   "somesthetic",
+   "somatogenic"
+  ],
+  "chunk": 2,
+  "page": 12,
+  "yfrac": 0.09
+ },
+ {
+  "term": "SOMAT",
+  "meaning": "body",
+  "kind": "root",
+  "origin": "Gr. soma, somatos, body",
+  "examples": [
+   "somesthetic",
+   "somatogenic"
+  ],
+  "chunk": 2,
+  "page": 12,
+  "yfrac": 0.09
+ },
+ {
+  "term": "CORPOR",
+  "meaning": "body",
+  "kind": "root",
+  "origin": "L. corpus, corporis, body",
+  "examples": [
+   "Corpus"
+  ],
+  "chunk": 2,
+  "page": 12,
+  "yfrac": 0.28
+ },
+ {
+  "term": "HEPAT",
+  "meaning": "liver",
+  "kind": "root",
+  "origin": "Gr. hepar, hepatos, liver",
+  "examples": [
+   "Hepar"
+  ],
+  "chunk": 2,
+  "page": 12,
+  "yfrac": 0.32
+ },
+ {
+  "term": "DERM",
+  "meaning": "skin, hide",
+  "kind": "root",
+  "origin": "Gr. derma, dermatos, skin, hide",
+  "examples": [
+   "Derma"
+  ],
+  "chunk": 2,
+  "page": 12,
+  "yfrac": 0.36
+ },
+ {
+  "term": "DERMAT",
+  "meaning": "skin, hide",
+  "kind": "root",
+  "origin": "Gr. derma, dermatos, skin, hide",
+  "examples": [
+   "Derma"
+  ],
+  "chunk": 2,
+  "page": 12,
+  "yfrac": 0.36
+ },
+ {
+  "term": "EU-",
+  "meaning": "normal",
+  "kind": "prefix",
+  "origin": "Gr.",
+  "examples": [
+   "eupnea (normal breathing)"
+  ],
+  "chunk": 2,
+  "page": 12,
+  "yfrac": 0.68
+ },
+ {
+  "term": "DYS-",
+  "meaning": "difficult",
+  "kind": "prefix",
+  "origin": "Gr.",
+  "examples": [
+   "dyspnea (difficult breathing)"
+  ],
+  "chunk": 2,
+  "page": 12,
+  "yfrac": 0.71
+ },
+ {
+  "term": "INTRA-",
+  "meaning": "within",
+  "kind": "prefix",
+  "origin": "L.",
+  "examples": [
+   "intracystic (pertaining to within a bladder)"
+  ],
+  "chunk": 2,
+  "page": 12,
+  "yfrac": 0.74
+ },
+ {
+  "term": "EXTRA-",
+  "meaning": "outside",
+  "kind": "prefix",
+  "origin": "L.",
+  "examples": [
+   "extracystic (pertaining to outside a bladder)"
+  ],
+  "chunk": 2,
+  "page": 12,
+  "yfrac": 0.77
+ },
+ {
+  "term": "-OMA",
+  "meaning": "tumor, swelling",
+  "kind": "suffix",
+  "origin": "Gr. oma",
+  "examples": [
+   "dermatoma (skin tumor)"
+  ],
+  "chunk": 2,
+  "page": 13,
+  "yfrac": 0.19
+ },
+ {
+  "term": "-ITIS",
+  "meaning": "inflammation",
+  "kind": "suffix",
+  "origin": "Gr. itis",
+  "examples": [
+   "dermatitis (inflammation of the skin)"
+  ],
+  "chunk": 2,
+  "page": 13,
+  "yfrac": 0.23
+ },
+ {
+  "term": "-OSIS",
+  "meaning": "condition (typically pathological)",
+  "kind": "suffix",
+  "origin": "Gr. osis",
+  "examples": [
+   "dermatosis (pathological condition of the skin)"
+  ],
+  "chunk": 2,
+  "page": 13,
+  "yfrac": 0.27
+ },
+ {
+  "term": "-IC",
+  "meaning": "pertaining to",
+  "kind": "suffix",
+  "origin": "",
+  "examples": [
+   "phobic (pertaining to fear)"
+  ],
+  "chunk": 2,
+  "page": 13,
+  "yfrac": 0.46
+ },
+ {
+  "term": "-IA",
+  "meaning": "condition",
+  "kind": "suffix",
+  "origin": "",
+  "examples": [
+   "hemiplegia (condition of paralysis of half the body)"
+  ],
+  "chunk": 2,
+  "page": 13,
+  "yfrac": 0.5
+ },
+ {
+  "term": "-ATE",
+  "meaning": "to apply, perform",
+  "kind": "suffix",
+  "origin": "",
+  "examples": [
+   "ligate (to apply a ligature)"
+  ],
+  "chunk": 2,
+  "page": 13,
+  "yfrac": 0.54
+ },
+ {
+  "term": "-AD",
+  "meaning": "toward",
+  "kind": "suffix",
+  "origin": "",
+  "examples": [
+   "cephalad (toward the head)"
+  ],
+  "chunk": 2,
+  "page": 13,
+  "yfrac": 0.58
+ },
+ {
+  "term": "SOM, SOMAT",
+  "meaning": "a body",
+  "kind": "combining form",
+  "origin": "Gr. soma, somatos, body",
+  "examples": [
+   "somesthetic"
+  ],
+  "chunk": 2,
+  "page": 13,
+  "yfrac": 0.85
+ },
+ {
+  "term": "-SOME",
+  "meaning": "a body",
+  "kind": "suffix",
+  "origin": "",
+  "examples": [
+   "chromosome"
+  ],
+  "chunk": 2,
+  "page": 13,
+  "yfrac": 0.88
+ },
+ {
+  "term": "LOG",
+  "meaning": "word, speech",
+  "kind": "root",
+  "origin": "Gr. logos, word, speech",
+  "examples": [
+   "logorrhea"
+  ],
+  "chunk": 2,
+  "page": 13,
+  "yfrac": 0.91
+ },
+ {
+  "term": "-LOGY",
+  "meaning": "the study of",
+  "kind": "suffix",
+  "origin": "",
+  "examples": [
+   "hepatology"
+  ],
+  "chunk": 2,
+  "page": 13,
+  "yfrac": 0.94
+ },
+ {
+  "term": "-SOME (SOME, SOMA)",
+  "meaning": "a body",
+  "kind": "suffix",
+  "origin": "",
+  "examples": [
+   "hypoanosoma"
+  ],
+  "chunk": 2,
+  "page": 14,
+  "yfrac": 0.13
+ },
+ {
+  "term": "-PTOSIS",
+  "meaning": "a downward displacement",
+  "kind": "suffix",
+  "origin": "Gr. ptosis, a falling",
+  "examples": [
+   "blepharoptosis"
+  ],
+  "chunk": 2,
+  "page": 14,
+  "yfrac": 0.18
+ },
+ {
+  "term": "-a",
+  "meaning": "plural: -ae",
+  "kind": "suffix",
+  "origin": "Latin plural rule",
+  "examples": [
+   "vertebra -> vertebrae"
+  ],
+  "chunk": 3,
+  "page": 8,
+  "yfrac": 0.78
+ },
+ {
+  "term": "-ax (-ex, -ix)",
+  "meaning": "plural: -aces, -ices",
+  "kind": "suffix",
+  "origin": "Latin plural rule",
+  "examples": [
+   "thorax -> thoraces",
+   "apex -> apices",
+   "fornix -> fornices"
+  ],
+  "chunk": 3,
+  "page": 8,
+  "yfrac": 0.82
+ },
+ {
+  "term": "-en",
+  "meaning": "plural: -ina",
+  "kind": "suffix",
+  "origin": "Latin plural rule",
+  "examples": [
+   "foramen -> foramina"
+  ],
+  "chunk": 3,
+  "page": 8,
+  "yfrac": 0.87
+ },
+ {
+  "term": "-is",
+  "meaning": "plural: -es",
+  "kind": "suffix",
+  "origin": "Greek/Latin plural rule",
+  "examples": [
+   "diagnosis -> diagnoses"
+  ],
+  "chunk": 3,
+  "page": 8,
+  "yfrac": 0.9
+ },
+ {
+  "term": "-itis",
+  "meaning": "plural: -itides",
+  "kind": "suffix",
+  "origin": "Greek plural rule",
+  "examples": [
+   "arthritis -> arthritides"
+  ],
+  "chunk": 3,
+  "page": 8,
+  "yfrac": 0.93
+ },
+ {
+  "term": "-ons (-ens, -ans)",
+  "meaning": "plural: -ontes (-entes, -antes)",
+  "kind": "suffix",
+  "origin": "Greek/Latin plural rule",
+  "examples": [
+   "pons -> pontes",
+   "dens -> dentes"
+  ],
+  "chunk": 3,
+  "page": 8,
+  "yfrac": 0.96
+ },
+ {
+  "term": "-oma",
+  "meaning": "plural: -omata",
+  "kind": "suffix",
+  "origin": "Greek plural rule",
+  "examples": [
+   "neuroma -> neuromata"
+  ],
+  "chunk": 3,
+  "page": 8,
+  "yfrac": 0.99
+ },
+ {
+  "term": "-on",
+  "meaning": "plural: -a",
+  "kind": "suffix",
+  "origin": "Greek plural rule",
+  "examples": [
+   "phenomenon -> phenomena"
+  ],
+  "chunk": 3,
+  "page": 9,
+  "yfrac": 0.14
+ },
+ {
+  "term": "-um",
+  "meaning": "plural: -a",
+  "kind": "suffix",
+  "origin": "Latin plural rule",
+  "examples": [
+   "brachium -> brachia"
+  ],
+  "chunk": 3,
+  "page": 9,
+  "yfrac": 0.17
+ },
+ {
+  "term": "-us",
+  "meaning": "plural: -i",
+  "kind": "suffix",
+  "origin": "Latin plural rule",
+  "examples": [
+   "fungus -> fungi"
+  ],
+  "chunk": 3,
+  "page": 9,
+  "yfrac": 0.2
+ },
+ {
+  "term": "NEUR/O",
+  "meaning": "nerve",
+  "kind": "combining form",
+  "origin": "Gr. neuron, nerve",
+  "examples": [],
+  "chunk": 3,
+  "page": 15,
+  "yfrac": 0.12
+ },
+ {
+  "term": "ANTI-",
+  "meaning": "against, opposed to",
+  "kind": "prefix",
+  "origin": "Gr. anti",
+  "examples": [],
+  "chunk": 3,
+  "page": 15,
+  "yfrac": 0.15
+ },
+ {
+  "term": "ANTE-",
+  "meaning": "before, forward",
+  "kind": "prefix",
+  "origin": "L. ante",
+  "examples": [],
+  "chunk": 3,
+  "page": 15,
+  "yfrac": 0.18
+ },
+ {
+  "term": "-CELE",
+  "meaning": "tumor, swelling, hernia",
+  "kind": "suffix",
+  "origin": "Gr. kele",
+  "examples": [],
+  "chunk": 3,
+  "page": 15,
+  "yfrac": 0.21
+ },
+ {
+  "term": "A-, AN-",
+  "meaning": "not, without",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "achromatic",
+   "analgesic"
+  ],
+  "chunk": 4,
+  "page": 1,
+  "yfrac": 0.22
+ },
+ {
+  "term": "AMPHI-, AMPHO-",
+  "meaning": "around about, both, both sides, in two ways",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "amphibious",
+   "amphodiplopia"
+  ],
+  "chunk": 4,
+  "page": 1,
+  "yfrac": 0.27
+ },
+ {
+  "term": "ANA-, ANO-",
+  "meaning": "upward, back, against, again",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "anaphoria",
+   "anotropia"
+  ],
+  "chunk": 4,
+  "page": 1,
+  "yfrac": 0.32
+ },
+ {
+  "term": "ANTI-",
+  "meaning": "against, opposed to",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "anticoagulant"
+  ],
+  "chunk": 4,
+  "page": 1,
+  "yfrac": 0.36
+ },
+ {
+  "term": "APO-",
+  "meaning": "away/apart from, derived from",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "apoenzyme"
+  ],
+  "chunk": 4,
+  "page": 1,
+  "yfrac": 0.39
+ },
+ {
+  "term": "DI-",
+  "meaning": "twice, double, two",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "dicephalous"
+  ],
+  "chunk": 4,
+  "page": 1,
+  "yfrac": 0.42
+ },
+ {
+  "term": "DIA-",
+  "meaning": "through, across",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "dialysis"
+  ],
+  "chunk": 4,
+  "page": 1,
+  "yfrac": 0.45
+ },
+ {
+  "term": "DICHO-",
+  "meaning": "in two, twofold",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "dichotomy"
+  ],
+  "chunk": 4,
+  "page": 1,
+  "yfrac": 0.48
+ },
+ {
+  "term": "DYS-",
+  "meaning": "difficult, painful, faulty",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "dystrophy"
+  ],
+  "chunk": 4,
+  "page": 1,
+  "yfrac": 0.51
+ },
+ {
+  "term": "EC-, EK-, EX-",
+  "meaning": "out of, outside",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "ectopia",
+   "ekphorize",
+   "exophthalmus"
+  ],
+  "chunk": 4,
+  "page": 1,
+  "yfrac": 0.56
+ },
+ {
+  "term": "ECTO-",
+  "meaning": "on the outside",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "ectoderm"
+  ],
+  "chunk": 4,
+  "page": 1,
+  "yfrac": 0.62
+ },
+ {
+  "term": "EN-, EM-",
+  "meaning": "in, within",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "encephalon",
+   "empyesis"
+  ],
+  "chunk": 4,
+  "page": 1,
+  "yfrac": 0.66
+ },
+ {
+  "term": "ENDO-, ENTO-",
+  "meaning": "within",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "endocardium",
+   "entoblast"
+  ],
+  "chunk": 4,
+  "page": 1,
+  "yfrac": 0.72
+ },
+ {
+  "term": "EPI-, EPH-",
+  "meaning": "upon, on",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "epidermal",
+   "ephemeral"
+  ],
+  "chunk": 4,
+  "page": 2,
+  "yfrac": 0.13
+ },
+ {
+  "term": "ESO-",
+  "meaning": "inward, within",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "esotropia"
+  ],
+  "chunk": 4,
+  "page": 2,
+  "yfrac": 0.17
+ },
+ {
+  "term": "EU-",
+  "meaning": "well, normal, good",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "eupnea"
+  ],
+  "chunk": 4,
+  "page": 2,
+  "yfrac": 0.2
+ },
+ {
+  "term": "EXO-",
+  "meaning": "outside of, outward",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "exogamy"
+  ],
+  "chunk": 4,
+  "page": 2,
+  "yfrac": 0.23
+ },
+ {
+  "term": "HEMI-",
+  "meaning": "half, partly",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "hemiparalysis"
+  ],
+  "chunk": 4,
+  "page": 2,
+  "yfrac": 0.26
+ },
+ {
+  "term": "HYPER-",
+  "meaning": "above, beyond, excessive",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "hypertonic"
+  ],
+  "chunk": 4,
+  "page": 2,
+  "yfrac": 0.29
+ },
+ {
+  "term": "HYPO-",
+  "meaning": "under, below, deficient",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "hypotonic"
+  ],
+  "chunk": 4,
+  "page": 2,
+  "yfrac": 0.32
+ },
+ {
+  "term": "KATA-, CATA-, CAT-",
+  "meaning": "down, downward, against, complete, intensive",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "katathermometer",
+   "catatonic",
+   "cathode"
+  ],
+  "chunk": 4,
+  "page": 2,
+  "yfrac": 0.37
+ },
+ {
+  "term": "META-, MET-",
+  "meaning": "after, beyond, change",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "metastasis",
+   "metencephalon"
+  ],
+  "chunk": 4,
+  "page": 2,
+  "yfrac": 0.43
+ },
+ {
+  "term": "OPISTHO-",
+  "meaning": "behind, backward",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "opisthotonos"
+  ],
+  "chunk": 4,
+  "page": 2,
+  "yfrac": 0.47
+ },
+ {
+  "term": "PALI-, PALIN-",
+  "meaning": "again, once more, backward",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "paligraphia",
+   "palinmnesia"
+  ],
+  "chunk": 4,
+  "page": 2,
+  "yfrac": 0.5
+ },
+ {
+  "term": "PARA-",
+  "meaning": "alongside, beyond, opposite; abnormal",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "paranoia"
+  ],
+  "chunk": 4,
+  "page": 2,
+  "yfrac": 0.55
+ },
+ {
+  "term": "PERI-",
+  "meaning": "around",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "periosteum"
+  ],
+  "chunk": 4,
+  "page": 2,
+  "yfrac": 0.59
+ },
+ {
+  "term": "PRO-",
+  "meaning": "before, in front of, forward",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "proenzyme"
+  ],
+  "chunk": 4,
+  "page": 2,
+  "yfrac": 0.62
+ },
+ {
+  "term": "PROS-",
+  "meaning": "toward, in addition, near",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "prosthesis"
+  ],
+  "chunk": 4,
+  "page": 2,
+  "yfrac": 0.65
+ },
+ {
+  "term": "PROSO-",
+  "meaning": "forward, before",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "prosoplasia"
+  ],
+  "chunk": 4,
+  "page": 2,
+  "yfrac": 0.68
+ },
+ {
+  "term": "SYN-, SYM-",
+  "meaning": "together, with",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "syndactyly",
+   "symbiology"
+  ],
+  "chunk": 4,
+  "page": 2,
+  "yfrac": 0.72
+ },
+ {
+  "term": "A-, AB-",
+  "meaning": "away/apart from",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "avulsion",
+   "abduct"
+  ],
+  "chunk": 4,
+  "page": 2,
+  "yfrac": 0.86
+ },
+ {
+  "term": "AD-, AF-",
+  "meaning": "toward, to, near",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "adduct",
+   "afferent"
+  ],
+  "chunk": 4,
+  "page": 3,
+  "yfrac": 0.12
+ },
+ {
+  "term": "AMBI-",
+  "meaning": "around, on both sides, both, twofold",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "ambiopia"
+  ],
+  "chunk": 4,
+  "page": 3,
+  "yfrac": 0.16
+ },
+ {
+  "term": "ANTE-",
+  "meaning": "before",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "antepartum"
+  ],
+  "chunk": 4,
+  "page": 3,
+  "yfrac": 0.19
+ },
+ {
+  "term": "BI-, BIN-",
+  "meaning": "twice, two, double, twofold",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "biped",
+   "binaural"
+  ],
+  "chunk": 4,
+  "page": 3,
+  "yfrac": 0.22
+ },
+ {
+  "term": "CIRCUM-",
+  "meaning": "around",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "circumduct"
+  ],
+  "chunk": 4,
+  "page": 3,
+  "yfrac": 0.26
+ },
+ {
+  "term": "CON-, COL-, COM-, CO-, COR-",
+  "meaning": "with, together, complete",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "congenital",
+   "colligate",
+   "complication",
+   "cohesion",
+   "corrugator"
+  ],
+  "chunk": 4,
+  "page": 3,
+  "yfrac": 0.31
+ },
+ {
+  "term": "CONTRA-",
+  "meaning": "against, opposite",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "contralateral"
+  ],
+  "chunk": 4,
+  "page": 3,
+  "yfrac": 0.4
+ },
+ {
+  "term": "DE-",
+  "meaning": "down from, from, not",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "delactation"
+  ],
+  "chunk": 4,
+  "page": 3,
+  "yfrac": 0.43
+ },
+ {
+  "term": "DEMI-",
+  "meaning": "half, part",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "demifacet"
+  ],
+  "chunk": 4,
+  "page": 3,
+  "yfrac": 0.46
+ },
+ {
+  "term": "DIS-, DIF-",
+  "meaning": "apart from, separate",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "distract",
+   "difference"
+  ],
+  "chunk": 4,
+  "page": 3,
+  "yfrac": 0.49
+ },
+ {
+  "term": "E-, EX-, EF-",
+  "meaning": "out of, off",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "evagination",
+   "extend",
+   "efferent"
+  ],
+  "chunk": 4,
+  "page": 3,
+  "yfrac": 0.54
+ },
+ {
+  "term": "EXTRA-, EXTRO-",
+  "meaning": "outside, beyond",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "extrapulmonary",
+   "extrovert"
+  ],
+  "chunk": 4,
+  "page": 3,
+  "yfrac": 0.61
+ },
+ {
+  "term": "IN-, IM-, IL-, IR-",
+  "meaning": "into, in, against, not",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "induction",
+   "imperfect",
+   "illiterate",
+   "irradiate"
+  ],
+  "chunk": 4,
+  "page": 3,
+  "yfrac": 0.66
+ },
+ {
+  "term": "INFRA-",
+  "meaning": "below, lower",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "infraorbital"
+  ],
+  "chunk": 4,
+  "page": 3,
+  "yfrac": 0.74
+ },
+ {
+  "term": "INTER-",
+  "meaning": "between",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "intercostal"
+  ],
+  "chunk": 4,
+  "page": 3,
+  "yfrac": 0.77
+ },
+ {
+  "term": "INTRA-",
+  "meaning": "within, during",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "intradermal"
+  ],
+  "chunk": 4,
+  "page": 3,
+  "yfrac": 0.8
+ },
+ {
+  "term": "INTRO-",
+  "meaning": "within, inward",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "introvert"
+  ],
+  "chunk": 4,
+  "page": 3,
+  "yfrac": 0.83
+ },
+ {
+  "term": "INTUS-",
+  "meaning": "within",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "intussusception"
+  ],
+  "chunk": 4,
+  "page": 3,
+  "yfrac": 0.86
+ },
+ {
+  "term": "JUXTA-",
+  "meaning": "beside, near to",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "juxtapyloric"
+  ],
+  "chunk": 4,
+  "page": 3,
+  "yfrac": 0.9
+ },
+ {
+  "term": "NON-",
+  "meaning": "not, without",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "nonocclusion"
+  ],
+  "chunk": 4,
+  "page": 4,
+  "yfrac": 0.12
+ },
+ {
+  "term": "OB-, OC-, OP-",
+  "meaning": "against, in the way, facing",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "obstruction",
+   "occlusion",
+   "opposition"
+  ],
+  "chunk": 4,
+  "page": 4,
+  "yfrac": 0.16
+ },
+ {
+  "term": "PER-",
+  "meaning": "through, throughout, intensive",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "percutaneous"
+  ],
+  "chunk": 4,
+  "page": 4,
+  "yfrac": 0.22
+ },
+ {
+  "term": "POST-",
+  "meaning": "after, behind",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "postoperative"
+  ],
+  "chunk": 4,
+  "page": 4,
+  "yfrac": 0.25
+ },
+ {
+  "term": "PRAE-, PRE-",
+  "meaning": "before, in front of",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "precordium"
+  ],
+  "chunk": 4,
+  "page": 4,
+  "yfrac": 0.28
+ },
+ {
+  "term": "PRO-",
+  "meaning": "before, in front of, forth",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "protuberance"
+  ],
+  "chunk": 4,
+  "page": 4,
+  "yfrac": 0.31
+ },
+ {
+  "term": "RE-",
+  "meaning": "again, back, intensive",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "renascent"
+  ],
+  "chunk": 4,
+  "page": 4,
+  "yfrac": 0.34
+ },
+ {
+  "term": "RETRO-",
+  "meaning": "backward, behind",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "retroflexed"
+  ],
+  "chunk": 4,
+  "page": 4,
+  "yfrac": 0.37
+ },
+ {
+  "term": "SE-",
+  "meaning": "aside, apart from",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "segregate"
+  ],
+  "chunk": 4,
+  "page": 4,
+  "yfrac": 0.4
+ },
+ {
+  "term": "SEMI-",
+  "meaning": "half",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "semipermeable"
+  ],
+  "chunk": 4,
+  "page": 4,
+  "yfrac": 0.43
+ },
+ {
+  "term": "SUB-, SUC-, SUF-, SUG-, SUP-, SUR-",
+  "meaning": "under, below, less than normal",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "subcutaneous",
+   "succession",
+   "suffuse",
+   "suggestible",
+   "suppuration",
+   "surrogate"
+  ],
+  "chunk": 4,
+  "page": 4,
+  "yfrac": 0.5
+ },
+ {
+  "term": "SUPER-",
+  "meaning": "over, above, excessive",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "supernumerary"
+  ],
+  "chunk": 4,
+  "page": 4,
+  "yfrac": 0.62
+ },
+ {
+  "term": "SUPRA-",
+  "meaning": "above, upon",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "supraspinatous"
+  ],
+  "chunk": 4,
+  "page": 4,
+  "yfrac": 0.65
+ },
+ {
+  "term": "TRANS-",
+  "meaning": "across, through",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "transcarpal"
+  ],
+  "chunk": 4,
+  "page": 4,
+  "yfrac": 0.68
+ },
+ {
+  "term": "ULTRA-",
+  "meaning": "beyond, excessive",
+  "kind": "prefix",
+  "origin": "",
+  "examples": [
+   "ultrasonic"
+  ],
+  "chunk": 4,
+  "page": 4,
+  "yfrac": 0.71
+ },
+ {
+  "term": "-AC, -IC, -TIC",
+  "meaning": "pertaining to",
+  "kind": "suffix",
+  "origin": "",
+  "examples": [
+   "iliac",
+   "gastric",
+   "cathartic"
+  ],
+  "chunk": 4,
+  "page": 6,
+  "yfrac": 0.95
+ },
+ {
+  "term": "-IZE",
+  "meaning": "to do; to become; to use; to engage in",
+  "kind": "suffix",
+  "origin": "",
+  "examples": [
+   "euthanize"
+  ],
+  "chunk": 4,
+  "page": 7,
+  "yfrac": 0.1
+ },
+ {
+  "term": "-A, -ESIS, -IA, -IASIS, -ISM, -OSIS, -SIA",
+  "meaning": "state or condition of",
+  "kind": "suffix",
+  "origin": "",
+  "examples": [
+   "dyspnea",
+   "sudoresis",
+   "mania",
+   "psoriasis",
+   "embolism",
+   "symbiosis",
+   "dyspepsia"
+  ],
+  "chunk": 4,
+  "page": 7,
+  "yfrac": 0.2
+ },
+ {
+  "term": "-IAC",
+  "meaning": "one who is afflicted with",
+  "kind": "suffix",
+  "origin": "",
+  "examples": [
+   "hemophiliac"
+  ],
+  "chunk": 4,
+  "page": 7,
+  "yfrac": 0.31
+ },
+ {
+  "term": "-ID, -OID, -ODE",
+  "meaning": "like, resembling, in the form of",
+  "kind": "suffix",
+  "origin": "",
+  "examples": [
+   "lipid",
+   "deltoid",
+   "nematode"
+  ],
+  "chunk": 4,
+  "page": 7,
+  "yfrac": 0.35
+ },
+ {
+  "term": "-IDES, -IDAE, -IDA",
+  "meaning": "descended from; ides = zoologic genus, idae = zoologic family, ida = zoologic order and class",
+  "kind": "suffix",
+  "origin": "",
+  "examples": [
+   "Ctenocephalides",
+   "Muscidae",
+   "Arachnida"
+  ],
+  "chunk": 4,
+  "page": 7,
+  "yfrac": 0.4
+ },
+ {
+  "term": "-IN, -INE",
+  "meaning": "substance, typically a chemical or hormone",
+  "kind": "suffix",
+  "origin": "",
+  "examples": [
+   "chomatin",
+   "chlorine",
+   "adrenaline"
+  ],
+  "chunk": 4,
+  "page": 7,
+  "yfrac": 0.49
+ },
+ {
+  "term": "-IST",
+  "meaning": "person interested in; a practitioner who specializes in",
+  "kind": "suffix",
+  "origin": "",
+  "examples": [
+   "herbalist"
+  ],
+  "chunk": 4,
+  "page": 7,
+  "yfrac": 0.55
+ },
+ {
+  "term": "-ITE",
+  "meaning": "belonging to, the nature of",
+  "kind": "suffix",
+  "origin": "",
+  "examples": [
+   "somite"
+  ],
+  "chunk": 4,
+  "page": 7,
+  "yfrac": 0.6
+ },
+ {
+  "term": "-ITIS",
+  "meaning": "inflammation",
+  "kind": "suffix",
+  "origin": "",
+  "examples": [
+   "arthritis"
+  ],
+  "chunk": 4,
+  "page": 7,
+  "yfrac": 0.63
+ },
+ {
+  "term": "-IUM",
+  "meaning": "tissue or part of the body",
+  "kind": "suffix",
+  "origin": "",
+  "examples": [
+   "endocardium"
+  ],
+  "chunk": 4,
+  "page": 7,
+  "yfrac": 0.66
+ },
+ {
+  "term": "-OMA",
+  "meaning": "tumor",
+  "kind": "suffix",
+  "origin": "",
+  "examples": [
+   "neuroma"
+  ],
+  "chunk": 4,
+  "page": 7,
+  "yfrac": 0.69
+ },
+ {
+  "term": "-Y",
+  "meaning": "state or condition of, the act of",
+  "kind": "suffix",
+  "origin": "",
+  "examples": [
+   "empathy",
+   "appendectomy"
+  ],
+  "chunk": 4,
+  "page": 7,
+  "yfrac": 0.73
+ },
+ {
+  "term": "-ACEOUS, -ANEOUS, -EOUS",
+  "meaning": "made of, having the quality of, full of",
+  "kind": "suffix",
+  "origin": "",
+  "examples": [
+   "alliaceous",
+   "succedaneous",
+   "aureous"
+  ],
+  "chunk": 4,
+  "page": 8,
+  "yfrac": 0.14
+ },
+ {
+  "term": "-AL, -AR, -EAL, -ILE",
+  "meaning": "pertaining to",
+  "kind": "suffix",
+  "origin": "",
+  "examples": [
+   "seminal",
+   "ocular",
+   "lacteal",
+   "senile"
+  ],
+  "chunk": 4,
+  "page": 8,
+  "yfrac": 0.23
+ },
+ {
+  "term": "-ANS, -ANT, -ENS, -ENT, -IENS, -IENT",
+  "meaning": "translated -ing added to the verb; becoming added to verb + ing",
+  "kind": "suffix",
+  "origin": "",
+  "examples": [
+   "deviant",
+   "abducent",
+   "absorbefacient",
+   "rubescent"
+  ],
+  "chunk": 4,
+  "page": 8,
+  "yfrac": 0.32
+ },
+ {
+  "term": "-BLE, -ILE",
+  "meaning": "ability to",
+  "kind": "suffix",
+  "origin": "",
+  "examples": [
+   "audible",
+   "fragile"
+  ],
+  "chunk": 4,
+  "page": 8,
+  "yfrac": 0.46
+ },
+ {
+  "term": "-ID",
+  "meaning": "in a state or condition of",
+  "kind": "suffix",
+  "origin": "",
+  "examples": [
+   "frigid"
+  ],
+  "chunk": 4,
+  "page": 8,
+  "yfrac": 0.5
+ },
+ {
+  "term": "-LENT, -OSE",
+  "meaning": "full of",
+  "kind": "suffix",
+  "origin": "",
+  "examples": [
+   "purulent",
+   "adipose"
+  ],
+  "chunk": 4,
+  "page": 8,
+  "yfrac": 0.54
+ },
+ {
+  "term": "-ARY, -ORY",
+  "meaning": "pertaining to; (also forms a noun) place of",
+  "kind": "suffix",
+  "origin": "",
+  "examples": [
+   "mortuary",
+   "depilatory"
+  ],
+  "chunk": 4,
+  "page": 8,
+  "yfrac": 0.58
+ },
+ {
+  "term": "-AD",
+  "meaning": "indicates direction toward a part of the body",
+  "kind": "suffix",
+  "origin": "",
+  "examples": [
+   "cephalad"
+  ],
+  "chunk": 4,
+  "page": 8,
+  "yfrac": 0.64
+ },
+ {
+  "term": "-ATE",
+  "meaning": "to make, to cause, to act upon; (also forms an adjective) having the form of, possessing",
+  "kind": "suffix",
+  "origin": "",
+  "examples": [
+   "decapitate",
+   "pennate"
+  ],
+  "chunk": 4,
+  "page": 8,
+  "yfrac": 0.69
+ },
+ {
+  "term": "-TIA, -CE",
+  "meaning": "state or condition of",
+  "kind": "suffix",
+  "origin": "",
+  "examples": [
+   "dementia",
+   "sequence"
+  ],
+  "chunk": 4,
+  "page": 8,
+  "yfrac": 0.75
+ },
+ {
+  "term": "-ITY, -TUDE",
+  "meaning": "state or condition of",
+  "kind": "suffix",
+  "origin": "",
+  "examples": [
+   "sanity",
+   "altitude"
+  ],
+  "chunk": 4,
+  "page": 9,
+  "yfrac": 0.1
+ },
+ {
+  "term": "-CLE, -IL, -OLE, -ULE, -UNCLE",
+  "meaning": "diminutive (little)",
+  "kind": "suffix",
+  "origin": "",
+  "examples": [
+   "cuticle",
+   "fibril",
+   "arteriole",
+   "venule",
+   "carbuncle"
+  ],
+  "chunk": 4,
+  "page": 9,
+  "yfrac": 0.16
+ },
+ {
+  "term": "-IAN",
+  "meaning": "thing or person performing an action; practitioner of",
+  "kind": "suffix",
+  "origin": "",
+  "examples": [
+   "pediatrician"
+  ],
+  "chunk": 4,
+  "page": 9,
+  "yfrac": 0.27
+ },
+ {
+  "term": "-ION, -MENT, -URE",
+  "meaning": "action; condition resulting from an action",
+  "kind": "suffix",
+  "origin": "",
+  "examples": [
+   "ligation",
+   "ligament",
+   "fissure"
+  ],
+  "chunk": 4,
+  "page": 9,
+  "yfrac": 0.32
+ },
+ {
+  "term": "-OR",
+  "meaning": "something (usually a muscle) that performs an action; quality of condition",
+  "kind": "suffix",
+  "origin": "",
+  "examples": [
+   "flexor",
+   "pallor"
+  ],
+  "chunk": 4,
+  "page": 9,
+  "yfrac": 0.4
+ },
+ {
+  "term": "vena",
+  "meaning": "plural: venae (vein)",
+  "kind": "word",
+  "origin": "L.",
+  "examples": [],
+  "chunk": 5,
+  "page": 3,
+  "yfrac": 0.42
+ },
+ {
+  "term": "nervus",
+  "meaning": "plural: nervi (nerve)",
+  "kind": "word",
+  "origin": "L.",
+  "examples": [],
+  "chunk": 5,
+  "page": 3,
+  "yfrac": 0.5
+ },
+ {
+  "term": "brachium",
+  "meaning": "plural: brachia (arm)",
+  "kind": "word",
+  "origin": "L.",
+  "examples": [],
+  "chunk": 5,
+  "page": 3,
+  "yfrac": 0.57
+ },
+ {
+  "term": "radix",
+  "meaning": "plural: radices (root)",
+  "kind": "word",
+  "origin": "L.",
+  "examples": [],
+  "chunk": 5,
+  "page": 3,
+  "yfrac": 0.65
+ },
+ {
+  "term": "cortex",
+  "meaning": "plural: cortices (rind, cortex)",
+  "kind": "word",
+  "origin": "L.",
+  "examples": [],
+  "chunk": 5,
+  "page": 3,
+  "yfrac": 0.65
+ },
+ {
+  "term": "febris",
+  "meaning": "plural: febres (fever)",
+  "kind": "word",
+  "origin": "L.",
+  "examples": [],
+  "chunk": 5,
+  "page": 3,
+  "yfrac": 0.75
+ },
+ {
+  "term": "dens",
+  "meaning": "plural: dentes (tooth)",
+  "kind": "word",
+  "origin": "L.",
+  "examples": [],
+  "chunk": 5,
+  "page": 3,
+  "yfrac": 0.83
+ },
+ {
+  "term": "pons",
+  "meaning": "plural: pontes (bridge)",
+  "kind": "word",
+  "origin": "L.",
+  "examples": [],
+  "chunk": 5,
+  "page": 3,
+  "yfrac": 0.83
+ },
+ {
+  "term": "foramen",
+  "meaning": "plural: foramina (opening)",
+  "kind": "word",
+  "origin": "L.",
+  "examples": [],
+  "chunk": 5,
+  "page": 3,
+  "yfrac": 0.92
+ },
+ {
+  "term": "cortex",
+  "meaning": "plural: cortices",
+  "kind": "word",
+  "origin": "L.",
+  "examples": [],
+  "chunk": 5,
+  "page": 3,
+  "yfrac": 0.98
+ },
+ {
+  "term": "fibula",
+  "meaning": "plural: fibulae",
+  "kind": "word",
+  "origin": "L.",
+  "examples": [],
+  "chunk": 5,
+  "page": 3,
+  "yfrac": 0.99
+ },
+ {
+  "term": "lens",
+  "meaning": "plural: lentes",
+  "kind": "word",
+  "origin": "L.",
+  "examples": [],
+  "chunk": 5,
+  "page": 3,
+  "yfrac": 1
+ },
+ {
+  "term": "labium",
+  "meaning": "plural: labia (lip)",
+  "kind": "word",
+  "origin": "L.",
+  "examples": [],
+  "chunk": 5,
+  "page": 4,
+  "yfrac": 0.1
+ },
+ {
+  "term": "limen",
+  "meaning": "plural: limina (threshold)",
+  "kind": "word",
+  "origin": "L.",
+  "examples": [],
+  "chunk": 5,
+  "page": 4,
+  "yfrac": 0.13
+ },
+ {
+  "term": "naris",
+  "meaning": "plural: nares (nostril)",
+  "kind": "word",
+  "origin": "L.",
+  "examples": [],
+  "chunk": 5,
+  "page": 4,
+  "yfrac": 0.16
+ },
+ {
+  "term": "nasus",
+  "meaning": "plural: nasi (nose)",
+  "kind": "word",
+  "origin": "L.",
+  "examples": [],
+  "chunk": 5,
+  "page": 4,
+  "yfrac": 0.19
+ },
+ {
+  "term": "semen",
+  "meaning": "plural: semina (seed)",
+  "kind": "word",
+  "origin": "L.",
+  "examples": [],
+  "chunk": 5,
+  "page": 4,
+  "yfrac": 0.22
+ },
+ {
+  "term": "frons",
+  "meaning": "plural: frontes (forehead)",
+  "kind": "word",
+  "origin": "L.",
+  "examples": [],
+  "chunk": 5,
+  "page": 4,
+  "yfrac": 0.25
+ },
+ {
+  "term": "coxa",
+  "meaning": "plural: coxae (hip)",
+  "kind": "word",
+  "origin": "L.",
+  "examples": [],
+  "chunk": 5,
+  "page": 4,
+  "yfrac": 0.28
+ },
+ {
+  "term": "musculus",
+  "meaning": "a muscle (masculine)",
+  "kind": "word",
+  "origin": "L.",
+  "examples": [],
+  "chunk": 5,
+  "page": 4,
+  "yfrac": 0.66
+ },
+ {
+  "term": "vena",
+  "meaning": "a vein (feminine)",
+  "kind": "word",
+  "origin": "L.",
+  "examples": [],
+  "chunk": 5,
+  "page": 4,
+  "yfrac": 0.69
+ },
+ {
+  "term": "brachium",
+  "meaning": "upper arm (neuter)",
+  "kind": "word",
+  "origin": "L.",
+  "examples": [],
+  "chunk": 5,
+  "page": 4,
+  "yfrac": 0.72
+ },
+ {
+  "term": "os, oris",
+  "meaning": "mouth (n.), 3rd declension",
+  "kind": "word",
+  "origin": "L.",
+  "examples": [],
+  "chunk": 5,
+  "page": 9,
+  "yfrac": 0.22
+ },
+ {
+  "term": "nasus, -i",
+  "meaning": "nose (m.), 2nd declension, plural nasi",
+  "kind": "word",
+  "origin": "L.",
+  "examples": [],
+  "chunk": 5,
+  "page": 9,
+  "yfrac": 0.26
+ },
+ {
+  "term": "coxa, -ae",
+  "meaning": "hip (f.), 1st declension, plural coxae",
+  "kind": "word",
+  "origin": "L.",
+  "examples": [],
+  "chunk": 5,
+  "page": 9,
+  "yfrac": 0.3
+ },
+ {
+  "term": "cubitus, -i",
+  "meaning": "elbow (m.), 2nd declension",
+  "kind": "word",
+  "origin": "L.",
+  "examples": [],
+  "chunk": 5,
+  "page": 9,
+  "yfrac": 0.34
+ },
+ {
+  "term": "brachium, -i",
+  "meaning": "arm (n.), 2nd declension, plural brachia",
+  "kind": "word",
+  "origin": "L.",
+  "examples": [],
+  "chunk": 5,
+  "page": 9,
+  "yfrac": 0.38
+ },
+ {
+  "term": "axilla, -ae",
+  "meaning": "armpit (f.), 1st declension",
+  "kind": "word",
+  "origin": "L.",
+  "examples": [],
+  "chunk": 5,
+  "page": 9,
+  "yfrac": 0.42
+ },
+ {
+  "term": "genu, -us",
+  "meaning": "knee (n.), 4th declension, plural genua",
+  "kind": "word",
+  "origin": "L.",
+  "examples": [],
+  "chunk": 5,
+  "page": 9,
+  "yfrac": 0.46
+ },
+ {
+  "term": "femur, femoris",
+  "meaning": "thigh (n.), 3rd declension",
+  "kind": "word",
+  "origin": "L.",
+  "examples": [],
+  "chunk": 5,
+  "page": 9,
+  "yfrac": 0.5
+ },
+ {
+  "term": "pectus, pectoris",
+  "meaning": "chest (n.), 3rd declension",
+  "kind": "word",
+  "origin": "L.",
+  "examples": [],
+  "chunk": 5,
+  "page": 9,
+  "yfrac": 0.54
+ },
+ {
+  "term": "auris, auris",
+  "meaning": "ear (f.), 3rd declension",
+  "kind": "word",
+  "origin": "L.",
+  "examples": [],
+  "chunk": 5,
+  "page": 9,
+  "yfrac": 0.58
+ },
+ {
+  "term": "facies, -ei",
+  "meaning": "face (f.), 5th declension",
+  "kind": "word",
+  "origin": "L.",
+  "examples": [],
+  "chunk": 5,
+  "page": 9,
+  "yfrac": 0.62
+ },
+ {
+  "term": "cervix, cervicis",
+  "meaning": "neck (f.), 3rd declension, plural cervices",
+  "kind": "word",
+  "origin": "L.",
+  "examples": [],
+  "chunk": 5,
+  "page": 9,
+  "yfrac": 0.85
+ },
+ {
+  "term": "corpus, corporis",
+  "meaning": "body (n.), 3rd declension, plural corpora",
+  "kind": "word",
+  "origin": "L.",
+  "examples": [],
+  "chunk": 5,
+  "page": 9,
+  "yfrac": 0.96
+ },
+ {
+  "term": "organum, -i",
+  "meaning": "organ (n.), 2nd declension, plural organa",
+  "kind": "word",
+  "origin": "L.",
+  "examples": [],
+  "chunk": 5,
+  "page": 9,
+  "yfrac": 0.99
+ },
+ {
+  "term": "CORPOR/O",
+  "meaning": "body",
+  "kind": "combining form",
+  "origin": "L. corpus, corporis, n. body",
+  "examples": [
+   "Bicorporate",
+   "extracorporeal",
+   "Corpus/Corpora (loan word)"
+  ],
+  "chunk": 5,
+  "page": 11,
+  "yfrac": 0.85
+ },
+ {
+  "term": "PART/O",
+  "meaning": "part",
+  "kind": "combining form",
+  "origin": "L. pars, partis, f. part",
+  "examples": [
+   "Partial",
+   "particle",
+   "Pars/Partes (loan word)"
+  ],
+  "chunk": 5,
+  "page": 12,
+  "yfrac": 0.14
+ },
+ {
+  "term": "CAVIT/O",
+  "meaning": "cavity",
+  "kind": "combining form",
+  "origin": "L. cavitas, cavitatis, f. cavity, hollow",
+  "examples": [
+   "Cavitation",
+   "cavitary",
+   "Cavitas/Cavitates (loan word)"
+  ],
+  "chunk": 5,
+  "page": 12,
+  "yfrac": 0.3
+ },
+ {
+  "term": "ORGAN/O",
+  "meaning": "organ",
+  "kind": "combining form",
+  "origin": "L. organum, i, n. organ; fr. Gr. organon, tool, instrument",
+  "examples": [
+   "Organomegaly",
+   "organopathy",
+   "Organum/Organa (loan word)"
+  ],
+  "chunk": 5,
+  "page": 12,
+  "yfrac": 0.47
+ },
+ {
+  "term": "ENCEPHAL/O, ENCEPHALON",
+  "meaning": "brain",
+  "kind": "combining form",
+  "origin": "L. encephalon, i, n. encephalon; fr. Gr. enkephalos, brain",
+  "examples": [
+   "Encephalomeningitis",
+   "Telencephalon",
+   "Amyelencephaly",
+   "Encephalon/Encephala (loan word)"
+  ],
+  "chunk": 5,
+  "page": 12,
+  "yfrac": 0.63
+ },
+ {
+  "term": "CORD/O",
+  "meaning": "heart",
+  "kind": "combining form",
+  "origin": "L. cor, cordis, n. heart",
+  "examples": [
+   "Cordate",
+   "intracordal",
+   "Cor/Corda (loan word)"
+  ],
+  "chunk": 5,
+  "page": 12,
+  "yfrac": 0.83
+ },
+ {
+  "term": "PULM/O",
+  "meaning": "lung",
+  "kind": "combining form",
+  "origin": "L. pulmo, pulmonis, m. lung",
+  "examples": [
+   "Pulmoaortic",
+   "pulmonologist"
+  ],
+  "chunk": 5,
+  "page": 12,
+  "yfrac": 0.97
+ },
+ {
+  "term": "PULMON/O",
+  "meaning": "lung",
+  "kind": "combining form",
+  "origin": "L. pulmo, pulmonis",
+  "examples": [
+   "Pulmo/Pulmones (loan word)"
+  ],
+  "chunk": 5,
+  "page": 13,
+  "yfrac": 0.14
+ },
+ {
+  "term": "HEPAT/O, HEPAR/O",
+  "meaning": "liver",
+  "kind": "combining form",
+  "origin": "L. hepar, hepatis, n. liver; fr. Gr. hepar, hepatos, liver",
+  "examples": [
+   "Hepatitis",
+   "Heparin",
+   "hepatalgia",
+   "Hepar/Hepatia (loan word)"
+  ],
+  "chunk": 5,
+  "page": 13,
+  "yfrac": 0.24
+ },
+ {
+  "term": "GASTR/O, GASTER",
+  "meaning": "stomach, belly",
+  "kind": "combining form",
+  "origin": "L. gaster, gastris, f. stomach; fr. Gr. gaster, gastros, belly, stomach",
+  "examples": [
+   "Gastrectasis",
+   "protogaster",
+   "gastrocele",
+   "Gaster/Gastres (loan word)"
+  ],
+  "chunk": 5,
+  "page": 13,
+  "yfrac": 0.38
+ },
+ {
+  "term": "INTESTIN/O",
+  "meaning": "intestine",
+  "kind": "combining form",
+  "origin": "L. intestinum, i, n. internal, intestine",
+  "examples": [
+   "Gastrointestinal",
+   "intestiniform",
+   "Intestinum/Intestina (loan word)"
+  ],
+  "chunk": 5,
+  "page": 13,
+  "yfrac": 0.5
+ },
+ {
+  "term": "VESIC/O",
+  "meaning": "bladder, sac, vesicle",
+  "kind": "combining form",
+  "origin": "L. vesica, ae, f. bladder, sac",
+  "examples": [
+   "Cervicovesical",
+   "vesicoclysis",
+   "vesicocele",
+   "Vesica/Vesicae (loan word)"
+  ],
+  "chunk": 5,
+  "page": 13,
+  "yfrac": 0.62
+ },
+ {
+  "term": "REN/O",
+  "meaning": "kidney",
+  "kind": "combining form",
+  "origin": "L. ren, renis, m. kidney",
+  "examples": [
+   "Renogastric",
+   "adrenal",
+   "suprarenal",
+   "Ren/Renes (loan word)"
+  ],
+  "chunk": 5,
+  "page": 13,
+  "yfrac": 0.75
+ },
+ {
+  "term": "CUT/O",
+  "meaning": "skin",
+  "kind": "combining form",
+  "origin": "L. cutis, is, f. skin, hide",
+  "examples": [
+   "Cuticle",
+   "transcutaneous"
+  ],
+  "chunk": 5,
+  "page": 13,
+  "yfrac": 0.88
+ },
+ {
+  "term": "CUTANE/O",
+  "meaning": "skin",
+  "kind": "combining form",
+  "origin": "L. cutis, is, f. skin, hide",
+  "examples": [
+   "Cutis/Cutes (loan word)"
+  ],
+  "chunk": 5,
+  "page": 14,
+  "yfrac": 0.14
+ },
+ {
+  "term": "GLANDUL/O",
+  "meaning": "glandule, gland",
+  "kind": "combining form",
+  "origin": "fr. L. glans, glandis, f. acorn; gland",
+  "examples": [
+   "Glandulose",
+   "glandular",
+   "Glandula/Glandulae (loan word)"
+  ],
+  "chunk": 5,
+  "page": 14,
+  "yfrac": 0.22
+ },
+ {
+  "term": "ARTERI/O",
+  "meaning": "artery",
+  "kind": "combining form",
+  "origin": "L. arteria, ae, f. artery; fr. Gr. arteria, windpipe, artery",
+  "examples": [
+   "Arteriotomy",
+   "intrarterial",
+   "Arteria/Arteriae (loan word)"
+  ],
+  "chunk": 5,
+  "page": 14,
+  "yfrac": 0.35
+ },
+ {
+  "term": "VEN/O",
+  "meaning": "vein",
+  "kind": "combining form",
+  "origin": "L. vena, ae, f. vein",
+  "examples": [
+   "Venectomy",
+   "intravenous",
+   "Vena/Venae (loan word)"
+  ],
+  "chunk": 5,
+  "page": 14,
+  "yfrac": 0.47
+ },
+ {
+  "term": "VAS/O, VASCUL/O",
+  "meaning": "vessel (carrying fluids)",
+  "kind": "combining form",
+  "origin": "L. vas, vasis, n. vessel; L. vasculum, i, n. a small vessel",
+  "examples": [
+   "Vasomotor",
+   "extravasate",
+   "vascular",
+   "Vas/Vasa (loan word)"
+  ],
+  "chunk": 5,
+  "page": 14,
+  "yfrac": 0.57
+ },
+ {
+  "term": "OSS/O",
+  "meaning": "bone",
+  "kind": "combining form",
+  "origin": "L. os, ossis, n. bone",
+  "examples": [
+   "Ossific",
+   "osseous",
+   "Os/Ossa (loan word)"
+  ],
+  "chunk": 5,
+  "page": 14,
+  "yfrac": 0.68
+ },
+ {
+  "term": "MUSCUL/O",
+  "meaning": "muscle; mouse",
+  "kind": "combining form",
+  "origin": "L. musculus, i, m. muscle, mouse",
+  "examples": [
+   "Musculophrenic",
+   "intramuscular",
+   "Musculus/Musculi (loan word)"
+  ],
+  "chunk": 5,
+  "page": 14,
+  "yfrac": 0.8
+ },
+ {
+  "term": "NERV/O",
+  "meaning": "nerve",
+  "kind": "combining form",
+  "origin": "L. nervus, i, m. sinew; nerve",
+  "examples": [
+   "Nervous",
+   "nervimotor"
+  ],
+  "chunk": 5,
+  "page": 14,
+  "yfrac": 0.94
+ },
+ {
+  "term": "CAPIT/O, CIPIT/O, CIPUT, CEPS",
+  "meaning": "head",
+  "kind": "combining form",
+  "origin": "L. caput, capitis, n. head",
+  "examples": [
+   "Capitate",
+   "bicipital",
+   "sinciput",
+   "biceps",
+   "Caput/Capita (loan word)"
+  ],
+  "chunk": 5,
+  "page": 15,
+  "yfrac": 0.14
+ },
+ {
+  "term": "CRANI/O",
+  "meaning": "cranium, skull",
+  "kind": "combining form",
+  "origin": "L. cranium, i, n. cranium; fr. Gr. kranion, skull, cranium",
+  "examples": [
+   "Craniocele",
+   "intracranial",
+   "Cranium/Crania (loan word)"
+  ],
+  "chunk": 5,
+  "page": 15,
+  "yfrac": 0.36
+ },
+ {
+  "term": "FACI/O",
+  "meaning": "face, surface",
+  "kind": "combining form",
+  "origin": "L. facies, ei, f. face",
+  "examples": [
+   "Facioplasty",
+   "facial",
+   "Facies/Facies (loan word)"
+  ],
+  "chunk": 5,
+  "page": 15,
+  "yfrac": 0.55
+ },
+ {
+  "term": "OCUL/O",
+  "meaning": "eye",
+  "kind": "combining form",
+  "origin": "L. oculus, i, m. eye",
+  "examples": [
+   "Binocular",
+   "intraocular",
+   "Oculus/Oculi (loan word)"
+  ],
+  "chunk": 5,
+  "page": 15,
+  "yfrac": 0.68
+ },
+ {
+  "term": "AUR/O",
+  "meaning": "ear",
+  "kind": "combining form",
+  "origin": "L. auris, auris, f. ear",
+  "examples": [
+   "Auriform",
+   "aural",
+   "Auris/Aures (loan word)"
+  ],
+  "chunk": 5,
+  "page": 15,
+  "yfrac": 0.8
+ },
+ {
+  "term": "NAS/O",
+  "meaning": "nose",
+  "kind": "combining form",
+  "origin": "L. nasus, i, m. nose",
+  "examples": [
+   "Nasion",
+   "nasal",
+   "Nasus/Nasi (loan word)"
+  ],
+  "chunk": 5,
+  "page": 15,
+  "yfrac": 0.94
+ },
+ {
+  "term": "OR/O",
+  "meaning": "mouth",
+  "kind": "combining form",
+  "origin": "L. os, oris, n. mouth",
+  "examples": [
+   "Aborad",
+   "oral",
+   "Os/Ora (loan word)"
+  ],
+  "chunk": 5,
+  "page": 16,
+  "yfrac": 0.14
+ },
+ {
+  "term": "BUCC/O",
+  "meaning": "cheek",
+  "kind": "combining form",
+  "origin": "L. bucca, ae, f. cheek",
+  "examples": [
+   "Buccinator",
+   "retrobuccal",
+   "Bucca/Buccae (loan word)"
+  ],
+  "chunk": 5,
+  "page": 16,
+  "yfrac": 0.28
+ },
+ {
+  "term": "MENT/O",
+  "meaning": "chin",
+  "kind": "combining form",
+  "origin": "L. mentum, i, n. chin",
+  "examples": [
+   "Submental",
+   "mentoplasty",
+   "Mentum/Menta (loan word)"
+  ],
+  "chunk": 5,
+  "page": 16,
+  "yfrac": 0.42
+ },
+ {
+  "term": "OCCIPIT/O",
+  "meaning": "back of cranium, occiput",
+  "kind": "combining form",
+  "origin": "L. occiput, occipitis, n. back of head",
+  "examples": [
+   "Suboccipital",
+   "occipitofacial",
+   "Occiput/Occipita (loan word)"
+  ],
+  "chunk": 5,
+  "page": 16,
+  "yfrac": 0.56
+ },
+ {
+  "term": "SINCIPIT/O",
+  "meaning": "front of cranium, sinciput",
+  "kind": "combining form",
+  "origin": "L. sinciput, sincipitis, n. forehead",
+  "examples": [
+   "Sincipital",
+   "Sinciput/Sincipita (loan word)"
+  ],
+  "chunk": 5,
+  "page": 16,
+  "yfrac": 0.72
+ },
+ {
+  "term": "VERTIC/O",
+  "meaning": "crown of the cranium, summit",
+  "kind": "combining form",
+  "origin": "L. vertex, verticis, m. summit",
+  "examples": [
+   "Vertical",
+   "verticomental",
+   "Vertex/Vertices (loan word)"
+  ],
+  "chunk": 5,
+  "page": 16,
+  "yfrac": 0.86
+ },
+ {
+  "term": "FRONT/O",
+  "meaning": "forehead, front",
+  "kind": "combining form",
+  "origin": "L. frons, frontis, f. forehead",
+  "examples": [
+   "Frontomalar",
+   "nasofrontal"
+  ],
+  "chunk": 5,
+  "page": 16,
+  "yfrac": 0.98
+ },
+ {
+  "term": "COLL/O",
+  "meaning": "neck",
+  "kind": "combining form",
+  "origin": "L. collum, i, n. neck",
+  "examples": [
+   "Collar",
+   "colliform",
+   "Collum/Colla (loan word)"
+  ],
+  "chunk": 5,
+  "page": 17,
+  "yfrac": 0.14
+ },
+ {
+  "term": "CERVIC/O, CERVIX",
+  "meaning": "neck",
+  "kind": "combining form",
+  "origin": "L. cervix, cervicis, f. neck",
+  "examples": [
+   "Cervicitis",
+   "endocervix",
+   "Cervix/Cervices (loan word)"
+  ],
+  "chunk": 5,
+  "page": 17,
+  "yfrac": 0.28
+ },
+ {
+  "term": "TRUNC/O",
+  "meaning": "trunk, cut off",
+  "kind": "combining form",
+  "origin": "L. truncus, i, m. trunk of a tree; fr. L. truncare, to cut off",
+  "examples": [
+   "Truncal",
+   "truncate",
+   "Truncus/Trunci (loan word)"
+  ],
+  "chunk": 5,
+  "page": 17,
+  "yfrac": 0.42
+ },
+ {
+  "term": "THORAC/O, THORAX",
+  "meaning": "thorax",
+  "kind": "combining form",
+  "origin": "L. thorax, thoracis, m. thorax; fr. Gr. thorax, tharakos, breastplate, chest",
+  "examples": [
+   "Thoracocentesis",
+   "thoracic",
+   "Thorax/Thoraces (loan word)"
+  ],
+  "chunk": 5,
+  "page": 17,
+  "yfrac": 0.58
+ },
+ {
+  "term": "PECTOR/O",
+  "meaning": "chest",
+  "kind": "combining form",
+  "origin": "L. pectus, pectoris, n. chest",
+  "examples": [
+   "Expectorant",
+   "mediopectoral",
+   "Pectus/Pectora (loan word)"
+  ],
+  "chunk": 5,
+  "page": 17,
+  "yfrac": 0.73
+ },
+ {
+  "term": "DORS/O",
+  "meaning": "back",
+  "kind": "combining form",
+  "origin": "L. dorsum, i, n. back",
+  "examples": [
+   "Dorsad",
+   "dorsal",
+   "Dorsum/Dorsa (loan word)"
+  ],
+  "chunk": 5,
+  "page": 17,
+  "yfrac": 0.87
+ },
+ {
+  "term": "ABDOMIN/O",
+  "meaning": "abdomen",
+  "kind": "combining form",
+  "origin": "L. abdomen, abdominis, n. paunch, belly",
+  "examples": [
+   "Subabdominal",
+   "intrabdominal",
+   "Abdomen/Abdomina (loan word)"
+  ],
+  "chunk": 5,
+  "page": 17,
+  "yfrac": 0.98
+ },
+ {
+  "term": "INGUIN/O",
+  "meaning": "groin",
+  "kind": "combining form",
+  "origin": "L. inguen, inguinis, n. groin",
+  "examples": [
+   "Inguinal",
+   "exinguinal",
+   "Inguen/Inguina (loan word)"
+  ],
+  "chunk": 5,
+  "page": 18,
+  "yfrac": 0.19
+ },
+ {
+  "term": "PELV/O",
+  "meaning": "pelvis",
+  "kind": "combining form",
+  "origin": "L. pelvis, is, f. a basin, basin-shaped cavity",
+  "examples": [
+   "Intrapelvic",
+   "pelvirectal",
+   "Pelvis/Pelves (loan word)"
+  ],
+  "chunk": 5,
+  "page": 18,
+  "yfrac": 0.33
+ },
+ {
+  "term": "CINGUL/O",
+  "meaning": "girdle",
+  "kind": "combining form",
+  "origin": "L. cingulum, i, n. belt, girdle",
+  "examples": [
+   "Cingulotomy",
+   "cingulate",
+   "Cingulum/Cingula (loan word)"
+  ],
+  "chunk": 5,
+  "page": 18,
+  "yfrac": 0.47
+ },
+ {
+  "term": "MEMBR/O",
+  "meaning": "limb",
+  "kind": "combining form",
+  "origin": "L. membrum, i, n. limb",
+  "examples": [
+   "Membrum/Membra (loan word)"
+  ],
+  "chunk": 5,
+  "page": 18,
+  "yfrac": 0.61
+ },
+ {
+  "term": "AXILL/O",
+  "meaning": "armpit, axilla",
+  "kind": "combining form",
+  "origin": "L. axilla, ae, f. armpit",
+  "examples": [
+   "Subaxillary",
+   "axillar",
+   "Axilla/Axillae (loan word)"
+  ],
+  "chunk": 5,
+  "page": 18,
+  "yfrac": 0.74
+ },
+ {
+  "term": "BRACHI/O",
+  "meaning": "upper arm, brachium, arm-like process",
+  "kind": "combining form",
+  "origin": "L. brachium, i, n. upper arm; fr. Gr. brachion, arm",
+  "examples": [
+   "Brachioplasty",
+   "bachiocephalic",
+   "Brachium/Brachia (loan word)"
+  ],
+  "chunk": 5,
+  "page": 18,
+  "yfrac": 0.86
+ },
+ {
+  "term": "CUBIT/O",
+  "meaning": "elbow",
+  "kind": "combining form",
+  "origin": "L. cubitus, i, m. elbow",
+  "examples": [
+   "Subcubital",
+   "cubitocarpal"
+  ],
+  "chunk": 5,
+  "page": 18,
+  "yfrac": 0.98
+ },
+ {
+  "term": "ANTEBRACHI/O",
+  "meaning": "forearm",
+  "kind": "combining form",
+  "origin": "L. antebrachium, i, n. forearm; fr. Gr. brachion, arm",
+  "examples": [
+   "Antebrachial",
+   "Antebrachium/Antebrachia (loan word)"
+  ],
+  "chunk": 5,
+  "page": 19,
+  "yfrac": 0.16
+ },
+ {
+  "term": "MAN/O",
+  "meaning": "hand",
+  "kind": "combining form",
+  "origin": "L. manus, us, f. hand",
+  "examples": [
+   "Bimanual",
+   "dextromanual",
+   "Manus/Manus or Manuses (loan word)"
+  ],
+  "chunk": 5,
+  "page": 19,
+  "yfrac": 0.35
+ },
+ {
+  "term": "CARP/O",
+  "meaning": "wrist",
+  "kind": "combining form",
+  "origin": "L. carpus, i, m. wrist; fr. Gr. karpos, wrist",
+  "examples": [
+   "Carpoptosis",
+   "carpometacarpal",
+   "Carpus/Carpi (loan word)"
+  ],
+  "chunk": 5,
+  "page": 19,
+  "yfrac": 0.55
+ },
+ {
+  "term": "METACARP/O",
+  "meaning": "metacarpus",
+  "kind": "combining form",
+  "origin": "L. metacarpus, i, m. metacarpus; fr. Gr. karpos, wrist",
+  "examples": [
+   "Metecarpectomy",
+   "carpometacarpal",
+   "Metacarpus/Metacarpi (loan word)"
+  ],
+  "chunk": 5,
+  "page": 19,
+  "yfrac": 0.72
+ },
+ {
+  "term": "PALM/O",
+  "meaning": "palm of the hand",
+  "kind": "combining form",
+  "origin": "L. palma, ae, f. palm",
+  "examples": [
+   "Palmoplantar",
+   "palmar",
+   "Palma/Palmae (loan word)"
+  ],
+  "chunk": 5,
+  "page": 19,
+  "yfrac": 0.9
+ },
+ {
+  "term": "VOL/O",
+  "meaning": "palm of the hand",
+  "kind": "combining form",
+  "origin": "L. vola, ae, f. palm",
+  "examples": [
+   "Volar",
+   "Vola/Volae (loan word)"
+  ],
+  "chunk": 5,
+  "page": 20,
+  "yfrac": 0.14
+ },
+ {
+  "term": "DIGIT/O",
+  "meaning": "finger, toe",
+  "kind": "combining form",
+  "origin": "L. digitus, i, m. finger or toe",
+  "examples": [
+   "Digitiform",
+   "digital",
+   "Digitus/Digiti (loan word)"
+  ],
+  "chunk": 5,
+  "page": 20,
+  "yfrac": 0.27
+ },
+ {
+  "term": "POLLIC/O",
+  "meaning": "thumb",
+  "kind": "combining form",
+  "origin": "L. pollex, pollicis, m. thumb",
+  "examples": [
+   "Pollicization",
+   "pollical",
+   "Pollex/Pollices (loan word)"
+  ],
+  "chunk": 5,
+  "page": 20,
+  "yfrac": 0.4
+ },
+ {
+  "term": "NAT/O",
+  "meaning": "buttocks, nates",
+  "kind": "combining form",
+  "origin": "L. nates, ium, f. buttocks",
+  "examples": [
+   "Natal",
+   "Nates (loan word)"
+  ],
+  "chunk": 5,
+  "page": 20,
+  "yfrac": 0.53
+ },
+ {
+  "term": "CLUN/O",
+  "meaning": "buttocks, clunes",
+  "kind": "combining form",
+  "origin": "L. clunes, ium, f. buttocks",
+  "examples": [
+   "Cluneal",
+   "Clunes (loan word)"
+  ],
+  "chunk": 5,
+  "page": 20,
+  "yfrac": 0.63
+ },
+ {
+  "term": "COX/O",
+  "meaning": "hip",
+  "kind": "combining form",
+  "origin": "L. coxa, ae, f. hip",
+  "examples": [
+   "Coxodynia",
+   "coxofemoral",
+   "Coxa/Coxae (loan word)"
+  ],
+  "chunk": 5,
+  "page": 20,
+  "yfrac": 0.74
+ },
+ {
+  "term": "FEMOR/O",
+  "meaning": "thigh, femur bone",
+  "kind": "combining form",
+  "origin": "L. femur, femoris, n. thigh",
+  "examples": [
+   "Femorotibial",
+   "interfemoral",
+   "Femur/Femora (loan word)"
+  ],
+  "chunk": 5,
+  "page": 20,
+  "yfrac": 0.87
+ },
+ {
+  "term": "GEN/O",
+  "meaning": "knee",
+  "kind": "combining form",
+  "origin": "L. genu, us, n. knee",
+  "examples": [
+   "Genucubital",
+   "supergenual"
+  ],
+  "chunk": 5,
+  "page": 20,
+  "yfrac": 0.98
+ },
+ {
+  "term": "POPLIT/O",
+  "meaning": "hollow of the knee, poples",
+  "kind": "combining form",
+  "origin": "L. poples, poplitis, m. posterior thigh, hamstring",
+  "examples": [
+   "Popliteus",
+   "popliteal",
+   "Poples/Poplites (loan word)"
+  ],
+  "chunk": 5,
+  "page": 21,
+  "yfrac": 0.2
+ },
+ {
+  "term": "CRUR/O",
+  "meaning": "leg, leg-like part",
+  "kind": "combining form",
+  "origin": "L. crus, cruris, n. leg",
+  "examples": [
+   "Crural",
+   "inguinocrural",
+   "Crus/Crura (loan word)"
+  ],
+  "chunk": 5,
+  "page": 21,
+  "yfrac": 0.38
+ },
+ {
+  "term": "SUR/O",
+  "meaning": "calf",
+  "kind": "combining form",
+  "origin": "L. sura, surae, f. calf",
+  "examples": [
+   "Sural",
+   "Sura/Surae (loan word)"
+  ],
+  "chunk": 5,
+  "page": 21,
+  "yfrac": 0.55
+ },
+ {
+  "term": "PED/O",
+  "meaning": "foot",
+  "kind": "combining form",
+  "origin": "L. pes, pedis, m. foot",
+  "examples": [
+   "Pedicle",
+   "carpopedal",
+   "Pes/Pedes (loan word)"
+  ],
+  "chunk": 5,
+  "page": 21,
+  "yfrac": 0.72
+ },
+ {
+  "term": "TARS/O",
+  "meaning": "ankle, flat of the foot, edge of the eyelid",
+  "kind": "combining form",
+  "origin": "L. tarsus, i, m. ankle; fr. Gr. tarsos, flat of foot",
+  "examples": [
+   "Tarsalgia",
+   "tarsomegaly",
+   "Tarsus/Tarsi (loan word)"
+  ],
+  "chunk": 5,
+  "page": 21,
+  "yfrac": 0.86
+ },
+ {
+  "term": "CALC/O",
+  "meaning": "heel",
+  "kind": "combining form",
+  "origin": "L. calx, calcis, f. heel",
+  "examples": [
+   "Calcaneous",
+   "Calx/Calces (loan word)"
+  ],
+  "chunk": 5,
+  "page": 21,
+  "yfrac": 0.99
+ },
+ {
+  "term": "METATARS/O",
+  "meaning": "metatarsus",
+  "kind": "combining form",
+  "origin": "L. metatarsus, i, m. metatarsus; fr. Gr. tarsos, flat of foot",
+  "examples": [
+   "Metatarsalgia",
+   "metatarsal",
+   "Metatarsus/Metatarsi (loan word)"
+  ],
+  "chunk": 5,
+  "page": 22,
+  "yfrac": 0.14
+ },
+ {
+  "term": "HALLIC/O, HALLUC/O",
+  "meaning": "big toe",
+  "kind": "combining form",
+  "origin": "L. hallux, hallucis, or hallex, hallicis, m. big toe",
+  "examples": [
+   "Hallical",
+   "hallucal",
+   "Hallux/Halluces (loan word)"
+  ],
+  "chunk": 5,
+  "page": 22,
+  "yfrac": 0.25
+ },
+ {
+  "term": "PLANT/O",
+  "meaning": "sole (of foot), sprout or cutting, plant",
+  "kind": "combining form",
+  "origin": "fr. L. planta, a sprout, seedling",
+  "examples": [
+   "Plantar",
+   "plantigrade",
+   "Planta/Plantae (loan word)"
+  ],
+  "chunk": 5,
+  "page": 22,
+  "yfrac": 0.4
+ },
+ {
+  "term": "ganglion",
+  "meaning": "knot; mass of nerve cells (plural: ganglia)",
+  "kind": "word",
+  "origin": "Gr.",
+  "examples": [],
+  "chunk": 6,
+  "page": 4,
+  "yfrac": 0.45
+ },
+ {
+  "term": "bregma",
+  "meaning": "intersection of the coronal and sagittal sutures of the skull (plural: bregmata)",
+  "kind": "word",
+  "origin": "Gr.",
+  "examples": [],
+  "chunk": 6,
+  "page": 4,
+  "yfrac": 0.62
+ },
+ {
+  "term": "SOMAT/O, SOM/O",
+  "meaning": "body",
+  "kind": "combining form",
+  "origin": "Gr. soma, somatos, body",
+  "examples": [
+   "Somatogenic",
+   "disomus",
+   "chromosome",
+   "Soma/Somata (loan word)"
+  ],
+  "chunk": 6,
+  "page": 4,
+  "yfrac": 0.9
+ },
+ {
+  "term": "AUR/O",
+  "meaning": "ear",
+  "kind": "combining form",
+  "origin": "L. auris, ear (homograph of AUR/O = gold, from L. aurum)",
+  "examples": [
+   "aural"
+  ],
+  "chunk": 6,
+  "page": 1
+ },
+ {
+  "term": "CARP/O",
+  "meaning": "wrist",
+  "kind": "combining form",
+  "origin": "L. carpus, wrist (homograph of CARP/O = fruit, from Gr. karpos)",
+  "examples": [
+   "carpal"
+  ],
+  "chunk": 6,
+  "page": 1
+ },
+ {
+  "term": "CALC/O",
+  "meaning": "heel",
+  "kind": "combining form",
+  "origin": "L. calx, calcis, heel (homograph of CALC/O = calcium/limestone/stone)",
+  "examples": [
+   "calcaneus"
+  ],
+  "chunk": 6,
+  "page": 1
+ },
+ {
+  "term": "PED/O",
+  "meaning": "foot",
+  "kind": "combining form",
+  "origin": "L. pes, pedis, foot (homograph of PED/O = child, from Gr. pais, paidos)",
+  "examples": [
+   "pedal"
+  ],
+  "chunk": 6,
+  "page": 1
+ },
+ {
+  "term": "GEN/O",
+  "meaning": "knee",
+  "kind": "combining form",
+  "origin": "L. genu, knee (homograph of GEN/O = cheek [L. gena] and become/born/race [Gr. genos])",
+  "examples": [
+   "genoplasty"
+  ],
+  "chunk": 6,
+  "page": 1
+ },
+ {
+  "term": "NAT/O",
+  "meaning": "buttocks",
+  "kind": "combining form",
+  "origin": "L. nates, buttocks (homograph of NAT/O = born, from L. nasci, natus)",
+  "examples": [],
+  "chunk": 6,
+  "page": 1
+ },
+ {
+  "term": "MENT/O",
+  "meaning": "chin",
+  "kind": "combining form",
+  "origin": "L. mentum, chin (homograph of MENT/O = mind, from L. mens, mentis)",
+  "examples": [],
+  "chunk": 6,
+  "page": 1
+ },
+ {
+  "term": "VAS/O",
+  "meaning": "vessel",
+  "kind": "combining form",
+  "origin": "L. vas, vessel",
+  "examples": [
+   "vasotomy"
+  ],
+  "chunk": 6,
+  "page": 1
+ },
+ {
+  "term": "vena",
+  "meaning": "vein",
+  "kind": "word",
+  "origin": "L. vena",
+  "examples": [],
+  "chunk": 6,
+  "page": 1
+ },
+ {
+  "term": "OSS/E",
+  "meaning": "bone",
+  "kind": "combining form",
+  "origin": "L. os, ossis, bone",
+  "examples": [
+   "ossification"
+  ],
+  "chunk": 6,
+  "page": 1
+ },
+ {
+  "term": "mentum",
+  "meaning": "chin",
+  "kind": "word",
+  "origin": "L. mentum",
+  "examples": [],
+  "chunk": 6,
+  "page": 1
+ },
+ {
+  "term": "brachium",
+  "meaning": "upper arm",
+  "kind": "word",
+  "origin": "L. brachium",
+  "examples": [],
+  "chunk": 6,
+  "page": 1
+ },
+ {
+  "term": "antebrachium",
+  "meaning": "forearm",
+  "kind": "word",
+  "origin": "L. ante- + brachium, before the arm",
+  "examples": [],
+  "chunk": 6,
+  "page": 1
+ },
+ {
+  "term": "CLUN/O",
+  "meaning": "buttocks",
+  "kind": "combining form",
+  "origin": "L. clunis, buttock",
+  "examples": [],
+  "chunk": 6,
+  "page": 1
+ },
+ {
+  "term": "surae",
+  "meaning": "calves (of the leg)",
+  "kind": "word",
+  "origin": "L. sura, calf; plural surae",
+  "examples": [],
+  "chunk": 6,
+  "page": 1
+ },
+ {
+  "term": "CRUR/O",
+  "meaning": "leg",
+  "kind": "combining form",
+  "origin": "L. crus, cruris, leg (as in crural ligament)",
+  "examples": [
+   "crural"
+  ],
+  "chunk": 6,
+  "page": 1
+ },
+ {
+  "term": "AXILL/O",
+  "meaning": "armpit",
+  "kind": "combining form",
+  "origin": "L. axilla, armpit",
+  "examples": [
+   "axillary"
+  ],
+  "chunk": 6,
+  "page": 1
+ },
+ {
+  "term": "INGUIN/O",
+  "meaning": "groin",
+  "kind": "combining form",
+  "origin": "L. inguen, inguinis, groin",
+  "examples": [
+   "inguinal"
+  ],
+  "chunk": 6,
+  "page": 1
+ },
+ {
+  "term": "COX/O",
+  "meaning": "hip",
+  "kind": "combining form",
+  "origin": "L. coxa, hip",
+  "examples": [
+   "coxalgia"
+  ],
+  "chunk": 6,
+  "page": 1
+ },
+ {
+  "term": "genu valgum",
+  "meaning": "knock-knee (a deformity affecting the knee)",
+  "kind": "word",
+  "origin": "L. genu (knee) + valgum (bent outward)",
+  "examples": [],
+  "chunk": 6,
+  "page": 1
+ },
+ {
+  "term": "vola",
+  "meaning": "palm (of the hand)",
+  "kind": "word",
+  "origin": "L. vola",
+  "examples": [],
+  "chunk": 6,
+  "page": 1
+ },
+ {
+  "term": "palma",
+  "meaning": "palm (of the hand)",
+  "kind": "word",
+  "origin": "L. palma",
+  "examples": [],
+  "chunk": 6,
+  "page": 1
+ },
+ {
+  "term": "cingulum pectorale",
+  "meaning": "pectoral girdle",
+  "kind": "word",
+  "origin": "L. cingulum (girdle) + pectorale (adj. of pectus, chest)",
+  "examples": [],
+  "chunk": 6,
+  "page": 2
+ },
+ {
+  "term": "PECTOR/O",
+  "meaning": "chest",
+  "kind": "combining form",
+  "origin": "L. pectus, pectoris, chest",
+  "examples": [
+   "pectoral"
+  ],
+  "chunk": 6,
+  "page": 2
+ },
+ {
+  "term": "digiti pedis",
+  "meaning": "toes",
+  "kind": "word",
+  "origin": "L. digiti (digits) + pedis (of the foot)",
+  "examples": [],
+  "chunk": 6,
+  "page": 2
+ },
+ {
+  "term": "digiti manus",
+  "meaning": "fingers",
+  "kind": "word",
+  "origin": "L. digiti (digits) + manus (of the hand)",
+  "examples": [],
+  "chunk": 6,
+  "page": 2
+ },
+ {
+  "term": "BUCC/O",
+  "meaning": "cheek",
+  "kind": "combining form",
+  "origin": "L. bucca, cheek",
+  "examples": [
+   "buccocervical"
+  ],
+  "chunk": 6,
+  "page": 2
+ },
+ {
+  "term": "femora",
+  "meaning": "thighs",
+  "kind": "word",
+  "origin": "L. femur, femoris; plural femora",
+  "examples": [],
+  "chunk": 6,
+  "page": 2
+ },
+ {
+  "term": "occiput",
+  "meaning": "back of the cranium",
+  "kind": "word",
+  "origin": "L. occiput, occipitis",
+  "examples": [],
+  "chunk": 6,
+  "page": 2
+ },
+ {
+  "term": "vertex",
+  "meaning": "top of the cranium",
+  "kind": "word",
+  "origin": "L. vertex, vertigo",
+  "examples": [],
+  "chunk": 6,
+  "page": 2
+ },
+ {
+  "term": "sinciput",
+  "meaning": "front of the cranium (forehead)",
+  "kind": "word",
+  "origin": "L. sinciput",
+  "examples": [],
+  "chunk": 6,
+  "page": 2
+ },
+ {
+  "term": "OR/O",
+  "meaning": "mouth",
+  "kind": "combining form",
+  "origin": "L. os, oris, mouth",
+  "examples": [
+   "orofacial"
+  ],
+  "chunk": 6,
+  "page": 2
+ },
+ {
+  "term": "FACI/O",
+  "meaning": "face",
+  "kind": "combining form",
+  "origin": "L. facies, face",
+  "examples": [
+   "orofacial"
+  ],
+  "chunk": 6,
+  "page": 2
+ },
+ {
+  "term": "POPLIT/O",
+  "meaning": "back of the knee",
+  "kind": "combining form",
+  "origin": "L. poples, poplitis, ham/back of the knee",
+  "examples": [
+   "popliteal"
+  ],
+  "chunk": 6,
+  "page": 2
+ },
+ {
+  "term": "cor",
+  "meaning": "heart",
+  "kind": "word",
+  "origin": "L. cor, cordis (root CORD)",
+  "examples": [],
+  "chunk": 6,
+  "page": 2
+ },
+ {
+  "term": "cutis",
+  "meaning": "skin",
+  "kind": "word",
+  "origin": "L. cutis (roots CUT, CUTANE)",
+  "examples": [
+   "cutaneous"
+  ],
+  "chunk": 6,
+  "page": 2
+ },
+ {
+  "term": "INTESTIN/O",
+  "meaning": "intestine",
+  "kind": "combining form",
+  "origin": "L. intestinum, intestine",
+  "examples": [],
+  "chunk": 6,
+  "page": 2
+ },
+ {
+  "term": "vesica",
+  "meaning": "bladder",
+  "kind": "word",
+  "origin": "L. vesica",
+  "examples": [],
+  "chunk": 6,
+  "page": 2
+ },
+ {
+  "term": "pulmo",
+  "meaning": "lung",
+  "kind": "word",
+  "origin": "L. pulmo (roots PULM, PULMON)",
+  "examples": [],
+  "chunk": 6,
+  "page": 3
+ },
+ {
+  "term": "PULMON/O",
+  "meaning": "lung",
+  "kind": "combining form",
+  "origin": "L. pulmo, pulmonis, lung",
+  "examples": [
+   "pulmonary"
+  ],
+  "chunk": 6,
+  "page": 3
+ },
+ {
+  "term": "ganglion",
+  "meaning": "knot; mass of nerve cells",
+  "kind": "word",
+  "origin": "Gr. ganglion; plural ganglia",
+  "examples": [],
+  "chunk": 6,
+  "page": 4
+ },
+ {
+  "term": "bregma",
+  "meaning": "intersection of the coronal and sagittal sutures of the skull",
+  "kind": "word",
+  "origin": "Gr. bregma; plural bregmata",
+  "examples": [],
+  "chunk": 6,
+  "page": 4
+ },
+ {
+  "term": "SOMAT/O",
+  "meaning": "body",
+  "kind": "combining form",
+  "origin": "Gr. soma, somatos, body",
+  "examples": [
+   "somatogenic",
+   "disomus",
+   "chromosome"
+  ],
+  "chunk": 6,
+  "page": 4
+ },
+ {
+  "term": "SOM/O",
+  "meaning": "body",
+  "kind": "combining form",
+  "origin": "Gr. soma, somatos, body (loan word soma, pl. somata)",
+  "examples": [],
+  "chunk": 6,
+  "page": 4
+ },
+ {
+  "term": "MER/O",
+  "meaning": "part, partial",
+  "kind": "combining form",
+  "origin": "Gr. meros, mereos, part (also MER, MERE)",
+  "examples": [
+   "merotomy",
+   "isomer",
+   "sarcomere"
+  ],
+  "chunk": 6,
+  "page": 5
+ },
+ {
+  "term": "COEL/O",
+  "meaning": "cavity, abdomen",
+  "kind": "combining form",
+  "origin": "Gr. koilia, cavity (also CEL/O, CELI/O, COELE, CELE)",
+  "examples": [
+   "coelenterate",
+   "celoschisis",
+   "celiac",
+   "syringocoele",
+   "syringocele"
+  ],
+  "chunk": 6,
+  "page": 5
+ },
+ {
+  "term": "PNEUMON/O",
+  "meaning": "lung",
+  "kind": "combining form",
+  "origin": "Gr. pneumon, pneumonos, lung (also PNEUM/O)",
+  "examples": [
+   "pneumonectasis"
+  ],
+  "chunk": 6,
+  "page": 5
+ },
+ {
+  "term": "Enteron",
+  "meaning": "intestine (loan word)",
+  "kind": "word",
+  "origin": "Gr. enteron, that within, intestine",
+  "examples": [],
+  "chunk": 6,
+  "page": 5
+ },
+ {
+  "term": "Nephros",
+  "meaning": "kidney (loan word)",
+  "kind": "word",
+  "origin": "Gr. nephros, kidney",
+  "examples": [],
+  "chunk": 6,
+  "page": 6
+ },
+ {
+  "term": "MYOS/O",
+  "meaning": "muscle, mouse",
+  "kind": "combining form",
+  "origin": "Gr. mys, myos, muscle/mouse (also MYS/O)",
+  "examples": [],
+  "chunk": 6,
+  "page": 6
+ },
+ {
+  "term": "Dermis",
+  "meaning": "skin (loan word, pl. Dermes)",
+  "kind": "word",
+  "origin": "Gr. derma, dermatos, skin",
+  "examples": [],
+  "chunk": 6,
+  "page": 6
+ },
+ {
+  "term": "Osteon",
+  "meaning": "bone (loan word, pl. Ostea)",
+  "kind": "word",
+  "origin": "Gr. osteon, bone",
+  "examples": [],
+  "chunk": 6,
+  "page": 6
+ },
+ {
+  "term": "METOP/O",
+  "meaning": "forehead",
+  "kind": "combining form",
+  "origin": "Gr. metopon, forehead",
+  "examples": [
+   "metopic",
+   "metopism"
+  ],
+  "chunk": 6,
+  "page": 7
+ },
+ {
+  "term": "PROSOP/O",
+  "meaning": "face",
+  "kind": "combining form",
+  "origin": "Gr. prosopon, face",
+  "examples": [
+   "macroprosopia",
+   "prosopalgia"
+  ],
+  "chunk": 6,
+  "page": 7
+ },
+ {
+  "term": "RHINE",
+  "meaning": "nose",
+  "kind": "combining form",
+  "origin": "Gr. rhis, rhinos, nose (alt. of RHIN/O)",
+  "examples": [
+   "leptorhine"
+  ],
+  "chunk": 6,
+  "page": 7
+ },
+ {
+  "term": "OPHTHALMUS",
+  "meaning": "eye (loan word)",
+  "kind": "word",
+  "origin": "Gr. ophthalmos, eye",
+  "examples": [
+   "cryptophthalmus"
+  ],
+  "chunk": 6,
+  "page": 7
+ },
+ {
+  "term": "MEL/O",
+  "meaning": "cheek",
+  "kind": "combining form",
+  "origin": "Gr. melon, cheek (homograph of MEL/O = limb, from Gr. melos, meleos)",
+  "examples": [
+   "melitis",
+   "meloncus"
+  ],
+  "chunk": 6,
+  "page": 7
+ },
+ {
+  "term": "MEL/O (limb)",
+  "meaning": "limb",
+  "kind": "combining form",
+  "origin": "Gr. melos, meleos, limb (homograph of MEL/O = cheek, from Gr. melon)",
+  "examples": [
+   "amelus",
+   "macromelia"
+  ],
+  "chunk": 6,
+  "page": 8
+ },
+ {
+  "term": "GENI/O",
+  "meaning": "chin",
+  "kind": "combining form",
+  "origin": "Gr. geneion, chin",
+  "examples": [
+   "genioplasty",
+   "microgenia"
+  ],
+  "chunk": 6,
+  "page": 8
+ },
+ {
+  "term": "TRACHEL/O",
+  "meaning": "neck, cervix",
+  "kind": "combining form",
+  "origin": "Gr. trachelos, neck/throat",
+  "examples": [
+   "trachelodynia",
+   "trachelitis"
+  ],
+  "chunk": 6,
+  "page": 8
+ },
+ {
+  "term": "MASCHAL/O",
+  "meaning": "armpit",
+  "kind": "combining form",
+  "origin": "Gr. maschale, armpit",
+  "examples": [
+   "tragomaschalia",
+   "maschaloncus"
+  ],
+  "chunk": 6,
+  "page": 8
+ },
+ {
+  "term": "OLECRAN/O",
+  "meaning": "elbow",
+  "kind": "combining form",
+  "origin": "Gr. olekranon, elbow (loan word Olecranon, pl. Olecrana)",
+  "examples": [
+   "olecranoid",
+   "olecranarthritis"
+  ],
+  "chunk": 6,
+  "page": 8
+ },
+ {
+  "term": "ANCON/O",
+  "meaning": "elbow",
+  "kind": "combining form",
+  "origin": "Gr. ankon, elbow",
+  "examples": [
+   "anconad",
+   "anconitis"
+  ],
+  "chunk": 6,
+  "page": 8
+ },
+ {
+  "term": "CHEIR/O",
+  "meaning": "hand",
+  "kind": "combining form",
+  "origin": "Gr. cheir, cheiros, hand (also CHIR/O)",
+  "examples": [
+   "acheiria",
+   "chiropractic"
+  ],
+  "chunk": 6,
+  "page": 8
+ },
+ {
+  "term": "DACTYL/O",
+  "meaning": "finger or toe",
+  "kind": "combining form",
+  "origin": "Gr. daktylos, finger or toe (loan word Dactyl)",
+  "examples": [
+   "syndactylism",
+   "isodactylism"
+  ],
+  "chunk": 6,
+  "page": 8
+ },
+ {
+  "term": "LAPAR/O",
+  "meaning": "abdomen",
+  "kind": "combining form",
+  "origin": "Gr. lapara, loin/flank/abdomen",
+  "examples": [
+   "laparotomy",
+   "laparoscopy"
+  ],
+  "chunk": 6,
+  "page": 8
+ },
+ {
+  "term": "PYG/O",
+  "meaning": "buttocks",
+  "kind": "combining form",
+  "origin": "Gr. pyge, buttocks",
+  "examples": [
+   "pygalgia",
+   "pygomelus"
+  ],
+  "chunk": 6,
+  "page": 8
+ },
+ {
+  "term": "GLUT/O",
+  "meaning": "buttock",
+  "kind": "combining form",
+  "origin": "Gr. gloutos, buttock",
+  "examples": [
+   "glutitis",
+   "glutoid"
+  ],
+  "chunk": 6,
+  "page": 8
+ },
+ {
+  "term": "ISCHI/O",
+  "meaning": "hip, ischium bone",
+  "kind": "combining form",
+  "origin": "Gr. ischion, hip",
+  "examples": [
+   "ischialgia",
+   "ischial"
+  ],
+  "chunk": 6,
+  "page": 8
+ },
+ {
+  "term": "MER/O (thigh)",
+  "meaning": "thigh",
+  "kind": "combining form",
+  "origin": "Gr. meros, merou, thigh (homograph of MER/O = part, from Gr. meros, mereos)",
+  "examples": [
+   "merocele",
+   "meroparesthesia"
+  ],
+  "chunk": 6,
+  "page": 9
+ },
+ {
+  "term": "GONY/O",
+  "meaning": "knee",
+  "kind": "combining form",
+  "origin": "Gr. gony, gonatos, knee (also GONAT/O)",
+  "examples": [
+   "gonycampsis",
+   "gonatocele"
+  ],
+  "chunk": 6,
+  "page": 9
+ },
+ {
+  "term": "KNEM/O",
+  "meaning": "lower leg, shin",
+  "kind": "combining form",
+  "origin": "Gr. kneme, lower leg/shin (also CNEM/O)",
+  "examples": [
+   "knemometry",
+   "acnemia"
+  ],
+  "chunk": 6,
+  "page": 9
+ },
+ {
+  "term": "PTERN/O",
+  "meaning": "heel",
+  "kind": "combining form",
+  "origin": "Gr. pterna, heel",
+  "examples": [
+   "pternalgia"
+  ],
+  "chunk": 6,
+  "page": 9
+ },
+ {
+  "term": "CELE (hernia)",
+  "meaning": "hernia, tumor",
+  "kind": "combining form",
+  "origin": "Gr. kele, tumor (homograph of CELE = cavity/abdomen, from Gr. koilia)",
+  "examples": [],
+  "chunk": 6,
+  "page": 9
+ },
+ {
+  "term": "rostralis",
+  "meaning": "toward the nose/beak (rostral)",
+  "kind": "word",
+  "origin": "L. rostrum, beak; used for direction toward the head-end in quadrupeds",
+  "examples": [],
+  "chunk": 7,
+  "page": 7
+ },
+ {
+  "term": "dextrolateralis",
+  "meaning": "toward the right side",
+  "kind": "word",
+  "origin": "L. dexter (right) + lateralis (side)",
+  "examples": [],
+  "chunk": 7,
+  "page": 7
+ },
+ {
+  "term": "sinistrolateralis",
+  "meaning": "toward the left side",
+  "kind": "word",
+  "origin": "L. sinister (left) + lateralis (side)",
+  "examples": [],
+  "chunk": 7,
+  "page": 7
+ },
+ {
+  "term": "radialis",
+  "meaning": "pertaining to the radius (thumb side of the forearm)",
+  "kind": "word",
+  "origin": "L. radius, radialis",
+  "examples": [],
+  "chunk": 7,
+  "page": 7
+ },
+ {
+  "term": "ulnaris",
+  "meaning": "pertaining to the ulna (pinky side of the forearm)",
+  "kind": "word",
+  "origin": "L. ulna, ulnaris",
+  "examples": [],
+  "chunk": 7,
+  "page": 7
+ },
+ {
+  "term": "tibialis",
+  "meaning": "pertaining to the tibia (shin side of the lower leg)",
+  "kind": "word",
+  "origin": "L. tibia, tibialis",
+  "examples": [],
+  "chunk": 7,
+  "page": 7
+ },
+ {
+  "term": "fibularis",
+  "meaning": "pertaining to the fibula (outer side of the lower leg)",
+  "kind": "word",
+  "origin": "L. fibula, fibularis",
+  "examples": [],
+  "chunk": 7,
+  "page": 7
+ },
+ {
+  "term": "profundus",
+  "meaning": "deep",
+  "kind": "word",
+  "origin": "L. profundus, a, um",
+  "examples": [],
+  "chunk": 7,
+  "page": 8
+ },
+ {
+  "term": "intermedius",
+  "meaning": "intermediate",
+  "kind": "word",
+  "origin": "L. intermedius, a, um",
+  "examples": [],
+  "chunk": 7,
+  "page": 8
+ },
+ {
+  "term": "SINISTR/O",
+  "meaning": "left",
+  "kind": "combining form",
+  "origin": "L. sinister, tra, trum, left (loan word Sinister)",
+  "examples": [
+   "sinistrad",
+   "sinistraural"
+  ],
+  "chunk": 7,
+  "page": 10
+ },
+ {
+  "term": "LEV/O",
+  "meaning": "left",
+  "kind": "combining form",
+  "origin": "L. laevus, a, um, left",
+  "examples": [
+   "levocardia",
+   "levoscoliosis"
+  ],
+  "chunk": 7,
+  "page": 10
+ },
+ {
+  "term": "DEXTR/O",
+  "meaning": "right",
+  "kind": "combining form",
+  "origin": "L. dexter, tra, trum, right (loan word Dexter)",
+  "examples": [
+   "dextrad",
+   "dextrocular"
+  ],
+  "chunk": 7,
+  "page": 10
+ },
+ {
+  "term": "LATER/O",
+  "meaning": "side",
+  "kind": "combining form",
+  "origin": "L. lateralis, e, pertaining to the side, fr. latus, lateris, side (loan word Latus, Lateralis)",
+  "examples": [
+   "bilateral",
+   "inferolateral"
+  ],
+  "chunk": 7,
+  "page": 10
+ },
+ {
+  "term": "MEDI/O",
+  "meaning": "middle",
+  "kind": "combining form",
+  "origin": "L. medius, a, um, middle (loan word Medius)",
+  "examples": [
+   "median",
+   "mediolateral"
+  ],
+  "chunk": 7,
+  "page": 10
+ },
+ {
+  "term": "EXTER/O",
+  "meaning": "outside, outermost",
+  "kind": "combining form",
+  "origin": "L. exter, outward; externalis, outside; extremus, outermost (also EXTERNAL/O, EXTREM/O)",
+  "examples": [
+   "exteroceptive",
+   "externalia",
+   "extremophile"
+  ],
+  "chunk": 7,
+  "page": 10
+ },
+ {
+  "term": "INTERN/O",
+  "meaning": "within, inside",
+  "kind": "combining form",
+  "origin": "L. internus, a, um, within/inside",
+  "examples": [
+   "internist",
+   "internal"
+  ],
+  "chunk": 7,
+  "page": 10
+ },
+ {
+  "term": "Dorsum",
+  "meaning": "back (loan word, pl. Dorsa)",
+  "kind": "word",
+  "origin": "L. dorsum, i, back",
+  "examples": [],
+  "chunk": 7,
+  "page": 11
+ },
+ {
+  "term": "Venter",
+  "meaning": "belly (loan word, adj. Ventralis)",
+  "kind": "word",
+  "origin": "L. venter, ventris, belly",
+  "examples": [],
+  "chunk": 7,
+  "page": 11
+ },
+ {
+  "term": "Rostrum",
+  "meaning": "snout, beak (loan word, pl. Rostra)",
+  "kind": "word",
+  "origin": "L. rostrum, i, snout/beak",
+  "examples": [],
+  "chunk": 7,
+  "page": 11
+ },
+ {
+  "term": "Cauda",
+  "meaning": "tail (loan word, pl. Caudae)",
+  "kind": "word",
+  "origin": "L. cauda, ae, tail",
+  "examples": [],
+  "chunk": 7,
+  "page": 11
+ },
+ {
+  "term": "Corona",
+  "meaning": "crown, garland (loan word, pl. Coronae)",
+  "kind": "word",
+  "origin": "L. corona, ae, crown/garland",
+  "examples": [
+   "coronavirus",
+   "coronal"
+  ],
+  "chunk": 7,
+  "page": 12
+ },
+ {
+  "term": "SAGITT/O",
+  "meaning": "arrow; sagittal (suture)",
+  "kind": "combining form",
+  "origin": "L. sagitta, ae, arrow",
+  "examples": [
+   "sagittocyst",
+   "sagittal"
+  ],
+  "chunk": 7,
+  "page": 12
+ },
+ {
+  "term": "IATR/O",
+  "meaning": "medicine, healing, physician",
+  "kind": "combining form",
+  "origin": "Gr. iatros, one who heals",
+  "examples": [
+   "iatrology",
+   "iatrogenic"
+  ],
+  "chunk": 8,
+  "page": 5
+ },
+ {
+  "term": "MEDIC/O",
+  "meaning": "medicine, healing, physician",
+  "kind": "combining form",
+  "origin": "L. medicus, one who heals",
+  "examples": [
+   "medicated"
+  ],
+  "chunk": 8,
+  "page": 5
+ },
+ {
+  "term": "DIET/O",
+  "meaning": "diet",
+  "kind": "combining form",
+  "origin": "Gr. diatetike, regimen",
+  "examples": [
+   "dietetics"
+  ],
+  "chunk": 8,
+  "page": 8
+ },
+ {
+  "term": "PHARMAC/O",
+  "meaning": "drugs, medicines",
+  "kind": "combining form",
+  "origin": "Gr. pharmakeutike, drugs",
+  "examples": [
+   "pharmacology"
+  ],
+  "chunk": 8,
+  "page": 8
+ },
+ {
+  "term": "CHIRURGIC/O",
+  "meaning": "surgery",
+  "kind": "combining form",
+  "origin": "Gr. cheirourgia, surgery (hand-work)",
+  "examples": [
+   "chirurgical"
+  ],
+  "chunk": 8,
+  "page": 8
+ },
+ {
+  "term": "IATRY",
+  "meaning": "medical treatment",
+  "kind": "suffix",
+  "origin": "Gr. iatreia, medicine/healing",
+  "examples": [
+   "psychiatry"
+  ],
+  "chunk": 8,
+  "page": 12
+ },
+ {
+  "term": "THERAP/O",
+  "meaning": "treatment",
+  "kind": "combining form",
+  "origin": "Gr. therapeuein, to take care of/heal/treat (also THERAPEUT/O, THERAPY)",
+  "examples": [
+   "therapist",
+   "therapeutic",
+   "aromatherapy"
+  ],
+  "chunk": 8,
+  "page": 12
+ },
+ {
+  "term": "PHARMACEUTIC/O",
+  "meaning": "drugs, medicine",
+  "kind": "combining form",
+  "origin": "Gr. pharmakeutikos, by means of a drug/poison",
+  "examples": [
+   "pharmaceutical"
+  ],
+  "chunk": 8,
+  "page": 12
+ },
+ {
+  "term": "LOG/O",
+  "meaning": "word, speech, reason, thought",
+  "kind": "combining form",
+  "origin": "Gr. logos, word/speech/reason (also -LOGY, the study of)",
+  "examples": [
+   "logorrhea",
+   "arthrology"
+  ],
+  "chunk": 8,
+  "page": 13
+ },
+ {
+  "term": "NOM/O",
+  "meaning": "law, custom",
+  "kind": "combining form",
+  "origin": "Gr. nomos, law/custom (also -NOMY, knowledge/laws of)",
+  "examples": [
+   "ergonomics",
+   "taxonomy"
+  ],
+  "chunk": 8,
+  "page": 13
+ },
+ {
+  "term": "PHYSI/O",
+  "meaning": "nature, growth, function",
+  "kind": "combining form",
+  "origin": "Gr. physis, nature/growth/function (also PHYSIC/O, physical/natural, fr. Gr. physikos)",
+  "examples": [
+   "physiognomy",
+   "physicochemical"
+  ],
+  "chunk": 8,
+  "page": 13
+ },
+ {
+  "term": "TECHN/O",
+  "meaning": "art, skill",
+  "kind": "combining form",
+  "origin": "Gr. techne, art/skill/craft",
+  "examples": [
+   "technology",
+   "technophobic"
+  ],
+  "chunk": 8,
+  "page": 13
+ },
+ {
+  "term": "ERG/O",
+  "meaning": "work, function",
+  "kind": "combining form",
+  "origin": "Gr. ergon, work (also ERGASIA)",
+  "examples": [
+   "synergic",
+   "hyperergasia"
+  ],
+  "chunk": 8,
+  "page": 13
+ },
+ {
+  "term": "HYGIEN/O",
+  "meaning": "health",
+  "kind": "combining form",
+  "origin": "Gr. Hygieia, goddess of health (also HYGIEI/O)",
+  "examples": [
+   "hygiene"
+  ],
+  "chunk": 8,
+  "page": 14
+ },
+ {
+  "term": "SAN/O",
+  "meaning": "health",
+  "kind": "combining form",
+  "origin": "L. sanus, a, um, healthy (also SANIT/O, fr. L. sanitas)",
+  "examples": [
+   "sane",
+   "insanity"
+  ],
+  "chunk": 8,
+  "page": 19
+ },
+ {
+  "term": "ANTHROP/O",
+  "meaning": "human",
+  "kind": "combining form",
+  "origin": "Gr. anthropos, a human being",
+  "examples": [
+   "anthropoid",
+   "anthropology"
+  ],
+  "chunk": 8,
+  "page": 20
+ },
+ {
+  "term": "HOM/O",
+  "meaning": "human",
+  "kind": "combining form",
+  "origin": "L. homo, hominis, a human being (also HOMIN/O; loan word Homo)",
+  "examples": [
+   "homicidal",
+   "hominid"
+  ],
+  "chunk": 8,
+  "page": 20
+ },
+ {
+  "term": "IDI/O",
+  "meaning": "individual, distinct",
+  "kind": "combining form",
+  "origin": "Gr. idios, private/personal/peculiar",
+  "examples": [
+   "idiopathic",
+   "idioglossia"
+  ],
+  "chunk": 8,
+  "page": 20
+ },
+ {
+  "term": "ETHN/O",
+  "meaning": "race, culture",
+  "kind": "combining form",
+  "origin": "Gr. ethnos, race/nation",
+  "examples": [
+   "ethnography",
+   "ethnocentric"
+  ],
+  "chunk": 8,
+  "page": 20
+ },
+ {
+  "term": "GEN/O (race)",
+  "meaning": "race, kind, hereditary, gene",
+  "kind": "combining form",
+  "origin": "Gr. genos, kind/race/descent; genea, stock/descent; L. genus, eris, family (homograph of GEN/O = knee/cheek/born)",
+  "examples": [
+   "genodermatosis",
+   "genogram"
+  ],
+  "chunk": 8,
+  "page": 20
+ },
+ {
+  "term": "VIRIL/O",
+  "meaning": "male, masculine",
+  "kind": "combining form",
+  "origin": "L. virilis, e, male, fr. L. vir, viri, man/male",
+  "examples": [
+   "virilism",
+   "virile"
+  ],
+  "chunk": 8,
+  "page": 20
+ },
+ {
+  "term": "GYNEC/O",
+  "meaning": "female, feminine (pistil of a flower)",
+  "kind": "combining form",
+  "origin": "Gr. gyne, gynaikos, woman (also GYN/O)",
+  "examples": [
+   "androgynous",
+   "gynecoid"
+  ],
+  "chunk": 8,
+  "page": 21
+ },
+ {
+  "term": "FEMIN/O",
+  "meaning": "female, feminine",
+  "kind": "combining form",
+  "origin": "L. femina, ae, woman/female",
+  "examples": [
+   "feminine",
+   "feminism"
+  ],
+  "chunk": 8,
+  "page": 21
+ },
+ {
+  "term": "PUERIL/O",
+  "meaning": "child, childlike",
+  "kind": "combining form",
+  "origin": "L. puerilis, e, childlike, fr. L. puer, i, child",
+  "examples": [
+   "puerile",
+   "puerilism"
+  ],
+  "chunk": 8,
+  "page": 21
+ },
+ {
+  "term": "GER/O",
+  "meaning": "elderly, old age",
+  "kind": "combining form",
+  "origin": "Gr. geron, gerontos, old person (also GERONT/O; homograph of GER/O = to carry/bear, from L. gerere)",
+  "examples": [
+   "geriatrics",
+   "gerontology"
+  ],
+  "chunk": 8,
+  "page": 21
+ },
+ {
+  "term": "PRESBY/O",
+  "meaning": "elderly, old age",
+  "kind": "combining form",
+  "origin": "Gr. prespys, presbytes, elder/old person",
+  "examples": [
+   "presbyacusia",
+   "presbyiatrics"
+  ],
+  "chunk": 8,
+  "page": 21
+ },
+ {
+  "term": "SEN/O",
+  "meaning": "elderly, old age",
+  "kind": "combining form",
+  "origin": "L. senex, senis, old/old person (also SENIL/O, fr. L. senilis)",
+  "examples": [
+   "senescence",
+   "senility"
+  ],
+  "chunk": 8,
+  "page": 21
+ },
+ {
+  "term": "GEN/O (become)",
+  "meaning": "to become, be produced",
+  "kind": "combining form",
+  "origin": "Gr. gignomai, to come into being (homograph of GEN/O = race/kind AND GEN/O = knee)",
+  "examples": [],
+  "chunk": 8,
+  "page": 21
+ },
+ {
+  "term": "HOM/O (same)",
+  "meaning": "same",
+  "kind": "combining form",
+  "origin": "Gr. homos, same (homograph of HOM/O = human, from L. homo, hominis)",
+  "examples": [],
+  "chunk": 8,
+  "page": 21
+ },
+ {
+  "term": "VIR/O",
+  "meaning": "virus (poison)",
+  "kind": "combining form",
+  "origin": "L. virus, poison/slime (not to be confused with VIRIL/O = male)",
+  "examples": [
+   "viral"
+  ],
+  "chunk": 8,
+  "page": 23
+ },
+ {
+  "term": "TROPH/O",
+  "meaning": "nourishment, development",
+  "kind": "combining form",
+  "origin": "Gr. trophe, nourishment",
+  "examples": [
+   "atrophy",
+   "hypertrophy"
+  ],
+  "chunk": 9,
+  "page": 1
+ },
+ {
+  "term": "HEX/O",
+  "meaning": "habit (of body)",
+  "kind": "combining form",
+  "origin": "Gr. hexis, habit of body",
+  "examples": [
+   "cachexia"
+  ],
+  "chunk": 9,
+  "page": 1
+ },
+ {
+  "term": "phthisis",
+  "meaning": "wasting, perishing, decaying (used for tuberculosis)",
+  "kind": "word",
+  "origin": "Gr. phthisis, decay",
+  "examples": [
+   "phthisis bulbi"
+  ],
+  "chunk": 9,
+  "page": 1
+ },
+ {
+  "term": "tabes",
+  "meaning": "gradual wasting/emaciation due to a chronic disease",
+  "kind": "word",
+  "origin": "L. tabere, to waste away, be consumed",
+  "examples": [],
+  "chunk": 9,
+  "page": 1
+ },
+ {
+  "term": "rubor, tumor, calor, dolor",
+  "meaning": "redness, swelling, heat, pain — the four cardinal signs of inflammation (Celsus)",
+  "kind": "word",
+  "origin": "L. (a fifth sign, functio laesa/loss of function, was added by Rudolph Virchow in the 19th century)",
+  "examples": [],
+  "chunk": 9,
+  "page": 4
+ },
+ {
+  "term": "phlegmone",
+  "meaning": "inflammation (Greek term); also an acute pyogenic inflammation of soft tissue (phlegmon)",
+  "kind": "word",
+  "origin": "Gr. phlegein, to burn",
+  "examples": [
+   "phlegmasia",
+   "phlegmon"
+  ],
+  "chunk": 9,
+  "page": 4
+ },
+ {
+  "term": "febris",
+  "meaning": "fever",
+  "kind": "word",
+  "origin": "L. febris (Gr. pyretoi)",
+  "examples": [],
+  "chunk": 9,
+  "page": 4
+ },
+ {
+  "term": "miasma",
+  "meaning": "defilement, pollution (ancient belief that 'bad air' caused widespread disease)",
+  "kind": "word",
+  "origin": "Gr. miasma, defilement/pollution",
+  "examples": [],
+  "chunk": 9,
+  "page": 4
+ },
+ {
+  "term": "karkinos",
+  "meaning": "crab (source of the term 'carcinoma'/'cancer')",
+  "kind": "word",
+  "origin": "Gr. karkinos, crab (L. cancer, crab)",
+  "examples": [
+   "carcinoma"
+  ],
+  "chunk": 9,
+  "page": 4
+ },
+ {
+  "term": "cacoethes",
+  "meaning": "malignant, of bad disposition (a type of aggressive carcinoma per Celsus)",
+  "kind": "word",
+  "origin": "Gr. kakoetheia, malignant/bad disposition",
+  "examples": [],
+  "chunk": 9,
+  "page": 4
+ },
+ {
+  "term": "GNOS/O",
+  "meaning": "knowledge, knowing",
+  "kind": "combining form",
+  "origin": "Gr. gnosis, knowledge (also GNOST/O, -GNOMY a means of knowing, -GNOSIA, -GNOSIS)",
+  "examples": [
+   "agnosia",
+   "prognosis",
+   "agnostic",
+   "physiognomy"
+  ],
+  "chunk": 9,
+  "page": 7
+ },
+ {
+  "term": "MORB/O",
+  "meaning": "disease",
+  "kind": "combining form",
+  "origin": "L. morbus, i, disease",
+  "examples": [
+   "morbific",
+   "premorbid"
+  ],
+  "chunk": 9,
+  "page": 7
+ },
+ {
+  "term": "NOS/O",
+  "meaning": "disease",
+  "kind": "combining form",
+  "origin": "Gr. nosos, disease (also -NOSIS)",
+  "examples": [
+   "nosology",
+   "hematonosis"
+  ],
+  "chunk": 9,
+  "page": 7
+ },
+ {
+  "term": "THANAT/O",
+  "meaning": "death",
+  "kind": "combining form",
+  "origin": "Gr. thanatos, death (also -THANASIA)",
+  "examples": [
+   "thanatomania",
+   "euthanasia"
+  ],
+  "chunk": 9,
+  "page": 8
+ },
+ {
+  "term": "FEBR/O",
+  "meaning": "fever",
+  "kind": "combining form",
+  "origin": "L. febris, is, fever",
+  "examples": [
+   "postfebrile",
+   "afebrile"
+  ],
+  "chunk": 9,
+  "page": 8
+ },
+ {
+  "term": "PYRET/O",
+  "meaning": "fever",
+  "kind": "combining form",
+  "origin": "Gr. pyretos, fire/fever (also PYR/O, fire/heat)",
+  "examples": [
+   "antipyretic"
+  ],
+  "chunk": 9,
+  "page": 8
+ },
+ {
+  "term": "TABET/O",
+  "meaning": "wasting",
+  "kind": "combining form",
+  "origin": "L. tabes, is, wasting away/decay (loan word Tabes)",
+  "examples": [
+   "tabetic"
+  ],
+  "chunk": 9,
+  "page": 9
+ },
+ {
+  "term": "ONC/O",
+  "meaning": "swelling, tumor, abnormal mass",
+  "kind": "combining form",
+  "origin": "Gr. onkos, mass/tumor (also -ONCUS)",
+  "examples": [
+   "oncocyte",
+   "blepharoncus"
+  ],
+  "chunk": 9,
+  "page": 9
+ },
+ {
+  "term": "RHAGAD/O",
+  "meaning": "tear, fissure, cleft",
+  "kind": "combining form",
+  "origin": "Gr. rhagados, cleft (distinct from -RRHAGE/RRHAGIA, rupture with profuse discharge)",
+  "examples": [
+   "rhagadiform",
+   "rhagades"
+  ],
+  "chunk": 9,
+  "page": 12
+ },
+ {
+  "term": "METR/O (uterus)",
+  "meaning": "uterus",
+  "kind": "combining form",
+  "origin": "Gr. metra, womb (homograph of METR/O = measure, from Gr. metron)",
+  "examples": [
+   "metritis"
+  ],
+  "chunk": 9,
+  "page": 15
+ },
+ {
+  "term": "STAPHYL/O",
+  "meaning": "uvula; grape-like cluster",
+  "kind": "combining form",
+  "origin": "Gr. staphyle, uvula/bunch of grapes",
+  "examples": [
+   "staphylagra",
+   "staphylococcus"
+  ],
+  "chunk": 10,
+  "page": 4
+ },
+ {
+  "term": "AGRA",
+  "meaning": "a seizure, sudden pain",
+  "kind": "suffix",
+  "origin": "Gr. agra, a catching/hunting/seizure",
+  "examples": [
+   "podagra",
+   "staphylagra"
+  ],
+  "chunk": 10,
+  "page": 4
+ },
+ {
+  "term": "CLASTY",
+  "meaning": "a surgical breaking",
+  "kind": "suffix",
+  "origin": "Gr. klastos, broken",
+  "examples": [
+   "lithoclasty"
+  ],
+  "chunk": 10,
+  "page": 7
+ },
+ {
+  "term": "TRYPESIS",
+  "meaning": "a surgical boring",
+  "kind": "suffix",
+  "origin": "Gr. trype, a piercing/hole",
+  "examples": [
+   "sternotrypesis",
+   "craniotrypesis"
+  ],
+  "chunk": 10,
+  "page": 7
+ },
+ {
+  "term": "RHAPHID/O",
+  "meaning": "needle, needle-like",
+  "kind": "combining form",
+  "origin": "Gr. rhaphis, rhaphidos, needle (distinct from RHAPH/O, seam/suture, fr. Gr. raphe)",
+  "examples": [
+   "raphides"
+  ],
+  "chunk": 10,
+  "page": 8
+ },
+ {
+  "term": "TRIPT/O",
+  "meaning": "crushing, grinding",
+  "kind": "combining form",
+  "origin": "Gr. tripsis, a rubbing/friction/massage",
+  "examples": [
+   "lithotripter"
+  ],
+  "chunk": 10,
+  "page": 9
+ },
+ {
+  "term": "TREPAN/O",
+  "meaning": "borer, drilling",
+  "kind": "combining form",
+  "origin": "L. trepanum, i, fr. Gr. trypanon, a borer (also TREPHIN/O, TRYPAN/O)",
+  "examples": [
+   "trepanation",
+   "trephine",
+   "trypanocide"
+  ],
+  "chunk": 10,
+  "page": 9
+ },
+ {
+  "term": "HEN/O",
+  "meaning": "one",
+  "kind": "combining form",
+  "origin": "Gr. hen, one (alt. of MON/O)",
+  "examples": [
+   "henotic",
+   "henogenesis"
+  ],
+  "chunk": 11,
+  "page": 2
+ },
+ {
+  "term": "HENDEC/A",
+  "meaning": "eleven",
+  "kind": "combining form",
+  "origin": "Gr. hendeka, eleven",
+  "examples": [
+   "hendecahedron",
+   "hendecagon"
+  ],
+  "chunk": 11,
+  "page": 3
+ },
+ {
+  "term": "DODEC/A",
+  "meaning": "twelve",
+  "kind": "combining form",
+  "origin": "Gr. dodeka, twelve",
+  "examples": [
+   "dodecahedron",
+   "dodekagynus"
+  ],
+  "chunk": 11,
+  "page": 3
+ },
+ {
+  "term": "HECAT/O",
+  "meaning": "one hundred",
+  "kind": "combining form",
+  "origin": "Gr. hekaton, one hundred (also HECT/O)",
+  "examples": [
+   "hecatomeric",
+   "hectogram"
+  ],
+  "chunk": 11,
+  "page": 3
+ },
+ {
+  "term": "CHILI/O",
+  "meaning": "one thousand",
+  "kind": "combining form",
+  "origin": "Gr. chilioi, one thousand (also KIL/O)",
+  "examples": [
+   "chiliad",
+   "kilometer"
+  ],
+  "chunk": 11,
+  "page": 3
+ },
+ {
+  "term": "MYRI/O",
+  "meaning": "ten thousand, innumerable",
+  "kind": "combining form",
+  "origin": "Gr. myrioi, ten thousand",
+  "examples": [
+   "myriapoda",
+   "myriad"
+  ],
+  "chunk": 11,
+  "page": 3
+ },
+ {
+  "term": "DEUTER/O",
+  "meaning": "second",
+  "kind": "combining form",
+  "origin": "Gr. deuteros, 2nd",
+  "examples": [
+   "deuteroplasm",
+   "deuteropathy"
+  ],
+  "chunk": 11,
+  "page": 4
+ },
+ {
+  "term": "TRIT/O",
+  "meaning": "third",
+  "kind": "combining form",
+  "origin": "Gr. tritos, 3rd",
+  "examples": [
+   "tritanopia",
+   "tritocone"
+  ],
+  "chunk": 11,
+  "page": 4
+ },
+ {
+  "term": "TETART/O",
+  "meaning": "fourth, one fourth",
+  "kind": "combining form",
+  "origin": "Gr. tetartos, 4th",
+  "examples": [
+   "tetartanopia",
+   "tetartohedral"
+  ],
+  "chunk": 11,
+  "page": 5
+ },
+ {
+  "term": "SEX/A (six)",
+  "meaning": "six",
+  "kind": "combining form",
+  "origin": "L. sex, six (not to be confused with 'sex' meaning gender)",
+  "examples": [
+   "sexagenarian",
+   "sexipara"
+  ],
+  "chunk": 11,
+  "page": 6
+ },
+ {
+  "term": "SEPT/I",
+  "meaning": "seven",
+  "kind": "combining form",
+  "origin": "L. septem, seven",
+  "examples": [
+   "septivalent",
+   "septennial"
+  ],
+  "chunk": 11,
+  "page": 6
+ },
+ {
+  "term": "NOV/I",
+  "meaning": "nine",
+  "kind": "combining form",
+  "origin": "L. novem, nine",
+  "examples": [
+   "november",
+   "novennial"
+  ],
+  "chunk": 11,
+  "page": 6
+ },
+ {
+  "term": "MILL/I",
+  "meaning": "one thousand",
+  "kind": "combining form",
+  "origin": "L. mille, one thousand",
+  "examples": [
+   "millipede",
+   "millimeter"
+  ],
+  "chunk": 11,
+  "page": 6
+ },
+ {
+  "term": "PRIM/I",
+  "meaning": "first, one",
+  "kind": "combining form",
+  "origin": "L. primus, 1st",
+  "examples": [
+   "primate",
+   "primordial"
+  ],
+  "chunk": 11,
+  "page": 6
+ },
+ {
+  "term": "SECUND/I",
+  "meaning": "second (2nd)",
+  "kind": "combining form",
+  "origin": "L. secundus, 2nd",
+  "examples": [
+   "secundigravida",
+   "secundiflorus"
+  ],
+  "chunk": 11,
+  "page": 7
+ },
+ {
+  "term": "QUART/A",
+  "meaning": "fourth (4th)",
+  "kind": "combining form",
+  "origin": "L. quartus, 4th",
+  "examples": [
+   "quartan",
+   "quartile"
+  ],
+  "chunk": 11,
+  "page": 7
+ },
+ {
+  "term": "QUINT/A",
+  "meaning": "fifth (5th)",
+  "kind": "combining form",
+  "origin": "L. quintus, 5th",
+  "examples": [
+   "quintuplet",
+   "quintisternal"
+  ],
+  "chunk": 11,
+  "page": 7
+ },
+ {
+  "term": "SEXT/I",
+  "meaning": "sixth (6th)",
+  "kind": "combining form",
+  "origin": "L. sextus, 6th",
+  "examples": [
+   "sextipara",
+   "sextuplet"
+  ],
+  "chunk": 11,
+  "page": 7
+ },
+ {
+  "term": "SEPTIM/A",
+  "meaning": "seventh (7th)",
+  "kind": "combining form",
+  "origin": "L. septimus, 7th",
+  "examples": [
+   "septimal",
+   "septuplet"
+  ],
+  "chunk": 11,
+  "page": 7
+ },
+ {
+  "term": "OCTAV/A",
+  "meaning": "eighth (8th)",
+  "kind": "combining form",
+  "origin": "L. octavus, 8th",
+  "examples": [
+   "octave",
+   "octavo"
+  ],
+  "chunk": 11,
+  "page": 7
+ },
+ {
+  "term": "NON/A",
+  "meaning": "ninth (9th)",
+  "kind": "combining form",
+  "origin": "L. nonus, 9th (not to be confused with the negative prefix non-)",
+  "examples": [
+   "nonagenarian",
+   "nonagon"
+  ],
+  "chunk": 11,
+  "page": 7
+ },
+ {
+  "term": "DECIM/O",
+  "meaning": "tenth (10th)",
+  "kind": "combining form",
+  "origin": "L. decimus, 10th",
+  "examples": [
+   "hexadecimal",
+   "decimate"
+  ],
+  "chunk": 11,
+  "page": 7
+ },
+ {
+  "term": "PSYCHR/O",
+  "meaning": "cold",
+  "kind": "combining form",
+  "origin": "Gr. psychros, cold",
+  "examples": [
+   "psychrometer"
+  ],
+  "chunk": 11,
+  "page": 9
+ },
+ {
+  "term": "HYGR/O",
+  "meaning": "wet",
+  "kind": "combining form",
+  "origin": "Gr. hygros, wet",
+  "examples": [
+   "hygrometer"
+  ],
+  "chunk": 11,
+  "page": 9
+ },
+ {
+  "term": "DYNAM/O",
+  "meaning": "power, force",
+  "kind": "combining form",
+  "origin": "Gr. dynamis, power",
+  "examples": [
+   "dynamometer",
+   "isodynamic"
+  ],
+  "chunk": 11,
+  "page": 9
+ },
+ {
+  "term": "STOICHI/O",
+  "meaning": "element",
+  "kind": "combining form",
+  "origin": "Gr. stoicheia, the rudimentary parts of a whole (element)",
+  "examples": [
+   "stoichiometry"
+  ],
+  "chunk": 11,
+  "page": 10
+ },
+ {
+  "term": "GE/O",
+  "meaning": "earth",
+  "kind": "combining form",
+  "origin": "Gr. ge, earth",
+  "examples": [
+   "geology"
+  ],
+  "chunk": 11,
+  "page": 10
+ },
+ {
+  "term": "PHOSPH/O",
+  "meaning": "phosphorus, light-bearing",
+  "kind": "combining form",
+  "origin": "Gr. phosophoros, light bringer/morning star",
+  "examples": [
+   "phosphorescent"
+  ],
+  "chunk": 11,
+  "page": 16
+ },
+ {
+  "term": "SELEN/O",
+  "meaning": "moon; selenium",
+  "kind": "combining form",
+  "origin": "Gr. selene, moon (element selenium was named because it was confused with tellurium, 'earth')",
+  "examples": [
+   "selenology"
+  ],
+  "chunk": 11,
+  "page": 16
+ },
+ {
+  "term": "BROM/O",
+  "meaning": "foul-smelling; bromine",
+  "kind": "combining form",
+  "origin": "Gr. bromos, foul smelling",
+  "examples": [
+   "bromhidrosis"
+  ],
+  "chunk": 11,
+  "page": 16
+ },
+ {
+  "term": "CRYPT/O",
+  "meaning": "hidden, covered",
+  "kind": "combining form",
+  "origin": "Gr. kryptos, hidden/covered (also KRYPT/O)",
+  "examples": [
+   "cryptorchidism",
+   "cryptic"
+  ],
+  "chunk": 11,
+  "page": 16
+ },
+ {
+  "term": "RHOD/O",
+  "meaning": "rose, red",
+  "kind": "combining form",
+  "origin": "Gr. rhodon, rose-colored",
+  "examples": [
+   "rhodopsin"
+  ],
+  "chunk": 11,
+  "page": 16
+ },
+ {
+  "term": "XEN/O",
+  "meaning": "foreign, strange",
+  "kind": "combining form",
+  "origin": "Gr. xenon, foreign/strange",
+  "examples": [
+   "xenophobia",
+   "heteroxenous"
+  ],
+  "chunk": 11,
+  "page": 16
+ },
+ {
+  "term": "BARY/O",
+  "meaning": "heavy, dull",
+  "kind": "combining form",
+  "origin": "Gr. barys, heavy (also BAR/O, weight/pressure, fr. Gr. baros)",
+  "examples": [
+   "barycenter"
+  ],
+  "chunk": 11,
+  "page": 16
+ },
+ {
+  "term": "OSM/O",
+  "meaning": "odor, smell",
+  "kind": "combining form",
+  "origin": "Gr. osme, smell/scent/odor",
+  "examples": [
+   "anosmia"
+  ],
+  "chunk": 11,
+  "page": 17
+ },
+ {
+  "term": "THALL/O",
+  "meaning": "young branch, shoot; simple plants (fungi, lichens, algae)",
+  "kind": "combining form",
+  "origin": "Gr. thallos, young shoot or branch",
+  "examples": [
+   "thallophyte"
+  ],
+  "chunk": 11,
+  "page": 17
+ },
+ {
+  "term": "NATRI/O",
+  "meaning": "sodium",
+  "kind": "combining form",
+  "origin": "L. natrium, salt (also NATR/O)",
+  "examples": [
+   "hyponatremia"
+  ],
+  "chunk": 12,
+  "page": 1
+ },
+ {
+  "term": "SILIC/O",
+  "meaning": "silica, silicon",
+  "kind": "combining form",
+  "origin": "L. silex, silicis, flint/silica",
+  "examples": [
+   "silicosis"
+  ],
+  "chunk": 12,
+  "page": 1
+ },
+ {
+  "term": "KALI/O",
+  "meaning": "potassium",
+  "kind": "combining form",
+  "origin": "L. kalium, potash (also KAL/O)",
+  "examples": [
+   "hyperkalemia"
+  ],
+  "chunk": 12,
+  "page": 1
+ },
+ {
+  "term": "ARGENT/O",
+  "meaning": "silver",
+  "kind": "combining form",
+  "origin": "L. argentum, silver",
+  "examples": [
+   "argentaffin"
+  ],
+  "chunk": 12,
+  "page": 2
+ },
+ {
+  "term": "CUPR/O",
+  "meaning": "copper",
+  "kind": "combining form",
+  "origin": "L. cuprum, copper (named for the island of Cyprus)",
+  "examples": [
+   "cupric"
+  ],
+  "chunk": 12,
+  "page": 2
+ },
+ {
+  "term": "STANN/O",
+  "meaning": "tin",
+  "kind": "combining form",
+  "origin": "L. stannum, tin",
+  "examples": [
+   "stannous"
+  ],
+  "chunk": 12,
+  "page": 2
+ },
+ {
+  "term": "AUR/O (gold)",
+  "meaning": "gold",
+  "kind": "combining form",
+  "origin": "L. aurum, gold (homograph of AUR/O = ear, from L. auris)",
+  "examples": [
+   "auriferous"
+  ],
+  "chunk": 12,
+  "page": 2
+ },
+ {
+  "term": "HYDRARGYR/O",
+  "meaning": "mercury (the metal)",
+  "kind": "combining form",
+  "origin": "L. hydrargyrum, liquid silver, fr. Gr. hydr/o (water) + argyr/o (silver)",
+  "examples": [
+   "hydrargyria"
+  ],
+  "chunk": 12,
+  "page": 2
+ },
+ {
+  "term": "TITAN/O",
+  "meaning": "titanium; an object/person of enormous size",
+  "kind": "combining form",
+  "origin": "Named after the Titans of Greek myth, offspring of Ouranos and Gaia",
+  "examples": [
+   "titanic"
+  ],
+  "chunk": 12,
+  "page": 2
+ },
+ {
+  "term": "HEDR/O",
+  "meaning": "side",
+  "kind": "combining form",
+  "origin": "Gr. hedra, side",
+  "examples": [
+   "polyhedral",
+   "dodecahedron"
+  ],
+  "chunk": 12,
+  "page": 9
+ },
+ {
+  "term": "GONI/O",
+  "meaning": "angle",
+  "kind": "combining form",
+  "origin": "Gr. gonia, angle (also GON/O)",
+  "examples": [
+   "goniometer",
+   "trigonal",
+   "hexagon"
+  ],
+  "chunk": 12,
+  "page": 9
+ },
+ {
+  "term": "TOP/O",
+  "meaning": "place",
+  "kind": "combining form",
+  "origin": "Gr. topos, place (also -TOPE)",
+  "examples": [
+   "topognosia",
+   "isotope"
+  ],
+  "chunk": 12,
+  "page": 9
+ },
+ {
+  "term": "TROP/O",
+  "meaning": "turn, change",
+  "kind": "combining form",
+  "origin": "Gr. trope, turn/change (also -TROPE)",
+  "examples": [
+   "allotropic",
+   "somatotrope"
+  ],
+  "chunk": 12,
+  "page": 9
+ },
+ {
+  "term": "CIS (side)",
+  "meaning": "on this side",
+  "kind": "combining form",
+  "origin": "L. cis, on this side (homograph of CIS/O = cut/kill, from L. caedere)",
+  "examples": [
+   "cisgender",
+   "cisplatin"
+  ],
+  "chunk": 12,
+  "page": 9
+ },
+ {
+  "term": "SESQUI",
+  "meaning": "one and a half",
+  "kind": "combining form",
+  "origin": "L. sesqui, one and a half",
+  "examples": [
+   "sesquihora",
+   "sesquicentennial"
+  ],
+  "chunk": 12,
+  "page": 9
+ },
+ {
+  "term": "ENANTI/O",
+  "meaning": "opposite",
+  "kind": "combining form",
+  "origin": "Gr. enanta, opposite",
+  "examples": [
+   "enantiomer",
+   "enantiomorph"
+  ],
+  "chunk": 12,
+  "page": 11
+ },
+ {
+  "term": "ALL/O",
+  "meaning": "different, other, foreign",
+  "kind": "combining form",
+  "origin": "Gr. allos, other of a group",
+  "examples": [
+   "allomerism",
+   "alloantigen"
+  ],
+  "chunk": 12,
+  "page": 11
+ },
+ {
+  "term": "HOD/O",
+  "meaning": "road, path, traveling",
+  "kind": "combining form",
+  "origin": "Gr. hodos, road/path (also OD/O, -ODE)",
+  "examples": [
+   "hodograph",
+   "method",
+   "anode"
+  ],
+  "chunk": 12,
+  "page": 11
+ },
+ {
+  "term": "MOL/O",
+  "meaning": "mass, mole",
+  "kind": "combining form",
+  "origin": "L. moles, a mass (also MOLECUL/O, fr. L. molecula, little mass; loan word Mole)",
+  "examples": [
+   "molar",
+   "molecular"
+  ],
+  "chunk": 12,
+  "page": 11
+ },
+ {
+  "term": "VAL/O",
+  "meaning": "strength",
+  "kind": "combining form",
+  "origin": "L. valere, to be strong",
+  "examples": [
+   "covalence",
+   "monovalent"
+  ],
+  "chunk": 12,
+  "page": 11
+ },
+ {
+  "term": "STERE/O",
+  "meaning": "solid, three-dimensional",
+  "kind": "combining form",
+  "origin": "Gr. stereos, solid",
+  "examples": [
+   "stereoacuity",
+   "stereotropism"
+  ],
+  "chunk": 12,
+  "page": 11
+ },
+ {
+  "term": "OSM/O (impulse)",
+  "meaning": "impulse, push, osmosis",
+  "kind": "combining form",
+  "origin": "Gr. osmos, impulse/push (homograph of OSM/O = odor/smell, from Gr. osme)",
+  "examples": [
+   "osmotic",
+   "osmosis"
+  ],
+  "chunk": 12,
+  "page": 11
+ },
+ {
+  "term": "PAN/O",
+  "meaning": "all",
+  "kind": "combining form",
+  "origin": "Gr. panakes, pan- all",
+  "examples": [
+   "panacea",
+   "pandemic"
+  ],
+  "chunk": 13,
+  "page": 1
+ },
+ {
+  "term": "AK/O",
+  "meaning": "cure",
+  "kind": "combining form",
+  "origin": "Gr. akos, cure (as in panacea, 'a cure-all')",
+  "examples": [
+   "panacea"
+  ],
+  "chunk": 13,
+  "page": 1
+ },
+ {
+  "term": "pellis",
+  "meaning": "skin, hide, leather",
+  "kind": "word",
+  "origin": "L. pellis (used interchangeably with cutis and corium by ancient physicians)",
+  "examples": [],
+  "chunk": 13,
+  "page": 10
+ },
+ {
+  "term": "caro, carnis",
+  "meaning": "flesh (as distinct from skin)",
+  "kind": "word",
+  "origin": "L. caro, carnis, flesh (Gr. equivalent sarx, sarkos)",
+  "examples": [
+   "carnivore"
+  ],
+  "chunk": 13,
+  "page": 10
+ },
+ {
+  "term": "Stratum corneum",
+  "meaning": "the horny (keratinized) outermost layer of the epidermis",
+  "kind": "word",
+  "origin": "L. stratum (layer) + corneum (horny)",
+  "examples": [],
+  "chunk": 13,
+  "page": 12
+ },
+ {
+  "term": "Stratum lucidum",
+  "meaning": "the clear layer of the epidermis, just beneath the stratum corneum",
+  "kind": "word",
+  "origin": "L. stratum (layer) + lucidum (clear)",
+  "examples": [],
+  "chunk": 13,
+  "page": 12
+ },
+ {
+  "term": "Stratum papillare",
+  "meaning": "the papillary (upper) layer of the dermis",
+  "kind": "word",
+  "origin": "L. stratum (layer) + papillare (papillary)",
+  "examples": [],
+  "chunk": 13,
+  "page": 12
+ },
+ {
+  "term": "Tela subcutanea",
+  "meaning": "the subcutaneous layer beneath the dermis",
+  "kind": "word",
+  "origin": "L. tela (web/tissue) + subcutanea (beneath the skin)",
+  "examples": [],
+  "chunk": 13,
+  "page": 12
+ },
+ {
+  "term": "tunica",
+  "meaning": "a layer or coat of tissue",
+  "kind": "word",
+  "origin": "L. tunica, a short-sleeved garment worn under a toga",
+  "examples": [
+   "tunica adventitia"
+  ],
+  "chunk": 13,
+  "page": 14
+ },
+ {
+  "term": "integumentum",
+  "meaning": "skin, covering (source of 'integument'/'integumentary')",
+  "kind": "word",
+  "origin": "L. integumentum, a covering/cloak/disguise",
+  "examples": [
+   "integumentary system"
+  ],
+  "chunk": 13,
+  "page": 14
+ },
+ {
+  "term": "amnion",
+  "meaning": "the membrane surrounding the fetus (originally meant 'lambskin')",
+  "kind": "word",
+  "origin": "Gr. amneios, lambskin",
+  "examples": [
+   "amniocentesis"
+  ],
+  "chunk": 1,
+  "page": 1
+ },
+ {
+  "term": "Palatum durum",
+  "meaning": "hard palate",
+  "kind": "word",
+  "origin": "L. palatum (palate) + durum (hard)",
+  "examples": [],
+  "chunk": 1,
+  "page": 4
+ },
+ {
+  "term": "Palatum molle",
+  "meaning": "soft palate",
+  "kind": "word",
+  "origin": "L. palatum (palate) + molle (soft)",
+  "examples": [],
+  "chunk": 1,
+  "page": 4
+ },
+ {
+  "term": "Raphe palati",
+  "meaning": "the seam/ridge along the midline of the palate",
+  "kind": "word",
+  "origin": "Gr. raphe (seam) + L. palati (of the palate)",
+  "examples": [],
+  "chunk": 1,
+  "page": 4
+ },
+ {
+  "term": "Gingiva",
+  "meaning": "gum (of the mouth)",
+  "kind": "word",
+  "origin": "L. gingiva, gum",
+  "examples": [
+   "gingivitis"
+  ],
+  "chunk": 1,
+  "page": 4
+ },
+ {
+  "term": "Tonsilla",
+  "meaning": "tonsil",
+  "kind": "word",
+  "origin": "L. tonsilla, tonsil",
+  "examples": [
+   "tonsillectomy"
+  ],
+  "chunk": 1,
+  "page": 4
+ },
+ {
+  "term": "CHEIL/O",
+  "meaning": "lip",
+  "kind": "combining form",
+  "origin": "Gr. cheilos, lip (Greek equivalent of the Latin-derived LABI/O)",
+  "examples": [
+   "cheiloplasty",
+   "cheilitis"
+  ],
+  "chunk": 1,
+  "page": 6
+ },
+ {
+  "term": "BRACHY",
+  "meaning": "short",
+  "kind": "combining form",
+  "origin": "Gr. brachys, short",
+  "examples": [
+   "brachypoda",
+   "brachycephalic"
+  ],
+  "chunk": 2,
+  "page": 3
+ },
+ {
+  "term": "crisis",
+  "meaning": "a turning point in a disease or fever",
+  "kind": "word",
+  "origin": "Gr. krisis, judgment (in medicine, the turning point of a fever)",
+  "examples": [],
+  "chunk": 2,
+  "page": 4
+ },
+ {
+  "term": "eponym",
+  "meaning": "a term (for an animal, disease, organ, or function) derived from the name of a particular person",
+  "kind": "word",
+  "origin": "Gr. epi- (upon) + onyma (name)",
+  "examples": [
+   "Alzheimer disease",
+   "Galenical"
+  ],
+  "chunk": 2,
+  "page": 5
+ },
+ {
+  "term": "basis",
+  "meaning": "a base, a place on which one stands",
+  "kind": "word",
+  "origin": "Gr. basis, a base",
+  "examples": [
+   "basal"
+  ],
+  "chunk": 2,
+  "page": 8
+ },
+ {
+  "term": "genesis",
+  "meaning": "origin, source, production",
+  "kind": "word",
+  "origin": "Gr. genesis, origin",
+  "examples": [
+   "osteogenesis"
+  ],
+  "chunk": 2,
+  "page": 8
+ },
+ {
+  "term": "DIGIT/O",
+  "meaning": "finger or toe",
+  "kind": "combining form",
+  "origin": "L. digitus, finger or toe (Latin equivalent of the Greek-derived DACTYL/O)",
+  "examples": [
+   "digitorum"
+  ],
+  "chunk": 2,
+  "page": 9
+ },
+ {
+  "term": "neologism",
+  "meaning": "a new word not found in the parent language(s) from which it is derived",
+  "kind": "word",
+  "origin": "Gr. neo- (new) + logos (word)",
+  "examples": [],
+  "chunk": 2,
+  "page": 9
+ },
+ {
+  "term": "Trachoma",
+  "meaning": "a chronic contagious eye disease (loan word, 3rd declension Greek, pl. Trachomata)",
+  "kind": "word",
+  "origin": "Gr. trachoma, roughness",
+  "examples": [],
+  "chunk": 2,
+  "page": 10
+ },
+ {
+  "term": "PHREN/O",
+  "meaning": "mind; diaphragm",
+  "kind": "combining form",
+  "origin": "Gr. phren, phrenos — a genuine dual-meaning word element (not two separate etymologies); context decides which sense applies",
+  "examples": [
+   "phrenoptosis (diaphragm)",
+   "bradyphrenia (mind)"
+  ],
+  "chunk": 3,
+  "page": 1
+ },
+ {
+  "term": "HYSTER/O",
+  "meaning": "uterus, womb",
+  "kind": "combining form",
+  "origin": "Gr. hystera, womb (synonym of METR/O and the Latin-derived UTER/O)",
+  "examples": [
+   "hysterectomy"
+  ],
+  "chunk": 3,
+  "page": 1
+ },
+ {
+  "term": "UTER/O",
+  "meaning": "uterus, womb",
+  "kind": "combining form",
+  "origin": "L. uterus, womb (synonym of the Greek-derived METR/O and HYSTER/O)",
+  "examples": [
+   "uterine"
+  ],
+  "chunk": 3,
+  "page": 1
+ },
+ {
+  "term": "amoeba",
+  "meaning": "a single-celled organism that changes shape (loan word, pl. amoebae)",
+  "kind": "word",
+  "origin": "Gr. amoibe, change",
+  "examples": [],
+  "chunk": 3,
+  "page": 5
+ },
+ {
+  "term": "anatome",
+  "meaning": "the act of dissection (source of the word 'anatomy')",
+  "kind": "word",
+  "origin": "Gr. ana- (up) + tome (cut)",
+  "examples": [
+   "anatomy"
+  ],
+  "chunk": 4,
+  "page": 12
+ },
+ {
+  "term": "duodenum",
+  "meaning": "the first part of the small intestine (named for being 12 fingers long)",
+  "kind": "word",
+  "origin": "L. duodenum digitorum, twelve fingers, translating Gr. dodekadaktylos (Herophilus's term)",
+  "examples": [],
+  "chunk": 4,
+  "page": 13
+ },
+ {
+  "term": "jejunum",
+  "meaning": "the middle part of the small intestine (named for being found empty)",
+  "kind": "word",
+  "origin": "L. jejunus, empty/fasting, translating Gr. nestis (Herophilus's term)",
+  "examples": [],
+  "chunk": 4,
+  "page": 13
+ },
+ {
+  "term": "frons, frontis",
+  "meaning": "forehead (3rd declension feminine, pl. frontes)",
+  "kind": "word",
+  "origin": "L. frons, frontis, forehead",
+  "examples": [
+   "frontal"
+  ],
+  "chunk": 5,
+  "page": 10
+ },
+ {
+  "term": "Pediculus",
+  "meaning": "louse (genus name; Pediculus humanus corporis = human body louse)",
+  "kind": "word",
+  "origin": "L. pediculus, little louse",
+  "examples": [
+   "pediculosis"
+  ],
+  "chunk": 5,
+  "page": 10
+ },
+ {
+  "term": "CUBIT/O",
+  "meaning": "elbow",
+  "kind": "combining form",
+  "origin": "L. cubitum, elbow",
+  "examples": [
+   "cubital"
+  ],
+  "chunk": 3,
+  "page": 5
+ },
+ {
+  "term": "THEL/O",
+  "meaning": "nipple",
+  "kind": "combining form",
+  "origin": "Gr. thele, nipple",
+  "examples": [
+   "theloplasty"
+  ],
+  "chunk": 3,
+  "page": 5
+ },
+ {
+  "term": "TEMPOR/O",
+  "meaning": "temple",
+  "kind": "combining form",
+  "origin": "L. tempus, temporis, temple/time",
+  "examples": [
+   "temporal"
+  ],
+  "chunk": 3,
+  "page": 5
+ },
+ {
+  "term": "OM/O",
+  "meaning": "shoulder",
+  "kind": "combining form",
+  "origin": "Gr. omos, shoulder",
+  "examples": [
+   "omalgia"
+  ],
+  "chunk": 3,
+  "page": 5
+ },
+ {
+  "term": "AORT/O",
+  "meaning": "aorta",
+  "kind": "combining form",
+  "origin": "Gr. aorte, aorta",
+  "examples": [
+   "aortic"
+  ],
+  "chunk": 8,
+  "page": 5
+ },
+ {
+  "term": "CAROT/O",
+  "meaning": "carotid artery",
+  "kind": "combining form",
+  "origin": "Gr. karotides, carotid arteries",
+  "examples": [
+   "carotid"
+  ],
+  "chunk": 8,
+  "page": 5
+ },
+ {
+  "term": "TRABECUL/O",
+  "meaning": "trabeculae (ridged muscle bundles), little beam",
+  "kind": "combining form",
+  "origin": "L. trabecula, little beam",
+  "examples": [
+   "trabecular"
+  ],
+  "chunk": 8,
+  "page": 5
+ },
+ {
+  "term": "MYOCARDI/O",
+  "meaning": "heart muscle",
+  "kind": "combining form",
+  "origin": "Gr. mys (muscle) + kardia (heart)",
+  "examples": [
+   "myocardial"
+  ],
+  "chunk": 8,
+  "page": 5
+ },
+ {
+  "term": "SULC/O",
+  "meaning": "groove, furrow",
+  "kind": "combining form",
+  "origin": "L. sulcus, groove",
+  "examples": [
+   "sulcal"
+  ],
+  "chunk": 8,
+  "page": 5
+ },
+ {
+  "term": "PULMON/O",
+  "meaning": "lung",
+  "kind": "combining form",
+  "origin": "L. pulmo, pulmonis, lung",
+  "examples": [
+   "pulmonary"
+  ],
+  "chunk": 9,
+  "page": 5
+ },
+ {
+  "term": "APIC/O",
+  "meaning": "apex, tip",
+  "kind": "combining form",
+  "origin": "L. apex, apicis, tip",
+  "examples": [
+   "apical"
+  ],
+  "chunk": 9,
+  "page": 5
+ },
+ {
+  "term": "MESENCEPHAL/O",
+  "meaning": "midbrain",
+  "kind": "combining form",
+  "origin": "Gr. mesos (middle) + enkephalos (brain)",
+  "examples": [
+   "mesencephalon"
+  ],
+  "chunk": 10,
+  "page": 5
+ },
+ {
+  "term": "PONT/O",
+  "meaning": "pons (bridge of the brainstem)",
+  "kind": "combining form",
+  "origin": "L. pons, pontis, bridge",
+  "examples": [
+   "pontine"
+  ],
+  "chunk": 10,
+  "page": 5
+ },
+ {
+  "term": "SEPT/O",
+  "meaning": "septum, dividing wall",
+  "kind": "combining form",
+  "origin": "L. saeptum, wall/fence",
+  "examples": [
+   "septal"
+  ],
+  "chunk": 10,
+  "page": 5
+ },
+ {
+  "term": "MEDULL/O",
+  "meaning": "medulla oblongata, marrow",
+  "kind": "combining form",
+  "origin": "L. medulla, marrow/pith",
+  "examples": [
+   "medullary"
+  ],
+  "chunk": 10,
+  "page": 5
+ },
+ {
+  "term": "RUG/O",
+  "meaning": "rugae, wrinkle/fold",
+  "kind": "combining form",
+  "origin": "L. ruga, wrinkle/fold",
+  "examples": [
+   "rugae"
+  ],
+  "chunk": 13,
+  "page": 5
+ },
+ {
+  "term": "FUND/O",
+  "meaning": "fundus, base/bottom",
+  "kind": "combining form",
+  "origin": "L. fundus, bottom",
+  "examples": [
+   "fundal"
+  ],
+  "chunk": 13,
+  "page": 5
+ },
+ {
+  "term": "ESOPHAG/O",
+  "meaning": "esophagus",
+  "kind": "combining form",
+  "origin": "Gr. oisophagos, esophagus",
+  "examples": [
+   "esophageal"
+  ],
+  "chunk": 13,
+  "page": 5
+ },
+ {
+  "term": "COL/O",
+  "meaning": "colon",
+  "kind": "combining form",
+  "origin": "Gr. kolon, colon",
+  "examples": [
+   "colonic"
+  ],
+  "chunk": 13,
+  "page": 5
+ },
+ {
+  "term": "CEC/O",
+  "meaning": "cecum",
+  "kind": "combining form",
+  "origin": "L. caecum, blind (gut)",
+  "examples": [
+   "cecal"
+  ],
+  "chunk": 13,
+  "page": 5
+ },
+ {
+  "term": "EPIDIDYM/O",
+  "meaning": "epididymis",
+  "kind": "combining form",
+  "origin": "Gr. epi- (upon) + didymos (testicle)",
+  "examples": [
+   "epididymal"
+  ],
+  "chunk": 15,
+  "page": 6
+ },
+ {
+  "term": "ORCHI/O",
+  "meaning": "testis",
+  "kind": "combining form",
+  "origin": "Gr. orchis, testis (also orch/o, orchid/o, didym/o)",
+  "examples": [
+   "orchitis"
+  ],
+  "chunk": 15,
+  "page": 6
+ },
+ {
+  "term": "BALAN/O",
+  "meaning": "glans penis",
+  "kind": "combining form",
+  "origin": "Gr. balanos, acorn",
+  "examples": [
+   "balanitis"
+  ],
+  "chunk": 15,
+  "page": 6
+ },
+ {
+  "term": "POSTHI/O",
+  "meaning": "prepuce, foreskin",
+  "kind": "combining form",
+  "origin": "Gr. posthe, foreskin",
+  "examples": [
+   "posthitis"
+  ],
+  "chunk": 15,
+  "page": 6
+ },
+ {
+  "term": "OSCHE/O",
+  "meaning": "scrotum",
+  "kind": "combining form",
+  "origin": "Gr. osche, scrotum",
+  "examples": [
+   "oscheal"
+  ],
+  "chunk": 15,
+  "page": 6
+ },
+ {
+  "term": "OOPHOR/O",
+  "meaning": "ovary",
+  "kind": "combining form",
+  "origin": "Gr. oophoros, egg-bearing (also ovari/o)",
+  "examples": [
+   "oophorectomy"
+  ],
+  "chunk": 15,
+  "page": 7
+ },
+ {
+  "term": "ENDOMETRI/O",
+  "meaning": "endometrium (inner uterine lining)",
+  "kind": "combining form",
+  "origin": "Gr. endo- (within) + metra (uterus)",
+  "examples": [
+   "endometriosis"
+  ],
+  "chunk": 15,
+  "page": 7
+ },
+ {
+  "term": "SALPING/O",
+  "meaning": "uterine (fallopian) tube",
+  "kind": "combining form",
+  "origin": "Gr. salpinx, trumpet/tube",
+  "examples": [
+   "salpingitis"
+  ],
+  "chunk": 15,
+  "page": 7
+ },
+ {
+  "term": "FIMBRI/O",
+  "meaning": "fimbriae, fringe",
+  "kind": "combining form",
+  "origin": "L. fimbria, fringe",
+  "examples": [
+   "fimbrial"
+  ],
+  "chunk": 15,
+  "page": 7
+ },
+ {
+  "term": "PIL/O",
+  "meaning": "hair",
+  "kind": "combining form",
+  "origin": "L. pilus, hair (also tric/trich/o)",
+  "examples": [
+   "pilosebaceous"
+  ],
+  "chunk": 6,
+  "page": 1
+ },
+ {
+  "term": "EPIDERM/O",
+  "meaning": "epidermis (outer skin layer)",
+  "kind": "combining form",
+  "origin": "Gr. epi- (upon) + derma (skin)",
+  "examples": [
+   "epidermal"
+  ],
+  "chunk": 6,
+  "page": 1
+ },
+ {
+  "term": "CLEID/O",
+  "meaning": "clavicle, collarbone",
+  "kind": "combining form",
+  "origin": "Gr. kleis, kleidos, key/clavicle (also clavicul/o)",
+  "examples": [
+   "cleidocranial"
+  ],
+  "chunk": 7,
+  "page": 5
+ },
+ {
+  "term": "SPONDYL/O",
+  "meaning": "vertebra",
+  "kind": "combining form",
+  "origin": "Gr. spondylos, vertebra (also vertebr/o)",
+  "examples": [
+   "spondylitis"
+  ],
+  "chunk": 7,
+  "page": 5
+ },
+ {
+  "term": "CALCANE/O",
+  "meaning": "calcaneus, heel bone",
+  "kind": "combining form",
+  "origin": "L. calcaneus, heel",
+  "examples": [
+   "calcaneal"
+  ],
+  "chunk": 7,
+  "page": 5
+ },
+ {
+  "term": "PHALANG/O",
+  "meaning": "phalanges (finger/toe bones)",
+  "kind": "combining form",
+  "origin": "Gr. phalanx, phalangos, a line of soldiers",
+  "examples": [
+   "phalangeal"
+  ],
+  "chunk": 7,
+  "page": 5
+ },
+ {
+  "term": "SUPERCILI/O",
+  "meaning": "eyebrow",
+  "kind": "combining form",
+  "origin": "L. supercilium, eyebrow",
+  "examples": [
+   "superciliary"
+  ],
+  "chunk": 11,
+  "page": 5
+ },
+ {
+  "term": "COR/O",
+  "meaning": "pupil",
+  "kind": "combining form",
+  "origin": "Gr. kore, pupil (also core/o, pupill/o)",
+  "examples": [
+   "corectopia"
+  ],
+  "chunk": 11,
+  "page": 5
+ },
+ {
+  "term": "CORNE/O",
+  "meaning": "cornea",
+  "kind": "combining form",
+  "origin": "L. cornea, horny (tissue)",
+  "examples": [
+   "corneal"
+  ],
+  "chunk": 11,
+  "page": 5
+ },
+ {
+  "term": "MEAT/O",
+  "meaning": "meatus, passage/canal",
+  "kind": "combining form",
+  "origin": "L. meatus, passage",
+  "examples": [
+   "meatal"
+  ],
+  "chunk": 11,
+  "page": 6
+ },
+ {
+  "term": "TYMPAN/O",
+  "meaning": "tympanic membrane/cavity, eardrum",
+  "kind": "combining form",
+  "origin": "Gr. tympanon, drum",
+  "examples": [
+   "tympanic"
+  ],
+  "chunk": 11,
+  "page": 6
+ },
+ {
+  "term": "VESTIBUL/O",
+  "meaning": "vestibule",
+  "kind": "combining form",
+  "origin": "L. vestibulum, entrance hall",
+  "examples": [
+   "vestibular"
+  ],
+  "chunk": 11,
+  "page": 6
+ },
+ {
+  "term": "STAPEDI/O",
+  "meaning": "stapes (stirrup bone of the ear)",
+  "kind": "combining form",
+  "origin": "L. stapes, stapedis, stirrup",
+  "examples": [
+   "stapedial"
+  ],
+  "chunk": 11,
+  "page": 6
+ },
+ {
+  "term": "AURICUL/O",
+  "meaning": "auricle, pinna (outer ear)",
+  "kind": "combining form",
+  "origin": "L. auricula, little ear (also pinn/o)",
+  "examples": [
+   "auricular"
+  ],
+  "chunk": 11,
+  "page": 6
+ },
+ {
+  "term": "THYR/O",
+  "meaning": "thyroid gland",
+  "kind": "combining form",
+  "origin": "Gr. thyreos, shield-shaped",
+  "examples": [
+   "thyroid"
+  ],
+  "chunk": 12,
+  "page": 4
+ },
+ {
+  "term": "PITUITAR/O",
+  "meaning": "pituitary gland",
+  "kind": "combining form",
+  "origin": "L. pituita, phlegm",
+  "examples": [
+   "pituitary"
+  ],
+  "chunk": 12,
+  "page": 4
+ },
+ {
+  "term": "ADREN/O",
+  "meaning": "adrenal gland",
+  "kind": "combining form",
+  "origin": "L. ad- (toward/near) + ren (kidney)",
+  "examples": [
+   "adrenal"
+  ],
+  "chunk": 12,
+  "page": 4
+ },
+ {
+  "term": "INFUNDIBUL/O",
+  "meaning": "infundibulum, funnel-shaped stalk",
+  "kind": "combining form",
+  "origin": "L. infundibulum, funnel",
+  "examples": [
+   "infundibular"
+  ],
+  "chunk": 12,
+  "page": 4
+ },
+ {
+  "term": "URETER/O",
+  "meaning": "ureter",
+  "kind": "combining form",
+  "origin": "Gr. oureter, ureter",
+  "examples": [
+   "ureteral"
+  ],
+  "chunk": 14,
+  "page": 4
+ },
+ {
+  "term": "VESIC/O",
+  "meaning": "bladder",
+  "kind": "combining form",
+  "origin": "L. vesica, bladder (also cyst/o)",
+  "examples": [
+   "vesical"
+  ],
+  "chunk": 14,
+  "page": 4
+ },
+ {
+  "term": "URETHR/O",
+  "meaning": "urethra",
+  "kind": "combining form",
+  "origin": "Gr. ourethra, urethra",
+  "examples": [
+   "urethral"
+  ],
+  "chunk": 14,
+  "page": 4
+ },
+ {
+  "term": "HIL/O",
+  "meaning": "hilum, indentation where vessels enter an organ",
+  "kind": "combining form",
+  "origin": "L. hilum, a small thing/trifle",
+  "examples": [
+   "hilar"
+  ],
+  "chunk": 14,
+  "page": 4
+ },
+ {
+  "term": "PANCREAT/O",
+  "meaning": "pancreas",
+  "kind": "combining form",
+  "origin": "Gr. pan- (all) + kreas (flesh)",
+  "examples": [
+   "pancreatitis"
+  ],
+  "chunk": 12,
+  "page": 4
+ },
+ {
+  "term": "PYLOR/O",
+  "meaning": "pylorus (stomach-duodenum junction)",
+  "kind": "combining form",
+  "origin": "Gr. pyloros, gatekeeper",
+  "examples": [
+   "pyloric"
+  ],
+  "chunk": 13,
+  "page": 5
+ },
+ {
+  "term": "DERM/O",
+  "meaning": "skin",
+  "kind": "combining form",
+  "origin": "Gr. derma, dermatos, skin (also dermat/o)",
+  "examples": [
+   "dermatology"
+  ],
+  "chunk": 6,
+  "page": 1
+ },
+ {
+  "term": "FIBUL/O",
+  "meaning": "fibula (lower leg bone)",
+  "kind": "combining form",
+  "origin": "L. fibula, clasp/brooch (also perone/o)",
+  "examples": [
+   "fibular"
+  ],
+  "chunk": 7,
+  "page": 5
+ },
+ {
+  "term": "COST/O",
+  "meaning": "rib",
+  "kind": "combining form",
+  "origin": "L. costa, rib",
+  "examples": [
+   "costal"
+  ],
+  "chunk": 7,
+  "page": 5
+ },
+ {
+  "term": "ULN/O",
+  "meaning": "ulna (forearm bone)",
+  "kind": "combining form",
+  "origin": "L. ulna, elbow/forearm",
+  "examples": [
+   "ulnar"
+  ],
+  "chunk": 7,
+  "page": 5
+ },
+ {
+  "term": "ISCHI/O",
+  "meaning": "ischium (part of the hip bone)",
+  "kind": "combining form",
+  "origin": "Gr. ischion, hip joint",
+  "examples": [
+   "ischial"
+  ],
+  "chunk": 7,
+  "page": 5
+ },
+ {
+  "term": "FEMOR/O",
+  "meaning": "femur (thigh bone)",
+  "kind": "combining form",
+  "origin": "L. femur, femoris, thigh",
+  "examples": [
+   "femoral"
+  ],
+  "chunk": 7,
+  "page": 5
+ }
+]
