@@ -8,7 +8,7 @@
 import type { User } from 'firebase/auth';
 import { escapeHtml } from '../dom';
 import { UNFILED_ID, createFolder, hasTool, reorderFolders, sortFolders, toggleTool, unfiledChapters } from '../folders';
-import { iconArrowDown, iconArrowRight, iconArrowUp, iconCheck, iconChevron, iconEdit, iconGrip, iconList, iconPlus, iconSearch, iconSliders, iconTrash } from '../icons';
+import { iconArrowDown, iconArrowRight, iconArrowUp, iconCheck, iconChevron, iconEdit, iconGrip, iconPlus, iconSearch, iconSliders, iconTrash } from '../icons';
 import { folderPlaylist, sortPlaylistForDisplay } from '../playlist';
 import { chapterLabel, chapters, HISTORY_QUIZ_IDS, totalQuestions } from '../quizzes';
 import { CROSS_CUTTING_CHAPTERS, SCHEDULE, UNTESTED_CHAPTERS, bookChapterLabel, formatTestDate, nextTest, pageSpan } from '../data/schedule';
@@ -229,7 +229,6 @@ export async function renderLibrary(root: HTMLElement, user: User): Promise<void
             ${managing ? `
             ${iconButton('up', folder.id, `Move ${folder.name} up`, iconArrowUp, index === 0)}
             ${iconButton('down', folder.id, `Move ${folder.name} down`, iconArrowDown, index === count - 1)}
-            <a class="button button--quiet button--icon lib-act" href="#/book-index/${encodeURIComponent(folder.id)}" aria-label="Book for this folder" title="Book for this folder">${iconList}</a>
             ${iconButton('tools', folder.id, 'Study tools', iconSliders)}
             ${iconButton('rename', folder.id, 'Rename folder', iconEdit)}
             ${iconButton('delete', folder.id, 'Delete folder', iconTrash)}` : ''}

@@ -6,9 +6,7 @@
  * content node so a slow screen from the previous route can only write into a detached element.
  */
 import type { User } from 'firebase/auth';
-import { isOwner } from './access';
 import { watchAuth } from './auth';
-import { syncBookDataIfStale } from './book/store';
 import { iconBolt, iconBook, iconCards, iconChart, iconClose, iconFolder, iconGear, iconHome, iconList, iconMore, iconSearch, iconSliders, iconTarget, iconType } from './icons';
 import { resetRoute } from './routeScope';
 import type { SearchItem } from './search';
@@ -17,24 +15,10 @@ import { renderLogin } from './views/login';
 type Screen = (content: HTMLElement, user: User) => void | Promise<void>;
 
 const tail = (hash: string, prefix: string): string => decodeURIComponent(hash.slice(prefix.length).replace(/^\/+/, ''));
-const chapterOf = (hash: string, prefix: string): number => {
-  const raw = tail(hash, prefix);
-  const n = raw ? Number(raw) : 1;
-  return Number.isFinite(n) ? n : 0;
-};
 
 /** First match wins. Each entry: does this hash belong to me, and how to load and draw the screen. */
 const routes: [(hash: string) => boolean, (hash: string) => Promise<Screen>][] = [
   [(h) => h.startsWith('#/quiz/'), async (h) => { const { renderQuiz } = await import('./views/quiz'); return (c, u) => renderQuiz(c, Number(h.slice('#/quiz/'.length)), u); }],
-  [(h) => h.startsWith('#/history'), async (h) => { const { renderHistory } = await import('./views/history'); return (c) => renderHistory(c, chapterOf(h, '#/history')); }],
-  [(h) => h.startsWith('#/terminology'), async (h) => { const { renderTerminology } = await import('./views/terminology'); return (c) => renderTerminology(c, chapterOf(h, '#/terminology')); }],
-  [(h) => h.startsWith('#/book-index'), async (h) => { const { renderBookIndex } = await import('./views/bookIndex'); return (c, u) => renderBookIndex(c, u, tail(h, '#/book-index') || null); }],
-  [(h) => h.startsWith('#/read-book'), async (h) => {
-    const [, , book, rawPage] = h.split('/');
-    const page = Number(rawPage);
-    const { renderReadBook } = await import('./views/readBook');
-    return (c) => renderReadBook(c, book ? decodeURIComponent(book) : null, Number.isInteger(page) && page > 0 ? page : null);
-  }],
   [(h) => ['#/transliteration', '#/declensions', '#/counting', '#/soap'].includes(h), async (h) => {
     const { renderFoundations } = await import('./views/foundations');
     return (c, u) => renderFoundations(c, h.slice(2) as 'transliteration' | 'declensions' | 'counting' | 'soap', u);
@@ -58,25 +42,16 @@ const routes: [(hash: string) => boolean, (hash: string) => Promise<Screen>][] =
   [() => true, async () => { const { renderHome } = await import('./views/home'); return renderHome; }],
 ];
 
-/** Screens built on the owner's textbook scans and book index. */
-const ownerOnly = /^#\/(history|terminology|book-index|read-book)/;
-
 type Link = [href: string, label: string, icon: string];
 /** The four destinations that live in the bar. Everything else is one tap away under "More". */
 const mainLinks: Link[] = [['#/library', 'Courses', iconFolder], ['#/review', 'Review', iconBolt], ['#/wordbank', 'Flashcards', iconCards], ['#/stats', 'Progress', iconChart]];
 const allGroups: [string, Link[]][] = [
   ['Study', [['#/', 'Home', iconHome], ['#/review', 'Daily review', iconBolt], ['#/mistakes', 'Mistakes to review', iconTarget], ['#/library', 'Courses', iconFolder], ['#/wordbank', 'Flashcards', iconCards]]],
-  ['Read', [['#/history', 'History', iconBook], ['#/terminology', 'Terminology', iconType], ['#/read-book', 'Read book', iconBook], ['#/book-index', 'Book index', iconList]]],
   ['Reference', [['#/grammar', 'Grammar guide', iconType], ['#/spot-case', 'Genitive vs nominative', iconType], ['#/spine-levels', 'Spine & sacrum levels', iconBook]]],
   ['Progress', [['#/stats', 'Study statistics', iconChart]]],
   ['Settings', [['#/app-settings', 'Settings', iconSliders], ['#/settings', 'AI settings', iconGear]]],
   ['Legal', [['#/terms', 'Terms of Use', iconList], ['#/privacy', 'Privacy Policy', iconList]]],
 ];
-
-/** The textbook pages are the owner's, so other accounts do not see them in the menu or search. */
-const visibleGroups = (who: User | null): [string, Link[]][] =>
-  allGroups.map(([title, links]): [string, Link[]] => [title, links.filter(([href]) => isOwner(who) || !ownerOnly.test(href))]).filter(([, links]) => links.length);
-const launcherPagesFor = (who: User | null): SearchItem[] => launcherPages.filter((p) => isOwner(who) || !ownerOnly.test(p.href ?? ''));
 
 /** Everything the search launcher lists under Pages: the navigation, the foundations tools and the flashcard modes. */
 const launcherPages: SearchItem[] = [
@@ -189,7 +164,7 @@ async function openSettings(kind: 'app' | 'ai'): Promise<void> {
 
 /** Open the search launcher (also exported for screens that offer a Search button). */
 export function openSearch(): void {
-  if (user && shell?.isConnected) void import('./launcher').then(({ openLauncher }) => openLauncher(launcherPagesFor(user), user!.uid));
+  if (user && shell?.isConnected) void import('./launcher').then(({ openLauncher }) => openLauncher(launcherPages, user!.uid));
 }
 // Ctrl/Cmd+K anywhere, or "/" when focus is not in a field.
 window.addEventListener('keydown', (event) => {
@@ -221,7 +196,7 @@ function buildShell(): HTMLElement {
         <div class="drawer-body col" style="--s: 18px">
           <button type="button" class="button button--wide" data-search>${iconSearch}<span>Search pages, chapters and terms</span></button>
           <nav class="sitemap" aria-label="All pages">
-            ${visibleGroups(user).map(([title, links], i) => `<div><h3 id="more-${i}">${title}</h3><ul aria-labelledby="more-${i}">${links.map(([href, label, icon]) => `<li><a href="${href}">${icon}<span>${label}</span></a></li>`).join('')}</ul></div>`).join('')}
+            ${allGroups.map(([title, links], i) => `<div><h3 id="more-${i}">${title}</h3><ul aria-labelledby="more-${i}">${links.map(([href, label, icon]) => `<li><a href="${href}">${icon}<span>${label}</span></a></li>`).join('')}</ul></div>`).join('')}
           </nav>
         </div>
       </dialog>
@@ -288,10 +263,6 @@ function render(): void {
   content.innerHTML = loading('Loading page…');
   window.scrollTo(0, 0);
   content.focus({ preventScroll: true });
-  if (ownerOnly.test(hash) && !isOwner(who)) {
-    content.innerHTML = '<div class="view view--narrow"><div class="panel blank"><strong>Textbook material is private</strong><span class="dim">The book scans and book index belong to the app owner. Quizzes, flashcards and your progress work as usual.</span><a class="button button--go" href="#/">Home</a></div></div>';
-    return;
-  }
   const [, load] = routes.find(([match]) => match(hash))!;
   load(hash)
     .then((screen) => {
@@ -309,7 +280,6 @@ function render(): void {
 }
 
 window.addEventListener('hashchange', render);
-syncBookDataIfStale(); // daily background check for a newer book index
 watchAuth((next) => {
   if (next?.uid !== releaseUid) {
     releaseUid = next?.uid;

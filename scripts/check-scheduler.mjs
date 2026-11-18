@@ -4,7 +4,6 @@ import { _forecastSelfCheck } from '../src/forecast.ts';
 import { _reviewQueueSelfCheck } from '../src/reviewQueue.ts';
 import { _scheduleSelfCheck } from '../src/data/schedule.ts';
 import { _schedulerSelfCheck } from '../src/scheduler.ts';
-import { _readAloudSelfCheck } from '../src/views/readAloud.ts';
 
 _schedulerSelfCheck();
 console.log('scheduler ok');
@@ -12,8 +11,6 @@ _forecastSelfCheck();
 console.log('forecast ok');
 _scheduleSelfCheck();
 console.log('schedule ok');
-_readAloudSelfCheck();
-console.log('read aloud ok');
 
 // Daily review's queue builder, against every chapter (the history files pass the same asserts).
 const dataDir = new URL('../src/data/', import.meta.url);

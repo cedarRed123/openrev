@@ -64,10 +64,8 @@ export async function renderHome(root: HTMLElement, user: User): Promise<void> {
       <section class="panel" id="todo" aria-labelledby="todo-title"></section>
       <section class="panel" id="tests"></section>
       <nav class="home-foot" aria-label="More places">
-        <a href="#/read-book">Read the book</a>
         <a href="#/wordbank">Flashcards</a>
         <button type="button" id="open-search">Search <span class="keycap">/</span></button>
-        <a href="#/book-index">Book index</a>
         <a href="#/app-settings">Settings</a>
         <a href="#/settings">AI settings</a>
         <span class="home-who">Signed in as <strong>${escapeHtml(user.displayName ?? user.email ?? 'you')}</strong></span>
