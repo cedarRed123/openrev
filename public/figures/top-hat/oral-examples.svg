@@ -7,8 +7,8 @@
 <rect x="306" y="110" width="115" height="98" rx="35" fill="#f0a1a1" stroke="#293243" stroke-width="3"/>
 <path d="M363 115L354 151 367 169 358 194 378 165 367 141 374 116Z" fill="#fffaf2" stroke="#293243" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
 <rect x="112" y="251" width="118" height="46" rx="10" fill="#f3a2a1" stroke="#293243" stroke-width="3"/>
-<path d="M145 254L151 207Q158 194 173 203L169 249Z" fill="#fffaf2" stroke="#293243" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M197 254L190 215Q185 206 179 215L178 253Z" fill="#fffaf2" stroke="#293243" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M145 254L136 212Q135 200 151 203L169 249Z" fill="#fffaf2" stroke="#293243" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M197 254L211 215Q204 204 195 213L178 253Z" fill="#fffaf2" stroke="#293243" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="151" y="322" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="650" fill="#293243">Cheek side</text>
 <text x="211" y="322" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="650" fill="#293243">Tongue side</text>
 <path d="M255 217L198 181" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
@@ -17,12 +17,12 @@
 <path d="M435 91L366 152" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M435 91L366 152" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="366" cy="152" r="3.6" fill="#293243"/>
-<path d="M80 242L156 214" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M80 242L156 214" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="156" cy="214" r="3.6" fill="#293243"/>
-<path d="M247 276L184 225" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M247 276L184 225" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="184" cy="225" r="3.6" fill="#293243"/>
+<path d="M80 242L144 216" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M80 242L144 216" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="144" cy="216" r="3.6" fill="#293243"/>
+<path d="M247 276L201 223" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M247 276L201 223" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="201" cy="223" r="3.6" fill="#293243"/>
 <path d="M256 310L217 272" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M256 310L217 272" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="217" cy="272" r="3.6" fill="#293243"/>

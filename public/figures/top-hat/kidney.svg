@@ -18,9 +18,9 @@
 <path d="M79 188L210 190" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M79 188L210 190" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="210" cy="190" r="3.6" fill="#293243"/>
-<path d="M80 155L210 165" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M80 155L210 165" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="210" cy="165" r="3.6" fill="#293243"/>
+<path d="M80 155L208 145" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M80 155L208 145" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="208" cy="145" r="3.6" fill="#293243"/>
 <path d="M89 244L185 226" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M89 244L185 226" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="185" cy="226" r="3.6" fill="#293243"/>

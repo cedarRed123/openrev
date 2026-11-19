@@ -9,15 +9,15 @@
 <path d="M268 132C281 112 316 115 324 144C336 182 298 199 269 181L246 179Q236 175 237 163Q257 166 268 132Z" fill="#efa096" stroke="#293243" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M174 133Q198 117 241 119Q282 120 286 132Q257 161 221 162Q182 175 174 155Z" fill="#b95660" stroke="#293243" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M219 151Q232 148 233 157Q233 174 222 177Q211 175 214 165Z" fill="#59916d" stroke="#293243" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M226 163Q234 170 242 185" fill="none" stroke="#59916d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M244 171C222 178 224 201 250 203L272 200" fill="none" stroke="#293243" stroke-width="24" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M244 171C222 178 224 201 250 203L272 200" fill="none" stroke="#f1c374" stroke-width="18" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M226 163Q234 170 242 185" fill="none" stroke="#59916d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M246 187Q267 167 313 174L318 181Q291 193 248 195Z" fill="#f1c374" stroke="#293243" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M250 190Q280 184 308 179" fill="none" stroke="#8e603e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M230 222Q286 207 295 222T258 238Q206 240 224 252T278 251Q307 251 295 264T230 267Q206 267 200 275" fill="none" stroke="#293243" stroke-width="18" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M230 222Q286 207 295 222T258 238Q206 240 224 252T278 251Q307 251 295 264T230 267Q206 267 200 275" fill="none" stroke="#f1c374" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M192 272V209Q192 194 205 194H312Q330 194 330 210V265Q330 290 304 283Q277 276 267 300V313" fill="none" stroke="#293243" stroke-width="30" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M192 272V209Q192 194 205 194H312Q330 194 330 210V265Q330 290 304 283Q277 276 267 300V313" fill="none" stroke="#efa096" stroke-width="24" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M192 272V223Q192 208 205 208H312Q330 208 330 224V265Q330 290 304 283Q277 276 267 300V313" fill="none" stroke="#293243" stroke-width="30" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M192 272V223Q192 208 205 208H312Q330 208 330 224V265Q330 290 304 283Q277 276 267 300V313" fill="none" stroke="#efa096" stroke-width="24" stroke-linejoin="round" stroke-linecap="round"/>
 <ellipse cx="192" cy="277" rx="15" ry="15" fill="#efa096" stroke="#293243" stroke-width="3"/>
 <path d="M186 285Q184 302 171 307" fill="none" stroke="#293243" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M186 285Q184 302 171 307" fill="none" stroke="#b95660" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
@@ -48,15 +48,15 @@
 <path d="M439 187L299 181" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M439 187L299 181" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="299" cy="181" r="3.6" fill="#293243"/>
-<path d="M91 202L237 197" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M91 202L237 197" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="237" cy="197" r="3.6" fill="#293243"/>
+<path d="M91 202L232 184" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M91 202L232 184" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="232" cy="184" r="3.6" fill="#293243"/>
 <path d="M97 236L193 226" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M97 236L193 226" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="193" cy="226" r="3.6" fill="#293243"/>
-<path d="M408 219L283 194" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M408 219L283 194" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="283" cy="194" r="3.6" fill="#293243"/>
+<path d="M408 219L283 208" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M408 219L283 208" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="283" cy="208" r="3.6" fill="#293243"/>
 <path d="M422 250L330 248" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M422 250L330 248" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="330" cy="248" r="3.6" fill="#293243"/>
