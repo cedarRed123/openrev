@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="350" viewBox="0 0 520 350" role="img" aria-label="Biliary tract">
+<rect width="520" height="350" rx="12" fill="#fffaf2"/>
+<text x="260" y="27" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="650" fill="#293243">Biliary tract</text>
+<path d="M153 82Q198 53 261 75L317 78Q327 95 293 121L205 129Q148 125 153 82Z" fill="#b95660" stroke="#293243" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M338 162Q367 176 359 216Q347 253 301 262L268 266" fill="none" stroke="#293243" stroke-width="33" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M338 162Q367 176 359 216Q347 253 301 262L268 266" fill="none" stroke="#f1c374" stroke-width="27" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M340 219L314 226 280 207 245 207 210 193 178 187 188 175 227 175 270 183 315 191Z" fill="#f1c374" stroke="#293243" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M205 90Q224 93 252 114M290 90Q277 95 252 114L258 164L338 218M258 164L227 140M195 184Q265 193 338 218" fill="none" stroke="#59916d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M231 138Q226 120 212 124Q195 130 195 148Q198 169 213 165Q223 161 231 138Z" fill="#59916d" stroke="#293243" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M103 69L235 103" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M103 69L235 103" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="235" cy="103" r="3.6" fill="#293243"/>
+<path d="M353 83L254 133" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M353 83L254 133" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="254" cy="133" r="3.6" fill="#293243"/>
+<path d="M109 117L209 149" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M109 117L209 149" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="209" cy="149" r="3.6" fill="#293243"/>
+<path d="M112 153L237 148" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M112 153L237 148" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="237" cy="148" r="3.6" fill="#293243"/>
+<path d="M412 135L292 187" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M412 135L292 187" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="292" cy="187" r="3.6" fill="#293243"/>
+<path d="M109 208L248 192" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M109 208L248 192" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="248" cy="192" r="3.6" fill="#293243"/>
+<path d="M437 193L338 218" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M437 193L338 218" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="338" cy="218" r="3.6" fill="#293243"/>
+<path d="M439 250L348 237" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M439 250L348 237" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="348" cy="237" r="3.6" fill="#293243"/>
+<path d="M274 315L273 265" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M274 315L273 265" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="273" cy="265" r="3.6" fill="#293243"/>
+<ellipse cx="103" cy="69" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="103" y="75" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">1</text>
+<ellipse cx="353" cy="83" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="353" y="89" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">2</text>
+<ellipse cx="109" cy="117" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="109" y="123" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">3</text>
+<ellipse cx="112" cy="153" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="112" y="159" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">4</text>
+<ellipse cx="412" cy="135" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="412" y="141" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">5</text>
+<ellipse cx="109" cy="208" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="109" y="214" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">6</text>
+<ellipse cx="437" cy="193" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="437" y="199" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">7</text>
+<ellipse cx="439" cy="250" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="439" y="256" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">8</text>
+<ellipse cx="274" cy="315" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="274" y="321" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">9</text>
+</svg>

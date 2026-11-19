@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="350" viewBox="0 0 520 350" role="img" aria-label="Abdominal quadrants">
+<rect width="520" height="350" rx="12" fill="#fffaf2"/>
+<text x="260" y="27" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="650" fill="#293243">Abdominal quadrants</text>
+<rect x="132" y="70" width="256" height="221" rx="24" fill="#f4d8c9" stroke="#293243" stroke-width="3"/>
+<path d="M260 71V289M133 181H386" fill="none" stroke="#293243" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="260" cy="181" rx="5" ry="5" fill="#b95660" stroke="#293243" stroke-width="3"/>
+<text x="151" y="320" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="650" fill="#293243">Patient’s right</text>
+<text x="369" y="320" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="650" fill="#293243">Patient’s left</text>
+<path d="M90 102L192 125" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M90 102L192 125" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="192" cy="125" r="3.6" fill="#293243"/>
+<path d="M429 102L328 125" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M429 102L328 125" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="328" cy="125" r="3.6" fill="#293243"/>
+<path d="M89 253L192 234" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M89 253L192 234" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="192" cy="234" r="3.6" fill="#293243"/>
+<path d="M430 253L328 234" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M430 253L328 234" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="328" cy="234" r="3.6" fill="#293243"/>
+<ellipse cx="90" cy="102" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="90" y="108" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">1</text>
+<ellipse cx="429" cy="102" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="429" y="108" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">2</text>
+<ellipse cx="89" cy="253" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="89" y="259" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">3</text>
+<ellipse cx="430" cy="253" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="430" y="259" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">4</text>
+</svg>

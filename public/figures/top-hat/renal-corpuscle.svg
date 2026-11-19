@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="350" viewBox="0 0 520 350" role="img" aria-label="Renal corpuscle detail">
+<rect width="520" height="350" rx="12" fill="#fffaf2"/>
+<text x="260" y="27" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="650" fill="#293243">Renal corpuscle detail</text>
+<ellipse cx="258" cy="174" rx="112" ry="93" fill="#71afcc" stroke="#293243" stroke-width="3"/>
+<ellipse cx="258" cy="172" rx="93" ry="73" fill="#fcf8ef" stroke="#293243" stroke-width="3"/>
+<path d="M160 152H212M156 184H207" fill="none" stroke="#b95660" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M211 150C215 123 254 119 265 147S297 181 317 153C338 181 293 224 273 192S233 171 222 198Q213 203 205 185" fill="none" stroke="#293243" stroke-width="21" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M211 150C215 123 254 119 265 147S297 181 317 153C338 181 293 224 273 192S233 171 222 198Q213 203 205 185" fill="none" stroke="#b95660" stroke-width="15" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="244" cy="120" rx="8" ry="5" fill="#f1c374" stroke="#293243" stroke-width="3"/>
+<path d="M237 127L233 133M248 128L252 133" fill="none" stroke="#956127" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="278" cy="146" rx="8" ry="5" fill="#f1c374" stroke="#293243" stroke-width="3"/>
+<path d="M271 153L267 159M282 154L286 159" fill="none" stroke="#956127" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="307" cy="179" rx="8" ry="5" fill="#f1c374" stroke="#293243" stroke-width="3"/>
+<path d="M300 186L296 192M311 187L315 192" fill="none" stroke="#956127" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="260" cy="196" rx="8" ry="5" fill="#f1c374" stroke="#293243" stroke-width="3"/>
+<path d="M253 203L249 209M264 204L268 209" fill="none" stroke="#956127" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="227" cy="190" rx="8" ry="5" fill="#f1c374" stroke="#293243" stroke-width="3"/>
+<path d="M220 197L216 203M231 198L235 203" fill="none" stroke="#956127" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M361 172Q385 168 390 156Q404 140 420 156T449 164" fill="none" stroke="#293243" stroke-width="22" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M361 172Q385 168 390 156Q404 140 420 156T449 164" fill="none" stroke="#71afcc" stroke-width="16" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M380 68L304 92" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M380 68L304 92" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="304" cy="92" r="3.6" fill="#293243"/>
+<path d="M331 290L288 216" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M331 290L288 216" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="288" cy="216" r="3.6" fill="#293243"/>
+<path d="M92 100L240 142" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M92 100L240 142" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="240" cy="142" r="3.6" fill="#293243"/>
+<path d="M384 113L278 146" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M384 113L278 146" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="278" cy="146" r="3.6" fill="#293243"/>
+<path d="M75 148L170 152" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M75 148L170 152" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="170" cy="152" r="3.6" fill="#293243"/>
+<path d="M75 189L169 184" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M75 189L169 184" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="169" cy="184" r="3.6" fill="#293243"/>
+<path d="M457 119L413 151" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M457 119L413 151" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="413" cy="151" r="3.6" fill="#293243"/>
+<ellipse cx="380" cy="68" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="380" y="74" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">1</text>
+<ellipse cx="331" cy="290" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="331" y="296" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">2</text>
+<ellipse cx="92" cy="100" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="92" y="106" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">3</text>
+<ellipse cx="384" cy="113" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="384" y="119" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">4</text>
+<ellipse cx="75" cy="148" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="75" y="154" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">5</text>
+<ellipse cx="75" cy="189" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="75" y="195" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">6</text>
+<ellipse cx="457" cy="119" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="457" y="125" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">7</text>
+</svg>

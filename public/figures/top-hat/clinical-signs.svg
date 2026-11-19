@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="350" viewBox="0 0 520 350" role="img" aria-label="Hernia and symptom examples">
+<rect width="520" height="350" rx="12" fill="#fffaf2"/>
+<text x="260" y="27" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="650" fill="#293243">Hernia and symptom examples</text>
+<rect x="41" y="62" width="130" height="103" rx="11" fill="#fff4e5" stroke="#c4a493" stroke-width="3"/>
+<rect x="195" y="62" width="130" height="103" rx="11" fill="#fff4e5" stroke="#c4a493" stroke-width="3"/>
+<rect x="349" y="62" width="130" height="103" rx="11" fill="#fff4e5" stroke="#c4a493" stroke-width="3"/>
+<rect x="41" y="195" width="130" height="103" rx="11" fill="#fff4e5" stroke="#c4a493" stroke-width="3"/>
+<rect x="195" y="195" width="130" height="103" rx="11" fill="#fff4e5" stroke="#c4a493" stroke-width="3"/>
+<rect x="349" y="195" width="130" height="103" rx="11" fill="#fff4e5" stroke="#c4a493" stroke-width="3"/>
+<rect x="70" y="89" width="74" height="59" rx="19" fill="#f8d9c8" stroke="#293243" stroke-width="3"/>
+<path d="M83 110H130" fill="none" stroke="#293243" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M101 96Q105 71 119 92L120 114" fill="none" stroke="#b95660" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="224" y="89" width="74" height="59" rx="19" fill="#f8d9c8" stroke="#293243" stroke-width="3"/>
+<path d="M237 110H284" fill="none" stroke="#293243" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M259 134Q271 151 285 138L284 118" fill="none" stroke="#b95660" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="378" y="89" width="74" height="59" rx="19" fill="#f8d9c8" stroke="#293243" stroke-width="3"/>
+<path d="M391 110H438" fill="none" stroke="#293243" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M380 121Q397 105 408 122L424 133" fill="none" stroke="#b95660" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M65 232Q106 207 143 230Q109 264 67 245Z" fill="#f5d578" stroke="#293243" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="106" cy="235" rx="11" ry="9" fill="#976a4d" stroke="#293243" stroke-width="3"/>
+<path d="M226 217H283L287 259Q261 279 225 259Z" fill="#efa096" stroke="#293243" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M238 247Q256 224 272 248Q270 270 251 272Q231 273 238 247Z" fill="#f1c374" stroke="#293243" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M381 257V231Q381 220 394 220H440" fill="none" stroke="#293243" stroke-width="28" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M381 257V231Q381 220 394 220H440" fill="none" stroke="#efa096" stroke-width="22" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="381" cy="255" rx="11" ry="11" fill="#b95660" stroke="#293243" stroke-width="3"/>
+<path d="M63 76L108 90" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M63 76L108 90" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="108" cy="90" r="3.6" fill="#293243"/>
+<path d="M220 77L272 141" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M220 77L272 141" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="272" cy="141" r="3.6" fill="#293243"/>
+<path d="M375 78L405 120" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M375 78L405 120" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="405" cy="120" r="3.6" fill="#293243"/>
+<path d="M71 209L87 231" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M71 209L87 231" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="87" cy="231" r="3.6" fill="#293243"/>
+<path d="M220 208L254 252" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M220 208L254 252" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="254" cy="252" r="3.6" fill="#293243"/>
+<path d="M371 209L381 255" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M371 209L381 255" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="381" cy="255" r="3.6" fill="#293243"/>
+<ellipse cx="63" cy="76" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="63" y="82" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">1</text>
+<ellipse cx="220" cy="77" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="220" y="83" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">2</text>
+<ellipse cx="375" cy="78" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="375" y="84" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">3</text>
+<ellipse cx="71" cy="209" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="71" y="215" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">4</text>
+<ellipse cx="220" cy="208" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="220" y="214" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">5</text>
+<ellipse cx="371" cy="209" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="371" y="215" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">6</text>
+</svg>

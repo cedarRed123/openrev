@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="350" viewBox="0 0 520 350" role="img" aria-label="Oral identification examples">
+<rect width="520" height="350" rx="12" fill="#fffaf2"/>
+<text x="260" y="27" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="650" fill="#293243">Oral identification examples</text>
+<path d="M111 125Q141 143 186 143Q213 144 240 123L252 177Q223 202 170 207L112 185Z" fill="#f1a2a8" stroke="#293243" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M136 164Q177 135 222 160Q206 189 162 190Z" fill="#b95660" stroke="#293243" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M189 168L199 185 207 177" fill="none" stroke="#fff4e7" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="306" y="110" width="115" height="98" rx="35" fill="#f0a1a1" stroke="#293243" stroke-width="3"/>
+<path d="M363 115L354 151 367 169 358 194 378 165 367 141 374 116Z" fill="#fffaf2" stroke="#293243" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="112" y="251" width="118" height="46" rx="10" fill="#f3a2a1" stroke="#293243" stroke-width="3"/>
+<path d="M145 254L151 207Q158 194 173 203L169 249Z" fill="#fffaf2" stroke="#293243" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M197 254L190 215Q185 206 179 215L178 253Z" fill="#fffaf2" stroke="#293243" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="151" y="322" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="650" fill="#293243">Cheek side</text>
+<text x="211" y="322" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="650" fill="#293243">Tongue side</text>
+<path d="M255 217L198 181" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M255 217L198 181" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="198" cy="181" r="3.6" fill="#293243"/>
+<path d="M435 91L366 152" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M435 91L366 152" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="366" cy="152" r="3.6" fill="#293243"/>
+<path d="M80 242L156 214" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M80 242L156 214" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="156" cy="214" r="3.6" fill="#293243"/>
+<path d="M247 276L184 225" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M247 276L184 225" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="184" cy="225" r="3.6" fill="#293243"/>
+<path d="M256 310L217 272" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M256 310L217 272" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="217" cy="272" r="3.6" fill="#293243"/>
+<ellipse cx="255" cy="217" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="255" y="223" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">1</text>
+<ellipse cx="435" cy="91" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="435" y="97" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">2</text>
+<ellipse cx="80" cy="242" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="80" y="248" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">3</text>
+<ellipse cx="247" cy="276" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="247" y="282" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">4</text>
+<ellipse cx="256" cy="310" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="256" y="316" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">5</text>
+</svg>
