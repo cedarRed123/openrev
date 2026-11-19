@@ -1,10 +1,15 @@
 /* Chapter quiz (v3). Sign, one sticky progress strip, a rail of jump tiles, question panels, a sticky figure column.
    Tokens only. The fb-* rules also style builtinFeedbackHtml where review.ts reuses it. */
 .qz { --qz-top: calc(var(--bar-h) + var(--qz-strip-h, 64px) + 16px); --qz-below: var(--qz-top); }
+.qz-book-references { display: contents; }
 .qz-flip { display: inline-flex; rotate: 180deg; }
 .qz-loading { display: grid; gap: 14px; }
 .qz-loading .ghost { height: 30px; }
 .qz-loading .ghost:first-child { height: 64px; }
+.qz-loading-status { display: flex; align-items: center; gap: 10px; color: var(--ink-2); font-weight: 700; }
+.qz-loading-spinner { width: 18px; height: 18px; border: 2px solid var(--rule); border-top-color: var(--green); border-radius: 50%; animation: qz-spin 0.8s linear infinite; }
+@keyframes qz-spin { to { transform: rotate(1turn); } }
+.qz-pages { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
 
 /* ---------- Sign ---------- */
 .qz-sign { align-items: flex-end; }
