@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="350" viewBox="0 0 520 350" role="img" aria-label="Bowel disorders">
+<rect width="520" height="350" rx="12" fill="#fffaf2"/>
+<text x="260" y="27" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="650" fill="#293243">Bowel disorders</text>
+<rect x="41" y="62" width="130" height="103" rx="11" fill="#fff4e5" stroke="#c4a493" stroke-width="3"/>
+<rect x="195" y="62" width="130" height="103" rx="11" fill="#fff4e5" stroke="#c4a493" stroke-width="3"/>
+<rect x="349" y="62" width="130" height="103" rx="11" fill="#fff4e5" stroke="#c4a493" stroke-width="3"/>
+<rect x="41" y="195" width="130" height="103" rx="11" fill="#fff4e5" stroke="#c4a493" stroke-width="3"/>
+<rect x="195" y="195" width="130" height="103" rx="11" fill="#fff4e5" stroke="#c4a493" stroke-width="3"/>
+<rect x="349" y="195" width="130" height="103" rx="11" fill="#fff4e5" stroke="#c4a493" stroke-width="3"/>
+<path d="M61 120H151" fill="none" stroke="#293243" stroke-width="33" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M61 120H151" fill="none" stroke="#efa096" stroke-width="27" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M91 130C93 160 119 160 121 130" fill="#efa096" stroke="#293243" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M215 122H305" fill="none" stroke="#293243" stroke-width="33" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M215 122H305" fill="none" stroke="#efa096" stroke-width="27" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M249 134V120Q237 113 246 105Q263 96 271 108Q275 117 261 120V134Z" fill="#b95660" stroke="#293243" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M369 121H459" fill="none" stroke="#293243" stroke-width="33" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M369 121H459" fill="none" stroke="#efa096" stroke-width="27" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M397 108Q412 105 418 114Q426 106 437 109L432 125Q419 138 405 125Z" fill="#b95660" stroke="#293243" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M62 227H151M62 266H151" fill="none" stroke="#293243" stroke-width="21" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M62 227H151M62 266H151" fill="none" stroke="#efa096" stroke-width="15" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M104 235Q84 247 111 258" fill="none" stroke="#b95660" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M220 270C183 238 245 212 264 245S316 272 300 224" fill="none" stroke="#293243" stroke-width="22" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M220 270C183 238 245 212 264 245S316 272 300 224" fill="none" stroke="#efa096" stroke-width="16" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M236 258Q246 246 261 246" fill="none" stroke="#b95660" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M369 250H459" fill="none" stroke="#293243" stroke-width="37" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M369 250H459" fill="none" stroke="#efa096" stroke-width="31" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M374 237H426L435 245 426 256H374M374 244H422" fill="none" stroke="#b95660" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M73 78L107 148" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M73 78L107 148" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="107" cy="148" r="3.6" fill="#293243"/>
+<path d="M221 76L258 111" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M221 76L258 111" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="258" cy="111" r="3.6" fill="#293243"/>
+<path d="M370 78L416 122" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M370 78L416 122" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="416" cy="122" r="3.6" fill="#293243"/>
+<path d="M73 211L99 247" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M73 211L99 247" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="99" cy="247" r="3.6" fill="#293243"/>
+<path d="M218 211L254 246" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M218 211L254 246" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="254" cy="246" r="3.6" fill="#293243"/>
+<path d="M374 210L431 245" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M374 210L431 245" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="431" cy="245" r="3.6" fill="#293243"/>
+<ellipse cx="73" cy="78" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="73" y="84" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">1</text>
+<ellipse cx="221" cy="76" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="221" y="82" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">2</text>
+<ellipse cx="370" cy="78" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="370" y="84" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">3</text>
+<ellipse cx="73" cy="211" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="73" y="217" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">4</text>
+<ellipse cx="218" cy="211" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="218" y="217" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">5</text>
+<ellipse cx="374" cy="210" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="374" y="216" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">6</text>
+</svg>

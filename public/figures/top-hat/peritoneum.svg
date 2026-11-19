@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="350" viewBox="0 0 520 350" role="img" aria-label="Peritoneal membranes">
+<rect width="520" height="350" rx="12" fill="#fffaf2"/>
+<text x="260" y="27" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="650" fill="#293243">Peritoneal membranes</text>
+<path d="M123 78Q111 174 130 279H383Q409 222 390 79" fill="none" stroke="#7b6c9b" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M146 83Q138 166 147 247Q150 263 173 261H356" fill="none" stroke="#71afcc" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M200 152C215 107 293 89 322 137Q340 186 292 203L234 202Q198 197 200 152Z" fill="#efa096" stroke="#293243" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M193 149C211 101 291 82 327 134Q351 190 293 211L233 211Q188 200 193 149Z" fill="none" stroke="#59916d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M303 211Q337 238 354 258L315 249Q301 235 287 211Z" fill="#f1c374" stroke="#293243" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M75 224L148 233" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M75 224L148 233" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="148" cy="233" r="3.6" fill="#293243"/>
+<path d="M432 91L323 135" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M432 91L323 135" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="323" cy="135" r="3.6" fill="#293243"/>
+<path d="M83 165L165 182" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M83 165L165 182" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="165" cy="182" r="3.6" fill="#293243"/>
+<path d="M421 244L318 236" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M421 244L318 236" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="318" cy="236" r="3.6" fill="#293243"/>
+<ellipse cx="75" cy="224" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="75" y="230" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">1</text>
+<ellipse cx="432" cy="91" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="432" y="97" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">2</text>
+<ellipse cx="83" cy="165" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="83" y="171" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">3</text>
+<ellipse cx="421" cy="244" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="421" y="250" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">4</text>
+</svg>
