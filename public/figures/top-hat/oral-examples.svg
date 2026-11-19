@@ -9,8 +9,8 @@
 <rect x="112" y="251" width="118" height="46" rx="10" fill="#f3a2a1" stroke="#293243" stroke-width="3"/>
 <path d="M145 254L136 212Q135 200 151 203L169 249Z" fill="#fffaf2" stroke="#293243" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M197 254L211 215Q204 204 195 213L178 253Z" fill="#fffaf2" stroke="#293243" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="151" y="322" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="650" fill="#293243">Cheek side</text>
-<text x="211" y="322" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="650" fill="#293243">Tongue side</text>
+<text x="138" y="325" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="650" fill="#293243">Cheek</text>
+<text x="210" y="325" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="650" fill="#293243">Tongue</text>
 <path d="M255 217L198 181" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M255 217L198 181" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="198" cy="181" r="3.6" fill="#293243"/>
