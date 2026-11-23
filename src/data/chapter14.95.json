@@ -1,0 +1,103 @@
+{
+  "chapter": 14.95,
+  "sourceFile": "Canvas quiz screenshots",
+  "label": "Test 6 Canvas Quiz",
+  "title": "Test 6 Canvas Quiz: Gastrointestinal and Urinary Terminology",
+  "sections": [
+    {
+      "id": "canvas-quiz",
+      "title": "Gastrointestinal and urinary terminology",
+      "questions": [
+        {
+          "number": 1,
+          "prompt": "Complete the term ______itis for inflammation of the mouth and small intestine (intestinum tenue).",
+          "answers": ["Stomatoenter-"],
+          "choices": ["Stomatoenter-", "Gastropylor-", "Abdominoenter-", "Gastrocol-"],
+          "explanation": "Stomat/o means mouth, enter/o means intestine, and -itis means inflammation. Together they form stomatoenteritis."
+        },
+        {
+          "number": 2,
+          "prompt": "What is the term for surgical removal of the gallbladder?",
+          "answers": ["Cholecystectomy"],
+          "choices": ["Cholecystectomy", "Chylangiectomy", "Choledochectomy", "Chylocystectomy"],
+          "explanation": "Cholecyst/o means gallbladder, and -ectomy means surgical removal.",
+          "image": {
+            "src": "/figures/test6-canvas-gallbladder-surgery.webp",
+            "alt": "A surgical team uses instruments through small abdominal incisions as a monitor shows the gallbladder.",
+            "caption": "National Institute of Diabetes and Digestive and Kidney Diseases, National Institutes of Health."
+          }
+        },
+        {
+          "number": 3,
+          "prompt": "What does the root bucc- mean in odontobuccal?",
+          "answers": ["Cheek"],
+          "choices": ["Cheek", "Gum", "Teeth", "Mouth"],
+          "explanation": "Bucc- means cheek. The other word part, odont/o, refers to a tooth."
+        },
+        {
+          "number": 4,
+          "prompt": "Which structure does a laparonephrostomy go through?",
+          "answers": ["Abdominal wall"],
+          "choices": ["Stomach", "Abdominal wall", "Colon", "Anus"],
+          "explanation": "Lapar/o refers to the abdominal wall, nephr/o means kidney, and -stomy means creating an opening."
+        },
+        {
+          "number": 5,
+          "prompt": "What type of anatomical feature is the urethral meatus?",
+          "answers": ["Opening"],
+          "choices": ["Opening", "Fold", "Break", "Swelling"],
+          "explanation": "A meatus is an opening or passage. The external urethral meatus is the opening through which urine exits the body."
+        },
+        {
+          "number": 6,
+          "prompt": "Which term describes an animal with a long tongue?",
+          "answers": ["Macroglot"],
+          "choices": ["Macrodont", "Macropus", "Macrops", "Macroglot"],
+          "explanation": "Macro- means large or long, and -glot refers to the tongue."
+        },
+        {
+          "number": 7,
+          "prompt": "What does the root amyl- mean in amylase?",
+          "answers": ["Starch"],
+          "choices": ["Enzyme", "Starch", "Dull", "Sugar"],
+          "explanation": "Amyl- means starch, and -ase marks an enzyme. Amylase breaks down starch."
+        },
+        {
+          "number": 8,
+          "prompt": "Which term literally means feces in the blood?",
+          "answers": ["Copremia"],
+          "choices": ["Cupremia", "Copremia", "Capnemia", "Carnemia"],
+          "explanation": "Copr/o means feces, and -emia refers to a condition involving the blood."
+        },
+        {
+          "number": 9,
+          "prompt": "What is the term for surgical repair of the renal pelvis?",
+          "answers": ["Pyeloplasty"],
+          "choices": ["Pyloroplasty", "Pyeloplasty", "Pyroplasty", "Pyoplasty"],
+          "explanation": "Pyel/o means renal pelvis, and -plasty means surgical repair or reconstruction."
+        },
+        {
+          "number": 10,
+          "prompt": "What does the root bucc- mean in stomatobuccal?",
+          "answers": ["Cheek"],
+          "choices": ["Cheek", "Gum", "Teeth", "Mouth"],
+          "explanation": "Bucc- means cheek. The other word part, stomat/o, means mouth."
+        },
+        {
+          "number": 11,
+          "prompt": "Which terms mean inflammation of the cheek and inflammation of the urinary bladder, respectively?",
+          "answers": ["Melitis and cystitis"],
+          "choices": ["Sialitis and vesicitis", "Buccitis and meatitis", "Melitis and cystitis", "Odontitis and ureteritis"],
+          "explanation": "Mel- refers to the cheek, cyst- refers to the urinary bladder here, and -itis means inflammation."
+        },
+        {
+          "number": 12,
+          "prompt": "Which term refers to copper in the blood?",
+          "answers": ["Cupremia"],
+          "choices": ["Cupremia", "Copremia", "Capnemia", "Carnemia"],
+          "explanation": "Cupr- comes from cuprum, the Latin word for copper. The suffix -emia refers to a condition involving the blood."
+        }
+      ]
+    }
+  ]
+}

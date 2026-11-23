@@ -177,6 +177,12 @@ window.addEventListener('keydown', (event) => {
 const isCurrent = (href: string, hash: string): boolean =>
   href === '#/' ? !hash || hash === '#/' : hash.startsWith(href) || (href === '#/wordbank' && /^#\/(play\/|results)/.test(hash)) || (href === '#/library' && hash.startsWith('#/quiz/'));
 
+const tipCodes = `
+  <aside class="tip-codes" aria-label="Optional tips">
+    <figure><img src="/paypal-tip-qr.svg" alt="Scan to leave an optional tip with PayPal" width="112" height="112"><figcaption>PayPal</figcaption></figure>
+    <figure><img src="/venmo-tip-qr.svg" alt="Scan to leave an optional tip with Venmo" width="112" height="112"><figcaption>Venmo</figcaption></figure>
+  </aside>`;
+
 function buildShell(): HTMLElement {
   app.innerHTML = `
     <div class="app">
@@ -190,7 +196,15 @@ function buildShell(): HTMLElement {
           <button type="button" data-more aria-haspopup="dialog">${iconMore}<span>More</span></button>
         </nav>
       </header>
-      <section id="study-content" tabindex="-1"></section>
+      <p class="support-banner">
+        Hope studying for Test 6 is going well! If orev has helped and you’d like to leave an optional tip,
+        here are my <a href="https://www.paypal.com/qrcodes/p2pqrc/99444MJV3M974" target="_blank" rel="noopener noreferrer">PayPal</a>
+        and <a href="https://venmo.com/u/Noah-Fishman-4" target="_blank" rel="noopener noreferrer">Venmo</a>. Happy studying!
+      </p>
+      <div class="study-layout">
+        ${tipCodes}
+        <section id="study-content" tabindex="-1"></section>
+      </div>
       <dialog class="drawer more-drawer" aria-label="All pages">
         <div class="drawer-head"><h2>All pages</h2><button type="button" class="button button--quiet button--icon" data-close aria-label="Close">${iconClose}</button></div>
         <div class="drawer-body col" style="--s: 18px">
@@ -236,11 +250,12 @@ function render(): void {
     shutSettings?.();
     shell = null;
     if (window.location.hash === '#/terms' || window.location.hash === '#/privacy') {
-      app.innerHTML = '<main class="middle"><div id="legal-page"></div></main>';
+      app.innerHTML = `<div class="study-layout">${tipCodes}<main class="middle"><div id="legal-page"></div></main></div>`;
       void import('./views/legal').then(({ renderLegal }) => { if (mine === visit) renderLegal(app.querySelector<HTMLElement>('#legal-page')!, window.location.hash === '#/terms' ? 'terms' : 'privacy'); });
       return;
     }
-    renderLogin(app);
+    app.innerHTML = `<div class="study-layout">${tipCodes}<div id="login-page"></div></div>`;
+    renderLogin(app.querySelector<HTMLElement>('#login-page')!);
     return;
   }
   const who = user!;
@@ -279,8 +294,30 @@ function render(): void {
     });
 }
 
+/**
+ * AI settings (API keys included) live in this browser's localStorage, which every account signed in here shares.
+ * Tie them to the account that saved them: on sign-out, or when a different account signs in, forget them, so one
+ * account can never see or spend another's keys. The signed-in account's own copy comes back from `users/{uid}`.
+ */
+function bindAiSettingsToAccount(uid: string | undefined): void {
+  const OWNER = 'frev-quiz-ai-owner';
+  try {
+    const owner = localStorage.getItem(OWNER);
+    // A browser from before this check has keys but no owner: they belong to whoever is signed in now.
+    if (uid && (owner === uid || owner === null)) {
+      localStorage.setItem(OWNER, uid);
+      return;
+    }
+    localStorage.removeItem('frev-quiz-ai-settings'); // settings.ts STORAGE_KEY
+    localStorage.removeItem('frev-quiz-ai-last-enabled-provider'); // settings.ts LAST_AI_PROVIDER_KEY
+    if (uid) localStorage.setItem(OWNER, uid);
+    else localStorage.removeItem(OWNER);
+  } catch { /* storage blocked: nothing is kept, so nothing can leak */ }
+}
+
 window.addEventListener('hashchange', render);
 watchAuth((next) => {
+  bindAiSettingsToAccount(next?.uid);
   if (next?.uid !== releaseUid) {
     releaseUid = next?.uid;
     stopReleaseWatch?.();

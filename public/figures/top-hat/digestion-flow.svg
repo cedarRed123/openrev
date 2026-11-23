@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="350" viewBox="0 0 520 350" role="img" aria-label="Swallowing and gastric emptying">
+<rect width="520" height="350" rx="12" fill="#fffaf2"/>
+<text x="260" y="27" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="650" fill="#293243">Swallowing and gastric emptying</text>
+<path d="M146 70H189V131Q232 115 242 163Q258 198 316 197L320 230Q269 240 231 218Q204 201 191 212Q153 220 145 188Q137 156 153 137Z" fill="#efa096" stroke="#293243" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M150 182Q169 166 193 171Q213 173 234 193Q265 220 308 209L312 225Q274 232 230 212Q210 194 188 206Q159 212 150 182Z" fill="#f1c374" stroke="#293243" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M146 137L190 137M310 199L310 231" fill="none" stroke="#b95660" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M325 215Q364 217 367 240Q368 269 333 274" fill="none" stroke="#293243" stroke-width="26" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M325 215Q364 217 367 240Q368 269 333 274" fill="none" stroke="#f1c374" stroke-width="20" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="167" cy="103" rx="12" ry="10" fill="#f1c374" stroke="#293243" stroke-width="3"/>
+<path d="M93 76L167 103" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M93 76L167 103" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="167" cy="103" r="3.6" fill="#293243"/>
+<path d="M83 133L164 138" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M83 133L164 138" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="164" cy="138" r="3.6" fill="#293243"/>
+<path d="M80 211L180 187" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M80 211L180 187" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="180" cy="187" r="3.6" fill="#293243"/>
+<path d="M429 170L310 216" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M429 170L310 216" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="310" cy="216" r="3.6" fill="#293243"/>
+<path d="M431 261L364 244" fill="none" stroke="white" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M431 261L364 244" fill="none" stroke="#293243" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="364" cy="244" r="3.6" fill="#293243"/>
+<ellipse cx="93" cy="76" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="93" y="82" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">1</text>
+<ellipse cx="83" cy="133" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="83" y="139" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">2</text>
+<ellipse cx="80" cy="211" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="80" y="217" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">3</text>
+<ellipse cx="429" cy="170" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="429" y="176" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">4</text>
+<ellipse cx="431" cy="261" rx="14" ry="14" fill="white" stroke="#293243" stroke-width="3"/>
+<text x="431" y="267" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="650" fill="#293243">5</text>
+</svg>

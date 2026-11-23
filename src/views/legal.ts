@@ -3,14 +3,15 @@ import './legal.css';
 
 /**
  * Terms of Use and Privacy Policy. Drafted from the privacy-policy and terms-of-service skills for a free,
- * unmaintained, non-commercial hobby project run by one individual. Plain text, no lawyer review.
+ * unmaintained hobby project run by one individual. Plain text, no lawyer review.
  */
-export const LEGAL_DATE = 'November 17, 2026';
+export const LEGAL_DATE = 'November 18, 2026';
 
 const TERMS = `
 <p>These terms are an agreement between you and the individual who built and runs orev ("the operator", "we"). By signing in or using orev ("the app") you accept them. If you do not accept them, do not use the app.</p>
 <h2>1. What orev is</h2>
-<p>orev is a free, non-commercial, hobby study app. It is not a company, it makes no money, it has no support team, and it is provided to anyone who wants to try it. It is <strong>not maintained</strong>: bugs may never be fixed, features may change or disappear, and the app or your data may be shut down or deleted at any time, for any reason, without notice.</p>
+<p>orev is a free hobby study app run by one individual. It has no support team and is provided to anyone who wants to try it. It is <strong>not maintained</strong>: bugs may never be fixed, features may change or disappear, and the app or your data may be shut down or deleted at any time, for any reason, without notice.</p>
+<p>You can leave an optional tip for the operator through PayPal or Venmo. Everyone gets the same access and features regardless of whether they tip. Each provider handles its payments under its user agreement (<a href="https://www.paypal.com/us/legalhub/paypal/useragreement-full" rel="noreferrer">PayPal</a> or <a href="https://venmo.com/legal/us-user-agreement/" rel="noreferrer">Venmo</a>).</p>
 <h2>2. No support</h2>
 <p>There is no support or help desk. The operator does not take bug reports, feature requests, or account requests, and does not fix things on request. Please do not email to ask for fixes. The only address is for <strong>copyright, legal or takedown notices</strong>: <a href="mailto:ntfishman@gmail.com">ntfishman@gmail.com</a>. Other messages may go unanswered.</p>
 <h2>3. Who can use it</h2>
@@ -41,14 +42,14 @@ const TERMS = `
 <p>These terms are governed by the laws that apply where the operator lives, without regard to conflict-of-law rules. If part of these terms is unenforceable, the rest still applies. These terms and the Privacy Policy are the whole agreement between you and the operator about the app. Not enforcing a term is not giving it up.</p>`;
 
 const PRIVACY = `
-<p>This explains what orev stores about you. orev is a free hobby project run by one individual. It is not a company, makes no money, shows no ads, and has no analytics or tracking.</p>
+<p>This explains what orev stores about you. orev is a free hobby project run by one individual. It shows no ads and has no analytics or tracking. The operator may receive optional tips through PayPal or Venmo.</p>
 <h2>1. What is collected</h2>
 <ul>
 <li><strong>Google sign-in:</strong> when you sign in, Google gives Firebase Authentication your Google account ID, email address, name and profile photo link.</li>
 <li><strong>Your study data:</strong> chapters you open, answers and scores, flashcard schedules, test grades, daily study activity, coach notes, saved AI chat threads about questions, and your AI settings. These are stored under your own account.</li>
 <li><strong>AI settings:</strong> if you set up an AI provider, its address, model and any API key you type are saved in your account record so they follow you between devices. Do not enter a key you are not willing to store this way.</li>
 <li><strong>On your device:</strong> your browser's local storage keeps preferences (theme, motion, last chapter, filters) and cached data. These are needed for the app to work; they are not used for tracking or advertising.</li>
-<li><strong>Not collected:</strong> no payment information, no location, no contacts, no advertising IDs, no analytics.</li>
+<li><strong>Not collected by orev:</strong> no payment information, no location, no contacts, no advertising IDs, no analytics.</li>
 </ul>
 <h2>2. How it is used</h2>
 <p>Only to run the app for you: to sign you in, to save and show your own progress, and to sync it between your devices. The operator does not use your data for anything else, does not sell it, does not share it, and does not use it for marketing, advertising, profiling, or training AI.</p>
@@ -58,7 +59,8 @@ const PRIVACY = `
 <ul>
 <li><strong>Google / Firebase</strong>, as described above.</li>
 <li><strong>AI providers you choose:</strong> if you use AI features, the question text and chat messages you send go to that provider (or stay on your device if you pick the in-browser model). That provider's privacy policy applies, not this one.</li>
-<li>Nobody else. The operator does not sell or disclose your data, except where a law requires it.</li>
+<li><strong>PayPal and Venmo:</strong> the app displays optional tip links and QR codes. orev does not send either provider your account or study data. If you send a tip, your selected provider processes it under its own privacy policy (<a href="https://www.paypal.com/us/legalhub/paypal/privacy-full" rel="noreferrer">PayPal</a> or <a href="https://venmo.com/legal/us-privacy-policy/" rel="noreferrer">Venmo</a>). The operator can see the transaction details the provider shares with the recipient. Those details are separate from your orev account.</li>
+<li>The operator does not sell or disclose your data, except where a law requires it.</li>
 </ul>
 <h2>5. How long it is kept</h2>
 <p>Until you delete it or the operator shuts the app down. There is no scheduled backup or archive kept by the operator beyond what Google keeps.</p>

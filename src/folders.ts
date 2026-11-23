@@ -119,7 +119,7 @@ export async function loadFolderState(uid: string, allChapters: number[]): Promi
       // repairs anything missing, rather than assuming a past migration succeeded.
       const studyChapters: number[] = [
         0, 0.1, 0.2, 0.3, 0.5, 0.6, 0.7, 1,
-        5.7, 5.8, 5.9, 5.95, 6.1, 6.2, 7.1, 7.8, 7.9, 7.95, 9.8, 9.9, 9.95, 11.8, 11.9, 11.96, 11.97, 14.8, 14.9, 15.8, 15.9,
+        5.7, 5.8, 5.9, 5.95, 6.1, 6.2, 7.1, 7.8, 7.9, 7.95, 9.8, 9.9, 9.95, 11.8, 11.9, 11.96, 11.97, 14.8, 14.9, 14.95, 14.96, 15.8, 15.9,
         1.75, 2.75, 3.75, 4.75, 5.75, 6.75, 7.75, 8.75, 9.75, 10.75, 11.75, 12.75, 13.75, 14.75, 15.75,
       ];
       const studyTools: FolderTool[] = ['transliteration', 'declensions', 'counting', 'grammar', 'wordbank', 'soap'];

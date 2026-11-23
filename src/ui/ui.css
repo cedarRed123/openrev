@@ -146,7 +146,12 @@ a, button, input, select, textarea, summary, label { touch-action: manipulation;
 .fill { flex: 1 1 0; min-width: 0; }
 
 /* ---------- Shell: a solid bar across the top; on phones the destinations move to a bar at the bottom ---------- */
-.app { min-height: 100dvh; padding-bottom: calc(var(--tabs-h) + var(--tab-inset)); }
+.app {
+  --support-banner-line-height: 1.3125rem;
+  --support-banner-padding: 6px;
+  min-height: 100dvh;
+  padding-bottom: calc(var(--tabs-h) + var(--tab-inset));
+}
 .skiplink { position: fixed; top: -80px; left: 12px; z-index: 60; background: var(--amber); color: var(--amber-ink); padding: 10px 16px; border-radius: var(--r1); font-weight: 700; }
 .skiplink:focus { top: 8px; }
 .bar {
@@ -183,10 +188,55 @@ a, button, input, select, textarea, summary, label { touch-action: manipulation;
 .bar-nav a[aria-current='page'] { color: var(--sign-ink); border-bottom-color: var(--green); }
 .bar-nav a[aria-current='page'] svg { color: var(--green); }
 .bar-key { font: 600 0.75rem/1 var(--mono); border: 1px solid var(--sign-dim); border-radius: 4px; padding: 2px 5px; }
+.support-banner {
+  margin: 0;
+  padding: var(--support-banner-padding) 12px;
+  border-bottom: 1px solid var(--rule-strong);
+  background: var(--sign-2);
+  color: var(--sign-ink);
+  font-size: 0.875rem;
+  line-height: var(--support-banner-line-height);
+  text-align: center;
+}
+.support-banner a { color: inherit; font-weight: 700; text-decoration: underline; }
+.tip-codes {
+  display: grid;
+  justify-items: start;
+  gap: 10px;
+  padding: 12px;
+}
+.tip-codes figure {
+  margin: 0;
+  text-align: center;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+.tip-codes img {
+  display: block;
+  width: 112px;
+  height: 112px;
+  border-radius: var(--r1);
+  background: #f4f6fa;
+  box-shadow: 0 2px 10px rgb(0 0 0 / 0.16);
+}
+@media (min-width: 1100px) {
+  .study-layout {
+    display: grid;
+    grid-template-columns: 136px minmax(0, 1fr) 136px;
+    align-items: start;
+  }
+}
+@media (min-width: 1100px) and (min-height: 500px) {
+  .app .tip-codes {
+    position: sticky;
+    top: calc(var(--bar-h) + var(--support-banner-line-height) + 2 * var(--support-banner-padding) + 1px);
+  }
+}
 #study-content { outline: none; }
 
 @media (max-width: 860px) {
   :root { --tabs-h: 46px; --bar-h: calc(45px + var(--bar-inset)); }
+  .tip-codes { display: none; }
   /* The native app lets its chrome extend into the system insets to leave more room for study content. */
   :root.frev-wrapper {
     --bar-inset: min(env(safe-area-inset-top), 42px);

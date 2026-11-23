@@ -123,7 +123,7 @@ export const SCHEDULE: TestUnit[] = [
     module: 6,
     date: '2026-11-20',
     bookChapters: [13, 14],
-    quizChapters: [13, 13.75, 14, 14.75, 14.8, 14.9],
+    quizChapters: [13, 13.75, 14, 14.75, 14.8, 14.9, 14.95, 14.96],
     readings: [
       { date: '2026-11-09', bookChapter: null, label: 'No class' },
       { date: '2026-11-11', bookChapter: 13, label: 'Ch. 13 Gastrointestinal System', pages: [347, 361] },

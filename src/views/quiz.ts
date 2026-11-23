@@ -63,7 +63,26 @@ const UNIT_SELECTOR = '[data-qkey], [data-table-column], [data-plural-row]';
 const unitKey = (el: HTMLElement): string => el.dataset.qkey ?? el.dataset.tableColumn ?? el.dataset.pluralRow ?? '';
 
 const loadingHtml = (embedded: boolean): string =>
-  `<div class="${embedded ? 'qz qz--embedded' : 'view view--wide qz'}"><div class="panel qz-loading" role="status" aria-live="polite"><span class="ghost"></span><span class="ghost"></span><span class="ghost"></span><span class="visually-hidden">Loading chapter…</span></div></div>`;
+  `<div class="${embedded ? 'qz qz--embedded' : 'view view--wide qz'}">
+    <p class="qz-loading-status" role="status"><span class="qz-loading-spinner" aria-hidden="true"></span>Loading quiz…</p>
+    <div class="panel qz-loading" aria-hidden="true"><span class="ghost"></span><span class="ghost"></span><span class="ghost"></span></div>
+    <div class="panel qz-loading" aria-hidden="true"><span class="ghost"></span><span class="ghost"></span></div>
+  </div>`;
+
+const QUESTIONS_PER_PAGE = 20;
+
+function quizPages(chapter: ChapterQuiz, embedded: boolean): { section: QuizSection; number: number }[][] {
+  const sections = chapter.sections.map((section, index) => ({ section, number: index + 1 }));
+  if (embedded || totalQuestions(chapter) <= QUESTIONS_PER_PAGE) return [sections];
+  const pages = sections.flatMap(({ section, number }) => {
+    // Tables and shared answer banks must stay together so their grading and inventory stay consistent.
+    if (section.mode || isSharedWordBankSection(chapter, section)) return [[{ section, number }]];
+    return Array.from({ length: Math.ceil(section.questions.length / QUESTIONS_PER_PAGE) }, (_, index) => [
+      { section: { ...section, questions: section.questions.slice(index * QUESTIONS_PER_PAGE, (index + 1) * QUESTIONS_PER_PAGE) }, number },
+    ]);
+  });
+  return pages.length ? pages : [sections];
+}
 
 /** Display order of a declension section's columns: the learner's shuffle if there is one. */
 function orderedQuestions(section: QuizSection, order?: number[]): QuizQuestion[] {
@@ -73,11 +92,10 @@ function orderedQuestions(section: QuizSection, order?: number[]): QuizQuestion[
 }
 
 export async function renderQuiz(root: HTMLElement, chapterNum: number, user: User, embedded = false): Promise<void> {
+  const signal = routeSignal();
   root.innerHTML = loadingHtml(embedded);
-  const test = testForChapter(chapterNum)?.test;
-  // The tile bank for word-analysis questions scans this test's other chapters, so they come along.
-  const siblings = chapters.filter((c) => c.chapter !== chapterNum && test !== undefined && testForChapter(c.chapter)?.test === test).map((c) => c.chapter);
-  const [chapter] = await Promise.all([loadChapter(chapterNum), loadChapters(siblings)]);
+  const chapter = await loadChapter(chapterNum);
+  if (signal.aborted) return;
   if (!chapter) {
     root.innerHTML = `<div class="view view--narrow"><div class="panel blank" role="alert"><strong>Chapter not found.</strong><a class="button button--go" href="#/library">Back to courses</a></div></div>`;
     return;
@@ -89,17 +107,25 @@ export async function renderQuiz(root: HTMLElement, chapterNum: number, user: Us
   } catch {
     // ignore
   }
-  root.innerHTML = loadingHtml(embedded);
+  const test = testForChapter(chapterNum)?.test;
+  // Only word-analysis tile banks need the other chapters from this test.
+  const needsWordBank = chapter.sections.some((section) =>
+    section.questions.some((q) => isWordAnalysisAnswer(chapterNum, q.answers[0] ?? '')));
+  const siblings = test === undefined || !needsWordBank ? [] : chapters
+    .filter((c) => c.chapter !== chapterNum && testForChapter(c.chapter)?.test === test)
+    .map((c) => c.chapter);
   const [progressData, folderState] = await Promise.all([
     loadChapterProgress(user.uid, chapterNum),
     loadFolderState(
       user.uid,
       chapters.map((c) => c.chapter),
     ),
+    loadChapters(siblings),
   ]);
+  if (signal.aborted) return;
 
   const folder = folderForChapter(folderState.folders, chapterNum);
-  const bookMatches = folder ? await loadChapterMatches(folder.id, chapterNum) : null;
+  const bookMatches: ChapterMatches = {};
   const playlistDone = new Set(folderState.done);
   const persistPlaylistDone = () => {
     savePlaylistDone(user.uid, [...playlistDone]).catch((err) => console.error('Failed to save playlist progress', err));
@@ -132,6 +158,14 @@ export async function renderQuiz(root: HTMLElement, chapterNum: number, user: Us
   }
 
   let stopReading: (() => void) | null = null;
+  const measureStrip = (): void => {
+    const bar = root.querySelector<HTMLElement>('.qz-strip');
+    if (bar) root.style.setProperty('--qz-strip-h', `${bar.offsetHeight}px`);
+  };
+  if (!embedded) window.addEventListener('resize', measureStrip, { signal });
+  let pageIndex = 0;
+  let resumeOnOpen = true;
+  const drafts = new Map<string, { values: string[]; selected: string[] }>();
   function renderCurrentAttempt(): void {
     stopReading?.();
     stopReading = null;
@@ -167,7 +201,7 @@ export async function renderQuiz(root: HTMLElement, chapterNum: number, user: Us
       }
       return result;
     };
-    const hiddenScores = incompleteGroupKeys();
+    let hiddenScores = incompleteGroupKeys();
     const correctCount = Object.entries(savedAnswers).filter(
       ([key, a]) => a.correct && visibleKeys.has(key) && !hiddenScores.has(key),
     ).length;
@@ -185,7 +219,22 @@ export async function renderQuiz(root: HTMLElement, chapterNum: number, user: Us
       for (const q of list) units.push({ key: questionKey(section.id, q.number), label: String(units.length + 1), section });
     }
     const numberByKey = new Map(units.map((unit) => [unit.key, unit.label]));
-    const figureSections = visible.sections.filter((s) => s.figure && s.mode !== 'declension-table' && s.mode !== 'pluralization-table');
+    const pages = quizPages(visible, embedded);
+    const pageByKey = new Map(pages.flatMap((page, index) => page.flatMap(({ section }) =>
+      section.questions.map((q) => [questionKey(section.id, q.number), index] as const))));
+    const answerState = (key: string) => {
+      const saved = savedAnswers[key];
+      return saved && !Array.isArray(saved.wordAnalysisPartial) && !hiddenScores.has(key)
+        ? saved.correct ? 'correct' : 'wrong'
+        : 'open';
+    };
+    const resumeKey = resumeOnOpen && units.some(({ key }) => answerState(key) !== 'open')
+      ? units.find(({ key }) => answerState(key) === 'open')?.key
+      : undefined;
+    if (resumeKey) pageIndex = pageByKey.get(resumeKey) ?? 0;
+    pageIndex = Math.min(pageIndex, pages.length - 1);
+    const page = pages[pageIndex]!;
+    const figureSections = page.map(({ section }) => section).filter((s) => s.figure && s.mode !== 'declension-table' && s.mode !== 'pluralization-table');
     const attemptLabel = (att: (typeof progressData.attempts)[number], cCount: number): string =>
       `Attempt ${att.number}: ${cCount} of ${totalQ} correct, ${new Date(att.createdAt).toLocaleDateString(undefined, { month: 'short', day: 'numeric' })}`;
 
@@ -276,6 +325,12 @@ export async function renderQuiz(root: HTMLElement, chapterNum: number, user: Us
             <button type="button" class="button button--quiet" data-qz-top>${iconArrowUp}<span>Back to top</span></button>
           </div>
         </nav>`;
+    const pagination = pages.length > 1 ? `
+      <nav class="panel qz-pages" aria-label="Quiz pages">
+        <button type="button" class="button button--small" data-qz-page="${pageIndex - 1}" ${pageIndex === 0 ? 'disabled' : ''}>Previous page</button>
+        <span>Page ${pageIndex + 1} of ${pages.length}</span>
+        <button type="button" class="button button--small" data-qz-page="${pageIndex + 1}" ${pageIndex === pages.length - 1 ? 'disabled' : ''}>Next page</button>
+      </nav>` : '';
 
     root.innerHTML = `
       <div class="${embedded ? 'qz qz--embedded' : 'view view--wide qz'}">
@@ -284,8 +339,9 @@ export async function renderQuiz(root: HTMLElement, chapterNum: number, user: Us
         <div class="qz-layout${side ? '' : ' qz-layout--plain'}">
           ${rail}
           <div class="qz-main">
-            ${visible.sections.map((section, sectionIndex) => renderSection(currentChapter, section, savedAnswers, bookMatches, numberByKey, sectionIndex + 1, declensionOrders[section.id])).join('')}
-            ${footer}
+            ${page.map(({ section, number }) => renderSection(currentChapter, section, savedAnswers, bookMatches, numberByKey, number, declensionOrders[section.id])).join('')}
+            ${pagination}
+            ${pageIndex === pages.length - 1 ? footer : ''}
           </div>
           ${side}
         </div>
@@ -294,17 +350,22 @@ export async function renderQuiz(root: HTMLElement, chapterNum: number, user: Us
 
     const bar$ = root.querySelector<HTMLElement>('.qz-strip');
     if (bar$) {
-      wireQuizTools(root, bar$, user, playlist, `chapter:${chapterNum}`, playlistDone, persistPlaylistDone);
+      wireQuizTools(root, bar$, user, playlist, `chapter:${chapterNum}`, playlistDone, persistPlaylistDone, () => {
+        const next = units.find(({ key }) => (pageByKey.get(key) ?? 0) > pageIndex && answerState(key) === 'open')
+          ?? units.find(({ key }) => (pageByKey.get(key) ?? 0) < pageIndex && answerState(key) === 'open');
+        if (!next) return false;
+        jumpTo(next.key);
+        return true;
+      });
       // The strip wraps on phones, so its height is measured and the rail and scroll offsets follow it.
-      const measure = (): void => { root.style.setProperty('--qz-strip-h', `${bar$.offsetHeight}px`); };
-      measure();
-      window.addEventListener('resize', measure, { signal: routeSignal() });
+      measureStrip();
     }
     root.querySelector('[data-qz-top]')?.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 
     root.querySelectorAll<HTMLButtonElement>('[data-origin]').forEach((btn) => {
       btn.addEventListener('click', () => {
         const value = btn.dataset.origin as WordOrigin | '';
+        pageIndex = 0;
         originFilter = value || null;
         if (originFilter) localStorage.setItem(originKey, originFilter);
         else localStorage.removeItem(originKey);
@@ -335,15 +396,24 @@ export async function renderQuiz(root: HTMLElement, chapterNum: number, user: Us
     // Units by key, for the rail and the jump buttons. Filled once the panels are in the page.
     const unitEls = new Map<string, HTMLElement>();
     root.querySelectorAll<HTMLElement>(UNIT_SELECTOR).forEach((el) => unitEls.set(unitKey(el), el));
+    const draftFields = (key: string, el: HTMLElement) => el.hasAttribute('data-table-column')
+      ? root.querySelectorAll<HTMLSelectElement>(`[data-table-qkey="${cssEscape(key)}"]`)
+      : el.querySelectorAll<HTMLInputElement | HTMLSelectElement>('input[type="text"], select');
+    for (const [key, el] of unitEls) {
+      const draft = drafts.get(`${activeAttempt.id}:${key}`);
+      if (!draft) continue;
+      draftFields(key, el).forEach((field, index) => { field.value = draft.values[index] ?? ''; });
+      el.querySelectorAll<HTMLInputElement>('.qz-pick').forEach((input) => { input.checked = draft.selected.includes(input.value); });
+    }
     const dots = [...root.querySelectorAll<HTMLButtonElement>('.qz-jump')];
 
     /** Repaints everything that summarises progress: the embedded score, the answered count, the gauge and the rail tiles. */
     const updateScoreBadge = () => {
       const currentA =
         progressData.attempts.find((a) => a.id === progressData.currentAttemptId) ?? activeAttempt;
-      const hidden = incompleteGroupKeys();
+      hiddenScores = incompleteGroupKeys();
       const updatedCorrect = Object.entries(currentA.answers).filter(
-        ([key, a]) => a.correct && visibleKeys.has(key) && !hidden.has(key),
+        ([key, a]) => a.correct && visibleKeys.has(key) && !hiddenScores.has(key),
       ).length;
       const updatedPct = totalQ ? Math.round((updatedCorrect / totalQ) * 100) : 0;
       root.querySelectorAll('.score-fraction').forEach((el) => { el.textContent = `${updatedCorrect} / ${totalQ}`; });
@@ -358,7 +428,9 @@ export async function renderQuiz(root: HTMLElement, chapterNum: number, user: Us
       let answered = 0;
       for (const dot of dots) {
         const el = unitEls.get(dot.dataset.jump ?? '');
-        const state = el?.classList.contains('is-correct') ? 'correct' : el?.classList.contains('is-incorrect') ? 'wrong' : 'open';
+        const state = el
+          ? el.classList.contains('is-correct') ? 'correct' : el.classList.contains('is-incorrect') ? 'wrong' : 'open'
+          : answerState(dot.dataset.jump ?? '');
         if (state !== 'open') answered += 1;
         dot.dataset.state = state;
         const stateText = state === 'correct' ? 'correct' : state === 'wrong' ? 'not right yet' : 'not answered';
@@ -540,12 +612,29 @@ export async function renderQuiz(root: HTMLElement, chapterNum: number, user: Us
     updateScoreBadge();
 
     // Rail tiles jump to their panel; the aside shows the figure of the section being read.
+    const changePage = (index: number): void => {
+      for (const [key, el] of unitEls) {
+        const values = [...draftFields(key, el)].map((field) => field.value);
+        const selected = [...el.querySelectorAll<HTMLInputElement>('.qz-pick:checked')].map((input) => input.value);
+        drafts.set(`${activeAttempt.id}:${key}`, { values, selected });
+      }
+      pageIndex = index;
+      renderCurrentAttempt();
+    };
     const jumpTo = (key: string): void => {
-      const el = unitEls.get(key);
+      const index = pageByKey.get(key);
+      if (index !== undefined && index !== pageIndex) changePage(index);
+      const el = [...root.querySelectorAll<HTMLElement>(UNIT_SELECTOR)].find((unit) => unitKey(unit) === key);
       if (!el) return;
       el.scrollIntoView({ block: 'start', behavior: 'smooth' });
       el.querySelector<HTMLElement>('input:not([type="hidden"]), select, button.qz-slot, .check-btn')?.focus({ preventScroll: true });
     };
+    root.querySelectorAll<HTMLButtonElement>('[data-qz-page]').forEach((button) => button.addEventListener('click', () => {
+      const index = Number(button.dataset.qzPage);
+      const section = pages[index]?.[0]?.section;
+      const first = section?.questions[0];
+      if (section && first) jumpTo(questionKey(section.id, first.number));
+    }));
     root.querySelectorAll<HTMLButtonElement>('[data-jump]').forEach((dot) => dot.addEventListener('click', () => jumpTo(dot.dataset.jump ?? '')));
     if (!embedded) stopReading = watchReading(root, unitEls, dots, figureSections.map((s) => s.id));
 
@@ -560,6 +649,7 @@ export async function renderQuiz(root: HTMLElement, chapterNum: number, user: Us
 
     root.querySelector('#new-attempt-btn')?.addEventListener('click', () => {
       const newAtt = createNewAttempt(progressData.attempts);
+      pageIndex = 0;
       progressData.attempts.push(newAtt);
       progressData.currentAttemptId = newAtt.id;
       saveChapterProgress(user.uid, chapterNum, progressData).catch((err) =>
@@ -587,16 +677,32 @@ export async function renderQuiz(root: HTMLElement, chapterNum: number, user: Us
       resumeOnOpen = false;
       const cards = [...root.querySelectorAll<HTMLElement>(UNIT_SELECTOR)];
       const isAnswered = (card: HTMLElement) => card.classList.contains('is-correct') || card.classList.contains('is-incorrect');
-      const next = cards.find((card) => !isAnswered(card));
-      if (next && cards.some(isAnswered)) {
+      const next = resumeKey ? unitEls.get(resumeKey) : cards.find((card) => !isAnswered(card));
+      if (next && (resumeKey || cards.some(isAnswered))) {
         next.scrollIntoView({ block: 'center' });
         next.querySelector<HTMLElement>('input, select')?.focus({ preventScroll: true });
       }
     }
   }
 
-  let resumeOnOpen = true;
   renderCurrentAttempt();
+
+  // Private Storage can be unavailable. Restore optional passages independently of the quiz,
+  // updating only the references so a late response cannot reset inputs, feedback or focus.
+  if (folder) void loadChapterMatches(folder.id, chapterNum).then((matches) => {
+    if (!matches || signal.aborted) return;
+    Object.assign(bookMatches, matches);
+    const refs = new Map(currentChapter.sections.flatMap((section) => {
+      const ref = bookRefFor(currentChapter, section);
+      return section.questions.map((q) => [questionKey(section.id, q.number), ref] as const);
+    }));
+    for (const unit of root.querySelectorAll<HTMLElement>('[data-qkey], [data-table-feedback], [data-plural-feedback]')) {
+      const key = unit.dataset.tableFeedback ?? unit.dataset.pluralFeedback ?? unitKey(unit);
+      const ref = refs.get(key);
+      const slot = unit.querySelector<HTMLElement>('.qz-book-references');
+      if (slot && ref && matches[key]?.length) slot.innerHTML = bookRefHtml(ref, matches[key]);
+    }
+  }).catch((err) => console.error('Could not load quiz book passages', err));
 }
 
 /**
@@ -717,7 +823,10 @@ function renderSection(
               <li class="panel qz-q${q.image ? ' qz-q--image' : ''}${stateClass}" data-qkey="${key}">
                 <span class="qz-q-no"><span class="visually-hidden">Question </span>${escapeHtml(number)}</span>
                 <div class="qz-q-body">
-                  ${q.image ? `<a class="qz-q-image" href="${escapeHtml(q.image.src)}" target="_blank" rel="noopener noreferrer" title="Open original picture"><img class="${q.image.fullPage ? 'is-full-page' : ''}" src="${escapeHtml(q.image.src)}" alt="${escapeHtml(q.image.alt)}" loading="lazy" decoding="async" /></a>` : ''}
+                  ${q.image ? `<figure class="qz-q-image">
+                    <a href="${escapeHtml(q.image.src)}" target="_blank" rel="noopener noreferrer" title="Open original picture"><img class="${q.image.fullPage ? 'is-full-page' : ''}" src="${escapeHtml(q.image.src)}" alt="${escapeHtml(q.image.alt)}" loading="lazy" decoding="async" /></a>
+                    ${q.image.caption ? `<figcaption>${escapeHtml(q.image.caption)}</figcaption>` : ''}
+                  </figure>` : ''}
                   <div class="qz-q-work">
                   <div class="qz-q-main">
                     ${analysisParts ? '' : `<p class="qz-prompt" id="${promptId}">${escapeHtml(q.prompt)}</p>`}
@@ -1465,7 +1574,7 @@ function wireQuestion(
     }
   };
   const bookRef = bookRefFor(chapter, section);
-  const bookMatch = bookMatches?.[key] ?? null;
+  const getBookMatch = () => bookMatches?.[key] ?? null;
 
   const explainRequest = (userAnswer: string, wasCorrect: boolean): ExplainRequest => ({
     chapterTitle: `${chapterLabel(chapter)}: ${chapter.title}`,
@@ -1498,7 +1607,7 @@ function wireQuestion(
       explanation,
       record.explanation ?? null,
       bookRef,
-      bookMatch,
+      getBookMatch(),
       note,
     ));
   };
@@ -1614,7 +1723,7 @@ function wireQuestion(
     const current = savedAnswers[key];
     if (!current) return;
     const waiting = [...pendingExplanations.values()].includes(latestExplanationRequest);
-    setFeedback(feedbackHtml(current.correct, answers, explanation, current.explanation ?? null, bookRef, bookMatch, note, waiting ? 'Getting explanation…' : undefined));
+    setFeedback(feedbackHtml(current.correct, answers, explanation, current.explanation ?? null, bookRef, getBookMatch(), note, waiting ? 'Getting explanation…' : undefined));
   };
   const requestExplanation = async (value: string, wasCorrect: boolean, automatic = false): Promise<void> => {
     const settings = getAiSettings();
@@ -1704,7 +1813,7 @@ function wireQuestion(
       return;
     }
     // The built-in answer & explanation are displayed immediately above any AI status
-    setFeedback(feedbackHtml(correct, answers, explanation, null, bookRef, bookMatch));
+    setFeedback(feedbackHtml(correct, answers, explanation, null, bookRef, getBookMatch()));
     if (correct) {
       renderFeedback(record);
       return;
@@ -1783,6 +1892,7 @@ function wireQuestion(
       return;
     }
     const previewBtn = target.closest<HTMLElement>('.book-ref-preview');
+    const bookMatch = getBookMatch();
     if (previewBtn && bookMatch?.length && folderId) {
       openBookPanel({
         folderId,
@@ -1998,7 +2108,7 @@ function feedbackHtml(
   return `
     ${builtinFeedbackHtml(correct, correctAnswers, builtinExplanation)}
     ${aiBlock}
-    ${bookRefHtml(bookRef, bookMatch)}
+    <div class="qz-book-references">${bookRefHtml(bookRef, bookMatch)}</div>
   `;
 }
 
@@ -2255,6 +2365,7 @@ function wireQuizTools(
   currentId: string,
   playlistDone: Set<string>,
   persistPlaylistDone: () => void,
+  nextPageWithUnanswered: () => boolean,
 ): void {
   let lastDownClick = 0;
 
@@ -2284,7 +2395,9 @@ function wireQuizTools(
         ? focused
         : cards.reduce((best, card, i) => (distance(card) < distance(cards[best]!) ? i : best), 0);
     // ponytail: wraps to the first unanswered card when none lie below.
-    const next = cards.slice(here + 1).find(open) ?? cards.find(open);
+    const nextBelow = cards.slice(here + 1).find(open);
+    if (!nextBelow && nextPageWithUnanswered()) return;
+    const next = nextBelow ?? cards.find(open);
     if (next) {
       next.scrollIntoView({ behavior: 'smooth', block: 'center' });
       next.querySelector<HTMLElement>('input:not([type="hidden"]), select')?.focus({ preventScroll: true });
