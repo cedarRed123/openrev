@@ -9,9 +9,34 @@ service cloud.firestore {
         && request.auth.token.email.lower() == 'ntfishman@gmail.com';
     }
 
-    // Everyone signs in with their own Google account and may touch only their own subtree.
-    match /users/{uid}/{allPaths=**} {
-      allow read, write: if request.auth != null && request.auth.uid == uid;
+    // Everyone signs in with their own Google account and may touch only their own data.
+    // Writes are limited to the fields and collections the app uses, so a signed-in account
+    // cannot fill its tree with arbitrary collections, nesting or top-level fields.
+    function isOwner(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+
+    // Fields the app writes on users/{uid} (src/folders.ts, src/aiSettingsSync.ts). On update only
+    // the changed keys are checked, so fields left over from older versions do not block writes.
+    function userDocFieldsOk() {
+      let allowed = ['aiSettings', 'folders', 'foundationsVersion', 'folderSort', 'playlistDone', 'completedChapters'];
+      return resource == null
+        ? request.resource.data.keys().hasOnly(allowed)
+        : request.resource.data.diff(resource.data).affectedKeys().hasOnly(allowed);
+    }
+
+    match /users/{uid} {
+      allow read, delete: if isOwner(uid);
+      allow create, update: if isOwner(uid) && userDocFieldsOk();
+
+      // One level of subcollections, by name. `wordbank` is legacy: read for migration, delete on account deletion.
+      match /{collectionName}/{docId} {
+        allow read, delete: if isOwner(uid)
+          && collectionName in ['chats', 'coach', 'progress', 'srs', 'studyEvents', 'testGrades', 'wordbank'];
+        allow create, update: if isOwner(uid)
+          && collectionName in ['chats', 'coach', 'progress', 'srs', 'studyEvents', 'testGrades']
+          && docId.size() <= 200;
+      }
     }
 
     // Book indexes, one per folder, so each class can carry its own textbook.
